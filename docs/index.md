@@ -118,6 +118,7 @@ onBeforeUnmount(() => {
 <div class="homepage-recommend-item">
 <SmallTitle>最新动态</SmallTitle>
 
+- 19级大本营新建筑：[尖刺塔](/upgrade/spiky-tower)
 - 新英雄：[飞龙公爵](/upgrade/dragon-duke)
 - 新战宠：[贪婪渡鸦](/upgrade/greedy-raven)
 - 新装备：[木棍马驹](/upgrade/stick-horse)、[烈焰之心](/upgrade/fire-heart)、[助燃器](/upgrade/flame-blower)、[爆震器](/upgrade/stun-blaster)
