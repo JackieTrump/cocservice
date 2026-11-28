@@ -223,6 +223,7 @@ if (activeTabCookieValue === "home-techniques") {
 
 <SwitchTabGroup id="cp-upgrade-buildings" class="cp-upgrade-item">
     <ListItems title="防御建筑" imgFolder="home_buildings">
+        <ListItem name="尖刺塔" imgSrc="spiky-tower/spiky-tower-2.webp" link="spiky-tower" />
         <ListItem name="城墙" imgSrc="0300/Wall19.png" link="0300-Walls" />
         <ListItem name="加农炮" imgSrc="0301/Cannon21.png" link="0301-Cannon" />
         <ListItem name="箭塔" imgSrc="0302/Archer_Tower21.png" link="archer-tower" />
