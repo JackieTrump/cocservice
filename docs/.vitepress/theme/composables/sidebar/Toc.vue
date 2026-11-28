@@ -6,14 +6,14 @@ function scrollToTop() {
 
 <script setup>
 import { onMounted, onUpdated, ref, computed } from "vue";
-import { useData } from "vitepress";
+// import { useData } from "vitepress";
 import ArrowTop from "@/components/icon/ArrowTop.vue";
-import ExternalLink from "@/components/icon/ExternalLink.vue";
+// import ExternalLink from "@/components/icon/ExternalLink.vue";
 import TocList from "@/composables/sidebar/TocList.vue";
-import { hideAllDialogs } from "@/components/dialog/Dialog.vue";
+// import { hideAllDialogs } from "@/components/dialog/Dialog.vue";
 
 const headings = ref([]);
-const { frontmatter } = useData();
+// const { frontmatter } = useData();
 
 function setTocHeadings() {
     headings.value.splice(0, headings.value.length);
@@ -68,7 +68,7 @@ const groupedHeadings = computed(() => {
     return items;
 });
 
-const wikiLink = frontmatter.value.wiki;
+// const wikiLink = frontmatter.value.wiki;
 </script>
 
 <template>
@@ -77,9 +77,10 @@ const wikiLink = frontmatter.value.wiki;
         <TocList :items="groupedHeadings" />
         <div class="cp-toc-bottom-line"></div>
         <ul id="cp-toc-operation">
-            <li v-if="wikiLink">
+           <!-- 注释掉wiki的原逻辑和元素,屏蔽前往维基查看  -->
+            <!-- <li v-if="wikiLink">   
                 <a :href="wikiLink" target="_blank" rel="nofollow" @click="hideAllDialogs">前往维基查看 <ExternalLink :sidebarItemIcon="true" /></a>
-            </li>
+            </li> -->
             <li class="cp-toc-scroll-to-top">
                 <button id="cp-toc-scroll-top" @click="scrollToTop">返回顶部 <ArrowTop :sidebarItemIcon="true" /></button>
             </li>
