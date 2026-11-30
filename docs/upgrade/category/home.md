@@ -1,5 +1,5 @@
 ---
-title: "家乡村庄升级数据（英雄、科技、大本、建筑） - 部落冲突 COC"
+title: "家乡村庄升级数据（英雄、科技、大本、建筑）"
 shownTitle: "升级数据"
 description: "部落冲突（COC）家乡村庄全单位升级数据汇总查询，涵盖全等级英雄与战宠装备、圣水与暗黑兵种科技、法术、攻城机器、防御建筑及陷阱升级费用与时间。"
 module: upgrade-home
@@ -223,7 +223,6 @@ if (activeTabCookieValue === "home-techniques") {
 
 <SwitchTabGroup id="cp-upgrade-buildings" class="cp-upgrade-item">
     <ListItems title="防御建筑" imgFolder="home_buildings">
-        <ListItem name="尖刺塔" imgSrc="spiky-tower/spiky-tower-2.webp" link="spiky-tower" />
         <ListItem name="城墙" imgSrc="0300/Wall19.png" link="0300-Walls" />
         <ListItem name="加农炮" imgSrc="0301/Cannon21.png" link="0301-Cannon" />
         <ListItem name="箭塔" imgSrc="0302/Archer_Tower21.png" link="archer-tower" />
@@ -246,6 +245,7 @@ if (activeTabCookieValue === "home-techniques") {
         <ListItem name="复合机械塔" imgSrc="0317/Multi-Gear_Tower3_LongRange.png" link="multi-gear-tower" />
         <ListItem name="超级法师塔" imgSrc="0318/Super_Wizard_Tower2.png" link="super-wizard-tower" />
         <ListItem name="复仇之塔" imgSrc="0319/Revenge_Tower2_Dormant.png" link="revenge-tower" />
+        <ListItem name="尖刺塔" imgSrc="spiky-tower/spiky-tower-2.webp" link="spiky-tower" />
     </ListItems>
     <ListItems title="陷阱" imgFolder="home_buildings">
         <ListItem name="隐形炸弹" imgSrc="0380/Bomb13.png" link="bomb" />
@@ -278,6 +278,7 @@ if (activeTabCookieValue === "home-techniques") {
         <ListItem name="铁匠铺" imgSrc="0488/Blacksmith9.png" link="0488-Blacksmith" />
         <ListItem name="英雄殿堂" imgSrc="0489/Hero_Hall12.png" link="0489-Hero-Hall" />
         <ListItem name="精制台" imgSrc="048a/Crafting_Station_thumb.png" link="048a-Crafting-Station" />
+        <ListItem name="守卫神殿" imgSrc="guardian-shrine/guardian-shrine.webp" link="guardian-shrine" />
     </ListItems>
     <ListItems title="其他建筑" imgFolder="home_buildings">
         <ListItem name="小博木屋" imgSrc="0501/B.O.Bs_Hut.png" link="0501-B.O.Bs-Hut" />

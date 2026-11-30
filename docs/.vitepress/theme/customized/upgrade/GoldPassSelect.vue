@@ -31,12 +31,19 @@ function unitIdFromImgFolder(folder) {
 }
 
 function hasGoldPassItem(link) {
+    // 依据：官方《黄金令牌》——建筑工人加成减少「建筑、英雄」升级的资源和时间
+    const fm = frontmatter.value || {};
+    // 页面级显式开关优先：无升级费用/时间的页面写 goldPass: false
+    if (typeof fm.goldPass === "boolean") return fm.goldPass;
+    // 分类总览页（如 /upgrade/category/home）没有 imgFolder，不显示月卡
+    if (!fm.imgFolder) return false;
     let unitId = unitIdFromImgFolder(frontmatter.value && frontmatter.value.imgFolder);
     if (!unitId && link && (link.startsWith("/upgrade/0") || link.startsWith("/upgrade/1"))) {
         unitId = link.substring(9, 13);
     }
     if (!/^[01][0-9a-f]{3}$/.test(unitId)) {
-        return false;
+        // 无 4 位编号：语义化 imgFolder 的新页面（如尖刺塔），按 module 兜底
+        return fm.module === "upgrade-home" || fm.module === "upgrade-bh";
     }
     const excludedId = ["0501"];
     // 英雄装备（07xx）与特殊角色（08xx）的升级不受月卡影响
