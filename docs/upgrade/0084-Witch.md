@@ -1,5 +1,5 @@
 ---
-title: "部落冲突 coc 女巫升级数据"
+title: "女巫升级数据 - 部落冲突"
 navTitle: "女巫"
 shownTitle: "女巫"
 description: "虽然女巫自身的远程攻击能力较弱，但她召唤的骷髅勇士们可以无情地撕开敌人的防线。"

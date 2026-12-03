@@ -1,5 +1,5 @@
 ---
-title: "部落冲突 coc 夜世界城墙升级数据"
+title: "夜世界城墙升级数据 - 部落冲突"
 navTitle: "城墙"
 shownTitle: "城墙"
 description: "城墙是保护村庄、阻挡敌军的最好防线。"

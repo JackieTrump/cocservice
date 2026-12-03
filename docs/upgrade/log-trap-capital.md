@@ -1,5 +1,5 @@
 ---
-title: "部落冲突 coc 都城滚木陷阱升级数据"
+title: "都城滚木陷阱升级数据 - 部落冲突"
 navTitle: "滚木陷阱"
 shownTitle: "滚木陷阱"
 description: "小心滚木。"

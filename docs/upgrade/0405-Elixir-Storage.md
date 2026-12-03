@@ -1,5 +1,5 @@
 ---
-title: "部落冲突 coc 圣水瓶升级数据"
+title: "圣水瓶升级数据 - 部落冲突"
 navTitle: "圣水瓶"
 shownTitle: "圣水瓶"
 description: "圣水瓶用来保存从地下收集的圣水。升级圣水瓶以提升其存储上限。"

@@ -1,5 +1,5 @@
 ---
-title: "部落冲突 coc 夜世界弹射陷阱升级数据"
+title: "夜世界弹射陷阱升级数据 - 部落冲突"
 navTitle: "弹射陷阱"
 shownTitle: "弹射陷阱"
 description: "将敌军地面部队弹向您设定的方向。走你！"

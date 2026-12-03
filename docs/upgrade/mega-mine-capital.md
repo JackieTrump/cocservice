@@ -1,5 +1,5 @@
 ---
-title: "部落冲突 coc 都城巨型地雷升级数据"
+title: "都城巨型地雷升级数据 - 部落冲突"
 navTitle: "巨型地雷"
 shownTitle: "巨型地雷"
 description: "一个隐藏的强力爆炸陷阱。可选择对地或对空！"

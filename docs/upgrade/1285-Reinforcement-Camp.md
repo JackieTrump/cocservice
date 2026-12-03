@@ -1,5 +1,5 @@
 ---
-title: "部落冲突 coc 夜世界预备营升级数据"
+title: "夜世界预备营升级数据 - 部落冲突"
 navTitle: "预备营"
 shownTitle: "预备营"
 description: "进入相应区域后，预备营会提供增援助您一臂之力。"

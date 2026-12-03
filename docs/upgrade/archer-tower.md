@@ -1,5 +1,5 @@
 ---
-title: "部落冲突 coc 箭塔升级数据"
+title: "箭塔升级数据 - 部落冲突"
 navTitle: "箭塔"
 shownTitle: "箭塔"
 description: "箭塔范围比加农炮远，而且还可以攻击空中目标。"

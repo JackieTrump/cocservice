@@ -1,7 +1,7 @@
 ---
-title: "部落驿站"
+title: "部落驿站 - 部落冲突 COC 安装包下载、升级数据与攻略资料库"
 customTitle: true
-titleTemplate: "部落冲突(COC)安装包下载、升级数据与攻略指导"
+titleTemplate: false
 description: "部落驿站（原部落冲突指导）是专注部落冲突（COC）的综合资料与攻略站，提供国际服及私服安装包下载、全兵种建筑升级数据、机制讲解与流派攻略，方便玩家随时查阅。"
 module: home
 canonical: /
@@ -122,6 +122,7 @@ onBeforeUnmount(() => {
 - 新英雄：[飞龙公爵](/upgrade/dragon-duke)
 - 新战宠：[贪婪渡鸦](/upgrade/greedy-raven)
 - 新装备：[木棍马驹](/upgrade/stick-horse)、[烈焰之心](/upgrade/fire-heart)、[助燃器](/upgrade/flame-blower)、[爆震器](/upgrade/stun-blaster)
+- 守卫开放新等级：[粉碎者](/upgrade/smasher) 新增6~10级
 - 新文章：
     - [部落冲突19本「泰坦大战」2026年更新汇总](/p/7030)
     - [老版本coc的杯段是怎么分的？有相关数据留存吗？](/p/7029)

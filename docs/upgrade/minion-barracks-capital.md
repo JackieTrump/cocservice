@@ -1,5 +1,5 @@
 ---
-title: "部落冲突 coc 都城亡灵训练营升级数据"
+title: "都城亡灵训练营升级数据 - 部落冲突"
 navTitle: "亡灵训练营"
 shownTitle: "亡灵训练营"
 description: "多亏了新技术，小小亡灵如今已发展成亡灵大军！"

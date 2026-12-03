@@ -1,5 +1,5 @@
 ---
-title: "部落冲突 coc 法师升级数据"
+title: "法师升级数据 - 部落冲突"
 navTitle: "法师"
 shownTitle: "法师"
 description: "法师的出现为战场蒙上了一层恐怖色彩。集结一群法师，他们将摧毁各种陆空目标！"

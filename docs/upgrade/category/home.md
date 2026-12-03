@@ -1,7 +1,8 @@
 ---
-title: "家乡村庄升级数据（英雄、科技、大本、建筑）"
+title: "家乡村庄升级数据 - 部落冲突"
+navTitle: "家乡村庄"
 shownTitle: "升级数据"
-description: "部落冲突（COC）家乡村庄全单位升级数据汇总查询，涵盖全等级英雄与战宠装备、圣水与暗黑兵种科技、法术、攻城机器、防御建筑及陷阱升级费用与时间。"
+description: "部落冲突（COC）家乡村庄全单位升级数据汇总查询，涵盖全等级大本营、英雄与战宠装备、圣水与暗黑兵种科技、法术、攻城机器、防御建筑及陷阱升级费用与时间。"
 module: upgrade-home
 canonical: /upgrade/category/home
 ---

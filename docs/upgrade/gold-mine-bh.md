@@ -1,5 +1,5 @@
 ---
-title: "部落冲突 coc 夜世界金矿升级数据"
+title: "夜世界金矿升级数据 - 部落冲突"
 navTitle: "金矿"
 shownTitle: "金矿"
 description: "金矿生产金币。升级金矿提高金币产量和容量。"

@@ -1,5 +1,5 @@
 ---
-title: "部落冲突 coc 冰冻陷阱升级数据"
+title: "冰冻陷阱升级数据 - 部落冲突"
 navTitle: "冰冻陷阱"
 shownTitle: "冰冻陷阱"
 description: "冻住进攻中的敌军，冻起来！"

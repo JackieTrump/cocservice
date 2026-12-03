@@ -1,5 +1,5 @@
 ---
-title: "部落冲突 coc 南瓜炸弹升级数据"
+title: "南瓜炸弹升级数据 - 部落冲突"
 navTitle: "南瓜炸弹"
 shownTitle: "南瓜炸弹"
 description: "哇喔！限时供应这款令人毛骨悚然的炸弹。"

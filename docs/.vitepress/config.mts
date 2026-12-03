@@ -48,6 +48,12 @@ export default defineConfig({
     const STATIC_HOST = "https://www.cocservice.top"; // 替换为你的 R2 静态域名（带 static，末尾无斜杠）
     const siteTitle = siteConfig.site.title || "部落驿站";
     const siteDesc = siteConfig.site.description || "";
+    // 标题规范化：旧格式「部落冲突 coc X升级数据」统一为「X升级数据 - 部落冲突」
+    const GAME_NAME = "部落冲突";
+    const titleMatch = (pageData.title || "").match(/^部落冲突 coc (.+?)(升级数据|数据)$/);
+    if (titleMatch) {
+      pageData.title = `${titleMatch[1]}${titleMatch[2]} - ${GAME_NAME}`;
+    }
 
     pageData.frontmatter.head ??= [];
     // transformPageData 在 dev 模式的 HMR 下可能对同一页面重复调用，导致 frontmatter.head 里出现重复的 og 标签。
@@ -81,12 +87,11 @@ export default defineConfig({
       head.push(["link", { rel: "canonical", href: pageUrl }]);
     }
     const isHome = pageData.frontmatter.module === "home" || canonical === "/";
-    const navTitle = pageData.frontmatter.navTitle;
     const ogTitle =
-      isHome || !pageData.title || pageData.title === siteTitle
-        ? siteTitle
-        : navTitle
-          ? `${navTitle}升级数据 | ${siteTitle}`
+      isHome
+        ? (pageData.title || siteTitle)
+        : !pageData.title || pageData.title === siteTitle
+          ? siteTitle
           : `${pageData.title} | ${siteTitle}`;
     const ogDescription = pageData.description || siteDesc;
 

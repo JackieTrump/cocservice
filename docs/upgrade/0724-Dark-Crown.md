@@ -1,5 +1,5 @@
 ---
-title: "部落冲突 coc 暗黑皇冠装备升级数据"
+title: "暗黑皇冠装备升级数据 - 部落冲突"
 navTitle: "暗黑皇冠"
 shownTitle: "暗黑皇冠"
 description: "暗黑皇冠是亡灵王子的一件史诗装备。"

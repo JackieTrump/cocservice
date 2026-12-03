@@ -1,5 +1,5 @@
 ---
-title: "部落冲突 coc 部落城堡升级数据"
+title: "部落城堡升级数据 - 部落冲突"
 navTitle: "部落城堡"
 shownTitle: "部落城堡"
 description: "宝库以及部落成员增援的部队和法术都会存放在您的部落城堡中。"

@@ -1,5 +1,5 @@
 ---
-title: "部落冲突 coc 都城地雷升级数据"
+title: "都城地雷升级数据 - 部落冲突"
 navTitle: "地雷"
 shownTitle: "地雷"
 description: "给那些靠得太近的敌军准备一份“爆炸”惊喜。可选择对地或对空！"

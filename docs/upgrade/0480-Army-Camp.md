@@ -1,5 +1,5 @@
 ---
-title: "部落冲突 coc 兵营升级数据"
+title: "兵营升级数据 - 部落冲突"
 navTitle: "兵营"
 shownTitle: "兵营"
 description: "部队驻扎在兵营。建造并升级兵营以容纳更多部队。"

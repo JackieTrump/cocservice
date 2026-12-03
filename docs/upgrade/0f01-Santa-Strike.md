@@ -1,5 +1,5 @@
 ---
-title: "部落冲突 coc 圣诞陷阱升级数据"
+title: "圣诞陷阱升级数据 - 部落冲突"
 navTitle: "圣诞陷阱"
 shownTitle: "圣诞陷阱"
 description: "给敌人制造一份特别的惊喜。您的慷慨定将获得回报！"

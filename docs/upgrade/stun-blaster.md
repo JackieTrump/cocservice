@@ -1,5 +1,5 @@
 ---
-title: "部落冲突 coc 爆震器装备升级数据"
+title: "爆震器装备升级数据 - 部落冲突"
 navTitle: "爆震器"
 shownTitle: "爆震器"
 description: "释放冲击波，对周围的敌人和建筑造成伤害并附带击晕/瘫痪效果。"

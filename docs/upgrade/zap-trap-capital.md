@@ -1,5 +1,5 @@
 ---
-title: "部落冲突 coc 都城电击陷阱升级数据"
+title: "都城电击陷阱升级数据 - 部落冲突"
 navTitle: "电击陷阱"
 shownTitle: "电击陷阱"
 description: "如果附近有个电击陷阱，路过的部队一定会被电得惊慌失措。"
