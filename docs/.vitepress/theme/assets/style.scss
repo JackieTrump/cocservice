@@ -934,3 +934,12 @@ input[type=search] {
 .cp-theme-dark .cp-table-zebra table tbody tr:nth-child(even):not(:hover) td {
     background-color: rgba(255, 255, 255, 0.04);
 }
+
+/* 升级数据表斑马纹：UnitTable 的容器类为 .cp-upgrade-table，统一生效 */
+.cp-upgrade-table table tbody tr:nth-child(even):not(:hover) td {
+    background-color: rgba(0, 0, 0, 0.03);
+}
+
+.cp-theme-dark .cp-upgrade-table table tbody tr:nth-child(even):not(:hover) td {
+    background-color: rgba(255, 255, 255, 0.04);
+}
