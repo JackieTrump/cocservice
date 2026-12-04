@@ -1,5 +1,5 @@
 ---
-title: "部落驿站 - 部落冲突 COC 安装包下载、升级数据与攻略资料库"
+title: "部落驿站 | 部落冲突 COC 安装包下载、升级数据与攻略资料库"
 customTitle: true
 titleTemplate: false
 description: "部落驿站（原部落冲突指导）是专注部落冲突（COC）的综合资料与攻略站，提供国际服及私服安装包下载、全兵种建筑升级数据、机制讲解与流派攻略，方便玩家随时查阅。"
@@ -153,7 +153,6 @@ onBeforeUnmount(() => {
 }
 
 #homepage-site-description {
-    margin-bottom: 1.5rem;
     font-size: 1.2rem;
     margin-bottom: 0.75rem;
 }
