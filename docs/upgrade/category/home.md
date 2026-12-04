@@ -219,6 +219,7 @@ if (activeTabCookieValue === "home-techniques") {
     <ListItems title="守卫" imgFolder="home_th">
         <ListItem name="远袭者" imgSrc="0840/Longshot_thumb.png" link="longshot" />
         <ListItem name="粉碎者" imgSrc="0841/Smasher_thumb.png" link="smasher" />
+        <ListItem name="滚木手" imgSrc="logger/logger.webp" link="logger" />
     </ListItems>
 </SwitchTabGroup>
 
