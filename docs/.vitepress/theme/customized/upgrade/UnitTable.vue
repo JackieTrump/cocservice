@@ -214,6 +214,11 @@ onMounted(() => {
 
 <style lang="scss">
 .cp-upgrade-table {
+    /* 数值单元格不换行：与 th 及 BuildingNum 保持一致，避免窄屏把 12000 折成两行 */
+    td {
+        white-space: nowrap;
+    }
+
     a {
         white-space: nowrap; // a 元素内部不换行
         line-height: 2.25;
