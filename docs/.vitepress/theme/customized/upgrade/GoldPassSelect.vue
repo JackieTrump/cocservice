@@ -103,7 +103,7 @@ function goToSetting() {
 </script>
 
 <template>
-    <SelectContainer title="月卡减免比例：" selectId="cp-gp-discount-container" aria-label="月卡减免下拉菜单"
+    <SelectContainer title="黄金令牌（月卡）减免比例：" selectId="cp-gp-discount-container" aria-label="黄金令牌（月卡）减免下拉菜单"
         :activeValue="gpActiveOption" selectWidth="8rem" v-if="hasGoldPass">
         <Option text="无" value="0" @clickEvent="setDiscountValue(0)"></Option>
         <Option text="10%" value="1" @clickEvent="setDiscountValue(10)"></Option>

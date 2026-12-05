@@ -97,7 +97,7 @@ onBeforeUnmount(() => {
         <div class="homepage-countdown-time">加载中……</div>
     </div>
     <div id="countdown-gold-pass" class="homepage-countdown-group">
-        <div class="homepage-countdown-title">月卡结算</div>
+        <div class="homepage-countdown-title">黄金令牌（月卡）结算</div>
         <div class="homepage-countdown-time">加载中……</div>
     </div>
 </div>
@@ -174,7 +174,7 @@ onBeforeUnmount(() => {
 
 .homepage-countdown-group {
     width: 50%;
-    padding: 0.75rem;
+    padding: 0.75rem 0.35rem; /* 窄屏下减少左右内边距，为 12px 字体留出余量 */
     text-align: center;
     background-color: transparent;
     transition: width 0.3s cubic-bezier(0, 0, 0.2, 1);
@@ -192,6 +192,8 @@ onBeforeUnmount(() => {
 
 .homepage-countdown-title {
     margin-bottom: 0.25rem;
+    white-space: nowrap; /* 标题不折行，避免「所有部落联赛结束」等长标题在窄屏断开 */
+    font-size: clamp(0.75rem, 0.5rem + 1.5vw, 0.9375rem); /* 下限 12px 符合中文最小安全字号，上限 15px 保持桌面端饱满 */
     font-weight: 600;
 }
 

@@ -244,9 +244,9 @@ if (searchProvider) {
 
 网站的所有设置都需要重新刷新页面后才可生效。
 
-## 月卡减免比例
+## 黄金令牌（月卡）减免比例
 
-在这个区域，你可以单独设置月卡的训练、研究和建筑加成。月卡减免比例的设置均保留90天。
+在这个区域，你可以单独设置黄金令牌（月卡）的训练、研究和建筑加成。减免比例的设置均保留90天。
 
 <SelectContainer title="训练加成" selectId="cp-select-gp-training" aria-label="训练加成下拉菜单"
     :activeValue="gpTrainingActiveValue" selectWidth="12rem">

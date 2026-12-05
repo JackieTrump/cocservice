@@ -119,11 +119,11 @@ if (link && isUpgradeDetails(link)) {
         2. 估算电龙能不能连锁到某个建筑。<br>
         但是请注意：某些建筑比较特殊，不建议用判定面积理论判断，<strong>如果涉及到了兵营、实验室、攻城机器工坊这几个建筑，请谨慎使用此理论。</strong>
     </Dialog>
-    <Dialog dialogId="cp-daily-cost-dialog" title="开月卡之后日均消耗为什么会增加？" :hasSecondaryBtn="false"
+    <Dialog dialogId="cp-daily-cost-dialog" title="开黄金令牌（月卡）之后日均消耗为什么会增加？" :hasSecondaryBtn="false"
         :hasPrimaryBtn="true" primaryText="我知道了" v-if="hasDailyCost">
         启用月卡的升级时间加成后，游戏会删掉时间的零头，所以升级时间的减免比例实际上要比游戏中标注的 10%、15%、20%
         略高一些，而升级花费的减免比例和标注值是一样的。也就是说开月卡之后游戏实际上是更肝了，但肝度增加有限。<br>
-        如想了解详细的月卡减免算法，请参考这篇文章：<a href="/p/1001">部落冲突月度挑战 (月卡、黄金令牌) 机制详解</a>)。
+        如想了解详细的月卡减免算法，请参考这篇文章：<a href="/p/1001">部落冲突月度挑战与黄金令牌（月卡）机制详解</a>。
     </Dialog>
     <Dialog dialogId="cp-donation-cost-dialog" title="说明" :hasSecondaryBtn="false"
         :hasPrimaryBtn="true" primaryText="我知道了" v-if="hasDonationCostDialog">
