@@ -6,6 +6,7 @@ description: "部落冲突（COC）滚木手升级数据：包含各等级每秒
 flavorText: "滚木手发射穿透性滚木，对沿途地面与空中目标造成范围伤害并击退敌人。"
 module: upgrade-home
 imgFolder: home_th/logger
+goldPass: false
 wiki: https://clashofclans.fandom.com/wiki/Logger
 canonical: /upgrade/logger
 ---
