@@ -2,7 +2,8 @@
 title: "都城超级法师塔升级数据 - 部落冲突"
 navTitle: "超级法师塔"
 shownTitle: "超级法师塔"
-description: "超级法师电力十足，在对付大批来犯之敌时能发挥巨大作用，因为他们的攻击可以弹射到初始目标附近的其他敌人。"
+description: "部落冲突（COC）都城超级法师塔升级数据与属性表，涵盖各级生命值、伤害与升级费用，助你快速查阅链式弹射机制。"
+flavorText: "超级法师电力十足，在对付大批来犯之敌时能发挥巨大作用，因为他们的攻击可以弹射到初始目标附近的其他敌人。"
 module: upgrade-capital
 imgFolder: capital_buildings/2207
 wiki: https://clashofclans.fandom.com/wiki/Super_Wizard_Tower
@@ -11,7 +12,7 @@ canonical: /upgrade/2207-Super-Wizard-Tower
 
 - *如想查看家乡的法师塔，请访问：[法师塔](/upgrade/0305-Wizard-Tower)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Wizard_Tower5.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Wizard_Tower5.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 
