@@ -42,7 +42,12 @@ function hasGoldPassItem(link) {
         unitId = link.substring(9, 13);
     }
     if (!/^[01][0-9a-f]{3}$/.test(unitId)) {
-        // 无 4 位编号：语义化 imgFolder 的新页面（如尖刺塔），按 module 兜底
+        // 无 4 位编号：语义化 imgFolder 的新页面，按目录前缀兜底。
+        // 依赖两项前提，任一变化需复查：
+        //   ① 官方规则：黄金令牌的建筑工人加成只含建筑与英雄，守卫不在列举范围
+        //   ② 站内约定：守卫系列的图片目录前缀恒为 home_th/
+        const folder = String(fm.imgFolder || "");
+        if (folder.startsWith("home_th/")) return false;
         return fm.module === "upgrade-home" || fm.module === "upgrade-bh";
     }
     const excludedId = ["0501"];
