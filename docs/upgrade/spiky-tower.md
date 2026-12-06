@@ -10,7 +10,7 @@ wiki: https://clashofclans.fandom.com/wiki/Spiky_Tower
 canonical: /upgrade/spiky-tower
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="spiky-tower-2.webp" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="spiky-tower.webp" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 
