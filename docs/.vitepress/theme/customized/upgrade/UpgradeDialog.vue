@@ -1,19 +1,6 @@
-<script>
-/**
- * 判断是否为升级数据的详情页
- * 
- * @param {String} link 页面的规范链接
- */
-function isUpgradeDetails(link) {
-    if (link && link.startsWith("/upgrade/")) {
-        const unitId = link.substring(9, 13);
-        return unitId.match(/^[0-9a-f]{4}$/);
-    }
-    return false;
-}
-</script>
-
 <script setup>
+import { useData } from "vitepress";
+
 const props = defineProps({
     link: {
         type: String,
@@ -22,6 +9,19 @@ const props = defineProps({
 });
 
 const link = props.link;
+const { frontmatter } = useData();
+
+// 从 imgFolder 末尾提取 4 位编号（语义化路径的页面，URL 中不含编号）
+function unitIdFromImgFolder(folder) {
+    const m = String(folder || "").match(/([0-9a-fA-F]{4})$/);
+    return m ? m[1].toLowerCase() : "";
+}
+
+// 分流：URL 含 4 位编号的存量页走旧逻辑；语义化路径的页面从 imgFolder 取编号
+const linkUnitId = link && link.startsWith("/upgrade/") ? link.substring(9, 13) : "";
+const unitId = /^[0-9a-f]{4}$/.test(linkUnitId)
+    ? linkUnitId
+    : unitIdFromImgFolder(frontmatter.value && frontmatter.value.imgFolder);
 let hasTrainingDialog = false;
 let hasV1TrainingDialog = false;
 let hasV2TrainingDialog = false;
@@ -31,9 +31,7 @@ let hasDailyCost = false;
 let hasDonationCostDialog = false;
 let hasPreferredTargetTip = false;
 
-if (link && isUpgradeDetails(link)) {
-    // 提取链接中的序号
-    const unitId = link.substring(9, 13);
+if (link && link.startsWith("/upgrade/") && /^[0-9a-f]{4}$/.test(unitId)) {
     const unitIdFirst2 = unitId.substring(0, 2); // 序号中的前两个字符
     const unitIdFirst3 = unitId.substring(0, 3); // 序号中的前三个字符
 
@@ -98,18 +96,18 @@ if (link && isUpgradeDetails(link)) {
 <template>
     <Dialog dialogId="cp-training-dialog-2025" title="注意" :hasSecondaryBtn="false"
         :hasPrimaryBtn="true" primaryText="我知道了" v-if="hasTrainingDialog && hasNewestTrainingDialog">
-        2025 年 3 月更新后，兵种训练时间、法术配置时间和攻城机器建造时间均被取消。<br>
-        如果你对 coc 训练机制的变迁感兴趣，请移步这篇文章：<a href="/p/4727">coc 的部队训练机制经历过哪些变迁？</a>
+        2025年3月更新后，兵种训练时间、法术配置时间和攻城机器建造时间均被取消。<br>
+        如果你对部落冲突（coc）训练机制的变迁感兴趣，请移步这篇文章：<a href="/p/4727">部落冲突（coc）的部队训练机制经历过哪些变迁？</a>
     </Dialog>
     <Dialog dialogId="cp-training-dialog-2022" title="注意" :hasSecondaryBtn="false"
         :hasPrimaryBtn="true" primaryText="我知道了" v-if="hasTrainingDialog && hasV2TrainingDialog">
         该兵种最后一次推出时，训练时间尚未被取消，而训练费用已被取消。这里显示的是单训练营时代（2022/10 - 2025/03）的训练时间。<br>
-        要想讲清楚当时的训练机制，需要补充大量背景知识，这里就不做介绍，感兴趣的玩家请移步这篇文章：<a href="/p/4727">coc 的部队训练机制经历过哪些变迁？</a>
+        要想讲清楚当时的训练机制，需要补充大量背景知识，这里就不做介绍，感兴趣的玩家请移步这篇文章：<a href="/p/4727">部落冲突（coc）的部队训练机制经历过哪些变迁？</a>
     </Dialog>
     <Dialog dialogId="cp-training-dialog-legacy" title="注意" :hasSecondaryBtn="false"
         :hasPrimaryBtn="true" primaryText="我知道了" v-if="hasTrainingDialog && hasV1TrainingDialog">
         该兵种最后一次推出时，训练时间和训练费用尚未被取消。该兵种最后一次推出时是四训练营时代，不过为了方便起见，这里显示的是单训练营时代（2022/10 - 2025/03）的训练时间。<br>
-        要想讲清楚当时的训练机制，需要补充大量背景知识，这里就不做介绍，感兴趣的玩家请移步这篇文章：<a href="/p/4727">coc 的部队训练机制经历过哪些变迁？</a>
+        要想讲清楚当时的训练机制，需要补充大量背景知识，这里就不做介绍，感兴趣的玩家请移步这篇文章：<a href="/p/4727">部落冲突（coc）的部队训练机制经历过哪些变迁？</a>
     </Dialog>
     <Dialog dialogId="cp-judge-square-dialog" title="什么是判定面积？" :hasSecondaryBtn="false"
         :hasPrimaryBtn="true" primaryText="我知道了" v-if="hasJudgeSquare">
