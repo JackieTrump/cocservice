@@ -43,7 +43,7 @@ router.onAfterRouteChange = () => {
 
 <template>
     <div class="cp-loading-icon" ref="networkWarningRef">
-        <Pic :lazyLoading="false" src="/global/WiFiIcon.png" alt="网络连接慢" :convertWebp="false" />
+        <Pic :lazyLoading="false" src="/global/WiFiIcon.png" width="160" height="130" alt="网络连接慢" :convertWebp="false"  /> <!-- 补充 WiFiIcon.png 实测宽高 160x130 减少布局偏移；decoding="async" 已由 Pic.vue 内部 img 统一处理 -->
     </div>
 </template>
 

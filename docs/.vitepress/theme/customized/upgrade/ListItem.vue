@@ -52,11 +52,11 @@ onMounted(() => {
 
     // 将图片链接写入 src
     nextTick(() => {
-        const pictureDom = refDom.querySelector("picture");
+        const pictureDom = refDom?.querySelector("picture"); //增加可选链防空
         if (hasAdditionalSource) {
-            pictureDom.querySelector("source").setAttribute("srcset", imgWebpLink);
+            pictureDom?.querySelector("source")?.setAttribute("srcset", imgWebpLink); //可选链安全赋值，并清理重复赋值
         }
-        pictureDom.querySelector("img").setAttribute("src", imgOriginalLink);
+        pictureDom?.querySelector("img")?.setAttribute("src", imgOriginalLink); //可选链安全赋值
     });
 });
 </script>
@@ -65,7 +65,7 @@ onMounted(() => {
     <a class="cp-unit-card" :href="link" ref="unitLinkRef">
         <picture class="cp-unit-media">
             <source :srcset="placeholderSvg" type="image/webp" v-if="hasAdditionalSource" />
-            <img :loading="loadingValue" :src="placeholderSvg" :alt="name" width="64" height="64" />
+            <img :loading="loadingValue" :src="placeholderSvg" :alt="name" width="64" height="64" decoding="async"/> <!--  添加 decoding="async" 交由后台异步解码 -->
         </picture>
         <div class="cp-unit-text">{{ name }}</div>
     </a>

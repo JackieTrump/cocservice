@@ -70,7 +70,7 @@ if (maxWidth) {
     if (maxWidth.endsWith("%") || maxWidth.startsWith("min") || maxWidth.startsWith("max")) {
         imgStyle += "max-width: " + maxWidth + ";";
     } else if (maxWidth === "none") {
-        imgStyle += "max-width: 100%";
+      imgStyle += "max-width: 100%;";
     } else {
         imgStyle += "max-width: min(" + maxWidth + ", 100%);";
     }
@@ -105,7 +105,7 @@ const imgSrcWebp = replaceFileExtension(imgSrcOriginal, ".webp");
     <figure class="cp-img-container" :style="figureStyle">
         <picture>
             <source :srcset="imgSrcWebp" type="image/webp" v-if="hasAdditionalSource" />
-            <img :loading="loadingValue" :src="imgSrcOriginal" :alt="alt" :width="width" :height="height" :style="imgStyle" />
+            <img :loading="loadingValue" :src="imgSrcOriginal" :alt="alt" :width="width || null" :height="height || null" :style="imgStyle" decoding="async"/> <!--空宽高兜底为 null 避免渲染空属性，并添加 decoding="async" -->
         </picture>
         <figcaption v-if="caption" v-html="caption"></figcaption>
     </figure>
