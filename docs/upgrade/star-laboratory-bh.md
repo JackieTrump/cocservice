@@ -9,7 +9,7 @@ wiki: https://clashofclans.fandom.com/wiki/Star_Laboratory
 canonical: /upgrade/star-laboratory-bh
 ---
 
-- 如想查看家乡的实验室，请访问：[实验室](/upgrade/0483-Laboratory)。
+- 如想查看家乡的实验室，请访问：[实验室](/upgrade/laboratory)。
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Star_Laboratory10.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
 

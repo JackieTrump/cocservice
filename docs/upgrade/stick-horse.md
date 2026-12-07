@@ -13,7 +13,7 @@ canonical: /upgrade/stick-horse
 
 <SmallTitle>说明</SmallTitle>
 
-1. 木棍马驹是 [野蛮人之王](/upgrade/0200-Barbarian-King) 的第四件史诗装备，它在2026年2月的智慧勇士活动中首次开放购买。
+1. 木棍马驹是 [野蛮人之王](/upgrade/barbarian-king) 的第四件史诗装备，它在2026年2月的智慧勇士活动中首次开放购买。
 2. 带上木棍马驹装备后，野蛮人之王**可直接跃过城墙**，且移动速度与攻击速度加快、伤害和生命值提高。这些加成与蛮王是否开启技能无关。
 
 <SmallTitle>属性</SmallTitle>

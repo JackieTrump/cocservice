@@ -20,7 +20,7 @@ canonical: /upgrade/henchmen-puppet
 
 <SmallTitle>说明</SmallTitle>
 
-1. 护卫玩偶是 [亡灵王子](/upgrade/0204-Minion-Prince) 的两件初始装备之一，另一件是 [暗黑魔球](/upgrade/0721-Dark-Orb)。
+1. 护卫玩偶是 [亡灵王子](/upgrade/minion-prince) 的两件初始装备之一，另一件是 [暗黑魔球](/upgrade/dark-orb)。
 2. 护卫玩偶装备可以让亡灵王子使用技能时召唤出两个空中护卫。激活技能后，亡灵王子会短暂隐身，此时空中护卫的作用就是替英雄扛伤害。
 3. 除了召唤空中护卫外，该装备还拥有以下功能：
     - 提供额外的每秒伤害；
@@ -83,7 +83,7 @@ const tableExtraInfo = [
 注意：
 
 1. 如果升级费用中有多种资源，则同时需要多种资源才能升级。
-2. 如果玩家升级到了9本并解锁了亡灵王子，即使玩家没有马上升 [铁匠铺](/upgrade/0488-Blacksmith) 也可以升级护卫玩偶装备。
+2. 如果玩家升级到了9本并解锁了亡灵王子，即使玩家没有马上升 [铁匠铺](/upgrade/blacksmith) 也可以升级护卫玩偶装备。
 </SwitchTabGroup>
 
 <!-- ↓↓↓ 空中护卫 ↓↓↓ -->
@@ -101,7 +101,7 @@ const tableExtraInfo = [
 
 <SmallTitle>说明</SmallTitle>
 
-空中护卫不能在 [训练营](/upgrade/barracks) 或 [暗黑训练营](/upgrade/0482-Dark-Barracks) 中直接训练，只能通过护卫玩偶装备召唤。
+空中护卫不能在 [训练营](/upgrade/barracks) 或 [暗黑训练营](/upgrade/dark-barracks) 中直接训练，只能通过护卫玩偶装备召唤。
 
 <SmallTitle>属性</SmallTitle>
 

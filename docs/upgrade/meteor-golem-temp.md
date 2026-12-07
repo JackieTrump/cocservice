@@ -9,7 +9,7 @@ wiki: https://clashofclans.fandom.com/wiki/Meteor_Golem
 canonical: /upgrade/meteor-golem-temp
 ---
 
-- *如想查看陨石戈仑的设计原型，请访问：[戈仑石人](/upgrade/0083-Golem)。*
+- *如想查看陨石戈仑的设计原型，请访问：[戈仑石人](/upgrade/golem)。*
 - *如想查看作为永久兵种的陨石戈仑数据，请访问：[陨石戈仑](/upgrade/meteor-golem)。*
 
 <SwitchTabs contentClass="cp-unit-items" :stickyTabs="true" :pageTabs="true">

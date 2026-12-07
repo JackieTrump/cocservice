@@ -9,7 +9,7 @@ wiki: https://clashofclans.fandom.com/wiki/Super_Barbarian/Clan_Capital
 canonical: /upgrade/super-barbarian-capital
 ---
 
-- *如想查看家乡的超级野蛮人，请访问：[超级野蛮人](/upgrade/0600-Super-Barbarian)。*
+- *如想查看家乡的超级野蛮人，请访问：[超级野蛮人](/upgrade/super-barbarian)。*
 - *如想查看夜世界的狂暴野蛮人，请访问：[夜世界狂暴野蛮人](/upgrade/raged-barbarian-bh)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Barbarian_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
@@ -24,7 +24,7 @@ canonical: /upgrade/super-barbarian-capital
 
 <SmallTitle>重要说明</SmallTitle>
 
-1. 当部落解锁野蛮人兵营时，系统会自动建造 [超级野蛮人训练营](/upgrade/super-barbarian-barracks-capital)，也就是说超级野蛮人在 [都城大本营](/upgrade/2400-Capital-Hall) 达到2级后可解锁。
+1. 当部落解锁野蛮人兵营时，系统会自动建造 [超级野蛮人训练营](/upgrade/super-barbarian-barracks-capital)，也就是说超级野蛮人在 [都城大本营](/upgrade/capital-hall-capital) 达到2级后可解锁。
 2. 超级野蛮人的技能（狂暴）：部署8秒内狂暴。
 
 <SmallTitle>属性</SmallTitle>

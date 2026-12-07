@@ -9,7 +9,7 @@ wiki: https://clashofclans.fandom.com/wiki/Super_Archer
 canonical: /upgrade/super-archer
 ---
 
-- *如想查看该兵种的普通版本，请访问：[弓箭手](/upgrade/0001-Archer)。*
+- *如想查看该兵种的普通版本，请访问：[弓箭手](/upgrade/archer)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Archer_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
 

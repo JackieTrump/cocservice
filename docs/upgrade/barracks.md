@@ -9,7 +9,7 @@ wiki: https://clashofclans.fandom.com/wiki/Barracks
 canonical: /upgrade/barracks
 ---
 
-- *如想查看训练黑水兵的训练营，请访问：[暗黑训练营](/upgrade/0482-Dark-Barracks)。*
+- *如想查看训练黑水兵的训练营，请访问：[暗黑训练营](/upgrade/dark-barracks)。*
 - *如想查看夜世界的建筑大师训练营，请访问：[夜世界建筑大师训练营](/upgrade/builder-barracks-bh)。*
 - *都城的训练营比较多，这里就不放链接了，如有需求请自行前往相关页面查看。*
 
@@ -83,23 +83,23 @@ const tableExtraInfo = [
 | 等级 |  生命值 | 升级费用 |  升级时间  |升级后可获<br>得的经验| 所需<br>大本等级 | 解锁的兵种 |
 | ---- |   ---  |   ----  |     ---    |         ---        |       ---       |    ---    |
 |    1 |   100  |    100  |  0, 0, 0,10|                    |         1       |<a href="/upgrade/barbarian">野蛮人</a>|
-|    2 |   200  |    500  |  0, 0, 0,15|                    |  1<sup>#</sup>  |<a href="/upgrade/0001-Archer">弓箭手</a>|
-|    3 |   250  |   2500  |  0, 0, 2   |                    |  1<sup>#</sup>  |<a href="/upgrade/0002-Giant">巨人</a>|
-|    4 |   300  |   5000  |  0, 0,30   |                    |         2       |<a href="/upgrade/0003-Goblin">哥布林</a>|
-|    5 |   360  |    20k  |  0, 2      |                    |         3       |<a href="/upgrade/0004-Wall-Breaker">炸弹人</a>|
-|    6 |   420  |   120k  |  0, 4      |                    |         4       |<a href="/upgrade/0005-Balloon">气球兵</a>|
-|    7 |   500  |   270k  |  0, 6      |                    |         5       |<a href="/upgrade/0006-Wizard">法师</a>|
-|    8 |   575  |   600k  |  0,12      |                    |         6       |<a href="/upgrade/0007-Healer">天使</a>|
-|    9 |   650  |     1M  |  1         |                    |         7       |<a href="/upgrade/0008-Dragon">飞龙</a>|
-|   10 |   730  |   1.4M  |  1,12      |                    |         8       |<a href="/upgrade/0009-P.E.K.K.A">皮卡超人</a>|
-|   11 |   810  |   2.6M  |  2         |                    |         9       |<a href="/upgrade/000a-Baby-Dragon">飞龙宝宝</a>|
+|    2 |   200  |    500  |  0, 0, 0,15|                    |  1<sup>#</sup>  |<a href="/upgrade/archer">弓箭手</a>|
+|    3 |   250  |   2500  |  0, 0, 2   |                    |  1<sup>#</sup>  |<a href="/upgrade/giant">巨人</a>|
+|    4 |   300  |   5000  |  0, 0,30   |                    |         2       |<a href="/upgrade/goblin">哥布林</a>|
+|    5 |   360  |    20k  |  0, 2      |                    |         3       |<a href="/upgrade/wall-breaker">炸弹人</a>|
+|    6 |   420  |   120k  |  0, 4      |                    |         4       |<a href="/upgrade/balloon">气球兵</a>|
+|    7 |   500  |   270k  |  0, 6      |                    |         5       |<a href="/upgrade/wizard">法师</a>|
+|    8 |   575  |   600k  |  0,12      |                    |         6       |<a href="/upgrade/healer">天使</a>|
+|    9 |   650  |     1M  |  1         |                    |         7       |<a href="/upgrade/dragon">飞龙</a>|
+|   10 |   730  |   1.4M  |  1,12      |                    |         8       |<a href="/upgrade/pekka">皮卡超人</a>|
+|   11 |   810  |   2.6M  |  2         |                    |         9       |<a href="/upgrade/baby-dragon">飞龙宝宝</a>|
 |   12 |   900  |   3.7M  |  4         |                    |        10       |<a href="/upgrade/miner">掘地矿工</a>|
-|   13 |   980  |     6M  |  5         |                    |        11       |<a href="/upgrade/000c-Electro-Dragon">雷电飞龙</a>|
+|   13 |   980  |     6M  |  5         |                    |        11       |<a href="/upgrade/electro-dragon">雷电飞龙</a>|
 |   14 |  1050  |     7M  |  6         |                    |        12       |<a href="/upgrade/yeti">大雪怪</a>|
-|   15 |  1150  |     9M  |  7         |                    |        13       |<a href="/upgrade/000e-Dragon-Rider">龙骑士</a>|
-|   16 |  1250  |    11M  |  7,12      |                    |        14       |<a href="/upgrade/000f-Electro-Titan">雷霆泰坦</a>|
-|   17 |  1350  |  12.6M  |  8         |                    |        15       |<a href="/upgrade/0010-Root-Rider">根蔓骑士</a>|
-|   18 |  1450  |    15M  |  9         |                    |        16       |<a href="/upgrade/0011-Thrower">巨矛投手</a>|
+|   15 |  1150  |     9M  |  7         |                    |        13       |<a href="/upgrade/dragon-rider">龙骑士</a>|
+|   16 |  1250  |    11M  |  7,12      |                    |        14       |<a href="/upgrade/electro-titan">雷霆泰坦</a>|
+|   17 |  1350  |  12.6M  |  8         |                    |        15       |<a href="/upgrade/root-rider">根蔓骑士</a>|
+|   18 |  1450  |    15M  |  9         |                    |        16       |<a href="/upgrade/thrower">巨矛投手</a>|
 |   19 |  1520  |    26M  | 14         |                    |        17       |<a href="/upgrade/meteor-golem">陨石戈仑</a>|
 </UnitTable>
 

@@ -9,7 +9,7 @@ wiki: https://clashofclans.fandom.com/wiki/Firecrackers
 canonical: /upgrade/firecrackers-bh
 ---
 
-- *如想查看家乡的防空火箭，请访问：[防空火箭](/upgrade/0304-Air-Defense)。*
+- *如想查看家乡的防空火箭，请访问：[防空火箭](/upgrade/air-defense)。*
 - *如想查看都城的防空火箭，请访问：[都城防空火箭](/upgrade/air-defense-capital)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Firecrackers10.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />

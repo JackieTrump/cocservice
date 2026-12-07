@@ -9,7 +9,7 @@ wiki: https://clashofclans.fandom.com/wiki/Air_Bombs/Clan_Capital
 canonical: /upgrade/air-bombs-capital
 ---
 
-- *如想查看家乡的陷阱空中炸弹，请访问：[空中炸弹](/upgrade/0382-Air-Bomb)。*
+- *如想查看家乡的陷阱空中炸弹，请访问：[空中炸弹](/upgrade/air-bomb)。*
 - *如想查看夜世界的建筑空中炸弹发射器，请访问：[夜世界空中炸弹发射器](/upgrade/air-bombs-bh)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Air_Bombs5.png" :imgAlt="$frontmatter.navTitle"

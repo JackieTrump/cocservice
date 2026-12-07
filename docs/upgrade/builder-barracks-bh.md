@@ -89,14 +89,14 @@ const tableExtraInfo = [
 |    2 |  350  |   4000  | 0, 0, 1 |                       |         2       | <a href="/upgrade/sneaky-archer-bh">隐秘弓箭手</a> |
 |    3 |  400  |    10k  | 0, 0,10 |                       |         3       | <a href="/upgrade/boxer-giant-bh">巨人拳击手</a> |
 |    4 |  460  |    25k  | 0, 0,30 |                       |         3       | <a href="/upgrade/beta-minion-bh">异变亡灵</a> |
-|    5 |  550  |   100k  | 0, 3    |                       |         4       | <a href="/upgrade/1004-Bomber">炸弹兵</a> |
+|    5 |  550  |   100k  | 0, 3    |                       |         4       | <a href="/upgrade/bomber-bh">炸弹兵</a> |
 |    6 |  650  |   150k  | 0, 6    |                       |         4       | <a href="/upgrade/baby-dragon-bh">飞龙宝宝</a> |
-|    7 |  750  |   300k  | 0, 9    |                       |         5       | <a href="/upgrade/1006-Cannon-Cart">加农炮战车</a> |
-|    8 |  850  |   500k  | 1       |                       |         6       | <a href="/upgrade/1007-Night-Witch">暗夜女巫</a> |
+|    7 |  750  |   300k  | 0, 9    |                       |         5       | <a href="/upgrade/cannon-cart-bh">加农炮战车</a> |
+|    8 |  850  |   500k  | 1       |                       |         6       | <a href="/upgrade/night-witch-bh">暗夜女巫</a> |
 |    9 | 1000  |     1M  | 2       |                       |         7       | <a href="/upgrade/drop-ship-bh">骷髅气球</a> |
-|   10 | 1150  |   1.5M  | 3       |                       |         8       | <a href="/upgrade/1009-Power-P.E.K.K.A">雷霆皮卡</a> |
-|   11 | 1300  |     2M  | 4       |                       |         9       | <a href="/upgrade/100a-Hog-Glider">野猪飞骑</a> |
-|   12 | 1450  |     3M  | 5       |                       |        10       | <a href="/upgrade/100b-Electrofire-Wizard">电火法师</a> |
+|   10 | 1150  |   1.5M  | 3       |                       |         8       | <a href="/upgrade/power-pekka-bh">雷霆皮卡</a> |
+|   11 | 1300  |     2M  | 4       |                       |         9       | <a href="/upgrade/hog-glider-bh">野猪飞骑</a> |
+|   12 | 1450  |     3M  | 5       |                       |        10       | <a href="/upgrade/electrofire-wizard-bh">电火法师</a> |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>

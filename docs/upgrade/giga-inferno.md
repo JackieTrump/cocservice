@@ -63,7 +63,7 @@ canonical: /upgrade/giga-inferno
     <UnitProperty pKey="攻击速度降低" pValue="50%" />
 </UnitProperties>
 
-\* 这个冰雾效果与 [冰冻法术](/upgrade/0104-Freeze-Spell) 不一样，它不能把进攻方的部队完全冻住，只能减慢部队的移动速度和攻击速度。
+\* 这个冰雾效果与 [冰冻法术](/upgrade/freeze-spell) 不一样，它不能把进攻方的部队完全冻住，只能减慢部队的移动速度和攻击速度。
 
 <SmallTitle>更新历史</SmallTitle>
 
@@ -147,7 +147,7 @@ canonical: /upgrade/giga-inferno
     <UnitProperty pKey="攻击速度降低" pValue="50%" />
 </UnitProperties>
 
-\* 这个毒雾效果与 [毒药法术](/upgrade/0180-Poison-Spell) 类似，都能对部队减速效果，也有递增的伤害。
+\* 这个毒雾效果与 [毒药法术](/upgrade/poison-spell) 类似，都能对部队减速效果，也有递增的伤害。
 
 <SmallTitle>更新历史</SmallTitle>
 
@@ -261,7 +261,7 @@ canonical: /upgrade/giga-inferno
 
 <SmallTitle>重要说明</SmallTitle>
 
-1. 当玩家升到16级大本营时，就拥有了一个巨型地狱之塔。如果玩家将大本营升到17级，则巨型地狱之塔会被 [地狱火炮](/upgrade/inferno-artillery) 和 [终极炸弹](/upgrade/0387-Giga-Bomb) 取代。
+1. 当玩家升到16级大本营时，就拥有了一个巨型地狱之塔。如果玩家将大本营升到17级，则巨型地狱之塔会被 [地狱火炮](/upgrade/inferno-artillery) 和 [终极炸弹](/upgrade/giga-bomb) 取代。
 2. 巨型地狱之塔不是独立的防御建筑，它附属于大本营。
 3. 当13到16级大本营受到攻击或村庄摧毁率达到51% 时，巨型地狱之塔会启动。
 4. 从14本开始，巨型地狱之塔不再有冰雾效果，13本的冰雾效果从此被毒雾取代。

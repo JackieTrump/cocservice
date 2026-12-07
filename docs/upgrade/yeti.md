@@ -9,7 +9,7 @@ wiki: https://clashofclans.fandom.com/wiki/Yeti
 canonical: /upgrade/yeti
 ---
 
-- *如想查看该兵种的强化版本，请访问：[超级大雪怪](/upgrade/0610-Super-Yeti)。*
+- *如想查看该兵种的强化版本，请访问：[超级大雪怪](/upgrade/super-yeti)。*
 
 <SwitchTabs contentClass="cp-unit-items" :stickyTabs="true" :pageTabs="true">
     <SwitchTab tabId="cp-unit-item-0" :activeTab="true">大雪怪</SwitchTab>
@@ -106,12 +106,12 @@ const tableExtraInfo = [
 
 <SmallTitle>重要说明</SmallTitle>
 
-1. 小雪怪本身不会触发陷阱，但是大雪怪踩中的 [大炸弹](/upgrade/0383-Giant-Bomb) 等陷阱可能会伤害到小雪怪。
+1. 小雪怪本身不会触发陷阱，但是大雪怪踩中的 [大炸弹](/upgrade/giant-bomb) 等陷阱可能会伤害到小雪怪。
 2. 小雪怪对防御建筑的伤害是4倍，对带有武器的 [大本营](/upgrade/town-hall) 是2倍，对不带武器的大本以及其他资源建筑为二分之一。
     - 大本营的武器在升级时应视为不带武器的大本。
-    - 此处我们**不**将 [铁匠铺](/upgrade/0488-Blacksmith) 视为资源建筑。
+    - 此处我们**不**将 [铁匠铺](/upgrade/blacksmith) 视为资源建筑。
 3. 小雪怪攻击时会先接近目标建筑，然后在短暂停顿后跳到建筑身上并造成伤害。在跳跃状态下，小雪怪是无敌的，且不能被其他单位锁定。
-4. 小雪怪攻击一次后就会死亡，[大守护者](/upgrade/grand-warden) 的 [永恒书卷](/upgrade/0780-Eternal-Tome) 装备也无法阻止。
+4. 小雪怪攻击一次后就会死亡，[大守护者](/upgrade/grand-warden) 的 [永恒书卷](/upgrade/eternal-tome) 装备也无法阻止。
 
 <SmallTitle>小雪怪的属性</SmallTitle>
 
@@ -129,7 +129,7 @@ const tableExtraInfo = [
     <UnitProperty pKey="攻击距离" pValue="2.5格" />
 </UnitProperties>
 
-① 在考虑小雪怪与 [隐形弹簧](/upgrade/0381-Spring-Trap)、[镜像法术](/upgrade/0105-Clone-Spell) 或 [回溯法术](/upgrade/0107-Recall-Spell) 的相互作用时，小雪怪应被视为2人口。<br>
+① 在考虑小雪怪与 [隐形弹簧](/upgrade/spring-trap)、[镜像法术](/upgrade/clone-spell) 或 [回溯法术](/upgrade/recall-spell) 的相互作用时，小雪怪应被视为2人口。<br>
 ② 根据解析安装包的结果，小雪怪的攻击速度是一秒一次，但实际上小雪怪的首次攻击时机为到达目标后0.5秒，且攻击一次后就会死亡，因此其攻速值无意义。
 
 <SmallTitle>升级数据</SmallTitle>

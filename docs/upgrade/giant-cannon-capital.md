@@ -9,9 +9,9 @@ wiki: https://clashofclans.fandom.com/wiki/Giant_Cannon/Clan_Capital
 canonical: /upgrade/giant-cannon-capital
 ---
 
-- *如想查看都城的加农炮，请访问：[都城加农炮](/upgrade/2201-Cannon)。*
+- *如想查看都城的加农炮，请访问：[都城加农炮](/upgrade/cannon-capital)。*
 - *如想查看都城的多管加农炮，请访问：[都城多管加农炮](/upgrade/multi-cannon-capital)。*
-- *如想查看夜世界的巨型加农炮，请访问：[夜世界巨型加农炮](/upgrade/110a-Giant-Cannon)。*
+- *如想查看夜世界的巨型加农炮，请访问：[夜世界巨型加农炮](/upgrade/giant-cannon-bh)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Giant_Cannon5.png" :imgAlt="$frontmatter.navTitle"
     description="什么都无法阻挡巨型加农炮的攻击。<br>它发射的巨型加农炮弹可以射穿任何东西，并一直向前飞行，一直向前......"

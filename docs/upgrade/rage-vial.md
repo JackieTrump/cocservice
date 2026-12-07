@@ -13,7 +13,7 @@ canonical: /upgrade/rage-vial
 
 <SmallTitle>说明</SmallTitle>
 
-1. 狂暴药水瓶是 [野蛮人之王](/upgrade/0200-Barbarian-King) 的两件初始装备之一，另一件是 [野蛮人木偶](/upgrade/barbarian-puppet)。
+1. 狂暴药水瓶是 [野蛮人之王](/upgrade/barbarian-king) 的两件初始装备之一，另一件是 [野蛮人木偶](/upgrade/barbarian-puppet)。
 2. 狂暴药水瓶可以使蛮王在技能生效期间伤害提高，移动速度也更快，也能提升使用技能时恢复的生命值。
 3. 即使不使用技能，该装备也可提升蛮王的普攻伤害。
 
@@ -74,7 +74,7 @@ const tableExtraInfo = [
 
 <SmallTitle>装备的初始等级</SmallTitle>
 
-在2023年12月装备系统发布时，已解锁野蛮人之王的玩家会有一个初始的装备等级，并且不需要解锁 [铁匠铺](/upgrade/0488-Blacksmith)。装备等级与玩家的英雄等级相关，具体如下表。
+在2023年12月装备系统发布时，已解锁野蛮人之王的玩家会有一个初始的装备等级，并且不需要解锁 [铁匠铺](/upgrade/blacksmith)。装备等级与玩家的英雄等级相关，具体如下表。
 
 <Table maxWidth="25rem">
 

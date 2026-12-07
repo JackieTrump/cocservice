@@ -13,11 +13,11 @@ canonical: /upgrade/barbarian-puppet
 
 <SmallTitle>说明</SmallTitle>
 
-1. 野蛮人木偶是 [野蛮人之王](/upgrade/0200-Barbarian-King) 的两件初始装备之一，另一件是 [狂暴药水瓶](/upgrade/rage-vial)。
+1. 野蛮人木偶是 [野蛮人之王](/upgrade/barbarian-king) 的两件初始装备之一，另一件是 [狂暴药水瓶](/upgrade/rage-vial)。
 2. 野蛮人木偶装备可以让野蛮人之王使用技能时召唤出大量处于狂暴状态下的 [野蛮人](/upgrade/barbarian)，这些野蛮人比普通的野蛮人伤害更高，移动速度更快。
    - 装备召唤出的野蛮人不会一直处于狂暴状态，技能失效后这些部队就会变成普通的野蛮人，总狂暴时间为20秒。
    - 野蛮人木偶的召唤速度为每秒10个野蛮人。
-   - 召唤出的野蛮人等级与进攻方 [实验室](/upgrade/0483-Laboratory) 中野蛮人的等级相同。
+   - 召唤出的野蛮人等级与进攻方 [实验室](/upgrade/laboratory) 中野蛮人的等级相同。
 3. 除了召唤野蛮人外，该装备还可以为蛮王提供额外的生命值，并且增加开技能时恢复的生命值。
 
 <SmallTitle>属性</SmallTitle>
@@ -75,7 +75,7 @@ const tableExtraInfo = [
 
 <SmallTitle>装备的初始等级</SmallTitle>
 
-在2023年12月装备系统发布时，已解锁野蛮人之王的玩家会有一个初始的装备等级，并且不需要解锁 [铁匠铺](/upgrade/0488-Blacksmith)。装备等级与玩家的英雄等级相关，具体如下表。
+在2023年12月装备系统发布时，已解锁野蛮人之王的玩家会有一个初始的装备等级，并且不需要解锁 [铁匠铺](/upgrade/blacksmith)。装备等级与玩家的英雄等级相关，具体如下表。
 
 <Table maxWidth="25rem">
 

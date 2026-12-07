@@ -9,7 +9,7 @@ wiki: https://clashofclans.fandom.com/wiki/Jump_Spell
 canonical: /upgrade/jump-spell
 ---
 
-- *如想查看都城的弹跳法术，请访问：[都城弹跳法术](/upgrade/2101-Jump-Spell)。*
+- *如想查看都城的弹跳法术，请访问：[都城弹跳法术](/upgrade/jump-spell-capital)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Jump_Spell.png" :imgAlt="$frontmatter.navTitle"
     description="城墙挡了您的去路？那就开辟一条捷径吧！<br>在敌军城墙附近施放该法术，就可以在城墙上方创建通道，方便您的大军直接跳过这段城墙，保证畅通无阻！"
@@ -30,8 +30,8 @@ canonical: /upgrade/jump-spell
     <UnitProperty pKey="捐赠费用" pValue="6,6,18000,Elixir" :isDonationCost="true" />
 </UnitProperties>
 
-① 弹跳法术对我方英雄有效，对攻城机器无效。弹跳法术的弹跳能力不能与 [野猪骑士](/upgrade/0081-Hog-Rider) 这类兵种自带的跳墙能力叠加，也不能让 [掘地矿工](/upgrade/miner) 改变钻地的机制。<br>
-② 脉冲效果和 [狂暴法术](/upgrade/0102-Rage-Spell) 一样是给士兵提供增益。游戏中有可能出现兵种离开弹跳法术范围，但是仍然跳过了下一堵墙的现象，这是因为兵种移动过快导致在离开法术半径的0.1 ~ 0.4秒内跳过了墙。
+① 弹跳法术对我方英雄有效，对攻城机器无效。弹跳法术的弹跳能力不能与 [野猪骑士](/upgrade/hog-rider) 这类兵种自带的跳墙能力叠加，也不能让 [掘地矿工](/upgrade/miner) 改变钻地的机制。<br>
+② 脉冲效果和 [狂暴法术](/upgrade/rage-spell) 一样是给士兵提供增益。游戏中有可能出现兵种离开弹跳法术范围，但是仍然跳过了下一堵墙的现象，这是因为兵种移动过快导致在离开法术半径的0.1 ~ 0.4秒内跳过了墙。
 
 <SmallTitle>升级数据</SmallTitle>
 

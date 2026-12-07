@@ -105,8 +105,8 @@ const tableExtraInfoMultiMode = [
 1. 单头地狱塔是三段伤害，初始伤害切二段需要1.5秒，二段切三段是3.75秒，因此单头塔锁定目标1.5 + 3.75 = 5.25秒后到达最高伤害。
 2. 地狱之塔必须装弹才能工作，这个装弹操作会在玩家登录游戏时自动进行，但如果玩家长时间不登录，弹药就会用完，从而导致防御失效。
     - 地狱之塔有1000发弹药，每一发0.128秒，所以它的弹药在2分08秒内可以用完。
-3. 冰牙和小冰怪的减速效果可以延后单一目标模式的 [地狱塔](/upgrade/inferno-tower) 和 [地狱飞龙](/upgrade/0604-Inferno-Dragon) 达到最高伤害的时间。
-4. [雷电法术](/upgrade/0100-Lightning-Spell) 的伤害、[灵狐](/upgrade/0288-Spirit-Fox)、[隐形药水瓶](/upgrade/invisibility-vial) 和 [隐形法术](/upgrade/invisibility-spell) 的隐形效果可以打断单头地狱之塔的攻击，使其伤害从头开始累积。
+3. 冰牙和小冰怪的减速效果可以延后单一目标模式的 [地狱塔](/upgrade/inferno-tower) 和 [地狱飞龙](/upgrade/inferno-dragon) 达到最高伤害的时间。
+4. [雷电法术](/upgrade/lightning-spell) 的伤害、[灵狐](/upgrade/spirit-fox)、[隐形药水瓶](/upgrade/invisibility-vial) 和 [隐形法术](/upgrade/invisibility-spell) 的隐形效果可以打断单头地狱之塔的攻击，使其伤害从头开始累积。
 
 <SmallTitle>属性</SmallTitle>
 
@@ -193,8 +193,8 @@ const tableExtraInfoMultiMode = [
 1. 单头地狱塔是三段伤害，初始伤害切二段需要1.5秒，二段切三段是3.75秒，因此单头塔锁定目标1.5 + 3.75 = 5.25秒后到达最高伤害。
 2. 地狱之塔必须装弹才能工作，这个装弹操作会在玩家登录游戏时自动进行，但如果玩家长时间不登录，弹药就会用完，从而导致防御失效。
     - 地狱之塔有1000发弹药，每一发0.128秒，所以它的弹药在2分08秒内可以用完。
-3. 冰牙和小冰怪的减速效果可以延后单一目标模式的 [地狱塔](/upgrade/inferno-tower) 和 [地狱飞龙](/upgrade/0604-Inferno-Dragon) 达到最高伤害的时间。
-4. [雷电法术](/upgrade/0100-Lightning-Spell) 的伤害、[灵狐](/upgrade/0288-Spirit-Fox)、[隐形药水瓶](/upgrade/invisibility-vial) 和 [隐形法术](/upgrade/invisibility-spell) 的隐形效果可以打断单头地狱之塔的攻击，使其伤害从头开始累积。
+3. 冰牙和小冰怪的减速效果可以延后单一目标模式的 [地狱塔](/upgrade/inferno-tower) 和 [地狱飞龙](/upgrade/inferno-dragon) 达到最高伤害的时间。
+4. [雷电法术](/upgrade/lightning-spell) 的伤害、[灵狐](/upgrade/spirit-fox)、[隐形药水瓶](/upgrade/invisibility-vial) 和 [隐形法术](/upgrade/invisibility-spell) 的隐形效果可以打断单头地狱之塔的攻击，使其伤害从头开始累积。
 
 <SmallTitle>属性</SmallTitle>
 

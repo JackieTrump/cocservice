@@ -9,7 +9,7 @@ wiki: https://clashofclans.fandom.com/wiki/Elixir_Collector/Builder_Base
 canonical: /upgrade/elixir-collector-bh
 ---
 
-- *如想查看家乡的圣水收集器，请访问：[圣水收集器](/upgrade/0402-Elixir-Collector)。*
+- *如想查看家乡的圣水收集器，请访问：[圣水收集器](/upgrade/elixir-collector)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Elixir_Collector10.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
 

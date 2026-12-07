@@ -10,7 +10,7 @@ wiki: https://clashofclans.fandom.com/wiki/Minion_Horde
 canonical: /upgrade/minion-horde-capital
 ---
 
-- *如想查看家乡的亡灵，请访问：[亡灵](/upgrade/0080-Minion)。*
+- *如想查看家乡的亡灵，请访问：[亡灵](/upgrade/minion)。*
 - *如想查看夜世界的异变亡灵，请访问：[夜世界异变亡灵](/upgrade/beta-minion-bh)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Minion_Horde_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
@@ -25,7 +25,7 @@ canonical: /upgrade/minion-horde-capital
 
 <SmallTitle>重要说明</SmallTitle>
 
-1. 亡灵大军的解锁条件是建造 [亡灵训练营](/upgrade/minion-barracks-capital)，而这需要野蛮人兵营这个子城升到2本，并且 [都城大本营](/upgrade/2400-Capital-Hall) 达到3级。
+1. 亡灵大军的解锁条件是建造 [亡灵训练营](/upgrade/minion-barracks-capital)，而这需要野蛮人兵营这个子城升到2本，并且 [都城大本营](/upgrade/capital-hall-capital) 达到3级。
 2. 在都城中，亡灵只能以6个一组的形式部署。
 
 <SmallTitle>都城亡灵的属性</SmallTitle>

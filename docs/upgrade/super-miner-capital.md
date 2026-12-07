@@ -9,7 +9,7 @@ wiki: https://clashofclans.fandom.com/wiki/Super_Miner/Clan_Capital
 canonical: /upgrade/super-miner-capital
 ---
 
-- *如想查看家乡的超级矿工，请访问：[超级矿工](/upgrade/060e-Super-Miner)。*
+- *如想查看家乡的超级矿工，请访问：[超级矿工](/upgrade/super-miner)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Miner_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
 
@@ -23,9 +23,9 @@ canonical: /upgrade/super-miner-capital
 
 <SmallTitle>重要说明</SmallTitle>
 
-1. 超级矿工的解锁条件是建造 [超级矿工训练营](/upgrade/super-miner-barracks-capital)，而这需要部落解锁哥布林矿井，且 [都城大本营](/upgrade/2400-Capital-Hall) 达到9级。
+1. 超级矿工的解锁条件是建造 [超级矿工训练营](/upgrade/super-miner-barracks-capital)，而这需要部落解锁哥布林矿井，且 [都城大本营](/upgrade/capital-hall-capital) 达到9级。
 2. 超级矿工可以绕过水和悬崖。
-3. 超级矿工专注于一个目标的时间越长，他的钻头每秒造成的伤害就越高，这个机制与 [地狱之塔](/upgrade/inferno-tower) 和 [地狱飞龙](/upgrade/0604-Inferno-Dragon) 类似。
+3. 超级矿工专注于一个目标的时间越长，他的钻头每秒造成的伤害就越高，这个机制与 [地狱之塔](/upgrade/inferno-tower) 和 [地狱飞龙](/upgrade/inferno-dragon) 类似。
 4. 超级矿工的技能（终极大爆炸）：超级矿工死亡后会对一个区域内的所有地面单位造成伤害。
 
 <SmallTitle>属性</SmallTitle>

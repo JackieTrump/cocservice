@@ -23,7 +23,7 @@ canonical: /upgrade/sneaky-archer-capital
 
 <SmallTitle>重要说明</SmallTitle>
 
-1. 当部落解锁野蛮人兵营时，系统会自动建造 [隐秘弓箭手训练营](/upgrade/sneaky-archer-barracks-capital)，也就是说隐秘弓箭手在 [都城大本营](/upgrade/2400-Capital-Hall) 达到2级后可解锁。
+1. 当部落解锁野蛮人兵营时，系统会自动建造 [隐秘弓箭手训练营](/upgrade/sneaky-archer-barracks-capital)，也就是说隐秘弓箭手在 [都城大本营](/upgrade/capital-hall-capital) 达到2级后可解锁。
 2. 在都城中，隐秘弓箭手只能以5个一组的形式部署。
 3. 隐秘弓箭手的技能（隐形披风）：在部署5秒内隐身，不能被防御建筑锁定。
 

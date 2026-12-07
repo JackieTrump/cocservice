@@ -13,12 +13,12 @@ canonical: /upgrade/invisibility-vial
 
 <SmallTitle>说明</SmallTitle>
 
-1. 隐形药水瓶是 [弓箭女皇](/upgrade/archer-queen) 的两件初始装备之一，另一件是 [弓箭手木偶](/upgrade/0740-Archer-Puppet)。
+1. 隐形药水瓶是 [弓箭女皇](/upgrade/archer-queen) 的两件初始装备之一，另一件是 [弓箭手木偶](/upgrade/archer-puppet)。
 2. 隐形药水瓶可以使弓箭女皇在技能生效期间短暂隐形。在技能生效期间，弓箭女皇的每次射击伤害会大幅增加。
 3. 此外，隐形药水瓶还可以为女王提供额外生命值。
 4. 和 [隐形法术](/upgrade/invisibility-spell) 类似，隐形药水瓶的隐形效果只是不会被建筑锁定，并非无敌。隐形期间女王仍然会被隐形前已经打出去的子弹打中，也会受到溅射伤害。
-   - 如果 [天鹰火炮](/upgrade/030b-Eagle-Artillery) 在隐形前就瞄准了女王，即使使用了隐形药水瓶，女王仍然会被天鹰火炮打中，只有在开火前使用隐形药水瓶才能让天鹰火炮转移目标。
-5. 隐形药水瓶生效期间的射击伤害加成可以与 [狂暴法术](/upgrade/0102-Rage-Spell) 叠加。在较高的装备等级下，女王可以迅速摧毁建筑物。
+   - 如果 [天鹰火炮](/upgrade/eagle-artillery) 在隐形前就瞄准了女王，即使使用了隐形药水瓶，女王仍然会被天鹰火炮打中，只有在开火前使用隐形药水瓶才能让天鹰火炮转移目标。
+5. 隐形药水瓶生效期间的射击伤害加成可以与 [狂暴法术](/upgrade/rage-spell) 叠加。在较高的装备等级下，女王可以迅速摧毁建筑物。
 
 <SmallTitle>属性</SmallTitle>
 

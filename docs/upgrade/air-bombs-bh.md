@@ -10,7 +10,7 @@ canonical: /upgrade/air-bombs-bh
 ---
 
 - *如想查看都城的空中炸弹发射器，请访问：[都城空中炸弹发射器](/upgrade/air-bombs-capital)。*
-- *如想查看家乡的陷阱空中炸弹，请访问：[空中炸弹](/upgrade/0382-Air-Bomb)。*
+- *如想查看家乡的陷阱空中炸弹，请访问：[空中炸弹](/upgrade/air-bomb)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Air_Bombs10.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
 

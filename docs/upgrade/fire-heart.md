@@ -14,7 +14,7 @@ canonical: /upgrade/fire-heart
 <SmallTitle>说明</SmallTitle>
 
 1. 烈焰之心是 [飞龙公爵](/upgrade/dragon-duke) 的两件初始装备之一，另一件是 [助燃器](/upgrade/flame-blower)。
-2. 烈焰之心装备的死亡爆炸效果只会在飞龙公爵第一次死亡时触发。如果他被 [凤凰](/upgrade/0287-Phoenix) 复活或 [复苏法术](/upgrade/0108-Revive-Spell) 复苏后再次死亡，则不会再触发爆炸效果。
+2. 烈焰之心装备的死亡爆炸效果只会在飞龙公爵第一次死亡时触发。如果他被 [凤凰](/upgrade/phoenix) 复活或 [复苏法术](/upgrade/revive-spell) 复苏后再次死亡，则不会再触发爆炸效果。
 3. 除死亡爆炸外，烈焰之心装备还可以增加飞龙公爵的伤害和生命值。
 
 <SmallTitle>属性</SmallTitle>

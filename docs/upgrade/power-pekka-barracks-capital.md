@@ -41,7 +41,7 @@ canonical: /upgrade/power-pekka-barracks-capital
 <UnitProperties>
     <UnitProperty pKey="占地面积" pValue="3×3" />
     <UnitProperty pKey="判定面积" pValue="2×2" />
-    <UnitProperty pKey="可训练的兵种" pValue="<a href='/upgrade/200a-Power-P.E.K.K.A'>雷霆皮卡</a>" />
+    <UnitProperty pKey="可训练的兵种" pValue="<a href='/upgrade/power-pekka-capital'>雷霆皮卡</a>" />
 </UnitProperties>
 
 <SmallTitle>升级数据</SmallTitle>

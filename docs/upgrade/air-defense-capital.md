@@ -9,7 +9,7 @@ wiki: https://clashofclans.fandom.com/wiki/Air_Defense
 canonical: /upgrade/air-defense-capital
 ---
 
-- *如想查看家乡的防空火箭，请访问：[防空火箭](/upgrade/0304-Air-Defense)。*
+- *如想查看家乡的防空火箭，请访问：[防空火箭](/upgrade/air-defense)。*
 - *如想查看夜世界的防空火炮，请访问：[夜世界防空火炮](/upgrade/firecrackers-bh)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Air_Defense5.png" :imgAlt="$frontmatter.navTitle"

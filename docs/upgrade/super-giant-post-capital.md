@@ -46,7 +46,7 @@ canonical: /upgrade/super-giant-post-capital
 <UnitProperties>
     <UnitProperty pKey="占地面积" pValue="3×3" />
     <UnitProperty pKey="判定面积" pValue="2×2" :isJudgeSquare="true" />
-    <UnitProperty pKey="守家兵种" pValue="<a href='/upgrade/2002-Super-Giant'>超级巨人</a>" />
+    <UnitProperty pKey="守家兵种" pValue="<a href='/upgrade/super-giant-capital'>超级巨人</a>" />
     <UnitProperty pKey="兵种数量" pValue="2" />
 </UnitProperties>
 

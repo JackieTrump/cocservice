@@ -9,8 +9,8 @@ wiki: https://clashofclans.fandom.com/wiki/Debt_Collector
 canonical: /upgrade/debt-collector-temp
 ---
 
-- *如想查看收债哥布林的设计原型，请访问：[哥布林](/upgrade/0003-Goblin)。*
-- *如想查看哥布林的强化版本，请访问：[隐秘哥布林（超哥）](/upgrade/0601-Sneaky-Goblin)。*
+- *如想查看收债哥布林的设计原型，请访问：[哥布林](/upgrade/goblin)。*
+- *如想查看哥布林的强化版本，请访问：[隐秘哥布林（超哥）](/upgrade/sneaky-goblin)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Debt_Collector_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
 
@@ -26,7 +26,7 @@ canonical: /upgrade/debt-collector-temp
 
 1. 收债哥布林在2025年6月的黑暗交易活动中作为临时兵种推出，玩家获得100哥布林钞票（任务点数）后即可解锁。
 2. 收债哥布林对资源类建筑造成4倍伤害，并且可以获得双倍资源。这些额外获得的资源是由游戏凭空生成，防守方不会损失更多资源。
-    - 假如普通哥布林对 [储金罐](/upgrade/0404-Gold-Storage) 造成一点伤害会拿到100金币，则收债哥布林对该建筑造成一点伤害可获得200金币。此时防守方只损失100金币，另外的100金币是游戏凭空生成的。
+    - 假如普通哥布林对 [储金罐](/upgrade/gold-storage) 造成一点伤害会拿到100金币，则收债哥布林对该建筑造成一点伤害可获得200金币。此时防守方只损失100金币，另外的100金币是游戏凭空生成的。
     - 攻击 [大本营](/upgrade/town-hall) 和 [部落城堡](/upgrade/clan-castle) 时，只有当收债哥布林完成最后一击，才会获得双倍资源。
 
 <SmallTitle>属性</SmallTitle>

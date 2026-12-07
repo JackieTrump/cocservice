@@ -112,7 +112,7 @@ onBeforeUnmount(() => {
 - 新防御尖刺塔只有敌军进入11格范围蓄力启动后，受击才会触发反击，且摧毁它的最后一击不会触发反击。
 - [粉碎者](/upgrade/smasher) 已从大本营移入独立的[守卫神殿](/upgrade/guardian-shrine)，最高可升至10级。
 - 守卫共三名：[远袭者](/upgrade/longshot)、[粉碎者](/upgrade/smasher)、[滚木手](/upgrade/logger)，同一时间只能派出一名参与防守。
-- 如果 [愤怒水母](/upgrade/0289-Angry-Jelly) 和 [阿啾](/upgrade/sneezy) 跟随的英雄未被击倒，则不占用回溯法术的空间。
+- 如果 [愤怒水母](/upgrade/angry-jelly) 和 [阿啾](/upgrade/sneezy) 跟随的英雄未被击倒，则不占用回溯法术的空间。
 
 </div>
 

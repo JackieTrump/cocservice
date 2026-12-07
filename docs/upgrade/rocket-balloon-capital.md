@@ -9,7 +9,7 @@ wiki: https://clashofclans.fandom.com/wiki/Rocket_Balloon/Clan_Capital
 canonical: /upgrade/rocket-balloon-capital
 ---
 
-- *如想查看家乡的火箭气球兵，请访问：[火箭气球兵](/upgrade/060b-Rocket-Balloon)。*
+- *如想查看家乡的火箭气球兵，请访问：[火箭气球兵](/upgrade/rocket-balloon)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Rocket_Balloon_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
 
@@ -23,7 +23,7 @@ canonical: /upgrade/rocket-balloon-capital
 
 <SmallTitle>重要说明</SmallTitle>
 
-1. 火箭气球兵的解锁条件是建造 [火箭气球兵训练营](/upgrade/rocket-balloon-barracks-capital)，而这需要部落解锁气球环礁，并且 [都城大本营](/upgrade/2400-Capital-Hall) 达到4级。
+1. 火箭气球兵的解锁条件是建造 [火箭气球兵训练营](/upgrade/rocket-balloon-barracks-capital)，而这需要部落解锁气球环礁，并且 [都城大本营](/upgrade/capital-hall-capital) 达到4级。
 2. 火箭气球兵的技能（急速飞行）：在部署后的4秒内提升移动速度。加速状态下火箭气球兵的移动速度是60.8，即7.6格/秒。
 
 <SmallTitle>属性</SmallTitle>

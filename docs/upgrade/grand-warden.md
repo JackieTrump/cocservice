@@ -9,7 +9,7 @@ wiki: https://clashofclans.fandom.com/wiki/Grand_Warden
 canonical: /upgrade/grand-warden
 ---
 
-- *如想查看守护者学徒，请访问：[守护者学徒](/upgrade/0089-Apprentice-Warden)。*
+- *如想查看守护者学徒，请访问：[守护者学徒](/upgrade/apprentice-warden)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Grand_Warden_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
 

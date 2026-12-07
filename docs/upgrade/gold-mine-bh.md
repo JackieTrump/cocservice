@@ -9,7 +9,7 @@ wiki: https://clashofclans.fandom.com/wiki/Gold_Mine/Builder_Base
 canonical: /upgrade/gold-mine-bh
 ---
 
-- *如想查看家乡的金矿，请访问：[金矿](/upgrade/0401-Gold-Mine)。*
+- *如想查看家乡的金矿，请访问：[金矿](/upgrade/gold-mine)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Gold_Mine10.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
 

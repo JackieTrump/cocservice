@@ -9,8 +9,8 @@ wiki: https://clashofclans.fandom.com/wiki/Beta_Minion
 canonical: /upgrade/beta-minion-bh
 ---
 
-- *如想查看家乡的亡灵，请访问：[亡灵](/upgrade/0080-Minion)。*
-- *如想查看家乡的超级亡灵，请访问：[超级亡灵](/upgrade/0608-Super-Minion)。*
+- *如想查看家乡的亡灵，请访问：[亡灵](/upgrade/minion)。*
+- *如想查看家乡的超级亡灵，请访问：[超级亡灵](/upgrade/super-minion)。*
 - *如想查看都城的亡灵大军，请访问：[都城亡灵大军](/upgrade/minion-horde-capital)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Beta_Minion_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />

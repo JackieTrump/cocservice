@@ -9,7 +9,7 @@ wiki: https://clashofclans.fandom.com/wiki/Spring_Trap/Builder_Base
 canonical: /upgrade/spring-trap-bh
 ---
 
-- 如想查看家乡的隐形弹簧，请访问：[隐形弹簧](/upgrade/0381-Spring-Trap)。
+- 如想查看家乡的隐形弹簧，请访问：[隐形弹簧](/upgrade/spring-trap)。
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Spring_Trap_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
 
@@ -32,7 +32,7 @@ canonical: /upgrade/spring-trap-bh
 
 <SmallTitle>重要说明</SmallTitle>
 
-2025/10更新后，夜世界的隐形弹簧重做，其机制与家乡的隐形弹簧类似，详见家乡的 [隐形弹簧](/upgrade/0381-Spring-Trap)
+2025/10更新后，夜世界的隐形弹簧重做，其机制与家乡的隐形弹簧类似，详见家乡的 [隐形弹簧](/upgrade/spring-trap)
 页面。这里只强调一个不同点，夜世界的隐形弹簧可以弹飞的部队人口数固定为4，不能随升级改变。
 
 <SmallTitle>属性</SmallTitle>

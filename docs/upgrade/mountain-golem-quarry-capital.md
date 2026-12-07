@@ -41,7 +41,7 @@ canonical: /upgrade/mountain-golem-quarry-capital
 <UnitProperties>
     <UnitProperty pKey="占地面积" pValue="3×3" />
     <UnitProperty pKey="判定面积" pValue="2×2" />
-    <UnitProperty pKey="可训练的兵种" pValue="<a href='/upgrade/200d-Mountain-Golem'>高山戈仑</a>" />
+    <UnitProperty pKey="可训练的兵种" pValue="<a href='/upgrade/mountain-golem-capital'>高山戈仑</a>" />
 </UnitProperties>
 
 <SmallTitle>升级数据</SmallTitle>

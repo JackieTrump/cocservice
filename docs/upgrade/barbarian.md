@@ -9,10 +9,10 @@ wiki: https://clashofclans.fandom.com/wiki/Barbarian
 canonical: /upgrade/barbarian
 ---
 
-- *如想查看该兵种的强化版本，请访问：[超级野蛮人](/upgrade/0600-Super-Barbarian)。*
-- *如想查看以野蛮人为原型的英雄，请访问：[野蛮人之王（蛮王、男王）](/upgrade/0200-Barbarian-King)。*
+- *如想查看该兵种的强化版本，请访问：[超级野蛮人](/upgrade/super-barbarian)。*
+- *如想查看以野蛮人为原型的英雄，请访问：[野蛮人之王（蛮王、男王）](/upgrade/barbarian-king)。*
 - *如想查看夜世界的狂暴野蛮人，请访问：[夜世界狂暴野蛮人](/upgrade/raged-barbarian-bh)。*
-- *如想查看都城的野蛮人（仅作为派生兵种），请访问：[都城野蛮人](/upgrade/20c0-Barbarian)。*
+- *如想查看都城的野蛮人（仅作为派生兵种），请访问：[都城野蛮人](/upgrade/barbarian-capital)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Barbarian_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
 

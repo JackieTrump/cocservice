@@ -41,7 +41,7 @@ canonical: /upgrade/hog-raider-barracks-capital
 <UnitProperties>
     <UnitProperty pKey="占地面积" pValue="3×3" />
     <UnitProperty pKey="判定面积" pValue="2×2" />
-    <UnitProperty pKey="可训练的兵种" pValue="<a href='/upgrade/200b-Hog-Raiders'>野猪突袭队</a>" />
+    <UnitProperty pKey="可训练的兵种" pValue="<a href='/upgrade/hog-raiders-capital'>野猪突袭队</a>" />
 </UnitProperties>
 
 <SmallTitle>升级数据</SmallTitle>

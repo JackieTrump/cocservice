@@ -9,7 +9,7 @@ wiki: https://clashofclans.fandom.com/wiki/Lavaloon_Puppet
 canonical: /upgrade/lavaloon-puppet
 ---
 
-- *如想查看与装备的派生兵种同名的临时兵种，请访问：[熔岩气球](/upgrade/0e0b-Lavaloon)。*
+- *如想查看与装备的派生兵种同名的临时兵种，请访问：[熔岩气球](/upgrade/lavaloon-temp)。*
 
 <SwitchTabs contentClass="cp-unit-items" :stickyTabs="true" :pageTabs="true">
     <SwitchTab tabId="cp-unit-item-0" :activeTab="true">装备</SwitchTab>
@@ -120,9 +120,9 @@ const tableExtraInfo = [
 
 <SmallTitle>重要说明</SmallTitle>
 
-由装备召唤的熔岩气球与与临时兵种 [熔岩气球](/upgrade/0e0b-Lavaloon) 极为相似，比如：
+由装备召唤的熔岩气球与与临时兵种 [熔岩气球](/upgrade/lavaloon-temp) 极为相似，比如：
 
-- 两者都以防空火箭作为优先目标，且都有类似于 [熔岩猎犬](/upgrade/0085-Lava-Hound) 和 [寒冰猎犬](/upgrade/060a-Ice-Hound) 的三段式攻击偏好。
+- 两者都以防空火箭作为优先目标，且都有类似于 [熔岩猎犬](/upgrade/lava-hound) 和 [寒冰猎犬](/upgrade/ice-hound) 的三段式攻击偏好。
 - 两者都有爆炸分裂的特殊技能。
 - 两者的基本属性（移动速度、攻击速度等）相同，只是升级数据（各个等级的每秒伤害、生命值等）不同。
 

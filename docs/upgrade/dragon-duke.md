@@ -9,7 +9,7 @@ wiki: https://clashofclans.fandom.com/wiki/Dragon_Duke
 canonical: /upgrade/dragon-duke
 ---
 
-- *如想查看飞龙公爵的创作原型，请访问：[飞龙](/upgrade/0008-Dragon)。*
+- *如想查看飞龙公爵的创作原型，请访问：[飞龙](/upgrade/dragon)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Dragon_Duke_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
 

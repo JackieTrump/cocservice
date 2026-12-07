@@ -9,7 +9,7 @@ wiki: https://clashofclans.fandom.com/wiki/Boxer_Giant
 canonical: /upgrade/boxer-giant-bh
 ---
 
-- *如想查看家乡的巨人，请访问：[巨人](/upgrade/0002-Giant)。*
+- *如想查看家乡的巨人，请访问：[巨人](/upgrade/giant)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Boxer_Giant_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
 

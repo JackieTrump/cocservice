@@ -9,8 +9,8 @@ wiki: https://clashofclans.fandom.com/wiki/Super_Wizard_Tower
 canonical: /upgrade/super-wizard-tower
 ---
 
-- *如想查看合并前的建筑，请移步：[法师塔](/upgrade/0305-Wizard-Tower)。*
-- *如想查看都城的超级法师塔，请移步：[都城超级法师塔](/upgrade/2207-Super-Wizard-Tower)。*
+- *如想查看合并前的建筑，请移步：[法师塔](/upgrade/wizard-tower)。*
+- *如想查看都城的超级法师塔，请移步：[都城超级法师塔](/upgrade/super-wizard-tower-capital)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Wizard_Tower2_hd.png" :imgAlt="$frontmatter.shownTitle" :description="$frontmatter.description" />
 
@@ -33,7 +33,7 @@ canonical: /upgrade/super-wizard-tower
 
 <SmallTitle>重要说明</SmallTitle>
 
-1. 超级法师塔不能直接建造，必须由两个 [法师塔](/upgrade/0305-Wizard-Tower) 合并而成，两座用来合并的建筑必须已达到最高等级。
+1. 超级法师塔不能直接建造，必须由两个 [法师塔](/upgrade/wizard-tower) 合并而成，两座用来合并的建筑必须已达到最高等级。
     - 合并一旦开始就无法取消。
     - 合并建筑的操作是永久性的，一旦合并就无法拆开。
     - 升本前必须合并完所有可以合并的建筑。

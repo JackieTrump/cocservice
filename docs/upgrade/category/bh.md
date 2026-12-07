@@ -36,43 +36,43 @@ if (activeTabCookieValue === "bh-buildings") {
         <ListItem name="隐秘弓箭手" imgSrc="1001/Sneaky_Archer_thumb.png" link="sneaky-archer-bh" :lazyLoading="false" />
         <ListItem name="巨人拳击手" imgSrc="1002/Boxer_Giant_thumb.png" link="boxer-giant-bh" :lazyLoading="false" />
         <ListItem name="异变亡灵" imgSrc="1003/Beta_Minion_thumb.png" link="beta-minion-bh" :lazyLoading="false" />
-        <ListItem name="炸弹兵" imgSrc="1004/Bomber_thumb.png" link="1004-Bomber" :lazyLoading="false" />
+        <ListItem name="炸弹兵" imgSrc="1004/Bomber_thumb.png" link="bomber-bh" :lazyLoading="false" />
         <ListItem name="飞龙宝宝" imgSrc="1005/Baby_Dragon_thumb.png" link="baby-dragon-bh" :lazyLoading="false" />
-        <ListItem name="加农炮战车" imgSrc="1006/Cannon_Cart_thumb.png" link="1006-Cannon-Cart" :lazyLoading="false" />
-        <ListItem name="暗夜女巫" imgSrc="1007/Night_Witch_thumb.png" link="1007-Night-Witch" :lazyLoading="false" />
+        <ListItem name="加农炮战车" imgSrc="1006/Cannon_Cart_thumb.png" link="cannon-cart-bh" :lazyLoading="false" />
+        <ListItem name="暗夜女巫" imgSrc="1007/Night_Witch_thumb.png" link="night-witch-bh" :lazyLoading="false" />
         <ListItem name="骷髅气球" imgSrc="1008/Drop_Ship_thumb.png" link="drop-ship-bh" :lazyLoading="false" />
-        <ListItem name="雷霆皮卡" imgSrc="1009/Power_P.E.K.K.A_thumb.png" link="1009-Power-P.E.K.K.A" :lazyLoading="false" />
-        <ListItem name="野猪飞骑" imgSrc="100a/Hog_Glider_thumb.png" link="100a-Hog-Glider" :lazyLoading="false" />
-        <ListItem name="电火法师" imgSrc="100b/Electrofire_Wizard_Fire_thumb.png" link="100b-Electrofire-Wizard" :lazyLoading="false" />
+        <ListItem name="雷霆皮卡" imgSrc="1009/Power_P.E.K.K.A_thumb.png" link="power-pekka-bh" :lazyLoading="false" />
+        <ListItem name="野猪飞骑" imgSrc="100a/Hog_Glider_thumb.png" link="hog-glider-bh" :lazyLoading="false" />
+        <ListItem name="电火法师" imgSrc="100b/Electrofire_Wizard_Fire_thumb.png" link="electrofire-wizard-bh" :lazyLoading="false" />
     </ListItems>
     <ListItems title="英雄" imgFolder="bh_tech">
-        <ListItem name="战争机器" imgSrc="10f0/Battle_Machine_thumb.png" link="10f0-Battle-Machine" :lazyLoading="false" />
-        <ListItem name="战斗直升机" imgSrc="10f1/Battle_Copter_thumb.png" link="10f1-Battle-Copter" :lazyLoading="false" />
+        <ListItem name="战争机器" imgSrc="10f0/Battle_Machine_thumb.png" link="battle-machine-bh" :lazyLoading="false" />
+        <ListItem name="战斗直升机" imgSrc="10f1/Battle_Copter_thumb.png" link="battle-copter-bh" :lazyLoading="false" />
     </ListItems>
 </SwitchTabGroup>
 
 <SwitchTabGroup id="cp-upgrade-buildings" class="cp-upgrade-item">
     <ListItems title="大本营及武器" imgFolder="bh_buildings">
         <ListItem name="建筑大师大本营" imgSrc="1200/Builder_Hall10.png" link="builder-hall-bh" />
-        <ListItem name="奥仔哨站" imgSrc="1240/O.T.T.O's_Outpost10.png" link="1240-O.T.T.O's-Outpost" />
+        <ListItem name="奥仔哨站" imgSrc="1240/O.T.T.O's_Outpost10.png" link="ottos-outpost-bh" />
         <ListItem name="电击车" imgSrc="1241/Zappy_thumb.png" link="zappy-bh" />
     </ListItems>
     <ListItems title="防御建筑" imgFolder="bh_buildings">
-        <ListItem name="城墙" imgSrc="110c/Wall10.png" link="110c-Walls" />
-        <ListItem name="加农炮" imgSrc="1100/Cannon10.png" link="1100-Cannon" />
+        <ListItem name="城墙" imgSrc="110c/Wall10.png" link="walls-bh" />
+        <ListItem name="加农炮" imgSrc="1100/Cannon10.png" link="cannon-bh" />
         <ListItem name="双管加农炮" imgSrc="1101/Double_Cannon10.png" link="double-cannon-bh" />
         <ListItem name="箭塔" imgSrc="1102/Archer_Tower10.png" link="archer-tower-bh" />
-        <ListItem name="特斯拉电磁塔" imgSrc="1103/Hidden_Tesla10.png" link="1103-Hidden-Tesla" />
+        <ListItem name="特斯拉电磁塔" imgSrc="1103/Hidden_Tesla10.png" link="hidden-tesla-bh" />
         <ListItem name="防空火炮" imgSrc="1104/Firecrackers10.png" link="firecrackers-bh" />
         <ListItem name="撼地巨石" imgSrc="1105/Crusher10.png" link="crusher-bh" />
-        <ListItem name="守卫岗哨" imgSrc="1106/Guard_Post10.png" link="1106-Guard-Post" />
+        <ListItem name="守卫岗哨" imgSrc="1106/Guard_Post10.png" link="guard-post-bh" />
         <ListItem name="空中炸弹发射器" imgSrc="1107/Air_Bombs10.png" link="air-bombs-bh" />
-        <ListItem name="多管迫击炮" imgSrc="1108/Multi_Mortar10.png" link="1108-Multi-Mortar" />
+        <ListItem name="多管迫击炮" imgSrc="1108/Multi_Mortar10.png" link="multi-mortar-bh" />
         <ListItem name="熔岩火炮" imgSrc="1109/Roaster10.png" link="roaster-bh" />
-        <ListItem name="巨型加农炮" imgSrc="110a/Giant_Cannon10.png" link="110a-Giant-Cannon" />
+        <ListItem name="巨型加农炮" imgSrc="110a/Giant_Cannon10.png" link="giant-cannon-bh" />
         <ListItem name="超级特斯拉电磁塔" imgSrc="110b/Mega_Tesla10.png" link="mega-tesla-bh" />
         <ListItem name="熔岩发射器" imgSrc="110d/Lava_Launcher10.png" link="lava-launcher-bh" />
-        <ListItem name="X连弩" imgSrc="110e/X-Bow5_Ground.png" link="110e-X-Bow" />
+        <ListItem name="X连弩" imgSrc="110e/X-Bow5_Ground.png" link="x-bow-bh" />
     </ListItems>
     <ListItems title="陷阱" imgFolder="bh_buildings">
         <ListItem name="弹射陷阱" imgSrc="1180/Push_Trap10.png" link="push-trap-bh" />
@@ -83,15 +83,15 @@ if (activeTabCookieValue === "bh-buildings") {
     <ListItems title="资源类建筑" imgFolder="bh_buildings">
         <ListItem name="金矿" imgSrc="1201/Gold_Mine10.png" link="gold-mine-bh" />
         <ListItem name="圣水收集器" imgSrc="1202/Elixir_Collector10.png" link="elixir-collector-bh" />
-        <ListItem name="储金罐" imgSrc="1203/Gold_Storage10.png" link="1203-Gold-Storage" />
-        <ListItem name="圣水瓶" imgSrc="1204/Elixir_Storage10.png" link="1204-Elixir-Storage" />
+        <ListItem name="储金罐" imgSrc="1203/Gold_Storage10.png" link="gold-storage-bh" />
+        <ListItem name="圣水瓶" imgSrc="1204/Elixir_Storage10.png" link="elixir-storage-bh" />
         <ListItem name="宝石矿井" imgSrc="1205/Gem_Mine10.png" link="gem-mine-bh" />
     </ListItems>
     <ListItems title="军事建筑" imgFolder="bh_buildings">
         <ListItem name="建筑大师训练营" imgSrc="1280/Builder_Barracks12.png" link="builder-barracks-bh" />
-        <ListItem name="兵营" imgSrc="1281/Army_Camp.png" link="1281-Army-Camp" />
+        <ListItem name="兵营" imgSrc="1281/Army_Camp.png" link="army-camp-bh" />
         <ListItem name="星空实验室" imgSrc="1282/Star_Laboratory10.png" link="star-laboratory-bh" />
-        <ListItem name="预备营" imgSrc="1285/Reinforcement_Camp.png" link="1285-Reinforcement-Camp" />
+        <ListItem name="预备营" imgSrc="1285/Reinforcement_Camp.png" link="reinforcement-camp-bh" />
         <ListItem name="治疗小屋" imgSrc="1286/Healing_Hut5.png" link="healing-hut-bh" />
     </ListItems>
     <ListItems title="其他建筑" imgFolder="bh_buildings">

@@ -41,7 +41,7 @@ canonical: /upgrade/lightning-spell-factory-capital
 <UnitProperties>
     <UnitProperty pKey="占地面积" pValue="3×3" />
     <UnitProperty pKey="判定面积" pValue="2×2" />
-    <UnitProperty pKey="可配置的法术" pValue="<a href='/upgrade/2102-Lightning-Spell'>雷电法术</a>" />
+    <UnitProperty pKey="可配置的法术" pValue="<a href='/upgrade/lightning-spell-capital'>雷电法术</a>" />
 </UnitProperties>
 
 <SmallTitle>升级数据</SmallTitle>

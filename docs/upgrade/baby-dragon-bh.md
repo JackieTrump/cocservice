@@ -9,7 +9,7 @@ wiki: https://clashofclans.fandom.com/wiki/Baby_Dragon/Builder_Base
 canonical: /upgrade/baby-dragon-bh
 ---
 
-- *如想查看家乡的飞龙宝宝，请访问：[飞龙宝宝](/upgrade/000a-Baby-Dragon)。*
+- *如想查看家乡的飞龙宝宝，请访问：[飞龙宝宝](/upgrade/baby-dragon)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Baby_Dragon_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
 

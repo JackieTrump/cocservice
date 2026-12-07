@@ -9,7 +9,7 @@ wiki: https://clashofclans.fandom.com/wiki/Miner
 canonical: /upgrade/miner
 ---
 
-- *如想查看该兵种的强化版本，请访问：[超级矿工](/upgrade/060e-Super-Miner)。*
+- *如想查看该兵种的强化版本，请访问：[超级矿工](/upgrade/super-miner)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Miner_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
 
@@ -32,9 +32,9 @@ canonical: /upgrade/miner
 <SmallTitle>重要说明</SmallTitle>
 
 1. 掘地矿工在地底下不会受到伤害，但是依然可以受到法术的增益效果。
-2. 掘地矿工击败目标后，需要1到1.25秒才会再次钻地。这个延时依然能够躲避12到16级 [大本营](/upgrade/town-hall) 的爆炸伤害，但不能躲避 [炸弹塔](/upgrade/0308-Bomb-Tower) 被摧毁后的爆炸伤害。
+2. 掘地矿工击败目标后，需要1到1.25秒才会再次钻地。这个延时依然能够躲避12到16级 [大本营](/upgrade/town-hall) 的爆炸伤害，但不能躲避 [炸弹塔](/upgrade/bomb-tower) 被摧毁后的爆炸伤害。
 3. 13到16级 [大本营](/upgrade/town-hall) 自爆后的毒雾伤害对处于地底的掘地矿工无效。
-4. 掘地矿工能免疫 [飓风陷阱](/upgrade/0386-Tornado-Trap) 的转圈效果。
+4. 掘地矿工能免疫 [飓风陷阱](/upgrade/tornado-trap) 的转圈效果。
 5. 掘地矿工在防守时不会钻地。
 6. 掘地矿工仅在移动时会钻地，攻击时不会钻地，因此归类为地面近战单位。
 

@@ -9,7 +9,7 @@ wiki: https://clashofclans.fandom.com/wiki/B.O.B_Control
 canonical: /upgrade/bob-control-bh
 ---
 
-- 如想查看家乡的小博木屋，请访问：[小博木屋](/upgrade/0501-B.O.Bs-Hut)。
+- 如想查看家乡的小博木屋，请访问：[小博木屋](/upgrade/bobs-hut)。
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="B.O.B_Control5.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
 
@@ -54,10 +54,10 @@ canonical: /upgrade/bob-control-bh
 | 等级 | 需要满足的条件 |
 |  --- |      ---     |
 |  1   | 花费10万金币（有月卡的话能少一点） |
-|  2   | 完成家乡的3个改装：[加农炮](/upgrade/0301-Cannon) 、[箭塔](/upgrade/archer-tower) 和 [迫击炮](/upgrade/0303-Mortar) |
+|  2   | 完成家乡的3个改装：[加农炮](/upgrade/cannon) 、[箭塔](/upgrade/archer-tower) 和 [迫击炮](/upgrade/mortar) |
 |  3   | 将任意兵种升到18级 |
-|  4   | 将任意一个防御建筑升到9级（[城墙](/upgrade/110c-Walls) 除外） |
-|  5   | [战争机器](/upgrade/10f0-Battle-Machine) 和 [战斗直升机](/upgrade/10f1-Battle-Copter) 的等级之和达到45级 |
+|  4   | 将任意一个防御建筑升到9级（[城墙](/upgrade/walls-bh) 除外） |
+|  5   | [战争机器](/upgrade/battle-machine-bh) 和 [战斗直升机](/upgrade/battle-copter-bh) 的等级之和达到45级 |
 
 </UnitTable>
 

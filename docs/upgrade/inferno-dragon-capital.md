@@ -9,7 +9,7 @@ wiki: https://clashofclans.fandom.com/wiki/Inferno_Dragon/Clan_Capital
 canonical: /upgrade/inferno-dragon-capital
 ---
 
-- *如想查看家乡的地狱飞龙，请访问：[地狱飞龙](/upgrade/0604-Inferno-Dragon)。*
+- *如想查看家乡的地狱飞龙，请访问：[地狱飞龙](/upgrade/inferno-dragon)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Inferno_Dragon_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
 
@@ -23,7 +23,7 @@ canonical: /upgrade/inferno-dragon-capital
 
 <SmallTitle>重要说明</SmallTitle>
 
-1. 地狱飞龙的解锁条件是建造 [ 地狱飞龙训练营](/upgrade/inferno-dragon-barracks-capital)，而这需要部落解锁骷髅乐园，且 [都城大本营](/upgrade/2400-Capital-Hall) 达到8级。
+1. 地狱飞龙的解锁条件是建造 [ 地狱飞龙训练营](/upgrade/inferno-dragon-barracks-capital)，而这需要部落解锁骷髅乐园，且 [都城大本营](/upgrade/capital-hall-capital) 达到8级。
 2. 地狱飞龙的技能（地狱烈焰）：持续攻击同一目标时，地狱飞龙的攻击伤害会随着时间递增。初始伤害切换二段伤害需要1.7秒，二段到三段需要1.5秒。也就是说从初始伤害到最高伤害需要3.2秒。
 
 <SmallTitle>属性</SmallTitle>

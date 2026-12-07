@@ -10,8 +10,8 @@ wiki: https://clashofclans.fandom.com/wiki/Multi_Cannon
 canonical: /upgrade/multi-cannon-capital
 ---
 
-- *如想查看家乡改装后的加农炮，请访问该页面后切换为“连发模式”：[加农炮](/upgrade/0301-Cannon)。*
-- *如想查看夜世界的加农炮，请访问：[夜世界双管加农炮](/upgrade/1100-Cannon)。*
+- *如想查看家乡改装后的加农炮，请访问该页面后切换为“连发模式”：[加农炮](/upgrade/cannon)。*
+- *如想查看夜世界的加农炮，请访问：[夜世界双管加农炮](/upgrade/cannon-bh)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Multi_Cannon5.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 

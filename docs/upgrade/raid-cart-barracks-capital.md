@@ -41,7 +41,7 @@ canonical: /upgrade/raid-cart-barracks-capital
 <UnitProperties>
     <UnitProperty pKey="占地面积" pValue="3×3" />
     <UnitProperty pKey="判定面积" pValue="2×2" />
-    <UnitProperty pKey="可训练的兵种" pValue="<a href='/upgrade/2009-Raid-Cart'>突袭炮车</a>" />
+    <UnitProperty pKey="可训练的兵种" pValue="<a href='/upgrade/raid-cart-capital'>突袭炮车</a>" />
 </UnitProperties>
 
 <SmallTitle>升级数据</SmallTitle>

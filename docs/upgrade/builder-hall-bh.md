@@ -10,9 +10,9 @@ wiki: https://clashofclans.fandom.com/wiki/Builder_Hall
 canonical: /upgrade/builder-hall-bh
 ---
 
-- 如想查看夜世界的另一个大本营，请访问：[夜世界奥仔哨站](/upgrade/1240-O.T.T.O's-Outpost)。
+- 如想查看夜世界的另一个大本营，请访问：[夜世界奥仔哨站](/upgrade/ottos-outpost-bh)。
 - 如想查看家乡的大本营，请访问：[大本营](/upgrade/town-hall)。
-- 如想查看都城的大本营，请访问：[都城大本营](/upgrade/2400-Capital-Hall)、[子城大本营](/upgrade/2401-District-Hall)。
+- 如想查看都城的大本营，请访问：[都城大本营](/upgrade/capital-hall-capital)、[子城大本营](/upgrade/district-hall-capital)。
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Builder_Hall10.png" :imgAlt="$frontmatter.navTitle"
     description="建筑大师的家，战斗中的主要目标。<br>在进攻中摧毁敌军的建筑大师大本营可获得一颗胜利之星。摧毁一个区域中50% 的建筑可获得第二颗胜利之星，摧毁率达到100% 可获得该区域的三颗胜利之星奖励。<br>升级建筑大师大本营来解锁更高级的建筑和兵种！" />

@@ -9,7 +9,7 @@ wiki: https://clashofclans.fandom.com/wiki/Meteor_Golem
 canonical: /upgrade/meteor-golem
 ---
 
-- *如想查看陨石戈仑的设计原型，请访问：[戈仑石人](/upgrade/0083-Golem)。*
+- *如想查看陨石戈仑的设计原型，请访问：[戈仑石人](/upgrade/golem)。*
 - *如想查看作为临时兵种的陨石戈仑数据，请访问：[陨石戈仑（临时兵种）](/upgrade/meteor-golem-temp)。*
 
 <SwitchTabs contentClass="cp-unit-items" :stickyTabs="true" :pageTabs="true">
@@ -39,8 +39,8 @@ canonical: /upgrade/meteor-golem
     - 任意两只小陨石戈仑都能合体，不需要来自同一母体。
     - 小陨石戈仑的生命值为陨石戈仑分离那一刻的一半生命值。
     - 小陨石戈仑合体后的生命值由两只小陨石戈仑的剩余生命值决定，如果其中一个或两个受到伤害，则总生命值减少。
-    - [镜像法术](/upgrade/0105-Clone-Spell) 复制的陨石戈仑一旦分离就不能再合体。
-3. 小陨石戈仑可以跳过 [城墙](/upgrade/0300-Walls)，但陨石戈仑不能。
+    - [镜像法术](/upgrade/clone-spell) 复制的陨石戈仑一旦分离就不能再合体。
+3. 小陨石戈仑可以跳过 [城墙](/upgrade/walls)，但陨石戈仑不能。
 4. 两只小陨石戈仑合体后有短暂的无敌状态。
 
 <SmallTitle>属性</SmallTitle>

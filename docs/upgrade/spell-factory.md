@@ -9,7 +9,7 @@ wiki: https://clashofclans.fandom.com/wiki/Spell_Factory
 canonical: /upgrade/spell-factory
 ---
 
-- *如想查看配置暗黑法术的法术工厂，请访问：[暗黑法术工厂](/upgrade/0485-Dark-Spell-Factory)。*
+- *如想查看配置暗黑法术的法术工厂，请访问：[暗黑法术工厂](/upgrade/dark-spell-factory)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Spell_Factory8.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
 
@@ -79,14 +79,14 @@ const tableExtraInfo = [
 
 | 等级 |可容纳的<br>法术空间| 生命值 | 升级费用 | 升级时间 |升级后可获<br>得的经验|所需<br>大本等级| 解锁的法术 |
 | ---- |        ---       |   ---  |   ---   |   ---   |         ---         |      ---      |    ---    |
-|   1  |         2        |   425  |  150k   |   0, 6  |                     |       5       |<a href="/upgrade/0100-Lightning-Spell">雷电法术</a>|
-|   2  |         4        |   470  |  300k   |   0,12  |                     |       6       |<a href="/upgrade/0101-Healing-Spell">疗伤法术</a>|
-|   3  |         6        |   520  |  600k   |   1     |                     |       7       |<a href="/upgrade/0102-Rage-Spell">狂暴法术</a>|
-|   4  |         8        |   600  |  1.2M   |   2     |                     |       9       |<a href="/upgrade/jump-spell">弹跳法术</a><br><a href="/upgrade/0104-Freeze-Spell">冰冻法术</a>|
-|   5  |        10        |   720  |    2M   |   3     |                     |      10       |<a href="/upgrade/0105-Clone-Spell">镜像法术</a>|
+|   1  |         2        |   425  |  150k   |   0, 6  |                     |       5       |<a href="/upgrade/lightning-spell">雷电法术</a>|
+|   2  |         4        |   470  |  300k   |   0,12  |                     |       6       |<a href="/upgrade/healing-spell">疗伤法术</a>|
+|   3  |         6        |   520  |  600k   |   1     |                     |       7       |<a href="/upgrade/rage-spell">狂暴法术</a>|
+|   4  |         8        |   600  |  1.2M   |   2     |                     |       9       |<a href="/upgrade/jump-spell">弹跳法术</a><br><a href="/upgrade/freeze-spell">冰冻法术</a>|
+|   5  |        10        |   720  |    2M   |   3     |                     |      10       |<a href="/upgrade/clone-spell">镜像法术</a>|
 |   6  |        10        |   840  |  3.5M   |   5     |                     |      11       |<a href="/upgrade/invisibility-spell">隐形法术</a>|
-|   7  |        10        |   960  |    9M   |   7     |                     |      13       |<a href="/upgrade/0107-Recall-Spell">回溯法术</a>|
-|   8  |        10        |  1080  |   14M   |   8     |                     |      15       |<a href="/upgrade/0108-Revive-Spell">复苏法术</a>|
+|   7  |        10        |   960  |    9M   |   7     |                     |      13       |<a href="/upgrade/recall-spell">回溯法术</a>|
+|   8  |        10        |  1080  |   14M   |   8     |                     |      15       |<a href="/upgrade/revive-spell">复苏法术</a>|
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>

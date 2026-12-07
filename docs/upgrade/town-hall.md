@@ -10,8 +10,8 @@ canonical: /upgrade/town-hall
 ---
 
 - *如想查看大本营的自带武器，请访问：[巨型特斯拉电磁塔](/upgrade/giga-tesla)、[巨型地狱之塔](/upgrade/giga-inferno)、[地狱火炮](/upgrade/inferno-artillery)。*
-- *如想查看夜世界的大本营，请访问：[建筑大师大本营](/upgrade/builder-hall-bh)、[夜世界奥仔哨站](/upgrade/1240-O.T.T.O's-Outpost)。*
-- *如想查看都城的大本营，请访问：[都城大本营](/upgrade/2400-Capital-Hall)、[子城大本营](/upgrade/2401-District-Hall)。*
+- *如想查看夜世界的大本营，请访问：[建筑大师大本营](/upgrade/builder-hall-bh)、[夜世界奥仔哨站](/upgrade/ottos-outpost-bh)。*
+- *如想查看都城的大本营，请访问：[都城大本营](/upgrade/capital-hall-capital)、[子城大本营](/upgrade/district-hall-capital)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="town-hall-19.webp" :imgAlt="$frontmatter.navTitle"
     description="大本营是村庄的核心。升级大本营，可解锁新的防御、建筑、陷阱和更多内容。<br>在战斗中摧毁敌军大本营，您将获得一颗星。<br>把大本营建在村庄中心，并在其周围建造城墙、陷阱以及其他防御是最安全的举措。" />
@@ -74,7 +74,7 @@ canonical: /upgrade/town-hall
 
 <SmallTitle>重要说明</SmallTitle>
 1. 升到19本后，每套阵型都能单独设置大本营驻军。野蛮人大本营直接开放，可驻扎15名野蛮人。研究出15级弓箭手或15级法师后，可分别选择驻扎15名弓箭手或4名法师。选择原始外观时不可驻扎部队。敌军进入大本营范围后，驻军按玩家已研究的兵种等级出战。防守的守卫在[守卫神殿](/upgrade/guardian-shrine)中选择。
-2. [雷电法术](/upgrade/0100-Lightning-Spell) 不能对大本营造成伤害，[地震法术](/upgrade/0181-Earthquake-Spell) 可以。
+2. [雷电法术](/upgrade/lightning-spell) 不能对大本营造成伤害，[地震法术](/upgrade/earthquake-spell) 可以。
 
 <SmallTitle>属性</SmallTitle>
 
@@ -147,7 +147,7 @@ const tableExtraInfo2 = [
 
 **\* 关于建筑数量和陷阱数量的说明：**
 
-1. 这里的建筑数量包含大本营本身以及5个 [建筑工人小屋](/upgrade/0500-Builders-Hut)，在10级及以上大本营还包含 [小博木屋](/upgrade/0501-B.O.Bs-Hut)。
+1. 这里的建筑数量包含大本营本身以及5个 [建筑工人小屋](/upgrade/builders-hut)，在10级及以上大本营还包含 [小博木屋](/upgrade/bobs-hut)。
 2. 理论上来说，[部落城堡](/upgrade/clan-castle) 在2级大本营也有可能解锁，但这种情况过于刁钻，为了让数据更具普遍性，这里将城堡视为3级大本营解锁。
 3. 当商店里的所有建筑都已建造，且所有可以合并的建筑都已经合并时，建筑数量才会等于表格中的数字。
 4. [战旗](/p/6827) 不视为建筑。

@@ -9,7 +9,7 @@ wiki: https://clashofclans.fandom.com/wiki/Seeking_Air_Mine
 canonical: /upgrade/seeking-air-mine
 ---
 
-- *本页内容不是空中炸弹，如想查看空中炸弹的数据，请访问：[空中炸弹](/upgrade/0382-Air-Bomb)。*
+- *本页内容不是空中炸弹，如想查看空中炸弹的数据，请访问：[空中炸弹](/upgrade/air-bomb)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Seeking_Air_Mine_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
 
