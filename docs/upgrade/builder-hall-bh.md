@@ -2,7 +2,7 @@
 title: "建筑大师大本营（夜世界大本营）升级数据 - 部落冲突"
 navTitle: "建筑大师大本营"
 shownTitle: "建筑大师大本营（夜世界大本营）"
-description: "建筑大师的家，战斗中的主要目标。在进攻中摧毁敌军的建筑大师大本营可获得一颗胜利之星。摧毁一个区域中50% 的建筑可获得第二颗胜利之星，摧毁率达到100% 可获得该区域的三颗胜利之星奖励。
+description: "建筑大师的家，战斗中的主要目标。在进攻中摧毁敌军的建筑大师大本营可获得一颗胜利之星。摧毁一个区域中50%的建筑可获得第二颗胜利之星，摧毁率达到100%可获得该区域的三颗胜利之星奖励。
 升级建筑大师大本营来解锁更高级的建筑和兵种！"
 module: upgrade-bh
 imgFolder: bh_buildings/1200
@@ -15,7 +15,7 @@ canonical: /upgrade/builder-hall-bh
 - 如想查看都城的大本营，请访问：[都城大本营](/upgrade/capital-hall-capital)、[子城大本营](/upgrade/district-hall-capital)。
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Builder_Hall10.png" :imgAlt="$frontmatter.navTitle"
-    description="建筑大师的家，战斗中的主要目标。<br>在进攻中摧毁敌军的建筑大师大本营可获得一颗胜利之星。摧毁一个区域中50% 的建筑可获得第二颗胜利之星，摧毁率达到100% 可获得该区域的三颗胜利之星奖励。<br>升级建筑大师大本营来解锁更高级的建筑和兵种！" />
+    description="建筑大师的家，战斗中的主要目标。<br>在进攻中摧毁敌军的建筑大师大本营可获得一颗胜利之星。摧毁一个区域中50%的建筑可获得第二颗胜利之星，摧毁率达到100%可获得该区域的三颗胜利之星奖励。<br>升级建筑大师大本营来解锁更高级的建筑和兵种！" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

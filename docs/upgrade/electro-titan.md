@@ -37,7 +37,7 @@ canonical: /upgrade/electro-titan
 <UnitProperties>
     <UnitProperty pKey="部队类型" pValue="地面近战单位" />
     <UnitProperty pKey="攻击偏好" pValue="无" />
-    <UnitProperty pKey="普攻类型" pValue="单体伤害 (地面和空中)" />
+    <UnitProperty pKey="普攻类型" pValue="单体伤害 （地面和空中）" />
     <UnitProperty pKey="普攻攻击速度" pValue="1.5秒/次" />
     <UnitProperty pKey="普攻攻击距离" pValue="1.25格" />
     <UnitProperty pKey="占据人口" pValue="32" />
@@ -51,7 +51,7 @@ canonical: /upgrade/electro-titan
 <SmallTitle>光环的属性</SmallTitle>
 
 <UnitProperties>
-    <UnitProperty pKey="作用类型" pValue="范围伤害 (地面和空中)" />
+    <UnitProperty pKey="作用类型" pValue="范围伤害 （地面和空中）" />
     <UnitProperty pKey="作用的目标" pValue="敌方部队和建筑" />
     <UnitProperty pKey="光环半径" pValue="3.5格" />
     <UnitProperty pKey="光环攻击速度" pValue="0.4秒/次" />
@@ -78,7 +78,7 @@ const tableExtraInfo = [
 
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 |普攻伤害<br>(每秒/每次)|光环伤害<br>(每秒/每次)| 生命值 | 升级花费 |  升级时间 |所需实验室<br>等级|所需<br>大本等级|
+| 等级 |普攻伤害<br>（每秒/每次）|光环伤害<br>（每秒/每次）| 生命值 | 升级花费 |  升级时间 |所需实验室<br>等级|所需<br>大本等级|
 | ---- |          ---        |           ---        |  ---- |   ----  |    ----   |      ----      |     ----      |
 |   1  |      180 / 270      |        75 / 30       |  7200 |      \  |     \     |        1       |      14       |
 |   2  |      200 / 300      |       100 / 40       |  7700 |    14M  |    9      |       12       |      14       |

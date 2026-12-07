@@ -37,7 +37,7 @@ canonical: /upgrade/phoenix
     <UnitProperty pKey="伤害类型" pValue="范围伤害" />
     <UnitProperty pKey="伤害半径" pValue="0.3格" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
-    <UnitProperty pKey="占据人口" pValue="20 (凤凰)<br>0 (凤凰蛋)" />
+    <UnitProperty pKey="占据人口" pValue="20 （凤凰）<br>0 （凤凰蛋）" />
     <UnitProperty pKey="移动速度" pValue="2格/秒" />
     <UnitProperty pKey="攻击速度" pValue="1秒/次" />
     <UnitProperty pKey="攻击距离" pValue="2.5格" />

@@ -32,7 +32,7 @@ canonical: /upgrade/electro-owl
     <UnitProperty pKey="攻击偏好" pValue="英雄的目标" />
     <UnitProperty pKey="伤害类型" pValue="链式攻击" />
     <UnitProperty pKey="连锁距离" pValue="3格以内" />
-    <UnitProperty pKey="最大目标数量" pValue="2 (含初始目标)" />
+    <UnitProperty pKey="最大目标数量" pValue="2 （含初始目标）" />
     <UnitProperty pKey="连锁延迟" pValue="0.416秒" />
     <UnitProperty pKey="连锁衰减" pValue="20%" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />

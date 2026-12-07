@@ -34,14 +34,14 @@ canonical: /upgrade/balloon
 
 <UnitProperties>
     <UnitProperty pKey="部队类型" pValue="空中单位" />
-    <UnitProperty pKey="攻击偏好" pValue="防御建筑 (偏好类型1)" :isDefensePreferredTroop="true" />
-    <UnitProperty pKey="伤害类型" pValue="范围伤害 (仅地面)" />
+    <UnitProperty pKey="攻击偏好" pValue="防御建筑 （偏好类型1）" :isDefensePreferredTroop="true" />
+    <UnitProperty pKey="伤害类型" pValue="范围伤害 （仅地面）" />
     <UnitProperty pKey="攻击的目标" pValue="仅地面目标" />
     <UnitProperty pKey="占据人口" pValue="5" />
     <UnitProperty pKey="移动速度" pValue="1.3格/秒" />
     <UnitProperty pKey="攻击速度" pValue="3秒/次" />
     <UnitProperty pKey="首次进攻时机" pValue="到达目标后0.75秒" />
-    <UnitProperty pKey="攻击距离" pValue="0格 (建筑头顶)" />
+    <UnitProperty pKey="攻击距离" pValue="0格 （建筑头顶）" />
     <UnitProperty pKey="普攻伤害半径" pValue="1.2格" />
     <UnitProperty pKey="死亡伤害半径" pValue="1.2格" />
     <UnitProperty pKey="死亡伤害延时" pValue="0.146秒" />

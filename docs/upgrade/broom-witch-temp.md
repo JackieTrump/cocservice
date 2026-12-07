@@ -93,8 +93,8 @@ canonical: /upgrade/broom-witch-temp
 
 <UnitProperties>
     <UnitProperty pKey="部队类型" pValue="空中单位" />
-    <UnitProperty pKey="攻击偏好" pValue="防御建筑 (偏好类型1)" :isDefensePreferredTroop="true" />
-    <UnitProperty pKey="伤害加成" pValue="防御建筑 (4倍伤害)" />
+    <UnitProperty pKey="攻击偏好" pValue="防御建筑 （偏好类型1）" :isDefensePreferredTroop="true" />
+    <UnitProperty pKey="伤害加成" pValue="防御建筑 （4倍伤害）" />
     <UnitProperty pKey="伤害类型" pValue="范围伤害" />
     <UnitProperty pKey="伤害半径" pValue="0.8格" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
@@ -111,7 +111,7 @@ canonical: /upgrade/broom-witch-temp
 
 <UnitTable>
 
-| 等级 |每次伤害<br>(对普通建筑)|每次伤害<br>(对防御建筑)|  生命值 |
+| 等级 |每次伤害<br>（对普通建筑）|每次伤害<br>（对防御建筑）|  生命值 |
 | ---- |          ---         |          ---         |   ---   | 
 |   1  |           7          |          28          |   300   | 
 |   2  |          10          |          40          |   325   | 

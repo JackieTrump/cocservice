@@ -33,7 +33,7 @@ canonical: /upgrade/inferno-artillery
     - 合并建筑的操作是永久性的，一旦合并就无法拆开。
 2. 当玩家升到17本后，就拥有了一个地狱火炮，而 [巨型地狱之塔](/upgrade/giga-inferno) 会消失。如果玩家将大本营升到18级，则地狱火炮会被守卫系统替代。
 3. 和16本及以下的大本营武器不同，地狱火炮可以升级，升级武器可提高地狱火炮的伤害。
-4. 和16本及以下的大本营武器不同，地狱火炮在战斗一开始就会出现，而不会等到被攻击或达到51% 摧毁率，这一点类似于 [都城大本营](/upgrade/capital-hall-capital)。
+4. 和16本及以下的大本营武器不同，地狱火炮在战斗一开始就会出现，而不会等到被攻击或达到51%摧毁率，这一点类似于 [都城大本营](/upgrade/capital-hall-capital)。
 5. 与天鹰火炮不同，地狱火炮没有攻击盲区，也没有触发人口数的要求。
 6. 地狱火炮自身发射的火球只能对单个目标造成伤害，火球留下的灼烧区域可以对一个范围内的目标造成持续伤害，其原理类似于 [熔岩发射器](/upgrade/lava-launcher-bh)。
     - 如果多个火球击中同一区域，该区域的灼烧伤害不能叠加，但可以更快达到最高伤害，这一点类似于 [毒药法术](/upgrade/poison-spell)。
@@ -50,8 +50,8 @@ canonical: /upgrade/inferno-artillery
 <SmallTitle>属性</SmallTitle>
 
 <UnitProperties>
-    <UnitProperty pKey="伤害类型" pValue="混合 (详见上方描述)" />
-    <UnitProperty pKey="目标数量" pValue="4 (地面和空中目标)" />
+    <UnitProperty pKey="伤害类型" pValue="混合 （详见上方描述）" />
+    <UnitProperty pKey="目标数量" pValue="4 （地面和空中目标）" />
     <UnitProperty pKey="射程" pValue="12格" />
     <UnitProperty pKey="攻速" pValue="3.5秒一轮" />
     <UnitProperty pKey="目标数量" pValue="4" />

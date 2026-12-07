@@ -125,7 +125,7 @@ const tableExtraInfo = [
     <UnitProperty pKey="攻击的目标" pValue="仅空中目标" />
     <UnitProperty pKey="占据人口" pValue="1" />
     <UnitProperty pKey="移动速度" pValue="2.2格/秒" />
-    <UnitProperty pKey="攻击距离" pValue="0 (紧贴目标)" />
+    <UnitProperty pKey="攻击距离" pValue="0 （紧贴目标）" />
     <UnitProperty pKey="攻速" pValue="0.7秒/次" />
 </UnitProperties>
 

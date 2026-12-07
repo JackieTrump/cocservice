@@ -46,7 +46,7 @@ canonical: /upgrade/miner
     <UnitProperty pKey="伤害类型" pValue="单体伤害" />
     <UnitProperty pKey="攻击的目标" pValue="仅地面目标" />
     <UnitProperty pKey="占据人口" pValue="6" />
-    <UnitProperty pKey="移动速度" pValue="4格/秒 (进攻)<br>2.8格/秒 (防守)" />
+    <UnitProperty pKey="移动速度" pValue="4格/秒 （进攻）<br>2.8格/秒 （防守）" />
     <UnitProperty pKey="攻击速度" pValue="1.7秒/次" />
     <UnitProperty pKey="攻击距离" pValue="0.5格" />
     <UnitProperty pKey="所需训练营等级" pValue="12" />

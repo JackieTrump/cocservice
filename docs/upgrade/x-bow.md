@@ -94,7 +94,7 @@ canonical: /upgrade/x-bow
     <UnitProperty pKey="判定面积" pValue="2×2" :isJudgeSquare="true" />
     <UnitProperty pKey="伤害类型" pValue="单体伤害" />
     <UnitProperty pKey="攻击的目标" pValue="可调整<sup>*</sup>" />
-    <UnitProperty pKey="射程" pValue="14格 (地面)<br>11.5格 (地空)" />
+    <UnitProperty pKey="射程" pValue="14格 （地面）<br>11.5格 （地空）" />
     <UnitProperty pKey="攻速" pValue="0.128秒/次" />
     <UnitProperty pKey="弹药数量" pValue="1 500" />
 </UnitProperties>

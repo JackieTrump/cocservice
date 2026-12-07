@@ -43,22 +43,22 @@ canonical: /upgrade/giga-inferno
 
 1. 当玩家升到13级大本营时，就拥有了一个巨型地狱之塔，而 [巨型特斯拉电磁塔](/upgrade/giga-tesla) 会消失。如果玩家继续升级大本营，巨型地狱之塔的属性会有变化。
 2. 巨型地狱之塔不是独立的防御建筑，它附属于大本营。
-3. 当13到16级大本营受到攻击或村庄摧毁率达到51% 时，巨型地狱之塔会启动。
+3. 当13到16级大本营受到攻击或村庄摧毁率达到51%时，巨型地狱之塔会启动。
 4. 13级大本营的巨型地狱之塔被摧毁后有冰雾效果，可减慢部队的移动速度和攻击速度。
 
 <SmallTitle>属性</SmallTitle>
 
 <UnitProperties>
     <UnitProperty pKey="伤害类型" pValue="同时攻击多个目标" />
-    <UnitProperty pKey="目标数量" pValue="4 (地面和空中目标)" />
+    <UnitProperty pKey="目标数量" pValue="4 （地面和空中目标）" />
     <UnitProperty pKey="射程" pValue="10格" />
     <UnitProperty pKey="攻速" pValue="0.128秒/次" />
     <UnitProperty pKey="武器的每秒伤害" pValue="220" />
     <UnitProperty pKey="被摧毁后的自爆伤害" pValue="700" />
     <UnitProperty pKey="自爆延时" pValue="1.6秒" />
-    <UnitProperty pKey="自爆半径" pValue="4格 (地面和空中目标)" />
-    <UnitProperty pKey="冰雾半径" pValue="5格<sup>*</sup> (地面和空中目标)" />
-    <UnitProperty pKey="冰雾持续时间" pValue="8秒 (地面和空中目标)" />
+    <UnitProperty pKey="自爆半径" pValue="4格 （地面和空中目标）" />
+    <UnitProperty pKey="冰雾半径" pValue="5格<sup>*</sup> （地面和空中目标）" />
+    <UnitProperty pKey="冰雾持续时间" pValue="8秒 （地面和空中目标）" />
     <UnitProperty pKey="移动速度降低" pValue="50%" />
     <UnitProperty pKey="攻击速度降低" pValue="50%" />
 </UnitProperties>
@@ -126,21 +126,21 @@ canonical: /upgrade/giga-inferno
 
 1. 当玩家升到14级大本营时，就拥有了一个巨型地狱之塔。如果玩家继续升级大本营，巨型地狱之塔的属性会有变化。
 2. 巨型地狱之塔不是独立的防御建筑，它附属于大本营。
-3. 当13到16级大本营受到攻击或村庄摧毁率达到51% 时，巨型地狱之塔会启动。
+3. 当13到16级大本营受到攻击或村庄摧毁率达到51%时，巨型地狱之塔会启动。
 4. 从14本开始，巨型地狱之塔不再有冰雾效果，13本的冰雾效果从此被毒雾取代。
 
 <SmallTitle>属性</SmallTitle>
 
 <UnitProperties>
     <UnitProperty pKey="伤害类型" pValue="同时攻击多个目标" />
-    <UnitProperty pKey="目标数量" pValue="4 (地面和空中目标)" />
+    <UnitProperty pKey="目标数量" pValue="4 （地面和空中目标）" />
     <UnitProperty pKey="射程" pValue="10格" />
     <UnitProperty pKey="攻速" pValue="0.128秒/次" />
     <UnitProperty pKey="武器的每秒伤害" pValue="280" />
     <UnitProperty pKey="被摧毁后的自爆伤害" pValue="1 000" />
     <UnitProperty pKey="自爆延时" pValue="1.6秒" />
-    <UnitProperty pKey="自爆半径" pValue="4格 (地面和空中目标)" />
-    <UnitProperty pKey="毒雾半径" pValue="4格<sup>*</sup> (地面和空中目标)" />
+    <UnitProperty pKey="自爆半径" pValue="4格 （地面和空中目标）" />
+    <UnitProperty pKey="毒雾半径" pValue="4格<sup>*</sup> （地面和空中目标）" />
     <UnitProperty pKey="毒雾持续时间" pValue="12秒" />
     <UnitProperty pKey="毒雾的最大伤害" pValue="180" />
     <UnitProperty pKey="移动速度降低" pValue="50%" />
@@ -201,21 +201,21 @@ canonical: /upgrade/giga-inferno
 
 1. 当玩家升到15级大本营时，就拥有了一个巨型地狱之塔。如果玩家继续升级大本营，巨型地狱之塔的属性会有变化。
 2. 巨型地狱之塔不是独立的防御建筑，它附属于大本营。
-3. 当13到16级大本营受到攻击或村庄摧毁率达到51% 时，巨型地狱之塔会启动。
+3. 当13到16级大本营受到攻击或村庄摧毁率达到51%时，巨型地狱之塔会启动。
 4. 从14本开始，巨型地狱之塔不再有冰雾效果，13本的冰雾效果从此被毒雾取代。
 
 <SmallTitle>属性</SmallTitle>
 
 <UnitProperties>
     <UnitProperty pKey="伤害类型" pValue="同时攻击多个目标" />
-    <UnitProperty pKey="目标数量" pValue="4 (地面和空中目标)" />
+    <UnitProperty pKey="目标数量" pValue="4 （地面和空中目标）" />
     <UnitProperty pKey="射程" pValue="10格" />
     <UnitProperty pKey="攻速" pValue="0.128秒/次" />
     <UnitProperty pKey="武器的每秒伤害" pValue="300" />
     <UnitProperty pKey="被摧毁后的自爆伤害" pValue="1 000" />
     <UnitProperty pKey="自爆延时" pValue="1.6秒" />
-    <UnitProperty pKey="自爆半径" pValue="4.5格 (地面和空中目标)" />
-    <UnitProperty pKey="毒雾半径" pValue="4格 (地面和空中目标)" />
+    <UnitProperty pKey="自爆半径" pValue="4.5格 （地面和空中目标）" />
+    <UnitProperty pKey="毒雾半径" pValue="4格 （地面和空中目标）" />
     <UnitProperty pKey="毒雾持续时间" pValue="12秒" />
     <UnitProperty pKey="毒雾的最大伤害" pValue="180" />
     <UnitProperty pKey="移动速度降低" pValue="50%" />
@@ -263,21 +263,21 @@ canonical: /upgrade/giga-inferno
 
 1. 当玩家升到16级大本营时，就拥有了一个巨型地狱之塔。如果玩家将大本营升到17级，则巨型地狱之塔会被 [地狱火炮](/upgrade/inferno-artillery) 和 [终极炸弹](/upgrade/giga-bomb) 取代。
 2. 巨型地狱之塔不是独立的防御建筑，它附属于大本营。
-3. 当13到16级大本营受到攻击或村庄摧毁率达到51% 时，巨型地狱之塔会启动。
+3. 当13到16级大本营受到攻击或村庄摧毁率达到51%时，巨型地狱之塔会启动。
 4. 从14本开始，巨型地狱之塔不再有冰雾效果，13本的冰雾效果从此被毒雾取代。
 
 <SmallTitle>属性</SmallTitle>
 
 <UnitProperties>
     <UnitProperty pKey="伤害类型" pValue="同时攻击多个目标" />
-    <UnitProperty pKey="目标数量" pValue="4 (地面和空中目标)" />
+    <UnitProperty pKey="目标数量" pValue="4 （地面和空中目标）" />
     <UnitProperty pKey="射程" pValue="10格" />
     <UnitProperty pKey="攻速" pValue="0.128秒/次" />
     <UnitProperty pKey="武器的每秒伤害" pValue="300" />
     <UnitProperty pKey="被摧毁后的自爆伤害" pValue="1 100" />
     <UnitProperty pKey="自爆延时" pValue="1.6秒" />
-    <UnitProperty pKey="自爆半径" pValue="4.5格 (地面和空中目标)" />
-    <UnitProperty pKey="毒雾半径" pValue="4格 (地面和空中目标)" />
+    <UnitProperty pKey="自爆半径" pValue="4.5格 （地面和空中目标）" />
+    <UnitProperty pKey="毒雾半径" pValue="4格 （地面和空中目标）" />
     <UnitProperty pKey="毒雾持续时间" pValue="12秒" />
     <UnitProperty pKey="毒雾的最大伤害" pValue="180" />
     <UnitProperty pKey="移动速度降低" pValue="50%" />

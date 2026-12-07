@@ -100,7 +100,7 @@ canonical: /upgrade/spell-tower
     <UnitProperty pKey="重新装填时间" pValue="70秒" />
 </UnitProperties>
 
-\* 毒药法术塔的毒药效果对英雄只有20% 伤害，但减速效果是全额的。
+\* 毒药法术塔的毒药效果对英雄只有20%伤害，但减速效果是全额的。
 </SwitchTabGroup>
 
 <!-- ↓↓↓ 隐形法术塔 ↓↓↓ -->
@@ -234,15 +234,15 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>狂暴法术塔的法术范围从6格减少至5格。</TimelineRow>
-        <TimelineRow>狂暴法术塔的提高伤害从 +90% 减少至 +60%.</TimelineRow>
+        <TimelineRow>狂暴法术塔的提高伤害从 +90%减少至 +60%.</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
         <TimelineRow>狂暴法术塔的重新填充时间增加20秒。</TimelineRow>
         <TimelineRow>毒药法术塔和隐形法术塔的重新填充时间增加10秒。</TimelineRow>
-        <TimelineRow>狂暴法术塔的狂暴效果由 +100% 调整为 +90%.</TimelineRow>
+        <TimelineRow>狂暴法术塔的狂暴效果由 +100%调整为 +90%.</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/12/12">
-        <TimelineRow>毒药法术塔 “降低攻击速度” 的效果由 -35% 调整为 -25%.</TimelineRow>
+        <TimelineRow>毒药法术塔 “降低攻击速度” 的效果由 -35%调整为 -25%.</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增建筑：法术塔。</TimelineRow>

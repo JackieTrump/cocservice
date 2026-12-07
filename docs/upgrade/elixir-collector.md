@@ -49,7 +49,7 @@ canonical: /upgrade/elixir-collector
 <UnitProperties>
     <UnitProperty pKey="占地面积" pValue="3×3" />
     <UnitProperty pKey="判定面积" pValue="2×2" :isJudgeSquare="true" />
-    <UnitProperty pKey="掠夺比例" pValue="50% (无上限)" />
+    <UnitProperty pKey="掠夺比例" pValue="50% （无上限）" />
 </UnitProperties>
 
 <SmallTitle>升级数据</SmallTitle>

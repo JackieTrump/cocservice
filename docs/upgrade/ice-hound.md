@@ -41,7 +41,7 @@ canonical: /upgrade/ice-hound
     <UnitProperty pKey="攻击速度" pValue="2秒/次" />
     <UnitProperty pKey="攻击距离" pValue="0.25格" />
     <UnitProperty pKey="死亡爆炸半径" pValue="3.5格" />
-    <UnitProperty pKey="攻击后的减速效果" pValue="50% 攻速<br>50% 移速" />
+    <UnitProperty pKey="攻击后的减速效果" pValue="50% 攻速<br>50%移速" />
     <UnitProperty pKey="减速持续时间" pValue="2秒" />
     <UnitProperty pKey="最低熔岩猎犬等级" pValue="5" />
     <UnitProperty pKey="最低大本等级" pValue="12" />
@@ -73,7 +73,7 @@ canonical: /upgrade/ice-hound
 
 <UnitTable>
 
-|     等级    | 每秒伤害 | 每次伤害 |死亡后<br>冰冻时间|死亡后分裂的迷你寒冰<br>猎犬数量 (进攻/防守)| 生命值 |所需<br>大本等级|
+|     等级    | 每秒伤害 | 每次伤害 |死亡后<br>冰冻时间|死亡后分裂的迷你寒冰<br>猎犬数量 （进攻/防守）| 生命值 |所需<br>大本等级|
 |     ---     |   ----  |   ----  |       ----      |                   ----                  |  ---- |      ----     |
 |1<sup>*</sup>|     2   |     4   |      3.75秒    |                  6 / 6                  |  7500 |        7      |
 |2<sup>*</sup>|     4   |     8   |      3.75秒    |                  7 / 7                  |  8000 |        9      |

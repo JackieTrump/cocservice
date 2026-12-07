@@ -39,10 +39,10 @@ canonical: /upgrade/tornado-trap
 <UnitProperties>
     <UnitProperty pKey="占地面积" pValue="1×1" />
     <UnitProperty pKey="作用类型" pValue="让范围内的部队转圈，并造成少量范围伤害" />
-    <UnitProperty pKey="作用目标" pValue="地面和空中目标 (矿工除外)" />
+    <UnitProperty pKey="作用目标" pValue="地面和空中目标 （矿工除外）" />
     <UnitProperty pKey="触发半径" pValue="3格" />
     <UnitProperty pKey="作用半径" pValue="3格" />
-    <UnitProperty pKey="每秒伤害" pValue="8 (近似值)" />
+    <UnitProperty pKey="每秒伤害" pValue="8 （近似值）" />
     <UnitProperty pKey="陷阱作用延时" pValue="0.4秒" />
 </UnitProperties>
 

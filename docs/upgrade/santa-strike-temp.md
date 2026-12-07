@@ -44,7 +44,7 @@ canonical: /upgrade/santa-strike-temp
     <UnitProperty pKey="爆炸伤害" pValue="20" />
     <UnitProperty pKey="建造费用" pValue="1 000" :isUpgradeCost="true" resourceType="Gold" :noGoldPass="true" />
     <UnitProperty pKey="重新布置费用" pValue="1 000<sup>*</sup>" :isUpgradeCost="true" resourceType="Gold" :noGoldPass="true" />
-    <UnitProperty pKey="建造时间" pValue="无 (立即完成)" />
+    <UnitProperty pKey="建造时间" pValue="无 （立即完成）" />
     <UnitProperty pKey="新建获得的经验值" pValue="0" />
     <UnitProperty pKey="所需大本等级" pValue="4" />
 </UnitProperties>

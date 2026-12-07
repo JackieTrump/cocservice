@@ -41,7 +41,7 @@ canonical: /upgrade/super-wall-breaker
 
 <UnitProperties>
     <UnitProperty pKey="部队类型" pValue="地面辅助单位" />
-    <UnitProperty pKey="攻击偏好" pValue="城墙 (40倍伤害)" />
+    <UnitProperty pKey="攻击偏好" pValue="城墙 （40倍伤害）" />
     <UnitProperty pKey="伤害类型" pValue="范围伤害" />
     <UnitProperty pKey="主动伤害爆炸半径" pValue="0.8格" />
     <UnitProperty pKey="死亡伤害爆炸半径" pValue="1.5格" />
@@ -62,7 +62,7 @@ canonical: /upgrade/super-wall-breaker
 
 <UnitTable>
 
-|      等级     |  面板伤害  | 中途死亡<br>(对建筑) | 成功爆破<br>(对建筑) | 中途死亡<br>(对城墙) | 成功爆破<br>(对城墙) | 生命值 |所需大本等级|
+|      等级     |  面板伤害  | 中途死亡<br>（对建筑） | 成功爆破<br>（对建筑） | 中途死亡<br>（对城墙） | 成功爆破<br>（对城墙） | 生命值 |所需大本等级|
 |      ---      |    ----   |          ----       |         ----       |         ---         |         ----        |  ---- |    ----   |
 | 5<sup>*</sup> |  34 / 105 |          105        |         139        |         4200        |         5560        |  250  |      8    |
 | 6<sup>*</sup> |  56 / 140 |          140        |         196        |         5600        |         7840        |  300  |     10    |

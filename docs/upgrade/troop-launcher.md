@@ -40,7 +40,7 @@ canonical: /upgrade/troop-launcher
     <UnitProperty pKey="占据人口" pValue="30" />
     <UnitProperty pKey="最远投放距离" pValue="未知" />
     <UnitProperty pKey="投放速度" pValue="6秒/次" />
-    <UnitProperty pKey="移动速度" pValue="0 (无法移动)" />
+    <UnitProperty pKey="移动速度" pValue="0 （无法移动）" />
     <UnitProperty pKey="所需攻城机器工坊等级" pValue="8" />
     <UnitProperty pKey="所需大本等级" pValue="16" />
     <UnitProperty pKey="建造时间" pValue="无" trainingSystem="2025" />

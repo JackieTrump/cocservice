@@ -29,14 +29,14 @@ canonical: /upgrade/ice-minion-temp
 
 <UnitProperties>
     <UnitProperty pKey="部队类型" pValue="空中单位" />
-    <UnitProperty pKey="攻击偏好" pValue="防御建筑 (偏好类型1)" :isDefensePreferredTroop="true" />
+    <UnitProperty pKey="攻击偏好" pValue="防御建筑 （偏好类型1）" :isDefensePreferredTroop="true" />
     <UnitProperty pKey="伤害类型" pValue="单体伤害" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
     <UnitProperty pKey="占据人口" pValue="4" />
     <UnitProperty pKey="移动速度" pValue="3格/秒" />
     <UnitProperty pKey="攻击速度" pValue="1秒/次" />
     <UnitProperty pKey="攻击距离" pValue="1.5格" />
-    <UnitProperty pKey="攻击减速效果" pValue="50% 攻速<br>50% 移速" />
+    <UnitProperty pKey="攻击减速效果" pValue="50% 攻速<br>50%移速" />
     <UnitProperty pKey="减速持续时间" pValue="2秒" />
     <UnitProperty pKey="死亡冰冻半径" pValue="4.5格" />
     <UnitProperty pKey="所需训练营等级" pValue="1" />  

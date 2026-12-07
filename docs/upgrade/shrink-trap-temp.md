@@ -44,7 +44,7 @@ canonical: /upgrade/shrink-trap-temp
     <UnitProperty pKey="作用时间" pValue="20秒" />
     <UnitProperty pKey="建造费用" pValue="12 500" :isUpgradeCost="true" resourceType="Gold" :noGoldPass="true" />
     <UnitProperty pKey="重新布置费用" pValue="2 500<sup>*</sup>" :isUpgradeCost="true" resourceType="Gold" :noGoldPass="true" />
-    <UnitProperty pKey="建造时间" pValue="无 (立即完成)" />
+    <UnitProperty pKey="建造时间" pValue="无 （立即完成）" />
     <UnitProperty pKey="新建获得的经验值" pValue="0" />
     <UnitProperty pKey="所需大本等级" pValue="4" />
 </UnitProperties>

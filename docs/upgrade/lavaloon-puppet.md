@@ -136,7 +136,7 @@ const tableExtraInfo = [
     <UnitProperty pKey="占据人口" pValue="21" />
     <UnitProperty pKey="移动速度" pValue="2格/秒" />
     <UnitProperty pKey="攻击速度" pValue="2.5秒/次" />
-    <UnitProperty pKey="攻击距离" pValue="0格 (建筑头顶)" />
+    <UnitProperty pKey="攻击距离" pValue="0格 （建筑头顶）" />
     <UnitProperty pKey="特殊技能" pValue="爆炸分裂<sup>*</sup>" />
 </UnitProperties>
 

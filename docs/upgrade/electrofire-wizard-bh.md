@@ -124,9 +124,9 @@ const tableExtraInfoElectroMode = [
     <UnitProperty pKey="技能冷却时间" pValue="1.5秒" />
     <UnitProperty pKey="伤害类型" pValue="链式伤害" />
     <UnitProperty pKey="连锁距离" pValue="3格" />
-    <UnitProperty pKey="最大目标数量" pValue="4 (含初始目标)" />
+    <UnitProperty pKey="最大目标数量" pValue="4 （含初始目标）" />
     <UnitProperty pKey="连锁延迟" pValue="0.416秒" />
-    <UnitProperty pKey="连锁衰减" pValue="20% (逐级递减)" />
+    <UnitProperty pKey="连锁衰减" pValue="20% （逐级递减）" />
     <UnitProperty pKey="攻击速度" pValue="3.5秒/次" />
     <UnitProperty pKey="攻击距离" pValue="3.5格" />
 </UnitProperties>

@@ -27,7 +27,7 @@ canonical: /upgrade/electro-dragon
 
 <SmallTitle>重要说明</SmallTitle>
 
-1. 雷电飞龙会对3格以内 (不含3格) 的兵种或建筑造成连锁伤害，闪电的下次连锁伤害为上次的80%，伤害比例为100%、80%、64%、51.2%、41%，连锁延迟为0.128秒。
+1. 雷电飞龙会对3格以内 （不含3格） 的兵种或建筑造成连锁伤害，闪电的下次连锁伤害为上次的80%，伤害比例为100%、80%、64%、51.2%、41%，连锁延迟为0.128秒。
 2. 雷电飞龙死亡后会对附近目标造成6次闪电伤害。
 3. 雷电飞龙死亡后，正在连锁的雷电会消失。
 4. 雷龙背后的背鳍是蓄能标志，共5个。当第4个亮起的时候已经蓄能完毕，就算部队或英雄隐身也会被打到，第5个亮起只是攻击时顺带的动画。
@@ -43,9 +43,9 @@ canonical: /upgrade/electro-dragon
     <UnitProperty pKey="攻击偏好" pValue="无" />
     <UnitProperty pKey="伤害类型" pValue="链式伤害" />
     <UnitProperty pKey="连锁距离" pValue="3格以内" />
-    <UnitProperty pKey="最大目标数量" pValue="5 (含初始目标)" />
+    <UnitProperty pKey="最大目标数量" pValue="5 （含初始目标）" />
     <UnitProperty pKey="连锁延迟" pValue="0.128秒" />
-    <UnitProperty pKey="连锁衰减" pValue="20% (逐级递减)" />
+    <UnitProperty pKey="连锁衰减" pValue="20% （逐级递减）" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
     <UnitProperty pKey="占据人口" pValue="30" />
     <UnitProperty pKey="移动速度" pValue="1.6格/秒" />

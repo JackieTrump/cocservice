@@ -44,7 +44,7 @@ canonical: /upgrade/furnace
 <UnitProperties>
     <UnitProperty pKey="部队类型" pValue="地面辅助单位" />
     <UnitProperty pKey="占据人口" pValue="18" />
-    <UnitProperty pKey="移动速度" pValue="0 (无法移动)" />
+    <UnitProperty pKey="移动速度" pValue="0 （无法移动）" />
     <UnitProperty pKey="最长存活时间" pValue="60秒<sup>*</sup>" />
     <UnitProperty pKey="所需暗黑训练营等级" pValue="12" />
     <UnitProperty pKey="所需大本等级" pValue="15" />

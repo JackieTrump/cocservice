@@ -45,7 +45,7 @@ canonical: /upgrade/lavaloon-temp
     <UnitProperty pKey="占据人口" pValue="35" />
     <UnitProperty pKey="移动速度" pValue="2格/秒" />
     <UnitProperty pKey="攻击速度" pValue="2.5秒/次" />
-    <UnitProperty pKey="攻击距离" pValue="0格 (建筑头顶)" />
+    <UnitProperty pKey="攻击距离" pValue="0格 （建筑头顶）" />
     <UnitProperty pKey="所需训练营等级" pValue="1" />
     <UnitProperty pKey="所需大本等级" pValue="6" />
     <UnitProperty pKey="特殊技能" pValue="爆炸分裂<sup>*</sup>" />

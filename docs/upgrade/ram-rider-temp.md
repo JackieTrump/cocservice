@@ -16,8 +16,8 @@ canonical: /upgrade/ram-rider-temp
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
         <UnitImg imgTitle="所有等级" imgSrc="Ram_Rider1.png" />
-        <UnitImg imgTitle="所有等级 (2022版)" imgSrc="Ram_Rider_2022_lvl1.png" />
-        <UnitImg imgTitle="宣传图 (2022版)" imgSrc="Ram_Rider_2022_thumb.png" imgHd="Ram_Rider_2022.png" />
+        <UnitImg imgTitle="所有等级 （2022版）" imgSrc="Ram_Rider_2022_lvl1.png" />
+        <UnitImg imgTitle="宣传图 （2022版）" imgSrc="Ram_Rider_2022_thumb.png" imgHd="Ram_Rider_2022.png" />
     </UnitImgGroup>
 </Panel>
 
@@ -30,7 +30,7 @@ canonical: /upgrade/ram-rider-temp
 
 <UnitProperties>
     <UnitProperty pKey="部队类型" pValue="地面近战单位" />
-    <UnitProperty pKey="攻击偏好" pValue="防御建筑 (偏好类型1)" :isDefensePreferredTroop="true" />
+    <UnitProperty pKey="攻击偏好" pValue="防御建筑 （偏好类型1）" :isDefensePreferredTroop="true" />
     <UnitProperty pKey="伤害类型" pValue="单体伤害" />
     <UnitProperty pKey="攻击的目标" pValue="仅地面目标" />
     <UnitProperty pKey="占据人口" pValue="12" />

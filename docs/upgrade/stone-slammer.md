@@ -36,7 +36,7 @@ canonical: /upgrade/stone-slammer
 
 <UnitProperties>
     <UnitProperty pKey="攻击方式" pValue="寻找防御建筑攻击" />
-    <UnitProperty pKey="攻击偏好" pValue="防御建筑 (偏好类型1)" :isDefensePreferredTroop="true" />
+    <UnitProperty pKey="攻击偏好" pValue="防御建筑 （偏好类型1）" :isDefensePreferredTroop="true" />
     <UnitProperty pKey="伤害加成" pValue="对墙25倍伤害" />
     <UnitProperty pKey="伤害类型" pValue="范围伤害" />
     <UnitProperty pKey="伤害半径" pValue="3格" />
@@ -74,7 +74,7 @@ const tableExtraInfo = [
 
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 |一次伤害<br>(每秒)|一次伤害<br>(每次)|二次伤害<br>(每秒)| 生命值 | 升级花费|  升级时间  |所需<br>实验室等级|所需<br>大本等级|
+| 等级 |一次伤害<br>（每秒）|一次伤害<br>（每次）|二次伤害<br>（每秒）| 生命值 | 升级花费|  升级时间  |所需<br>实验室等级|所需<br>大本等级|
 | ---- |       ----      |       ----      |      ----      |  ----  |  ----  |    ---    |       ----      |      ----     |
 |   1  |       400       |       1000      |     100~200    |  5600  |    \   |   \       |         1       |       12      |
 |   2  |       500       |       1250      |     150~300    |  5900  |  2.5M  |   2       |        10       |       12      |

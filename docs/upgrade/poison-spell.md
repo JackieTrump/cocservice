@@ -27,7 +27,7 @@ canonical: /upgrade/poison-spell
 
 <UnitProperties>
     <UnitProperty pKey="作用半径" pValue="3.5格" />
-    <UnitProperty pKey="作用类型" pValue="减速并掉血 (范围伤害)" />
+    <UnitProperty pKey="作用类型" pValue="减速并掉血 （范围伤害）" />
     <UnitProperty pKey="作用目标" pValue="敌方部队和英雄" />
     <UnitProperty pKey="法术持续时间" pValue="16秒" />
     <UnitProperty pKey="占用的法术空间" pValue="1" />

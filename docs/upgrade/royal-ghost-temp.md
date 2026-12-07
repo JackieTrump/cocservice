@@ -34,7 +34,7 @@ canonical: /upgrade/royal-ghost-temp
     <UnitProperty pKey="所需训练营等级" pValue="7" />
     <UnitProperty pKey="所需大本等级" pValue="5" />
     <UnitProperty pKey="特殊技能" pValue="匿迹隐形<sup>*</sup>" />
-    <UnitProperty pKey="减速比例" pValue="50% 攻速<br>50% 移速" />
+    <UnitProperty pKey="减速比例" pValue="50% 攻速<br>50%移速" />
     <UnitProperty pKey="训练时间" pValue="37" trainingSystem="2022" />
 </UnitProperties>
 

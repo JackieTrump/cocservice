@@ -74,7 +74,7 @@ canonical: /upgrade/barcher-temp
 <Timeline>
     <TimelineItem date="2025/10/10">
         <TimelineRow>该兵种第3次推出，有效期至2025/11/01.</TimelineRow>
-        <TimelineRow>野蛮箭手的狂暴伤害提升比例由70% 调整为100%.</TimelineRow>
+        <TimelineRow>野蛮箭手的狂暴伤害提升比例由70%调整为100%.</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/10/11">
         <TimelineRow>该兵种第2次推出，是2024年合体狂热活动中的五个临时兵种之一。</TimelineRow>

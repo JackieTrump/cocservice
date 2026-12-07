@@ -98,7 +98,7 @@ const tableExtraInfoFastMode = tableExtraInfoStandardMode;
     <UnitProperty pKey="伤害半径" pValue="1.5格" />
     <UnitProperty pKey="攻击的目标" pValue="仅地面目标" />
     <UnitProperty pKey="射程" pValue="4 ~ 11格" />
-    <UnitProperty pKey="攻速" pValue="5秒1发 (标准)" />
+    <UnitProperty pKey="攻速" pValue="5秒1发 （标准）" />
     <UnitProperty pKey="改装所需迫击炮等级" pValue="8" />
     <UnitProperty pKey="改装所需夜世界迫击炮等级" pValue="8" />
     <UnitProperty pKey="改装数量" pValue="仅限一个" />
@@ -173,7 +173,7 @@ const tableExtraInfoFastMode = tableExtraInfoStandardMode;
     <UnitProperty pKey="伤害半径" pValue="1.5格" />
     <UnitProperty pKey="攻击的目标" pValue="仅地面目标" />
     <UnitProperty pKey="射程" pValue="4 ~ 11格" />
-    <UnitProperty pKey="攻速" pValue="5秒3发 (改装)<sup>*</sup>" />
+    <UnitProperty pKey="攻速" pValue="5秒3发 （改装）<sup>*</sup>" />
     <UnitProperty pKey="改装所需迫击炮等级" pValue="8" />
     <UnitProperty pKey="改装所需夜世界迫击炮等级" pValue="8" />
     <UnitProperty pKey="改装数量" pValue="仅限一个" />
@@ -181,7 +181,7 @@ const tableExtraInfoFastMode = tableExtraInfoStandardMode;
     <UnitProperty pKey="改装费用" pValue="6M" :isUpgradeCost="true" resourceType="Gold" gpClass="building" />
 </UnitProperties>
 
-\* 多管迫击炮的攻击间隔是：3连发期间每发0.5秒，之后停顿4秒。如果目标在多管还没打完3连发之前死亡，导致多管没有发射全部3发炮弹时，每发没有射出去的炮弹会减少0.5秒攻击间隔。上述的5秒指的是一整个周期的时间，0.5 * (3 - 1) + 4 = 5 (秒)
+\* 多管迫击炮的攻击间隔是：3连发期间每发0.5秒，之后停顿4秒。如果目标在多管还没打完3连发之前死亡，导致多管没有发射全部3发炮弹时，每发没有射出去的炮弹会减少0.5秒攻击间隔。上述的5秒指的是一整个周期的时间，0.5 * (3 - 1) + 4 = 5 （秒）
 
 <SmallTitle>升级数据</SmallTitle>
 

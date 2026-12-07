@@ -32,7 +32,7 @@ canonical: /upgrade/headhunter
 
 <UnitProperties>
     <UnitProperty pKey="部队类型" pValue="地面远程单位" />
-    <UnitProperty pKey="攻击偏好" pValue="英雄 (4倍伤害)" />
+    <UnitProperty pKey="攻击偏好" pValue="英雄 （4倍伤害）" />
     <UnitProperty pKey="伤害类型" pValue="单体伤害" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
     <UnitProperty pKey="占据人口" pValue="6" />
@@ -65,7 +65,7 @@ const tableExtraInfo = [
 
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 |  每秒伤害 | 每次伤害 |每秒伤害<br>(对英雄)|每次伤害<br>(对英雄)|毒药法术<br>效果<sup>*</sup>| 生命值 | 升级花费| 升级时间 |所需<br>实验室等级|所需<br>大本等级|
+| 等级 |  每秒伤害 | 每次伤害 |每秒伤害<br>（对英雄）|每次伤害<br>（对英雄）|毒药法术<br>效果<sup>*</sup>| 生命值 | 升级花费| 升级时间 |所需<br>实验室等级|所需<br>大本等级|
 | ---- |   ----   |   ----  |        ---        |        ---        |            ----           |  ---- |  ----  |   ----   |       ----     |      ----     |
 |   1  |    105   |    63   |        420        |        252        |           40%/55%         |   360 |    \   |     \    |         1      |       12      |
 |   2  |    115   |    69   |        460        |        276        |           42%/60%         |   400 |  57.5K |   5      |        10      |       12      |

@@ -40,9 +40,9 @@ canonical: /upgrade/super-wizard
     <UnitProperty pKey="攻击速度" pValue="2秒/次" />
     <UnitProperty pKey="攻击距离" pValue="3.5格" />
     <UnitProperty pKey="连锁距离" pValue="3格" />
-    <UnitProperty pKey="最大目标数" pValue="10 (含初始目标)" />
+    <UnitProperty pKey="最大目标数" pValue="10 （含初始目标）" />
     <UnitProperty pKey="连锁延迟" pValue="0.128秒" />
-    <UnitProperty pKey="连锁后保留的伤害" pValue="40% (除初始目标外均保留40% 伤害)" />
+    <UnitProperty pKey="连锁后保留的伤害" pValue="40% （除初始目标外均保留40% 伤害）" />
     <UnitProperty pKey="最低法师等级" pValue="9" />
     <UnitProperty pKey="最低大本等级" pValue="12" />
     <UnitProperty pKey="强化费用" pValue="2.5万黑油" />
@@ -90,7 +90,7 @@ canonical: /upgrade/super-wizard
         <TimelineRow>15本推出，并在15本新增11级法师，超级部队的等级也相应更新。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/01/20">
-    <TimelineRow>超级法师连锁后的伤害由60% 降低到40%.</TimelineRow>
+    <TimelineRow>超级法师连锁后的伤害由60%降低到40%.</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/12/07">
     <TimelineRow>新超级兵：超级法师。</TimelineRow>

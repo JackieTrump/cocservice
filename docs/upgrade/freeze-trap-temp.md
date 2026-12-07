@@ -43,7 +43,7 @@ canonical: /upgrade/freeze-trap-temp
     <UnitProperty pKey="冰冻时间" pValue="5秒" />
     <UnitProperty pKey="建造费用" pValue="12 500" :isUpgradeCost="true" resourceType="Gold" :noGoldPass="true" />
     <UnitProperty pKey="重新布置费用" pValue="2 000<sup>*</sup>" :isUpgradeCost="true" resourceType="Gold" :noGoldPass="true" />
-    <UnitProperty pKey="建造时间" pValue="无 (立即完成)" />
+    <UnitProperty pKey="建造时间" pValue="无 （立即完成）" />
     <UnitProperty pKey="新建获得的经验值" pValue="0" />
     <UnitProperty pKey="所需大本等级" pValue="5" />
 </UnitProperties>

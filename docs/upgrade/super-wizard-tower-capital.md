@@ -58,9 +58,9 @@ canonical: /upgrade/super-wizard-tower-capital
     <UnitProperty pKey="射程" pValue="5.5格" />
     <UnitProperty pKey="攻速" pValue="2秒/次" />
     <UnitProperty pKey="连锁距离" pValue="2.25格" />
-    <UnitProperty pKey="最大目标数量" pValue="10 (含初始目标)" />
+    <UnitProperty pKey="最大目标数量" pValue="10 （含初始目标）" />
     <UnitProperty pKey="连锁延迟" pValue="0.128秒" />
-    <UnitProperty pKey="连锁后保留的伤害" pValue="40% (除初始目标外均保留40% 伤害)" />
+    <UnitProperty pKey="连锁后保留的伤害" pValue="40% （除初始目标外均保留40% 伤害）" />
 </UnitProperties>
 
 <SmallTitle>升级数据</SmallTitle>

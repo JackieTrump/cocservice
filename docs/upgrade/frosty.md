@@ -46,7 +46,7 @@ canonical: /upgrade/frosty
 <SmallTitle>小冰怪的属性</SmallTitle>
 
 <UnitProperties>
-    <UnitProperty pKey="攻击偏好" pValue="防御建筑 (偏好类型1)" :isDefensePreferredTroop="true" />
+    <UnitProperty pKey="攻击偏好" pValue="防御建筑 （偏好类型1）" :isDefensePreferredTroop="true" />
     <UnitProperty pKey="伤害类型" pValue="范围伤害" />
     <UnitProperty pKey="伤害半径" pValue="0.8格" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
@@ -58,7 +58,7 @@ canonical: /upgrade/frosty
     <UnitProperty pKey="每次伤害" pValue="15" />
     <UnitProperty pKey="生命值" pValue="450" />
     <UnitProperty pKey="攻击减速持续时间" pValue="4秒" />
-    <UnitProperty pKey="减速比例" pValue="50% 攻速<br>50% 移速" />
+    <UnitProperty pKey="减速比例" pValue="50% 攻速<br>50%移速" />
 </UnitProperties>
 
 \* 根据解析安装包的结果，小冰怪的攻击速度是一秒一次，但实际上小冰怪的首次攻击时机为到达目标后0.5秒，且攻击一次后就会死亡，因此其攻速值无意义。

@@ -30,7 +30,7 @@ canonical: /upgrade/rocket-balloon
 
 <UnitProperties>
     <UnitProperty pKey="部队类型" pValue="空中单位" />
-    <UnitProperty pKey="攻击偏好" pValue="防御建筑 (偏好类型1)" :isDefensePreferredTroop="true" />
+    <UnitProperty pKey="攻击偏好" pValue="防御建筑 （偏好类型1）" :isDefensePreferredTroop="true" />
     <UnitProperty pKey="伤害类型" pValue="范围伤害" />
     <UnitProperty pKey="伤害半径" pValue="1.2格" />
     <UnitProperty pKey="攻击的目标" pValue="仅地面目标" />
@@ -38,7 +38,7 @@ canonical: /upgrade/rocket-balloon
     <UnitProperty pKey="移动速度" pValue="1.5格/秒" />
     <UnitProperty pKey="攻击速度" pValue="3秒/次" />
     <UnitProperty pKey="首次进攻时机" pValue="到达目标后0.75秒" />
-    <UnitProperty pKey="攻击距离" pValue="0 (建筑头顶)" />
+    <UnitProperty pKey="攻击距离" pValue="0 （建筑头顶）" />
     <UnitProperty pKey="死亡伤害半径" pValue="1.2格" />
     <UnitProperty pKey="死亡伤害延迟" pValue="0.416秒" />
     <UnitProperty pKey="最低气球兵等级" pValue="8" />

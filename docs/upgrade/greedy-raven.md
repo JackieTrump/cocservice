@@ -26,7 +26,7 @@ canonical: /upgrade/greedy-raven
 <SmallTitle>属性</SmallTitle>
 
 <UnitProperties>
-    <UnitProperty pKey="攻击偏好" pValue="英雄附近的资源类建筑<br>(5倍伤害)" />
+    <UnitProperty pKey="攻击偏好" pValue="英雄附近的资源类建筑<br>（5倍伤害）" />
     <UnitProperty pKey="伤害类型" pValue="单体伤害" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
     <UnitProperty pKey="占据人口" pValue="20" />
@@ -62,7 +62,7 @@ const tableExtraInfo = [
 
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 | 每秒伤害 |每次伤害<br>(对非资源类建筑)|每次伤害<br>对资源类建筑| 生命值| 升级花费| 升级时间| 日均耗油 |所需战宠<br>小屋等级|所需<br>大本等级|
+| 等级 | 每秒伤害 |每次伤害<br>（对非资源类建筑）|每次伤害<br>对资源类建筑| 生命值| 升级花费| 升级时间| 日均耗油 |所需战宠<br>小屋等级|所需<br>大本等级|
 | ---- |   ---   |           ---          |          ---         |  ---  |  ----  |   ---  |    ---   |        ---       |      ---      |
 |   1  |   110   |           46.2         |         230          |  2150 |     \  |    \   |          |         12       |      18       |
 |   2  |   115   |           48.3         |         241.5        |  2300 |  260k  |    8   |          |         12       |      18       |

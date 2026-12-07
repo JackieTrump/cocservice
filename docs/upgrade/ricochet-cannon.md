@@ -93,7 +93,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2026/01/28">
-        <TimelineRow>跳弹加农炮第二个目标受到的伤害由100% 降低到70%.</TimelineRow>
+        <TimelineRow>跳弹加农炮第二个目标受到的伤害由100%降低到70%.</TimelineRow>
         <TimelineRow>跳弹加农炮的最远弹射距离由4.5格减少到3.5格。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/11/17">

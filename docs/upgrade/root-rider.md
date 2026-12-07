@@ -29,13 +29,13 @@ canonical: /upgrade/root-rider
 
 <UnitProperties>
     <UnitProperty pKey="部队类型" pValue="地面近战单位" />
-    <UnitProperty pKey="攻击偏好" pValue="防御建筑 (偏好类型1)" :isDefensePreferredTroop="true" />
+    <UnitProperty pKey="攻击偏好" pValue="防御建筑 （偏好类型1）" :isDefensePreferredTroop="true" />
     <UnitProperty pKey="伤害类型" pValue="单体伤害" />
     <UnitProperty pKey="攻击的目标" pValue="仅地面目标" />
     <UnitProperty pKey="占据人口" pValue="20" />
     <UnitProperty pKey="移动速度" pValue="1.5格/秒" />
     <UnitProperty pKey="攻击速度" pValue="2.2秒/次" />
-    <UnitProperty pKey="攻击速度 (对城墙)" pValue="0.4秒/次" />
+    <UnitProperty pKey="攻击速度 （对城墙）" pValue="0.4秒/次" />
     <UnitProperty pKey="攻击距离" pValue="1格" />
     <UnitProperty pKey="所需训练营等级" pValue="17" />
     <UnitProperty pKey="所需大本等级" pValue="15" />
@@ -63,7 +63,7 @@ const tableExtraInfo = [
 
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 |普攻伤害<br>(每秒/每次)|对墙伤害<br>(每秒/每次)| 生命值 | 升级花费 | 升级时间 |所需实验室<br>等级|所需<br>大本等级|
+| 等级 |普攻伤害<br>（每秒/每次）|对墙伤害<br>（每秒/每次）| 生命值 | 升级花费 | 升级时间 |所需实验室<br>等级|所需<br>大本等级|
 | ---- |          ---        |           ---        |  ---- |   ----  |   ----   |      ----      |     ----      |
 |   1  |       95 / 209      |    10 000 / 4 000    |  6200 |      \  |     \    |        1       |      15       |
 |   2  |      105 / 231      |    10 000 / 4 000    |  6350 |    15M  |     8    |       13       |      15       |

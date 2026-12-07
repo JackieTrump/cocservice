@@ -35,16 +35,16 @@ canonical: /upgrade/ice-golem
 
 <UnitProperties>
     <UnitProperty pKey="部队类型" pValue="地面近战单位" />
-    <UnitProperty pKey="攻击偏好" pValue="防御建筑 (偏好类型1)" :isDefensePreferredTroop="true" />
+    <UnitProperty pKey="攻击偏好" pValue="防御建筑 （偏好类型1）" :isDefensePreferredTroop="true" />
     <UnitProperty pKey="伤害类型" pValue="单体伤害" />
     <UnitProperty pKey="攻击的目标" pValue="仅地面目标" />
     <UnitProperty pKey="占据人口" pValue="15" />
     <UnitProperty pKey="移动速度" pValue="1.5格/秒" />
     <UnitProperty pKey="攻击速度" pValue="2秒/次" />
     <UnitProperty pKey="攻击距离" pValue="1格" />
-    <UnitProperty pKey="攻击减速效果" pValue="50% 移速<br>50% 攻速" />
+    <UnitProperty pKey="攻击减速效果" pValue="50% 移速<br>50%攻速" />
     <UnitProperty pKey="减速持续时间" pValue="2秒" />
-    <UnitProperty pKey="冰冻半径" pValue="7.5格 (进攻)<br>5.5格 (防守)" />
+    <UnitProperty pKey="冰冻半径" pValue="7.5格 （进攻）<br>5.5格 （防守）" />
     <UnitProperty pKey="所需暗黑训练营等级" pValue="8" />
     <UnitProperty pKey="所需大本等级" pValue="11" />
     <UnitProperty pKey="训练时间" pValue="无" trainingSystem="2025" />

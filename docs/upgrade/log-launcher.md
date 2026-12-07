@@ -35,7 +35,7 @@ canonical: /upgrade/log-launcher
 
 <UnitProperties>
     <UnitProperty pKey="攻击方式" pValue="对着大本营前进" />
-    <UnitProperty pKey="攻击偏好" pValue="城墙 (4倍伤害)" />
+    <UnitProperty pKey="攻击偏好" pValue="城墙 （4倍伤害）" />
     <UnitProperty pKey="伤害类型" pValue="范围伤害" />
     <UnitProperty pKey="溅射范围" pValue="长19格，宽2格" />
     <UnitProperty pKey="攻击的目标" pValue="仅地面目标" />

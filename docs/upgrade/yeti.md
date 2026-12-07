@@ -117,9 +117,9 @@ const tableExtraInfo = [
 
 <UnitProperties>
     <UnitProperty pKey="部队类型" pValue="地面辅助单位" />
-    <UnitProperty pKey="攻击偏好1" pValue="防御建筑<br>(4倍伤害)" />
-    <UnitProperty pKey="攻击偏好2" pValue="激活的大本<br>(2倍伤害)" />
-    <UnitProperty pKey="攻击衰减" pValue="资源类建筑<br>(伤害减半)" />
+    <UnitProperty pKey="攻击偏好1" pValue="防御建筑<br>（4倍伤害）" />
+    <UnitProperty pKey="攻击偏好2" pValue="激活的大本<br>（2倍伤害）" />
+    <UnitProperty pKey="攻击衰减" pValue="资源类建筑<br>（伤害减半）" />
     <UnitProperty pKey="伤害类型" pValue="范围伤害" />
     <UnitProperty pKey="伤害半径" pValue="0.8格" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />

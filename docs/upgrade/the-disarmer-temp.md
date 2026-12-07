@@ -34,10 +34,10 @@ canonical: /upgrade/the-disarmer-temp
 
 <UnitProperties>
     <UnitProperty pKey="部队类型" pValue="地面近战单位" />
-    <UnitProperty pKey="攻击偏好" pValue="防御建筑 (偏好类型2)" :isDefensePreferredTroop="true" />
+    <UnitProperty pKey="攻击偏好" pValue="防御建筑 （偏好类型2）" :isDefensePreferredTroop="true" />
     <UnitProperty pKey="伤害类型" pValue="范围伤害" />
     <UnitProperty pKey="伤害半径" pValue="2.5格" />
-    <UnitProperty pKey="攻击的目标" pValue="仅地面目标 (进攻)<br>地面和空中目标 (防守)" />
+    <UnitProperty pKey="攻击的目标" pValue="仅地面目标 （进攻）<br>地面和空中目标 （防守）" />
     <UnitProperty pKey="占据人口" pValue="60" />
     <UnitProperty pKey="移动速度" pValue="3格/秒" />
     <UnitProperty pKey="攻击速度" pValue="2.2秒/次" />

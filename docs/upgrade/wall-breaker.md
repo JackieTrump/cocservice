@@ -50,8 +50,8 @@ canonical: /upgrade/wall-breaker
 
 <UnitProperties>
     <UnitProperty pKey="部队类型" pValue="地面辅助单位" />
-    <UnitProperty pKey="攻击偏好" pValue="城墙 (40倍伤害)" />
-    <UnitProperty pKey="伤害类型" pValue="范围伤害 (仅地面)" />
+    <UnitProperty pKey="攻击偏好" pValue="城墙 （40倍伤害）" />
+    <UnitProperty pKey="伤害类型" pValue="范围伤害 （仅地面）" />
     <UnitProperty pKey="占据人口" pValue="2" />
     <UnitProperty pKey="移动速度" pValue="3格/秒" />
     <UnitProperty pKey="到达目标后的停顿时间" pValue="1秒" />
@@ -84,7 +84,7 @@ const tableExtraInfo = [
 
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 |  面板伤害 | 中途死亡<br>(对城墙)|成功爆破<br>(对城墙) | 生命值 | 升级花费 | 升级时间 |所需实验室<br>等级|所需<br>大本等级|
+| 等级 |  面板伤害 | 中途死亡<br>（对城墙）|成功爆破<br>（对城墙） | 生命值 | 升级花费 | 升级时间 |所需实验室<br>等级|所需<br>大本等级|
 |  --- | -------- |         ---        |        ---        |   ---  |    ---  |    ---   |       ---      |      ---      |
 |   1  |  10 / 6  |          400       |         640       |    20  |   \     |     \    |        1       |       3       |
 |   2  |  20 / 9  |          800       |        1160       |    24  |    80k  |   0, 3   |        2       |       4       |

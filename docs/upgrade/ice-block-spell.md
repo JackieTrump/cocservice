@@ -32,7 +32,7 @@ canonical: /upgrade/ice-block-spell
 <UnitProperties>
     <UnitProperty pKey="作用半径" pValue="5格" />
     <UnitProperty pKey="作用类型" pValue="冻结我方部队，并让部队获得减伤效果" />
-    <UnitProperty pKey="作用目标" pValue="我方部队 (不含攻城机器)" />
+    <UnitProperty pKey="作用目标" pValue="我方部队 （不含攻城机器）" />
     <UnitProperty pKey="占用的法术空间" pValue="1" />
     <UnitProperty pKey="所需暗黑法术工厂等级" pValue="7" />
     <UnitProperty pKey="所需大本等级" pValue="14" />

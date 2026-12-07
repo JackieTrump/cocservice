@@ -38,7 +38,7 @@ canonical: /upgrade/flying-fortress-capital
 
 <UnitProperties>
     <UnitProperty pKey="部队类型" pValue="空中单位" />
-    <UnitProperty pKey="攻击偏好" pValue="防御建筑 (偏好类型1)" :isDefensePreferredTroop="true" />
+    <UnitProperty pKey="攻击偏好" pValue="防御建筑 （偏好类型1）" :isDefensePreferredTroop="true" />
     <UnitProperty pKey="伤害类型" pValue="单体伤害" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
     <UnitProperty pKey="配兵人口" pValue="100" />
@@ -80,14 +80,14 @@ canonical: /upgrade/flying-fortress-capital
 <SmallTitle>骷髅飞骑的属性</SmallTitle>
 
 <UnitProperties>
-    <UnitProperty pKey="攻击偏好" pValue="防御建筑 (偏好类型1)" :isDefensePreferredTroop="true" />
+    <UnitProperty pKey="攻击偏好" pValue="防御建筑 （偏好类型1）" :isDefensePreferredTroop="true" />
     <UnitProperty pKey="攻击方式" pValue="攻击一次后爆出骷髅" />
     <UnitProperty pKey="爆出的骷髅数量" pValue="3" />
     <UnitProperty pKey="伤害类型" pValue="单体伤害" />
     <UnitProperty pKey="攻击的目标" pValue="仅地面目标" />
     <UnitProperty pKey="防守人口" pValue="0" />
     <UnitProperty pKey="移动速度" pValue="2.3格/秒" />
-    <UnitProperty pKey="攻击距离" pValue="0 (建筑头顶)" />
+    <UnitProperty pKey="攻击距离" pValue="0 （建筑头顶）" />
 </UnitProperties>
 
 <SmallTitle>骷髅飞骑的升级数据</SmallTitle>

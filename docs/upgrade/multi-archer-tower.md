@@ -46,7 +46,7 @@ canonical: /upgrade/multi-archer-tower
 <UnitProperties>
     <UnitProperty pKey="占地面积" pValue="3×3" />
     <UnitProperty pKey="判定面积" pValue="2×2" :isJudgeSquare="true" />
-    <UnitProperty pKey="伤害类型" pValue="同时攻击多个目标 (1 ~ 3个)" />
+    <UnitProperty pKey="伤害类型" pValue="同时攻击多个目标 （1 ~ 3个）" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
     <UnitProperty pKey="射程" pValue="10格" />
     <UnitProperty pKey="攻速" pValue="0.6秒/次" />

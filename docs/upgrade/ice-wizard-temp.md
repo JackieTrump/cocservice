@@ -23,7 +23,7 @@ canonical: /upgrade/ice-wizard-temp
 
 <UnitProperties>
     <UnitProperty pKey="部队类型" pValue="地面远程单位" />
-    <UnitProperty pKey="攻击偏好" pValue="防御建筑 (偏好类型1)" :isDefensePreferredTroop="true" />
+    <UnitProperty pKey="攻击偏好" pValue="防御建筑 （偏好类型1）" :isDefensePreferredTroop="true" />
     <UnitProperty pKey="伤害类型" pValue="单体伤害" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
     <UnitProperty pKey="占据人口" pValue="4" />
@@ -33,7 +33,7 @@ canonical: /upgrade/ice-wizard-temp
     <UnitProperty pKey="所需训练营等级" pValue="7" />
     <UnitProperty pKey="所需大本等级" pValue="6" />
     <UnitProperty pKey="特殊技能" pValue="被击中的目标会减速" />
-    <UnitProperty pKey="速度降低" pValue="50% 攻速<br>50% 移速" />
+    <UnitProperty pKey="速度降低" pValue="50% 攻速<br>50%移速" />
     <UnitProperty pKey="减速效果持续时间" pValue="2秒" />
     <UnitProperty pKey="训练时间" pValue="无" trainingSystem="2025" />
 </UnitProperties>

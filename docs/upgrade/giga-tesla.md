@@ -33,20 +33,20 @@ canonical: /upgrade/giga-tesla
 
 1. 当玩家升到12级大本营时，就拥有了一个巨型特斯拉电磁塔。如果玩家将大本营升到13级，则巨型地狱之塔会被 [巨型地狱之塔](/upgrade/giga-inferno) 取代。
 2. 巨型特斯拉电磁塔不是独立的防御建筑，它附属于大本营。
-3. 当12级大本营受到攻击或村庄摧毁率达到51% 时，巨型特斯拉电磁塔会启动，激活延迟0.5秒。
+3. 当12级大本营受到攻击或村庄摧毁率达到51%时，巨型特斯拉电磁塔会启动，激活延迟0.5秒。
 4. 巨型特斯拉电磁塔被摧毁后会自爆。
 
 <SmallTitle>属性</SmallTitle>
 
 <UnitProperties>
     <UnitProperty pKey="伤害类型" pValue="同时攻击多个目标" />
-    <UnitProperty pKey="目标数量" pValue="4 (地面和空中目标)" />
+    <UnitProperty pKey="目标数量" pValue="4 （地面和空中目标）" />
     <UnitProperty pKey="射程" pValue="10格" />
     <UnitProperty pKey="攻速" pValue="0.5秒/次" />
     <UnitProperty pKey="触发后的激活延迟" pValue="0.5秒" />
     <UnitProperty pKey="武器的每秒伤害" pValue="140" />
     <UnitProperty pKey="被摧毁后的自爆伤害" pValue="500" />
-    <UnitProperty pKey="自爆半径" pValue="4格 (地面和空中目标)" />
+    <UnitProperty pKey="自爆半径" pValue="4格 （地面和空中目标）" />
     <UnitProperty pKey="自爆延时" pValue="1.6秒" />
 </UnitProperties>
 
