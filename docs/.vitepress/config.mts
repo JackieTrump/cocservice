@@ -6,10 +6,9 @@ import fs from "fs";
 export default defineConfig({
   title: "部落驿站",
   description: "部落冲突玩家的必备助手，coc 的中文百科全书。",
-  lang: "zh-Hans-CN",
+  lang: "zh-Hans",
   cleanUrls: true,
   ignoreDeadLinks: true,
-  metaChunk: true,
   head: [
     ["meta", { name: "format-detection", content: "telephone=no" }],
     ["meta", { property: "og:site_name", content: "部落驿站" }],
@@ -19,25 +18,6 @@ export default defineConfig({
     ["link", { rel: "apple-touch-icon", href: "/apple-touch-icon.png" }],
     ["link", { rel: "manifest", href: "/manifest.webmanifest" }],
     ['script', { defer: "", src: "/browser-check/very-old-browser-check-v11.min.js" }],
-    ["script", { async: "", src: "https://www.googletagmanager.com/gtag/js?id=G-X77YZJSYGH" }],
-    [
-      'script',
-      {},
-      `window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-X77YZJSYGH');`
-    ],
-    // 2. 新增：百度统计配置
-    ['script', {}, `
-            var _hmt = _hmt || [];
-            (function() {
-              var hm = document.createElement("script");
-              hm.src = "https://hm.baidu.com/hm.js?fb3c5a0c37fe4b5419860a50401d1969";
-              var s = document.getElementsByTagName("script")[0]; 
-              s.parentNode.insertBefore(hm, s);
-            })();
-        `],
     // 百度站长工具
     ['meta', { name: 'baidu-site-verification', content: 'codeva-W40JwrssEQ' }],
     // 加上这一行，解决第三方外链图片防盗链/裂开问题
@@ -139,7 +119,7 @@ export default defineConfig({
   markdown: {
     math: true,
     image: {
-      lazyLoading: true
+      lazyLoad: true
     },
     externalLinks: {
       target: "_blank",
