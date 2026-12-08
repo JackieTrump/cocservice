@@ -5,7 +5,8 @@ const props = defineProps({
         default: null
     },
     style: {
-        type: Object,
+        // 同时兼容字符串和对象，避免传入 CSS 字符串时触发 Vue 类型警告
+        type: [Object, String],
         default: ""
     },
     title: {
@@ -23,7 +24,7 @@ const props = defineProps({
     lazyLoading: {
         type: Boolean,
         default: false
-  },
+    },
     // 透传图片优先级设置给内部 Pic 组件
     fetchpriority: {
         type: String,
@@ -82,22 +83,18 @@ const props = defineProps({
     border: 0.05rem solid rgb(229, 231, 235);
 
     &:hover {
-        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, .12) , 0 4px 6px -4px rgba(0, 0, 0, .12);
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, .12), 0 4px 6px -4px rgba(0, 0, 0, .12);
     }
 
     .cp-featured-card-text {
         padding: 1rem 1rem 0.75rem 1rem;
         background-color: transparent;
-
-        * {
-            background-color: transparent;
-        }
     }
 
     .cp-featured-card-img-container figure {
         margin: 0;
     }
-    
+
     .cp-featured-card-img-container img {
         border-radius: 0;
         aspect-ratio: 3 / 2;
@@ -109,7 +106,7 @@ const props = defineProps({
     border: 0.05rem solid rgb(42, 42, 42);
 
     &:hover {
-        box-shadow: 0 10px 15px -3px rgba(255, 255, 255, .08) , 0 4px 6px -4px rgba(255, 255, 255, .08);
+        box-shadow: 0 10px 15px -3px rgba(255, 255, 255, .08), 0 4px 6px -4px rgba(255, 255, 255, .08);
     }
 }
 
