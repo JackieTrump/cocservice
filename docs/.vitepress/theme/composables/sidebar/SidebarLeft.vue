@@ -1,10 +1,14 @@
 <script>
 export function showSidebarLeft() {
-    document.getElementById("cp-sidebar-left").style.left = "0rem";
+    // 安全获取侧边栏节点，避免 DOM 尚未挂载或不存在时报错
+    const el = document.getElementById("cp-sidebar-left");
+    if (el) el.style.left = "0rem";
 }
 
 export function hideSidebarLeft() {
-    document.getElementById("cp-sidebar-left").style.left = "";
+    // 重置左侧位移，恢复默认或隐藏状态
+    const el = document.getElementById("cp-sidebar-left");
+    if (el) el.style.left = "";
 }
 
 /**
@@ -73,7 +77,7 @@ function clickSidebarLeftLinkEvent(event) {
 /**
  * 刷新左侧菜单栏
  */
- function refreshSidebar(module) {
+function refreshSidebar(module) {
     // 给对应的模块添加激活标记
     const allModules = document.querySelectorAll(".cp-sidebar-left-list .cp-module-item");
     const moduleId = "cp-module-" + module;
@@ -94,18 +98,18 @@ function setSublistStatus(module) {
         const upgradeListDom = document.getElementById("cp-module-upgrade").parentNode;
         const postsListDom = document.getElementById("cp-module-posts").parentNode;
         if (module.indexOf("posts") >= 0) {
-            upgradeListDom.classList.remove("cp-module-sublist-expanded")
-            postsListDom.classList.add("cp-module-sublist-expanded")
+            upgradeListDom.classList.remove("cp-module-sublist-expanded");
+            postsListDom.classList.add("cp-module-sublist-expanded");
         } else {
-            upgradeListDom.classList.add("cp-module-sublist-expanded")
-            postsListDom.classList.remove("cp-module-sublist-expanded")
+            upgradeListDom.classList.add("cp-module-sublist-expanded");
+            postsListDom.classList.remove("cp-module-sublist-expanded");
         }
     }
 }
 
 /**
  * 获取模块名称
- * 
+ *
  * @param {String} frontmatterValue frontmatter 中的 module 值
  * @param {String} path 文件所在的路径
  */
@@ -134,7 +138,7 @@ function getModule(frontmatterModule, path) {
 </script>
 
 <script setup>
-import { watch, nextTick } from "vue"
+import { watch, nextTick } from "vue";
 import { useData, useRouter, inBrowser } from "vitepress";
 import { hideOverlay } from "@/components/dialog/Overlay.vue";
 import Arrow from "@/components/icon/Arrow.vue";
@@ -269,7 +273,7 @@ if (inBrowser) {
     transition: left 0.3s cubic-bezier(0, 0, 0.3, 1);
 }
 
-.cp-theme-dark #cp-sidebar-left{
+.cp-theme-dark #cp-sidebar-left {
     background-color: var(--cp-page-bg-dark);
 }
 
@@ -287,8 +291,8 @@ if (inBrowser) {
 }
 
 /*
- * $cp-col-deskop + 2 * 0.375rem = 1612px
- * (100% - $cp-col-deskop ) / 2 + 1rem = 50% - 792px
+- $cp-col-deskop + 2 * 0.375rem = 1612px
+- (100% - $cp-col-deskop ) / 2 + 1rem = 50% - 792px
  */
 @media (min-width: 1612px) {
     #cp-sidebar-left {
@@ -313,9 +317,12 @@ if (inBrowser) {
 /* 左侧菜单的单个项目 */
 .cp-sidebar-left-list .cp-module-item {
     display: flex;
+    align-items: center;
+    min-height: 2.75rem; /* 保证至少 44px 触控高度 */
     padding: 0.5rem;
     line-height: 1.75;
     width: 100%;
+    box-sizing: border-box;
     justify-content: space-between;
     font-size: 1rem;
     border-radius: 0.25rem;
@@ -329,7 +336,7 @@ if (inBrowser) {
         text-decoration: none;
         color: var(--cp-grey-text-light);
     }
-    
+
     .cp-sidebar-left-arrow {
         display: flex;
         justify-content: center;
@@ -431,7 +438,7 @@ if (inBrowser) {
     &:hover, &:focus {
         color: rgb(201, 228, 255);
         background-color: rgb(47, 59, 67);
-        
+
         a {
             color: rgb(201, 228, 255);
             background-color: rgb(47, 59, 67);
@@ -469,7 +476,7 @@ if (inBrowser) {
 .cp-sidebar-left-list li {
     margin: 0 0 0.25rem 0;
     display: grid;
-    grid-template-rows: 2.75rem 0fr;
+    grid-template-rows: minmax(2.75rem, auto) 0fr;
     transition: grid-template-rows 0.2s cubic-bezier(0, 0, 0.3, 1);
     overflow-y: hidden;
 
@@ -483,7 +490,11 @@ if (inBrowser) {
         transition: margin 0.3s cubic-bezier(0, 0, 0.3, 1);
 
         li {
-            margin: 0;
+            margin: 0 0 0.25rem 0; /* 给子菜单项之间留出间距，避免紧贴 */
+        }
+
+        li:last-child {
+            margin-bottom: 0;
         }
     }
 }
@@ -500,12 +511,12 @@ if (inBrowser) {
 
 /* 展开的菜单列表 */
 .cp-sidebar-left-list li.cp-module-sublist-expanded {
-    grid-template-rows: 2.75rem 1fr;
+    grid-template-rows: minmax(2.75rem, auto) 1fr; /* 与折叠态保持自适应首行高度 */
 
     ul {
         margin: 0.25rem 0 0.25rem 1rem;
     }
-    
+
     svg {
         transform: rotate(90deg);
     }
