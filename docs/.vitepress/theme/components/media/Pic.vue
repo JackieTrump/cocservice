@@ -47,6 +47,16 @@ const props = defineProps({
         type: Boolean,
         default: true
     },
+    // 控制图片下载优先级（如 LCP 首屏主图传 "high"）
+    fetchpriority: {
+        type: String,
+        default: null
+    },
+    // 控制图片解码方式，默认保留原有 async 行为，首屏主图可按需调整
+    decoding: {
+        type: String,
+        default: "async"
+    }
 });
 
 const loadingValue = props.lazyLoading ? "lazy" : "eager";
@@ -105,7 +115,17 @@ const imgSrcWebp = replaceFileExtension(imgSrcOriginal, ".webp");
     <figure class="cp-img-container" :style="figureStyle">
         <picture>
             <source :srcset="imgSrcWebp" type="image/webp" v-if="hasAdditionalSource" />
-            <img :loading="loadingValue" :src="imgSrcOriginal" :alt="alt" :width="width || null" :height="height || null" :style="imgStyle" decoding="async"/> <!--空宽高兜底为 null 避免渲染空属性，并添加 decoding="async" -->
+            <!-- 绑定 fetchpriority 与 decoding，未传值时回退 null 避免渲染多余空属性 -->
+            <img
+                :loading="loadingValue"
+                :src="imgSrcOriginal"
+                :alt="alt"
+                :width="width || null"
+                :height="height || null"
+                :style="imgStyle"
+                :decoding="props.decoding || null"
+                :fetchpriority="props.fetchpriority || null"
+            />
         </picture>
         <figcaption v-if="caption" v-html="caption"></figcaption>
     </figure>

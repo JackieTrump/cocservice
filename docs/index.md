@@ -7,9 +7,9 @@ module: home
 canonical: /
 hasUpdateTime: false
 head:
-  - - script
-    - type: application/ld+json
-    - |
+- - script
+  - type: application/ld+json
+  - |
      {
         "@context": "https://schema.org",
         "@type": "WebSite",
@@ -32,10 +32,77 @@ import FeaturedCardGrid from "@/components/card/FeaturedCardGrid.vue";
 import FeaturedCard from "@/components/card/FeaturedCard.vue";
 import { calcAllCountdowns } from "@/assets/homepage-countdown.js";
 
-let intervalId;
+// 首屏三张模块卡片配置：桌面端并排同处首屏，均设 fetchpriority="high" 覆盖双端 LCP
+const featuredModules = [
+    {
+        link: "/apk",
+        style: "background: radial-gradient(ellipse at 50% 80%,rgba(194,97,254,0.15),hsla(0,0%,100%,0));",
+        title: "安装包下载",
+        subtitle: "国际服、私服",
+        imgSrc: "/homepage/homepage_apk.jpg",
+        fetchpriority: "high"
+    },
+    {
+        link: "/upgrade",
+        style: "background: radial-gradient(ellipse at 50% 80%,rgba(144,238,144,0.15),hsla(0,0%,100%,0));",
+        title: "升级数据",
+        subtitle: "升级时间、所需资源",
+        imgSrc: "/homepage/homepage_upgrade.jpg",
+        fetchpriority: "high"
+    },
+    {
+        link: "/p",
+        style: "background: radial-gradient(ellipse at 50% 80%,rgba(1,87,226,0.15),hsla(0,0%,100%,0));",
+        title: "攻略教程",
+        subtitle: "流派打法、游戏机制",
+        imgSrc: "/homepage/homepage_strategy_v2.jpg",
+        fetchpriority: "high"
+    }
+];
+
+// 倒计时卡片配置：保留原有 DOM id 与 stage 显隐状态，供 homepage-countdown.js 接管更新
+const countdownItems = [
+    {
+        id: "countdown-cwl",
+        stages: [
+            { text: "联赛报名开始", visible: false },
+            { text: "联赛报名结束", visible: false },
+            { text: "所有部落联赛结束", visible: true }
+        ]
+    },
+    {
+        id: "countdown-raid-weekend",
+        stages: [
+            { text: "突袭周末开始", visible: true },
+            { text: "突袭周末结束", visible: false }
+        ]
+    },
+    {
+        id: "countdown-trader",
+        title: "商人刷新"
+    },
+    {
+        id: "countdown-clan-games",
+        stages: [
+            { text: "竞赛开始", visible: true },
+            { text: "竞赛结束", visible: false }
+        ]
+    },
+    {
+        id: "countdown-league-reset",
+        title: "赛季重置"
+    },
+    {
+        id: "countdown-gold-pass",
+        title: "黄金令牌（月卡）结算"
+    }
+];
+
+let intervalId = null;
+
 onMounted(() => {
     nextTick(() => {
-        // 网页完全加载完毕后再计算倒计时，防止阻塞
+        // 网页完全加载完毕后再计算倒计时，防止阻塞首屏渲染
         setTimeout(() => {
             calcAllCountdowns();
             intervalId = setInterval(calcAllCountdowns, 1000);
@@ -44,7 +111,11 @@ onMounted(() => {
 });
 
 onBeforeUnmount(() => {
-    clearInterval(intervalId);
+    // 组件卸载时清理倒计时定时器，避免内存泄漏
+    if (intervalId) {
+        clearInterval(intervalId);
+        intervalId = null;
+    }
 });
 </script>
 
@@ -55,49 +126,40 @@ onBeforeUnmount(() => {
 
 <SmallTitle>网站模块</SmallTitle>
 <FeaturedCardGrid>
-    <FeaturedCard link="/apk"
-        style="background: radial-gradient(ellipse at 50% 80%,rgba(194,97,254,0.15),hsla(0,0%,100%,0));"
-        title="安装包下载" subtitle="国际服、私服"
-        imgSrc="/homepage/homepage_apk.jpg" />
-    <FeaturedCard link="/upgrade"
-        style="background: radial-gradient(ellipse at 50% 80%,rgba(144,238,144,0.15),hsla(0,0%,100%,0));"
-        title="升级数据" subtitle="升级时间、所需资源"
-        imgSrc="/homepage/homepage_upgrade.jpg" />
-    <FeaturedCard link="/p"
-        style="background: radial-gradient(ellipse at 50% 80%,rgba(1,87,226,0.15),hsla(0,0%,100%,0));"
-        title="攻略教程" subtitle="流派打法、游戏机制"
-        imgSrc="/homepage/homepage_strategy_v2.jpg" />
+    <!-- 循环渲染首屏模块卡片，减少重复标签 -->
+    <FeaturedCard
+        v-for="item in featuredModules"
+        :key="item.link"
+        :link="item.link"
+        :style="item.style"
+        :title="item.title"
+        :subtitle="item.subtitle"
+        :imgSrc="item.imgSrc"
+        :fetchpriority="item.fetchpriority"
+    />
 </FeaturedCardGrid>
 
 <SmallTitle>倒计时</SmallTitle>
 <div class="homepage-countdown-cards"
     style="background: radial-gradient(ellipse at 50% 80%,rgba(135,206,235,0.15),hsla(0,0%,100%,0));">
-    <div id="countdown-cwl" class="homepage-countdown-group">
-        <div class="homepage-countdown-title stage-1" style="display: none;">联赛报名开始</div>
-        <div class="homepage-countdown-title stage-2" style="display: none;">联赛报名结束</div>
-        <div class="homepage-countdown-title stage-3" style="display: block;">所有部落联赛结束</div>
-        <div class="homepage-countdown-time">加载中……</div>
-    </div>
-    <div id="countdown-raid-weekend" class="homepage-countdown-group">
-        <div class="homepage-countdown-title stage-1" style="display: block;">突袭周末开始</div>
-        <div class="homepage-countdown-title stage-2" style="display: none;">突袭周末结束</div>
-        <div class="homepage-countdown-time">加载中……</div>
-    </div>
-    <div id="countdown-trader" class="homepage-countdown-group">
-        <div class="homepage-countdown-title">商人刷新</div>
-        <div class="homepage-countdown-time">加载中……</div>
-    </div>
-    <div id="countdown-clan-games" class="homepage-countdown-group">
-        <div class="homepage-countdown-title stage-1" style="display: block;">竞赛开始</div>
-        <div class="homepage-countdown-title stage-2" style="display: none;">竞赛结束</div>
-        <div class="homepage-countdown-time">加载中……</div>
-    </div>
-    <div id="countdown-league-reset" class="homepage-countdown-group">
-        <div class="homepage-countdown-title">赛季重置</div>
-        <div class="homepage-countdown-time">加载中……</div>
-    </div>
-    <div id="countdown-gold-pass" class="homepage-countdown-group">
-        <div class="homepage-countdown-title">黄金令牌（月卡）结算</div>
+    <!-- 循环渲染六组倒计时容器 -->
+    <div
+        v-for="item in countdownItems"
+        :key="item.id"
+        :id="item.id"
+        class="homepage-countdown-group"
+    >
+        <template v-if="item.stages">
+            <div
+                v-for="(stage, idx) in item.stages"
+                :key="stage.text"
+                :class="['homepage-countdown-title', `stage-${idx + 1}`]"
+                :style="{ display: stage.visible ? 'block' : 'none' }"
+            >
+                {{ stage.text }}
+            </div>
+        </template>
+        <div v-else class="homepage-countdown-title">{{ item.title }}</div>
         <div class="homepage-countdown-time">加载中……</div>
     </div>
 </div>
@@ -107,8 +169,8 @@ onBeforeUnmount(() => {
 <SmallTitle>你知道吗</SmallTitle>
 
 - 2026/11/16「泰坦大战」上线 [19级大本营](/upgrade/town-hall)：
-    - 大本营支持驻扎部队并切换四种形态，个人资料页会展示主阵型的驻军外观。
-    - 8本起可建造小队训练营，19本专属升级小队后可解锁6种全新技能。
+  - 大本营支持驻扎部队并切换四种形态，个人资料页会展示主阵型的驻军外观。
+  - 8本起可建造小队训练营，19本专属升级小队后可解锁6种全新技能。
 - 新防御尖刺塔只有敌军进入11格范围蓄力启动后，受击才会触发反击，且摧毁它的最后一击不会触发反击。
 - [粉碎者](/upgrade/smasher) 已从大本营移入独立的[守卫神殿](/upgrade/guardian-shrine)，最高可升至10级。
 - 守卫共三名：[远袭者](/upgrade/longshot)、[粉碎者](/upgrade/smasher)、[滚木手](/upgrade/logger)，同一时间只能派出一名参与防守。
@@ -119,15 +181,15 @@ onBeforeUnmount(() => {
 <div class="homepage-recommend-item">
 <SmallTitle>最新动态</SmallTitle>
 
-- 19级大本营新建筑：[尖刺塔](/upgrade/spiky-tower)、[守卫神殿](/upgrade/guardian-shrine)
+- 19级大本营新建筑：[尖刺塔](/upgrade/spiky-tower)、[守卫神殿](/upgrade/guardian-shrine)、[烟花炮手塔](/upgrade/firecracker-tower)
 - 新英雄：[飞龙公爵](/upgrade/dragon-duke)
 - 新战宠：[贪婪渡鸦](/upgrade/greedy-raven)
 - 新装备：[木棍马驹](/upgrade/stick-horse)、[烈焰之心](/upgrade/fire-heart)、[助燃器](/upgrade/flame-blower)、[爆震器](/upgrade/stun-blaster)
 - 守卫开放新等级：[粉碎者](/upgrade/smasher) 新增6~10级
 - 新文章：
-    - [部落冲突19本「泰坦大战」2026年更新汇总](/p/7030)
-    - [老版本coc的杯段是怎么分的？有相关数据留存吗？](/p/7029)
-    - [部落冲突2025年更新](/p/7005)
+  - [部落冲突19本「泰坦大战」2026年更新汇总](/p/7030)
+  - [老版本coc的杯段是怎么分的？有相关数据留存吗？](/p/7029)
+  - [部落冲突2025年更新](/p/7005)
 
 </div>
 </div>
@@ -178,10 +240,6 @@ onBeforeUnmount(() => {
     text-align: center;
     background-color: transparent;
     transition: width 0.3s cubic-bezier(0, 0, 0.2, 1);
-
-    * {
-        background-color: transparent;
-    }
 }
 
 @media (min-width: $cp-col-tablat-big) {

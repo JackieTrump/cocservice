@@ -1,421 +1,257 @@
 /**
- * 计算所有的倒计时
+ * 计算首页所有倒计时
  */
-export function calcAllCountdowns() {
-    calcCwlCountdown();
-    calcRaidWeekendCountdown();
-    calcTraderCountDown();
-    calcClanGamesCountDown();
-    calcLeagueCountdown();
-    calcGoldPassCountDown();
+export function calcAllCountdowns () {
+  const nowUtcMs = getCurrentUTCTime();
+  const utcInfo = extractUtcParts(nowUtcMs);
+
+  updateCountdownDom(
+    "countdown-cwl",
+    calcCwlState(nowUtcMs, utcInfo),
+    nowUtcMs
+  );
+  updateCountdownDom(
+    "countdown-raid-weekend",
+    calcRaidWeekendState(nowUtcMs, utcInfo),
+    nowUtcMs
+  );
+  updateCountdownDom(
+    "countdown-trader",
+    { stage: null, targetUtcMs: calcTraderTargetMs(nowUtcMs, utcInfo) },
+    nowUtcMs
+  );
+  updateCountdownDom(
+    "countdown-clan-games",
+    calcClanGamesState(nowUtcMs, utcInfo),
+    nowUtcMs
+  );
+  updateCountdownDom(
+    "countdown-league-reset",
+    { stage: null, targetUtcMs: calcLeagueResetTargetMs(nowUtcMs, utcInfo) },
+    nowUtcMs
+  );
+  updateCountdownDom(
+    "countdown-gold-pass",
+    { stage: null, targetUtcMs: calcGoldPassTargetMs(nowUtcMs, utcInfo) },
+    nowUtcMs
+  );
 }
 
 /**
- * 获取当前的 UTC 时间
+ * 获取当前整秒对齐的 UTC 时间戳（毫秒）
  * @returns {number}
  */
-function getCurrentUTCTime() {
-    const d = new Date();
-    const year = d.getUTCFullYear();
-    const monthMinusOne = d.getUTCMonth(); // 由于 js 的 “特性”，d.getMonth() 和 d.getUTCMonth() 的结果要比实际小 1
-    const date = d.getUTCDate();
-    const hours = d.getUTCHours();
-    const minutes = d.getUTCMinutes();
-    const seconds = d.getUTCSeconds();
-    return Date.UTC(year, monthMinusOne, date, hours, minutes, seconds);
+function getCurrentUTCTime () {
+  const d = new Date();
+  // 统一归整到秒级，保证每秒刷新步调一致
+  return Date.UTC(
+    d.getUTCFullYear(),
+    d.getUTCMonth(),
+    d.getUTCDate(),
+    d.getUTCHours(),
+    d.getUTCMinutes(),
+    d.getUTCSeconds()
+  );
 }
 
 /**
- * 倒计时使用的时间转换函数
- * 当时间大于一小时的时候，该函数的返回值显示到分钟一级，如 ”1天6小时8分“；
- * 当时间小于一小时的时候，该函数的返回值显示到秒一级，如 ”36分18秒“。
- * @param sec 数字类型的秒
- * @returns {string|*}
+ * 拆解 UTC 时间戳的常用字段，减少各倒计时函数重复构造 Date 与取字段
+ * @param {number} utcMs
  */
-function isNumber(num) {
-    return Number(num).toString() !== "NaN";
-}
-
-function timeExchangeCountdown(sec) {
-    if (!isNumber(sec) || sec < 0) {
-        return sec;
-    }
-    let timeUnits = ["天", "小时", "分", "秒"];
-    const UNIT_D = timeUnits[0];
-    const UNIT_H = timeUnits[1];
-    const UNIT_M = timeUnits[2];
-    const UNIT_S = timeUnits[3];
-    let days = Math.floor(sec / 86400);
-    let hours = Math.floor((sec % 86400) / 3600);
-    let minutes = Math.floor(((sec % 86400) % 3600) / 60);
-    let seconds = Math.floor(((sec % 86400) % 3600) % 60);
-
-    let duration;
-    if (days === 0) {
-        // 小于1天
-        if (hours === 0) {
-            // 小于1小时
-            if (minutes === 0) {
-                // 小于1分钟
-                duration = seconds + UNIT_S;
-            } else {
-                // 大于1分钟
-                duration = minutes + UNIT_M + seconds + UNIT_S;
-            }
-        } else {
-            // 大于1小时，只显示到分钟，不显示秒
-            duration = hours + UNIT_H + minutes + UNIT_M;
-        }
-    } else {
-        // 大于1天，只显示三级精度，不显示秒
-        duration = days + UNIT_D + hours + UNIT_H + minutes + UNIT_M;
-    }
-    return duration;
+function extractUtcParts (utcMs) {
+  const d = new Date(utcMs);
+  return {
+    year: d.getUTCFullYear(),
+    monthMinusOne: d.getUTCMonth(), // JS 月份从 0 开始，与 Date.UTC 参数保持一致
+    date: d.getUTCDate(),
+    hours: d.getUTCHours(),
+    dayOfWeek: d.getUTCDay()
+  };
 }
 
 /**
- * 计算联赛相关的倒计时
- * 联赛在每月一号下午四点开始报名，三号下午四点报名结束，十号下午四点所有部落打完（北京时间）
+ * 将剩余秒数格式化为可读倒计时文案
+ * 大于等于 1 小时显示到“分”，小于 1 小时显示到“秒”
+ * @param {number} sec
+ * @returns {string | number}
  */
-function calcCwlCountdown() {
-    const currentUTCTimeMs = getCurrentUTCTime();
-    const d = new Date(currentUTCTimeMs);
-    const year = d.getUTCFullYear();
-    const monthMinusOne = d.getUTCMonth(); // 由于 js 的“特性”，这里的月份要比实际小 1
-    const date = d.getUTCDate();
-    const hours = d.getUTCHours();
-    let stage;
-    let remainingTimeMs;
+function timeExchangeCountdown (sec) {
+  if (typeof sec !== "number" || Number.isNaN(sec) || !Number.isFinite(sec) || sec < 0) {
+    return sec;
+  }
 
-    if (date === 1) {
-        if (hours < 8) {
-            // 联赛报名未开始，计算距离报名开始的时间
-            stage = 1;
-            remainingTimeMs = Date.UTC(year, monthMinusOne, 1, 8) - currentUTCTimeMs;
-        } else {
-            // 联赛报名中，计算距离报名结束的时间
-            stage = 2;
-            remainingTimeMs = Date.UTC(year, monthMinusOne, 3, 8) - currentUTCTimeMs;
-        }
-    } else if (date === 2) {
-        // 联赛报名中
-        stage = 2;
-        remainingTimeMs = Date.UTC(year, monthMinusOne, 3, 8) - currentUTCTimeMs;
-    } else if (date === 3) {
-        if (hours < 8) {
-            // 联赛报名中
-            stage = 2;
-            remainingTimeMs = Date.UTC(year, monthMinusOne, 3, 8) - currentUTCTimeMs;
-        } else {
-            stage = 3;
-            // 联赛进行中，计算距离联赛结束的时间
-            remainingTimeMs = Date.UTC(year, monthMinusOne, 11, 8) - currentUTCTimeMs;
-        }
-    } else if (date > 3 && date < 11) {
-        // 联赛进行中
-        stage = 3;
-        remainingTimeMs = Date.UTC(year, monthMinusOne, 11, 8) - currentUTCTimeMs;
-    } else if (date === 11) {
-        if (hours < 8) {
-            // 联赛进行中
-            stage = 3;
-            remainingTimeMs = Date.UTC(year, monthMinusOne, 11, 8) - currentUTCTimeMs;
-        } else {
-            // 联赛已结束，也可以说是下个月的联赛报名未开始
-            stage = 1;
-            remainingTimeMs = Date.UTC(year, monthMinusOne + 1, 1, 8) - currentUTCTimeMs;
-        }
-    } else {
-        // 联赛已结束
-        stage = 1;
-        remainingTimeMs = Date.UTC(year, monthMinusOne + 1, 1, 8) - currentUTCTimeMs;
-    }
+  const totalSec = Math.floor(sec);
+  const days = Math.floor(totalSec / 86400);
+  const hours = Math.floor((totalSec % 86400) / 3600);
+  const minutes = Math.floor((totalSec % 3600) / 60);
+  const seconds = totalSec % 60;
 
-    const countdownCwlDom = document.getElementById("countdown-cwl");
-    switch (stage) {
-        case 1:
-            countdownCwlDom.querySelector(".stage-1").style.display = "block";
-            countdownCwlDom.querySelector(".stage-2").style.display = "none";
-            countdownCwlDom.querySelector(".stage-3").style.display = "none";
-            break;
-        case 2:
-            countdownCwlDom.querySelector(".stage-1").style.display = "none";
-            countdownCwlDom.querySelector(".stage-2").style.display = "block";
-            countdownCwlDom.querySelector(".stage-3").style.display = "none";
-            break;
-        case 3:
-            countdownCwlDom.querySelector(".stage-1").style.display = "none";
-            countdownCwlDom.querySelector(".stage-2").style.display = "none";
-            countdownCwlDom.querySelector(".stage-3").style.display = "block";
-            break;
-        default:
-        // 加载失败
-    }
-    const timeDom = countdownCwlDom.querySelector(".homepage-countdown-time");
-    const newTime = timeExchangeCountdown(remainingTimeMs / 1000);
-    // 数据无变化的时候才重新写入数据，避免频繁操作 DOM 造成性能损耗
-    if (timeDom.innerHTML !== newTime.toString()) {
-        timeDom.innerHTML = newTime;
-    }
+  if (days > 0) {
+    return `${days}天${hours}小时${minutes}分`;
+  }
+  if (hours > 0) {
+    return `${hours}小时${minutes}分`;
+  }
+  if (minutes > 0) {
+    return `${minutes}分${seconds}秒`;
+  }
+  return `${seconds}秒`;
 }
 
 /**
- * 计算突袭周末相关的倒计时
- * 突袭周末在每周周五下午三点开始，周一下午三点结束（北京时间）
+ * 统一更新指定倒计时卡片的阶段显隐与剩余时间文本
+ * @param {string} containerId - 容器 DOM ID
+ * @param {{ stage?: number | null, targetUtcMs: number }} state - 阶段编号与目标 UTC 时间戳
+ * @param {number} nowUtcMs - 当前 UTC 时间戳
  */
-function calcRaidWeekendCountdown() {
-    const currentUTCTimeMs = getCurrentUTCTime();
-    const d = new Date(currentUTCTimeMs);
-    const dayOfTheWeek = d.getUTCDay();
-    const year = d.getUTCFullYear();
-    const monthMinusOne = d.getUTCMonth();
-    const date = d.getUTCDate();
-    const hours = d.getUTCHours();
-    let stage;
-    let remainingTimeMs;
+function updateCountdownDom (containerId, { stage = null, targetUtcMs }, nowUtcMs) {
+  const container = document.getElementById(containerId);
+  if (!container) return;
 
-    if (dayOfTheWeek === 1) {
-        if (hours < 7) {
-            // 突袭周末尚未结束
-            stage = 2;
-            remainingTimeMs = Date.UTC(year, monthMinusOne, date, 7) - currentUTCTimeMs;
-        } else {
-            // 突袭周末已结束
-            stage = 1;
-            // 如果今天是周一，则再过 4 天就是周五，这里的 date + 4 会直接锁定到下次突袭的日期
-            remainingTimeMs = Date.UTC(year, monthMinusOne, date + 4, 7) - currentUTCTimeMs;
-        }
-    } else if (dayOfTheWeek === 5) {
-        if (hours < 7) {
-            // 突袭周末尚未开始
-            stage = 1;
-            remainingTimeMs = Date.UTC(year, monthMinusOne, date, 7) - currentUTCTimeMs;
-        } else {
-            // 突袭周末已开始（尚未结束）
-            stage = 2;
-            // 如果今天是周五，则再过 3 天就是周一，这里的 date + 3 会直接锁定到突袭结束的日期
-            remainingTimeMs = Date.UTC(year, monthMinusOne, date + 3, 7) - currentUTCTimeMs;
-        }
-    } else if (dayOfTheWeek === 6 || dayOfTheWeek === 0) {
-        // 突袭正在进行中
-        // 如果今天是周日，则 dayOfTheWeek === 0，而不是 7
-        stage = 2;
-        let dayCountToRaidEnd = dayOfTheWeek === 6 ? 2 : 1;
-        remainingTimeMs = Date.UTC(year, monthMinusOne, date + dayCountToRaidEnd, 7) - currentUTCTimeMs;
-    } else {
-        // 突袭尚未开始或已结束
-        stage = 1;
-        let dayCountToRaidEnd = 5 - dayOfTheWeek;
-        remainingTimeMs = Date.UTC(year, monthMinusOne, date + dayCountToRaidEnd, 7) - currentUTCTimeMs;
-    }
+  // 通过循环切换各阶段节点显隐，替代多分支手动 style 赋值
+  if (stage !== null && stage !== undefined) {
+    const stageEls = container.querySelectorAll('[class*="stage-"]');
+    stageEls.forEach((el) => {
+      const isMatch = el.classList.contains(`stage-${stage}`);
+      el.style.display = isMatch ? "block" : "none";
+    });
+  }
 
-    const countdownRaidDom = document.getElementById("countdown-raid-weekend");
-    switch (stage) {
-        case 1:
-            countdownRaidDom.querySelector(".stage-1").style.display = "block";
-            countdownRaidDom.querySelector(".stage-2").style.display = "none";
-            break;
-        case 2:
-            countdownRaidDom.querySelector(".stage-1").style.display = "none";
-            countdownRaidDom.querySelector(".stage-2").style.display = "block";
-            break;
-        default:
-        // 加载失败
-    }
-    const timeDom = countdownRaidDom.querySelector(".homepage-countdown-time");
-    const newTime = timeExchangeCountdown(remainingTimeMs / 1000);
-    if (timeDom.innerHTML !== newTime.toString()) {
-        timeDom.innerHTML = newTime;
-    }
+  const timeEl = container.querySelector(".homepage-countdown-time");
+  if (!timeEl) return;
+
+  const remainingSec = (targetUtcMs - nowUtcMs) / 1000;
+  const nextText = String(timeExchangeCountdown(remainingSec));
+
+  // 仅在文本变化时写入 DOM，避免每秒无意义重绘
+  if (timeEl.textContent !== nextText) {
+    timeEl.textContent = nextText;
+  }
 }
 
 /**
- * 计算商人刷新的倒计时
- * 商人的物品在每周二下午四点更新
+ * 计算部落对战联赛（CWL）阶段与目标时间戳（UTC 8 点 = 北京时间 16 点）
+ * 保留原有 1 号、3 号、11 号 UTC 8 点节点判定规则
  */
-function calcTraderCountDown() {
-    const currentUTCTimeMs = getCurrentUTCTime();
-    const d = new Date(currentUTCTimeMs);
-    const dayOfTheWeek = d.getUTCDay();
-    const year = d.getUTCFullYear();
-    const monthMinusOne = d.getUTCMonth();
-    const date = d.getUTCDate();
-    const hours = d.getUTCHours();
-    let remainingTimeMs;
-
-    if (dayOfTheWeek === 1) {
-        // 只有周一才能进入这个分支，直接用第二天的刷新时间减去现在的即可
-        remainingTimeMs = Date.UTC(year, monthMinusOne, date + 1, 8) - currentUTCTimeMs;
-    } else if (dayOfTheWeek === 2) {
-        if (hours < 8) {
-            // 如果今天是周二，且商人未刷新，则使用今天的刷新时间减去现在的刷新时间
-            remainingTimeMs = Date.UTC(year, monthMinusOne, date, 8) - currentUTCTimeMs;
-        } else {
-            // 如果今天是周二，且商人已刷新，则使用下周二的刷新时间减去现在的刷新时间
-            remainingTimeMs = Date.UTC(year, monthMinusOne, date + 7, 8) - currentUTCTimeMs;
-        }
-    } else {
-        // 本周商人已刷新，使用下周的刷新时间
-        // 如果现在是周日，则商人还剩两天刷新，dayCountToRaidEnd 为 2，否则 dayCountToRaidEnd 的值就是 9 减去 dayOfTheWeek
-        let dayCountToRaidEnd = dayOfTheWeek === 0 ? 2 : 9 - dayOfTheWeek;
-        remainingTimeMs = Date.UTC(year, monthMinusOne, date + dayCountToRaidEnd, 8) - currentUTCTimeMs;
-    }
-
-    const timeDom = document.getElementById("countdown-trader").querySelector(".homepage-countdown-time");
-    const newTime = timeExchangeCountdown(remainingTimeMs / 1000);
-    if (timeDom.innerHTML !== newTime.toString()) {
-        timeDom.innerHTML = newTime;
-    }
+function calcCwlState (nowUtcMs, { year, monthMinusOne, date, hours }) {
+  if (date === 1 && hours < 8) {
+    return { stage: 1, targetUtcMs: Date.UTC(year, monthMinusOne, 1, 8) };
+  }
+  if (date < 3 || (date === 3 && hours < 8)) {
+    return { stage: 2, targetUtcMs: Date.UTC(year, monthMinusOne, 3, 8) };
+  }
+  if (date < 11 || (date === 11 && hours < 8)) {
+    return { stage: 3, targetUtcMs: Date.UTC(year, monthMinusOne, 11, 8) };
+  }
+  return { stage: 1, targetUtcMs: Date.UTC(year, monthMinusOne + 1, 1, 8) };
 }
 
 /**
- * 计算部落竞赛的倒计时
- * 部落竞赛在每月 22 日下午四点开始，28 日下午四点结束（北京时间）
+ * 计算突袭周末阶段与目标时间戳（每周五 UTC 7 点开始，周一 UTC 7 点结束）
  */
-function calcClanGamesCountDown() {
-    const currentUTCTimeMs = getCurrentUTCTime();
-    const d = new Date(currentUTCTimeMs);
-    const year = d.getUTCFullYear();
-    const monthMinusOne = d.getUTCMonth();
-    const date = d.getUTCDate();
-    const hours = d.getUTCHours();
-    let stage;
-    let remainingTimeMs;
+function calcRaidWeekendState (nowUtcMs, { year, monthMinusOne, date, hours, dayOfWeek }) {
+  // 当前处于周五 7:00 至周一 7:00 窗口内为阶段 2（进行中），其余为阶段 1（未开始）
+  const isFridayActive = dayOfWeek === 5 && hours >= 7;
+  const isWeekendActive = dayOfWeek === 6 || dayOfWeek === 0;
+  const isMondayActive = dayOfWeek === 1 && hours < 7;
 
-    if (date < 22) {
-        // 本月竞赛未开始
-        stage = 1;
-        remainingTimeMs = Date.UTC(year, monthMinusOne, 22, 8) - currentUTCTimeMs;
-    } else if (date === 22) {
-        if (hours < 8) {
-            // 本月竞赛未开始
-            stage = 1;
-            remainingTimeMs = Date.UTC(year, monthMinusOne, 22, 8) - currentUTCTimeMs;
-        } else {
-            // 本月竞赛正在进行
-            stage = 2;
-            remainingTimeMs = Date.UTC(year, monthMinusOne, 28, 8) - currentUTCTimeMs;
-        }
-    } else if (date > 22 && date < 28) {
-        // 本月竞赛正在进行
-        stage = 2;
-        remainingTimeMs = Date.UTC(year, monthMinusOne, 28, 8) - currentUTCTimeMs;
-    } else if (date === 28) {
-        if (hours < 8) {
-            // 本月竞赛正在进行
-            stage = 2;
-            remainingTimeMs = Date.UTC(year, monthMinusOne, 28, 8) - currentUTCTimeMs;
-        } else {
-            // 本月竞赛已结束
-            stage = 1;
-            remainingTimeMs = Date.UTC(year, monthMinusOne + 1, 22, 8) - currentUTCTimeMs;
-        }
-    } else {
-        // 本月竞赛已结束，或者说下个月的竞赛未开始
-        stage = 1;
-        remainingTimeMs = Date.UTC(year, monthMinusOne + 1, 22, 8) - currentUTCTimeMs;
-    }
+  if (isFridayActive || isWeekendActive || isMondayActive) {
+    // 计算距离最近一个周一 UTC 7 点的天数偏移
+    let daysToMonday;
+    if (dayOfWeek === 1) daysToMonday = 0;
+    else if (dayOfWeek === 5) daysToMonday = 3;
+    else if (dayOfWeek === 6) daysToMonday = 2;
+    else daysToMonday = 1; // 周日
 
-    const countdownClanGamesDom = document.getElementById("countdown-clan-games");
-    switch (stage) {
-        case 1:
-            countdownClanGamesDom.querySelector(".stage-1").style.display = "block";
-            countdownClanGamesDom.querySelector(".stage-2").style.display = "none";
-            break;
-        case 2:
-            countdownClanGamesDom.querySelector(".stage-1").style.display = "none";
-            countdownClanGamesDom.querySelector(".stage-2").style.display = "block";
-            break;
-        default:
-        // 加载失败
-    }
-    const timeDom = countdownClanGamesDom.querySelector(".homepage-countdown-time");
-    const newTime = timeExchangeCountdown(remainingTimeMs / 1000);
-    if (timeDom.innerHTML !== newTime.toString()) {
-        timeDom.innerHTML = newTime;
-    }
+    return {
+      stage: 2,
+      targetUtcMs: Date.UTC(year, monthMinusOne, date + daysToMonday, 7)
+    };
+  }
+
+  // 计算距离下一个周五 UTC 7 点的天数偏移
+  let daysToFriday;
+  if (dayOfWeek === 5) {
+    daysToFriday = 0; // 仅可能为周五 7:00 之前
+  } else if (dayOfWeek === 1) {
+    daysToFriday = 4; // 周一 7:00 之后到周五隔 4 天
+  } else {
+    // 周二(2)->3, 周三(3)->2, 周四(4)->1
+    daysToFriday = 5 - dayOfWeek;
+  }
+
+  return {
+    stage: 1,
+    targetUtcMs: Date.UTC(year, monthMinusOne, date + daysToFriday, 7)
+  };
 }
 
 /**
- * 获取下次赛季刷新时的日期
+ * 计算商人刷新目标时间戳（每周二 UTC 8 点 = 北京时间周二 16 点）
  */
-function getLeagueResetTime(year, monthMinusOne, dayOfMonth, hours) {
-    // 获取每月最后一周的周一，作为赛季刷新日
-    // 将下个月 1 号减去一天，获得本月最后一天，参数 day 这里的 1 -1 就代表这个月 1 号再减一天
-    let leagueResetDay = new Date(Date.UTC(year, monthMinusOne + 1, 1 - 1));
-    // 每次减去一天，遇到周一时停止循环
-    do {
-        leagueResetDay.setUTCDate(leagueResetDay.getUTCDate() - 1);
-    } while (leagueResetDay.getUTCDay() !== 1);
-
-    // 获取刷新当天的日期（比如 1日、2日 等）
-    let leagueResetDateOfMonth = leagueResetDay.getUTCDate();
-    // 如果本月已经重置过赛季了，则获取下个月的赛季刷新日期
-    // dayOfMonth === leagueResetDateOfMonth && hours >= 5 代表赛季重置当天的北京时间下午一点以后
-    // dayOfMonth > leagueResetDateOfMonth 代表赛季重置过后但本月尚未结束的那几天
-    if (dayOfMonth === leagueResetDateOfMonth && hours >= 5 || dayOfMonth > leagueResetDateOfMonth) {
-        leagueResetDay = new Date(Date.UTC(year, monthMinusOne + 2, 1 - 1));
-        do {
-            leagueResetDay.setUTCDate(leagueResetDay.getUTCDate() - 1)
-        } while (leagueResetDay.getUTCDay() !== 1);
-    }
-
-    // 由于赛季刷新时间是 UTC 时间的早上五点，所以这里需要 +5 小时
-    leagueResetDay.setUTCHours(leagueResetDay.getUTCHours() + 5);
-    return leagueResetDay;
+function calcTraderTargetMs (_nowUtcMs, { year, monthMinusOne, date, hours, dayOfWeek }) {
+  let dayOffset;
+  if (dayOfWeek === 1) {
+    dayOffset = 1;
+  } else if (dayOfWeek === 2) {
+    dayOffset = hours < 8 ? 0 : 7;
+  } else {
+    dayOffset = dayOfWeek === 0 ? 2 : 9 - dayOfWeek;
+  }
+  return Date.UTC(year, monthMinusOne, date + dayOffset, 8);
 }
 
 /**
- * 计算赛季结算的倒计时
- * 赛季结算时间是每月最后一周周一的下午一点（北京时间）
+ * 计算部落竞赛阶段与目标时间戳（每月 22 日至 28 日 UTC 8 点）
  */
-function calcLeagueCountdown() {
-    const currentUTCTimeMs = getCurrentUTCTime();
-    const d = new Date(currentUTCTimeMs);
-    const year = d.getUTCFullYear();
-    const monthMinusOne = d.getUTCMonth();
-    const dayOfMonth = d.getUTCDate();
-    const hours = d.getUTCHours();
-    let remainingTimeMs;
-
-    const leagueResetTime = getLeagueResetTime(year, monthMinusOne, dayOfMonth, hours);
-    remainingTimeMs = leagueResetTime - currentUTCTimeMs;
-
-    const timeDom = document.getElementById("countdown-league-reset").querySelector(".homepage-countdown-time");
-    const newTime = timeExchangeCountdown(remainingTimeMs / 1000);
-    if (timeDom.innerHTML !== newTime.toString()) {
-        timeDom.innerHTML = newTime;
-    }
+function calcClanGamesState (_nowUtcMs, { year, monthMinusOne, date, hours }) {
+  if (date < 22 || (date === 22 && hours < 8)) {
+    return { stage: 1, targetUtcMs: Date.UTC(year, monthMinusOne, 22, 8) };
+  }
+  if (date < 28 || (date === 28 && hours < 8)) {
+    return { stage: 2, targetUtcMs: Date.UTC(year, monthMinusOne, 28, 8) };
+  }
+  return { stage: 1, targetUtcMs: Date.UTC(year, monthMinusOne + 1, 22, 8) };
 }
 
 /**
- * 计算月卡结算的倒计时
+ * 查找指定年月最后一个星期一在指定 UTC 小时的时间戳
+ * @param {number} year
+ * @param {number} monthMinusOne
+ * @param {number} utcHour
+ * @returns {number}
  */
-function calcGoldPassCountDown() {
-    const currentUTCTimeMs = getCurrentUTCTime();
-    const d = new Date(currentUTCTimeMs);
-    const year = d.getUTCFullYear();
-    const monthMinusOne = d.getUTCMonth();
-    const date = d.getUTCDate();
-    const hours = d.getUTCHours();
-    let remainingTimeMs;
+function getLastMondayUtcMs (year, monthMinusOne, utcHour) {
+  // 传入当月最后一天（下月第 0 天），向前回溯直到遇到周一（getUTCDay() === 1）
+  const d = new Date(Date.UTC(year, monthMinusOne + 1, 0, utcHour));
+  while (d.getUTCDay() !== 1) {
+    d.setUTCDate(d.getUTCDate() - 1);
+  }
+  return d.getTime();
+}
 
-    if (date === 1) {
-        if (hours < 8) {
-            // 本月月卡尚未结算
-            remainingTimeMs = Date.UTC(year, monthMinusOne, 1, 8) - currentUTCTimeMs;
-        } else {
-            // 本月月卡已结算
-            remainingTimeMs = Date.UTC(year, monthMinusOne + 1, 1, 8) - currentUTCTimeMs;
-        }
-    } else {
-        // 本月月卡已结算
-        remainingTimeMs = Date.UTC(year, monthMinusOne + 1, 1, 8) - currentUTCTimeMs;
-    }
+/**
+ * 计算赛季重置目标时间戳（每月最后一周周一 UTC 5 点 = 北京时间 13 点）
+ */
+function calcLeagueResetTargetMs (nowUtcMs, { year, monthMinusOne, date, hours }) {
+  const currentMonthResetMs = getLastMondayUtcMs(year, monthMinusOne, 5);
+  const currentMonthResetDate = new Date(currentMonthResetMs).getUTCDate();
 
-    const timeDom = document.getElementById("countdown-gold-pass").querySelector(".homepage-countdown-time");
-    const newTime = timeExchangeCountdown(remainingTimeMs / 1000);
-    if (timeDom.innerHTML !== newTime.toString()) {
-        timeDom.innerHTML = newTime;
-    }
+  const alreadyResetThisMonth =
+    (date === currentMonthResetDate && hours >= 5) || date > currentMonthResetDate || nowUtcMs >= currentMonthResetMs;
+
+  if (alreadyResetThisMonth) {
+    return getLastMondayUtcMs(year, monthMinusOne + 1, 5);
+  }
+  return currentMonthResetMs;
+}
+
+/**
+ * 计算黄金令牌（月卡）结算目标时间戳（每月 1 日 UTC 8 点 = 北京时间 16 点）
+ */
+function calcGoldPassTargetMs (_nowUtcMs, { year, monthMinusOne, date, hours }) {
+  if (date === 1 && hours < 8) {
+    return Date.UTC(year, monthMinusOne, 1, 8);
+  }
+  return Date.UTC(year, monthMinusOne + 1, 1, 8);
 }

@@ -23,31 +23,46 @@ const props = defineProps({
     lazyLoading: {
         type: Boolean,
         default: false
+  },
+    // 透传图片优先级设置给内部 Pic 组件
+    fetchpriority: {
+        type: String,
+        default: null
+    },
+    // 透传图片解码方式给内部 Pic 组件
+    decoding: {
+        type: String,
+        default: "async"
     }
 });
 </script>
 
 <template>
-    <a class="cp-featured-card-link" :href="props.link" v-if="props.link">
+    <!-- 有 link 时外层渲染为带链接的 a 标签，无 link 时退化为普通 div，消除模板重复结构 -->
+    <component
+        :is="props.link ? 'a' : 'div'"
+        :class="props.link ? 'cp-featured-card-link' : null"
+        :href="props.link || null"
+    >
         <div class="cp-featured-card" :style="props.style">
             <div class="cp-featured-card-text">
                 <div class="cp-featured-card-title">{{ props.title }}</div>
                 <div class="cp-featured-card-subtitle" v-if="props.subtitle">{{ props.subtitle }}</div>
             </div>
-            <div class="cp-featured-card-img-container" v-if="imgSrc">
-                <Pic :src="props.imgSrc" :alt="props.title" :lazyLoading="props.lazyLoading" width="630" height="420" />
+            <div class="cp-featured-card-img-container" v-if="props.imgSrc">
+                <!-- 将 fetchpriority 和 decoding 向下传递给 Pic 组件 -->
+                <Pic
+                    :src="props.imgSrc"
+                    :alt="props.title"
+                    :lazyLoading="props.lazyLoading"
+                    :fetchpriority="props.fetchpriority"
+                    :decoding="props.decoding"
+                    width="630"
+                    height="420"
+                />
             </div>
         </div>
-    </a>
-    <div class="cp-featured-card" :style="props.style" v-else>
-        <div class="cp-featured-card-text">
-            <div class="cp-featured-card-title">{{ props.title }}</div>
-            <div class="cp-featured-card-subtitle" v-if="props.subtitle">{{ props.subtitle }}</div>
-        </div>
-        <div class="cp-featured-card-img-container" v-if="imgSrc">
-            <Pic :src="props.imgSrc" :alt="props.title" :lazyLoading="props.lazyLoading" width="630" height="420" />
-        </div>
-    </div>
+    </component>
 </template>
 
 <style lang="scss">
