@@ -41,8 +41,6 @@ onMounted(() => {
     const imgSrcWebp = replaceFileExtension(imgSrcOriginal, ".webp");
     const imgLinkOriginal = linkPrefix + imgSrcOriginal;
     const imgLinkWebp = linkPrefix + imgSrcWebp;
-    // 高清图片地址，方便点击图片时展示
-    const imgLinkHd = linkPrefix + props.imgHd;
 
     // 将图片链接写入 src
     nextTick(() => {
@@ -51,8 +49,10 @@ onMounted(() => {
         if (hasAdditionalSource) {
             pictureDom.querySelector("source").setAttribute("srcset", imgLinkWebp);
         }
-        if (props.imgHd) {
-            pictureDom.querySelector("img").setAttribute("data-src-hd", imgLinkHd);
+      if (props.imgHd) {
+        // [修改] 仅在存在高清图文件名时拼接高清地址，避免空值产生无意义路径
+          const imgLinkHd = linkPrefix + props.imgHd;
+           pictureDom.querySelector("img").setAttribute("data-src-hd", imgLinkHd);
         }
     });
 });
@@ -61,9 +61,10 @@ onMounted(() => {
 <template>
     <div class="cp-unit-img-item" ref="imgItemRef">
         <div class="cp-unit-img-title">{{ displayTitle }}</div>
+        <!-- 响应式图片容器：等级图位于页面大图的下方，保持 lazy 懒加载并加入 async 异步解码 -->
         <picture>
             <source srcset="" type="image/webp" v-if="hasAdditionalSource" />
-            <img loading="lazy" class="cp-unit-img" src="" :alt="imgAlt" />
+            <img loading="lazy" decoding="async" class="cp-unit-img" src="" :alt="imgAlt" />
         </picture>
     </div>
 </template>
