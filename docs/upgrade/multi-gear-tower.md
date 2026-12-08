@@ -56,7 +56,7 @@ const tableExtraInfoFastAttackMode = tableExtraInfoLongRageMode;
 <SmallTitle>各大本等级的复合机械塔数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 16, 17 - 18" />
+    <BuildingNumRow title="大本等级" num="1-16, 17-18" />
     <BuildingNumRow title="建筑数量" num="     0,       1" />
 </BuildingNum>
 
@@ -112,7 +112,7 @@ const tableExtraInfoFastAttackMode = tableExtraInfoLongRageMode;
 <SmallTitle>各大本等级的复合机械塔数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 16, 17 - 18" />
+    <BuildingNumRow title="大本等级" num="1-16, 17-18" />
     <BuildingNumRow title="建筑数量" num="     0,       1" />
 </BuildingNum>
 
@@ -160,7 +160,7 @@ const tableExtraInfoFastAttackMode = tableExtraInfoLongRageMode;
     </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增3级复合机械塔。</TimelineRow>
-        <TimelineRow>1 ~ 2级复合机械塔的升级时间和升级费用减少。</TimelineRow>
+        <TimelineRow>1~2级复合机械塔的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
         <TimelineRow>复合机械塔成为可以充能的建筑。</TimelineRow>

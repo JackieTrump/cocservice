@@ -85,7 +85,7 @@ const tableExtraInfoFastMode = tableExtraInfoStandardMode;
 <SmallTitle>各大本等级的迫击炮数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 2, 3 - 5, 6, 7, 8 - 18" />
+    <BuildingNumRow title="大本等级" num="1-2, 3-5, 6, 7, 8-18" />
     <BuildingNumRow title="建筑数量" num="    0,     1, 2, 3,      4" />
 </BuildingNum>
 
@@ -97,7 +97,7 @@ const tableExtraInfoFastMode = tableExtraInfoStandardMode;
     <UnitProperty pKey="伤害类型" pValue="范围伤害" />
     <UnitProperty pKey="伤害半径" pValue="1.5格" />
     <UnitProperty pKey="攻击的目标" pValue="仅地面目标" />
-    <UnitProperty pKey="射程" pValue="4 ~ 11格" />
+    <UnitProperty pKey="射程" pValue="4~11格" />
     <UnitProperty pKey="攻速" pValue="5秒1发 （标准）" />
     <UnitProperty pKey="改装所需迫击炮等级" pValue="8" />
     <UnitProperty pKey="改装所需夜世界迫击炮等级" pValue="8" />
@@ -160,7 +160,7 @@ const tableExtraInfoFastMode = tableExtraInfoStandardMode;
 <SmallTitle>各大本等级的迫击炮数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 2, 3 - 5, 6, 7, 8 - 18" />
+    <BuildingNumRow title="大本等级" num="1-2, 3-5, 6, 7, 8-18" />
     <BuildingNumRow title="建筑数量" num="    0,     1, 2, 3,      4" />
 </BuildingNum>
 
@@ -172,7 +172,7 @@ const tableExtraInfoFastMode = tableExtraInfoStandardMode;
     <UnitProperty pKey="伤害类型" pValue="范围伤害" />
     <UnitProperty pKey="伤害半径" pValue="1.5格" />
     <UnitProperty pKey="攻击的目标" pValue="仅地面目标" />
-    <UnitProperty pKey="射程" pValue="4 ~ 11格" />
+    <UnitProperty pKey="射程" pValue="4~11格" />
     <UnitProperty pKey="攻速" pValue="5秒3发 （改装）<sup>*</sup>" />
     <UnitProperty pKey="改装所需迫击炮等级" pValue="8" />
     <UnitProperty pKey="改装所需夜世界迫击炮等级" pValue="8" />
@@ -218,11 +218,11 @@ const tableExtraInfoFastMode = tableExtraInfoStandardMode;
         <TimelineRow>17级及两个充能等级的迫击炮的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>15 ~ 16级迫击炮的升级时间减少。</TimelineRow>
+        <TimelineRow>15~16级迫击炮的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>1 ~ 9、11、13 ~ 16级迫击炮的升级时间减少。</TimelineRow>
-        <TimelineRow>3 ~ 4、6 ~ 16级迫击炮的升级费用降低。</TimelineRow>
+        <TimelineRow>1~9、11、13~16级迫击炮的升级时间减少。</TimelineRow>
+        <TimelineRow>3~4、6~16级迫击炮的升级费用降低。</TimelineRow>
         <TimelineRow>迫击炮的改装费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
@@ -231,43 +231,43 @@ const tableExtraInfoFastMode = tableExtraInfoStandardMode;
         <TimelineRow>10、12级迫击炮的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>9 ~ 16级迫击炮的升级时间减少。</TimelineRow>
-        <TimelineRow>11 ~ 16级迫击炮的升级费用降低。</TimelineRow>
+        <TimelineRow>9~16级迫击炮的升级时间减少。</TimelineRow>
+        <TimelineRow>11~16级迫击炮的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/09/09">
         <TimelineRow>超级充能推出，迫击炮是第一批可以充能的建筑之一。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>1 ~ 15级迫击炮的升级时间减少。</TimelineRow>
-        <TimelineRow>14 ~ 15级迫击炮的升级费用降低。</TimelineRow>
+        <TimelineRow>1~15级迫击炮的升级时间减少。</TimelineRow>
+        <TimelineRow>14~15级迫击炮的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>4 ~ 15级迫击炮的升级时间减少。</TimelineRow>
-        <TimelineRow>5 ~ 6、8 ~ 14级迫击炮的升级费用降低。</TimelineRow>
+        <TimelineRow>4~15级迫击炮的升级时间减少。</TimelineRow>
+        <TimelineRow>5~6、8~14级迫击炮的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
-        <TimelineRow>11 ~ 13级迫击炮的升级时间减少。</TimelineRow>
-        <TimelineRow>11 ~ 13级迫击炮的升级费用降低。</TimelineRow>
+        <TimelineRow>11~13级迫击炮的升级时间减少。</TimelineRow>
+        <TimelineRow>11~13级迫击炮的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增15级迫击炮。</TimelineRow>
-        <TimelineRow>8 ~ 14级迫击炮的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>8~14级迫击炮的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/06/27">
-        <TimelineRow>9 ~ 14级迫击炮的生命值增加。</TimelineRow>
+        <TimelineRow>9~14级迫击炮的生命值增加。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/01/20">
         <TimelineRow>修复了改装后的迫击炮首发箭矢射出位置不合理的问题。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>4 ~ 13级迫击炮的升级费用降低。</TimelineRow>
+        <TimelineRow>4~13级迫击炮的升级费用降低。</TimelineRow>
     </TimelineItem>
         <TimelineItem date="2021/09/27">
         <TimelineRow>14本新增14级迫击炮。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
-        <TimelineRow>1 ~ 11级迫击炮的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 10级迫击炮的升级时间减少。</TimelineRow>
+        <TimelineRow>1~11级迫击炮的升级费用降低。</TimelineRow>
+        <TimelineRow>2~10级迫击炮的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/03/30">
         <TimelineRow>13本新增13级迫击炮。</TimelineRow>
@@ -285,7 +285,7 @@ const tableExtraInfoFastMode = tableExtraInfoStandardMode;
         <TimelineRow>1级迫击炮的新建时间减少。</TimelineRow>
     </TimelineItem>
         <TimelineItem date="2019/02/22">
-        <TimelineRow>5 ~ 12级迫击炮的伤害提高。</TimelineRow>
+        <TimelineRow>5~12级迫击炮的伤害提高。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

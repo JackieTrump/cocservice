@@ -160,7 +160,7 @@ canonical: /upgrade/super-hog-rider
         <TimelineRow>18本新增15级野猪骑士，超级部队的等级也相应更新。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/06/30">
-        <TimelineRow>12 ~ 14级超级野猪骑士的生命值增加。</TimelineRow>
+        <TimelineRow>12~14级超级野猪骑士的生命值增加。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>

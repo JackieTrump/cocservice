@@ -16,9 +16,9 @@ canonical: /upgrade/flame-spinner-temp
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="3 - 11级" imgSrc="Flame_Spinner1.png" />
-        <UnitImg imgTitle="12 - 20级" imgSrc="Flame_Spinner2.png" />
-        <UnitImg imgTitle="21 - 29级" imgSrc="Flame_Spinner3.png" />
+        <UnitImg imgTitle="3-11级" imgSrc="Flame_Spinner1.png" />
+        <UnitImg imgTitle="12-20级" imgSrc="Flame_Spinner2.png" />
+        <UnitImg imgTitle="21-29级" imgSrc="Flame_Spinner3.png" />
         <UnitImg imgTitle="30级" imgSrc="Flame_Spinner4.png" />
     </UnitImgGroup>
 </Panel>

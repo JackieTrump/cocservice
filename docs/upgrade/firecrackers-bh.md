@@ -34,7 +34,7 @@ canonical: /upgrade/firecrackers-bh
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 2, 3 - 4, 5 - 6, 7, 8, 9 - 10" />
+    <BuildingNumRow title="大本等级" num="1-2, 3-4, 5-6, 7, 8, 9-10" />
     <BuildingNumRow title="建筑数量" num="    0,     1,     2, 3, 4,      5" />
 </BuildingNum>
 
@@ -96,7 +96,7 @@ const tableExtraInfo = [
 <Timeline>
     <TimelineItem date="2023/05/15">
         <TimelineRow>夜世界重做，建筑的数值重新平衡，伤害、生命值等数据有变化。</TimelineRow>
-        <TimelineRow>6 ~ 9级防空火炮的升级时间增加。</TimelineRow>
+        <TimelineRow>6~9级防空火炮的升级时间增加。</TimelineRow>
         <TimelineRow>夜世界10本推出，防空火炮可升至10级。</TimelineRow>
         <TimelineRow>为配合更小的地图，防空火炮的射程由10格降低到9格。</TimelineRow>
     </TimelineItem>

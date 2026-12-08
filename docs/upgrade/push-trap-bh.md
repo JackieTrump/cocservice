@@ -31,7 +31,7 @@ canonical: /upgrade/push-trap-bh
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1, 2, 3, 4, 5 - 6, 7 - 10" />
+    <BuildingNumRow title="大本等级" num="1, 2, 3, 4, 5-6, 7-10" />
     <BuildingNumRow title="建筑数量" num="0, 1, 2, 3,     4,      5" />
 </BuildingNum>
 
@@ -90,8 +90,8 @@ const tableExtraInfo = [
 <Timeline>
     <TimelineItem date="2023/05/15">
         <TimelineRow>夜世界重做，建筑的数值重新平衡，伤害、生命值等数据有变化。</TimelineRow>
-        <TimelineRow>1 ~ 3级弹射陷阱的弹射能力增加，4 ~ 9级弹射陷阱的弹射能力减弱。</TimelineRow>
-        <TimelineRow>6 ~ 9级弹射陷阱的升级费用增加。</TimelineRow>
+        <TimelineRow>1~3级弹射陷阱的弹射能力增加，4~9级弹射陷阱的弹射能力减弱。</TimelineRow>
+        <TimelineRow>6~9级弹射陷阱的升级费用增加。</TimelineRow>
         <TimelineRow>夜世界10本推出，弹射陷阱可升至10级。</TimelineRow>
         <TimelineRow>弹射陷阱现在可以弹射弹跳单位，如野猪骑士。</TimelineRow>
     </TimelineItem>

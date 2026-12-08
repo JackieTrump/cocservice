@@ -18,15 +18,15 @@ canonical: /upgrade/spring-trap-bh
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
         <UnitImg imgTitle="1级" imgSrc="Spring_Trap1.png"/>
-        <UnitImg imgTitle="2 - 3级" imgSrc="Spring_Trap2.png"/>
-        <UnitImg imgTitle="4 - 5级" imgSrc="Spring_Trap4.png"/>
+        <UnitImg imgTitle="2-3级" imgSrc="Spring_Trap2.png"/>
+        <UnitImg imgTitle="4-5级" imgSrc="Spring_Trap4.png"/>
     </UnitImgGroup>
 </Panel>
 
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 2, 3 - 4, 5 - 6, 7, 8, 9 - 10" />
+    <BuildingNumRow title="大本等级" num="1-2, 3-4, 5-6, 7, 8, 9-10" />
     <BuildingNumRow title="建筑数量" num="    0,     2,     3, 4, 5,      6" />
 </BuildingNum>
 
@@ -90,7 +90,7 @@ const tableExtraInfo = [
     <TimelineItem date="2023/05/15">
         <TimelineRow>夜世界重做，建筑的数值重新平衡，伤害、生命值等数据有变化。</TimelineRow>
         <TimelineRow>所有等级隐形弹簧可以弹飞的兵种重量降低。</TimelineRow>
-        <TimelineRow>3 ~ 4级隐形弹簧的升级费用增加。</TimelineRow>
+        <TimelineRow>3~4级隐形弹簧的升级费用增加。</TimelineRow>
         <TimelineRow>所有等级隐形弹簧可以弹飞的兵种重量降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/06/18">

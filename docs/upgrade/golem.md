@@ -27,8 +27,8 @@ canonical: /upgrade/golem
 
 <Panel>
     <UnitImgGroup title="戈仑石人和小戈仑石人的模型是一样的，只是大小不同。" :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 2级" imgSrc="Golem1.png" />
-        <UnitImg imgTitle="3 - 4级" imgSrc="Golem3.png" />
+        <UnitImg imgTitle="1-2级" imgSrc="Golem1.png" />
+        <UnitImg imgTitle="3-4级" imgSrc="Golem3.png" />
         <UnitImg imgTitle="5级" imgSrc="Golem5.png" />
         <UnitImg imgTitle="6级" imgSrc="Golem6.png" />
         <UnitImg imgTitle="7级" imgSrc="Golem7.png" />
@@ -115,8 +115,8 @@ const tableExtraInfo = [
 
 <Panel>
     <UnitImgGroup title="戈仑石人和小戈仑石人的模型是一样的，只是大小不同。" :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 2级" imgSrc="Golem1.png" />
-        <UnitImg imgTitle="3 - 4级" imgSrc="Golem3.png" />
+        <UnitImg imgTitle="1-2级" imgSrc="Golem1.png" />
+        <UnitImg imgTitle="3-4级" imgSrc="Golem3.png" />
         <UnitImg imgTitle="5级" imgSrc="Golem5.png" />
         <UnitImg imgTitle="6级" imgSrc="Golem6.png" />
         <UnitImg imgTitle="7级" imgSrc="Golem7.png" />
@@ -182,70 +182,70 @@ const tableExtraInfo = [
         <TimelineRow>14级戈仑石人的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>3 ~ 13级戈仑石人的升级时间减少。</TimelineRow>
+        <TimelineRow>3~13级戈仑石人的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
         <TimelineRow>在17本新增14级戈仑石人。</TimelineRow>
-        <TimelineRow>2、7 ~ 13级戈仑石人的升级时间减少。</TimelineRow>
+        <TimelineRow>2、7~13级戈仑石人的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>戈仑石人的训练时间由 5:00改为 4:20</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 13级戈仑石人的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~13级戈仑石人的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>11 ~ 12级戈仑石人的升级时间减少。</TimelineRow>
-        <TimelineRow>11 ~ 12级戈仑石人的升级费用降低。</TimelineRow>
+        <TimelineRow>11~12级戈仑石人的升级时间减少。</TimelineRow>
+        <TimelineRow>11~12级戈仑石人的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/03">
-        <TimelineRow>7 ~ 11级戈仑石人的生命值提升，小戈仑石人的数据没有变化，因此现在小石头人的生命值不再固定为大石头人的五分之一。</TimelineRow>
+        <TimelineRow>7~11级戈仑石人的生命值提升，小戈仑石人的数据没有变化，因此现在小石头人的生命值不再固定为大石头人的五分之一。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>新增16本，并在16本新增13级戈仑石人。</TimelineRow>
-        <TimelineRow>4 ~ 12级戈仑石人的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 5、11级戈仑石人的升级费用降低。</TimelineRow>
+        <TimelineRow>4~12级戈仑石人的升级时间减少。</TimelineRow>
+        <TimelineRow>2~5、11级戈仑石人的升级费用降低。</TimelineRow>
         <TimelineRow>天使治疗戈仑石人、小戈仑石人、戈仑冰人的几率降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
-        <TimelineRow>8 ~ 10级戈仑石人的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>8~10级戈仑石人的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>新增15本，并在15本新增12级戈仑石人。</TimelineRow>
-        <TimelineRow>5 ~ 11级戈仑石人的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>5~11级戈仑石人的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>2 ~ 4级戈仑石人的升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级戈仑石人的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/09/27">
         <TimelineRow>14本新增11级戈仑石人。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
-        <TimelineRow>2 ~ 6、8级戈仑石人的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 9级戈仑石人的升级费用降低。</TimelineRow>
+        <TimelineRow>2~6、8级戈仑石人的升级时间减少。</TimelineRow>
+        <TimelineRow>2~9级戈仑石人的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/10/12">
-        <TimelineRow>2 ~ 8级戈仑石人的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~8级戈仑石人的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/06/22">
         <TimelineRow>13本新增10级戈仑石人。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/03/30">
-        <TimelineRow>2 ~ 7级戈仑石人的升级费用降低。</TimelineRow>
+        <TimelineRow>2~7级戈仑石人的升级费用降低。</TimelineRow>
         <TimelineRow>天使治疗小戈仑石人的几率降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/09/11">
-        <TimelineRow>1 ~ 3级戈仑石人的伤害降低，5 ~ 9级戈仑石人的伤害提高。</TimelineRow>
-        <TimelineRow>8 ~ 9级戈仑石人爆炸后分裂的小戈仑石人从2个增加至3个。</TimelineRow>
-        <TimelineRow>1 ~ 3级小戈仑石人的生命值提高。</TimelineRow>
+        <TimelineRow>1~3级戈仑石人的伤害降低，5~9级戈仑石人的伤害提高。</TimelineRow>
+        <TimelineRow>8~9级戈仑石人爆炸后分裂的小戈仑石人从2个增加至3个。</TimelineRow>
+        <TimelineRow>1~3级小戈仑石人的生命值提高。</TimelineRow>
         <TimelineRow>现在小戈仑石人的每秒伤害固定为戈仑石人的五分之一。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/06/18">
         <TimelineRow>12本新增9级戈仑石人。</TimelineRow>
-        <TimelineRow>5 ~ 8级戈仑石人和小戈仑石人被摧毁时造成的伤害增加。</TimelineRow>
+        <TimelineRow>5~8级戈仑石人和小戈仑石人被摧毁时造成的伤害增加。</TimelineRow>
         <TimelineRow>戈仑石人被摧毁时造成伤害的半径从1.2格提升至1.5格。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/04/02">

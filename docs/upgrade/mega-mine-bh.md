@@ -103,7 +103,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2023/10/20">
-        <TimelineRow>3 ~ 10级巨型地雷的爆炸伤害降低。</TimelineRow>
+        <TimelineRow>3~10级巨型地雷的爆炸伤害降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/05/15">
         <TimelineRow>夜世界重做，建筑的数值重新平衡，伤害、生命值等数据有变化。</TimelineRow>

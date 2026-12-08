@@ -96,40 +96,40 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>4 ~ 8级骷髅法术的升级时间减少。</TimelineRow>
+        <TimelineRow>4~8级骷髅法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>法术的配置时间取消，但新增了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>3 ~ 5、8级骷髅法术的升级时间减少。</TimelineRow>
+        <TimelineRow>3~5、8级骷髅法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 8级骷髅法术的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~8级骷髅法术的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
         <TimelineRow>8级骷髅法术的升级时间减少。</TimelineRow>
         <TimelineRow>8级骷髅法术的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>4 ~ 8级骷髅法术的升级时间减少。</TimelineRow>
+        <TimelineRow>4~8级骷髅法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
         <TimelineRow>15本新增8级骷髅法术。</TimelineRow>
-        <TimelineRow>5 ~ 7级骷髅法术的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>5~7级骷髅法术的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>2 ~ 7级骷髅法术的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~7级骷髅法术的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/06/27">
-        <TimelineRow>1 ~ 6级骷髅法术可召唤的骷髅数量增加。</TimelineRow>
+        <TimelineRow>1~6级骷髅法术可召唤的骷髅数量增加。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>2 ~ 4级骷髅法术的升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级骷髅法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
-        <TimelineRow>2 ~ 4级骷髅法术的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 6级骷髅法术的升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级骷髅法术的升级费用降低。</TimelineRow>
+        <TimelineRow>2~6级骷髅法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/10/12">
         <TimelineRow>所有等级的骷髅法术可召唤的骷髅兵数量增加1个。</TimelineRow>
@@ -138,7 +138,7 @@ const tableExtraInfo = [
         <TimelineRow>7级骷髅法术召唤的骷髅兵数量从16个增加至17个。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/03/30">
-        <TimelineRow>2 ~ 3级骷髅法术的升级费用降低。</TimelineRow>
+        <TimelineRow>2~3级骷髅法术的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/12/09">
         <TimelineRow>13本新增7级骷髅法术。</TimelineRow>

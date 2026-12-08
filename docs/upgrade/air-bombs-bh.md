@@ -34,7 +34,7 @@ canonical: /upgrade/air-bombs-bh
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 3, 4 - 10" />
+    <BuildingNumRow title="大本等级" num="1-3, 4-10" />
     <BuildingNumRow title="建筑数量" num="    0,      1" />
 </BuildingNum>
 
@@ -95,7 +95,7 @@ const tableExtraInfo = [
 <Timeline>
     <TimelineItem date="2023/05/15">
         <TimelineRow>夜世界重做，建筑的数值重新平衡，伤害、生命值等数据有变化。</TimelineRow>
-        <TimelineRow>5 ~ 9级空中炸弹发射器的升级时间增加。</TimelineRow>
+        <TimelineRow>5~9级空中炸弹发射器的升级时间增加。</TimelineRow>
         <TimelineRow>夜世界10本推出，空中炸弹发射器可升至10级。</TimelineRow>
         <TimelineRow>为配合更小的地图，空中炸弹发射器的射程由8格降低到7.5格。</TimelineRow>
     </TimelineItem>

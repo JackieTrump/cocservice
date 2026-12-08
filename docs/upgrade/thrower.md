@@ -75,12 +75,12 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2026/01/28">
         <TimelineRow>所有等级巨矛投手的生命值提升。</TimelineRow>
-        <TimelineRow>2 ~ 4级巨矛投手的伤害提升。</TimelineRow>
+        <TimelineRow>2~4级巨矛投手的伤害提升。</TimelineRow>
         <TimelineRow>巨矛投手的移动速度由2格/秒 提升到2.25格/秒。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增4级巨矛投手。</TimelineRow>
-        <TimelineRow>2 ~ 3级巨矛投手的升级时间和升级费用减少。</TimelineRow>
+        <TimelineRow>2~3级巨矛投手的升级时间和升级费用减少。</TimelineRow>
         <TimelineRow>3级巨矛投手的生命值和每秒伤害增加。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/06/30">

@@ -30,7 +30,7 @@ canonical: /upgrade/multi-mortar-capital
 <SmallTitle>都城大本营的建筑数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num=" 1, 2, 3 - 10" />
+    <BuildingNumRow title="大本等级" num=" 1, 2, 3-10" />
     <BuildingNumRow title="建筑数量" num="    0, 1,      2" />
 </BuildingNum>
 
@@ -56,7 +56,7 @@ canonical: /upgrade/multi-mortar-capital
     <UnitProperty pKey="伤害类型" pValue="范围伤害" />
     <UnitProperty pKey="伤害半径" pValue="1.7格" />
     <UnitProperty pKey="攻击的目标" pValue="仅地面目标" />
-    <UnitProperty pKey="射程" pValue="3 ~ 10格" />
+    <UnitProperty pKey="射程" pValue="3~10格" />
     <UnitProperty pKey="攻速" pValue="7秒/轮<sup>*</sup>" />
 </UnitProperties>
 
@@ -96,7 +96,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2023/09/14">
-        <TimelineRow>2 ~ 5级都城多管迫击炮的每秒伤害降低。</TimelineRow>
+        <TimelineRow>2~5级都城多管迫击炮的每秒伤害降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/05/02">
         <TimelineRow>多管迫击炮随着部落都城玩法一同推出。</TimelineRow>

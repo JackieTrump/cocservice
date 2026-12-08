@@ -71,8 +71,8 @@ canonical: /upgrade/super-bowler
         <TimelineRow>9级超级巨石投手的每秒伤害和生命值增加。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/06/30">
-        <TimelineRow>7 ~ 9级超级巨石投手的生命值增加。</TimelineRow>
-        <TimelineRow>7 ~ 9级超级巨石投手的每秒伤害提升。</TimelineRow>
+        <TimelineRow>7~9级超级巨石投手的生命值增加。</TimelineRow>
+        <TimelineRow>7~9级超级巨石投手的每秒伤害提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>

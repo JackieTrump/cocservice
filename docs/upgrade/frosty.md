@@ -114,20 +114,20 @@ const tableExtraInfo = [
         <TimelineRow>8级冰牙的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/06/16">
-        <TimelineRow>在17本新增11 ~ 15级冰牙。</TimelineRow>
+        <TimelineRow>在17本新增11~15级冰牙。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 9级冰牙的升级费用降低。</TimelineRow>
+        <TimelineRow>2~9级冰牙的升级费用降低。</TimelineRow>
         <TimelineRow>小雪怪和小冰怪占据的人口数由3调整为1.</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 10级冰牙的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~10级冰牙的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>2、4 ~ 10级冰牙的升级费用降低。</TimelineRow>
+        <TimelineRow>2、4~10级冰牙的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>2 ~ 10级冰牙的升级费用降低。</TimelineRow>
+        <TimelineRow>2~10级冰牙的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，可解锁四个新宠物，冰牙是其中之一。</TimelineRow>

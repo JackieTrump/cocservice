@@ -37,7 +37,7 @@ canonical: /upgrade/dark-barracks
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 6, 7 - 18" />
+    <BuildingNumRow title="大本等级" num="1-6, 7-18" />
     <BuildingNumRow title="建筑数量" num="    0,      1" />
 </BuildingNum>
 
@@ -93,15 +93,15 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>10 ~ 11级暗黑训练营的升级时间减少。</TimelineRow>
+        <TimelineRow>10~11级暗黑训练营的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">  
         <TimelineRow>15本新增12级暗黑训练营，新兵种：烈焰熔炉。</TimelineRow>
-        <TimelineRow>10 ~ 11级暗黑训练营的升级费用降低。</TimelineRow>
+        <TimelineRow>10~11级暗黑训练营的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">  
-        <TimelineRow>5 ~ 11级暗黑训练营的升级时间减少。</TimelineRow>
-        <TimelineRow>8 ~ 9级暗黑训练营的升级费用降低。</TimelineRow>
+        <TimelineRow>5~11级暗黑训练营的升级时间减少。</TimelineRow>
+        <TimelineRow>8~9级暗黑训练营的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
         <TimelineRow>10级暗黑训练营的升级时间减少。</TimelineRow>
@@ -109,7 +109,7 @@ const tableExtraInfo = [
         <TimelineRow>14本新增11级暗黑训练营，新兵种：德鲁伊。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>1 ~ 4级暗黑训练营的升级费用减少。</TimelineRow>
+        <TimelineRow>1~4级暗黑训练营的升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">  
         <TimelineRow>13本新增10级暗黑训练营。</TimelineRow>
@@ -119,16 +119,16 @@ const tableExtraInfo = [
     <TimelineItem date="2022/10/10">
         <TimelineRow>两个训练营合并为一个，更新后的兵种训练时间等同于更新前两个训练营的训练时间。</TimelineRow>
         <TimelineRow>训练营升级时兵种可继续训练部队，但训练速度减半（训练时间翻倍）。</TimelineRow>
-        <TimelineRow>1 ~ 7级暗黑训练营的升级时间增加。</TimelineRow>
-        <TimelineRow>8 ~ 9级暗黑训练营的升级时间减少。</TimelineRow>
-        <TimelineRow>1 ~ 9级暗黑训练营的升级费用增加。</TimelineRow>
+        <TimelineRow>1~7级暗黑训练营的升级时间增加。</TimelineRow>
+        <TimelineRow>8~9级暗黑训练营的升级时间减少。</TimelineRow>
+        <TimelineRow>1~9级暗黑训练营的升级费用增加。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>1 ~ 6级暗黑训练营的升级费用降低。</TimelineRow>
+        <TimelineRow>1~6级暗黑训练营的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>所有等级暗黑训练营的升级费用降低。</TimelineRow>
-        <TimelineRow>1 ~ 4、8级暗黑训练营的升级费时间减少。</TimelineRow>
+        <TimelineRow>1~4、8级暗黑训练营的升级费时间减少。</TimelineRow>
     </TimelineItem>
      <TimelineItem date="2020/06/22">
         <TimelineRow>12本新增9级暗黑训练营。</TimelineRow>

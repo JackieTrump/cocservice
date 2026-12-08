@@ -67,7 +67,7 @@ canonical: /upgrade/super-archer
         <TimelineRow>18本新增14级弓箭手，超级部队的等级也相应更新。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/01/28">
-        <TimelineRow>10 ~ 13级超级弓箭手的生命值提升。</TimelineRow>
+        <TimelineRow>10~13级超级弓箭手的生命值提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
@@ -76,7 +76,7 @@ canonical: /upgrade/super-archer
         <TimelineRow>17本新增13级弓箭手，超级部队的等级也相应更新。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/02/27">
-        <TimelineRow>11 ~ 12级超级弓箭手的生命值降低。</TimelineRow>
+        <TimelineRow>11~12级超级弓箭手的生命值降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，并在16本新增12级弓箭手，超级部队的等级也相应更新。</TimelineRow>

@@ -32,7 +32,7 @@ canonical: /upgrade/dark-elixir-drill
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 6, 7, 8, 9 - 18" />
+    <BuildingNumRow title="大本等级" num="1-6, 7, 8, 9-18" />
     <BuildingNumRow title="建筑数量" num="    0, 1, 2,      3" />
 </BuildingNum>
 
@@ -108,14 +108,14 @@ const tableExtraInfo = [
         <TimelineRow>新增11级暗黑重油钻井，16本可解锁。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>9 ~ 10级暗黑重油钻井的升级时间减少。</TimelineRow>
+        <TimelineRow>9~10级暗黑重油钻井的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>1 ~ 5、7 ~ 10级暗黑重油钻井的升级费用降低。</TimelineRow>
-        <TimelineRow>7 ~ 10级暗黑重油钻井的升级时间减少。</TimelineRow>       
+        <TimelineRow>1~5、7~10级暗黑重油钻井的升级费用降低。</TimelineRow>
+        <TimelineRow>7~10级暗黑重油钻井的升级时间减少。</TimelineRow>       
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>1 ~ 6、9级暗黑重油钻井的升级时间减少。</TimelineRow>
+        <TimelineRow>1~6、9级暗黑重油钻井的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/09/09">
         <TimelineRow>超级充能推出，暗黑重油钻井是第一批可以充能的建筑之一。</TimelineRow>
@@ -134,7 +134,7 @@ const tableExtraInfo = [
         <TimelineRow>9本（之前是10本）即可建造第3个暗黑重油钻井。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/04/02">
-        <TimelineRow>2 ~ 7级暗黑重油钻井的升级费用降低。</TimelineRow>
+        <TimelineRow>2~7级暗黑重油钻井的升级费用降低。</TimelineRow>
         <TimelineRow>所有等级暗黑重油钻井的升级时间减少。</TimelineRow>       
     </TimelineItem>
     <TimelineItem :historyBottom="true" />

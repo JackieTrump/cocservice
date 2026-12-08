@@ -67,7 +67,7 @@ canonical: /upgrade/sneaky-goblin
         <TimelineRow>15本新增9级哥布林，超级部队的等级也相应更新。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/06/27">
-        <TimelineRow>7 ~ 8级隐秘哥布林的每秒伤害降低。</TimelineRow>
+        <TimelineRow>7~8级隐秘哥布林的每秒伤害降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/12/07">
         <TimelineRow>超级部队的有效时间从7天缩短为3天。</TimelineRow>

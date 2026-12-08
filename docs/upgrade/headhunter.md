@@ -81,22 +81,22 @@ const tableExtraInfo = [
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 3级英雄猎手的升级时间减少。</TimelineRow>
+        <TimelineRow>2~3级英雄猎手的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>英雄猎手的训练时间由 1:00改为 0:50</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 3级英雄猎手的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~3级英雄猎手的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
-        <TimelineRow>2 ~ 3级英雄猎手的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~3级英雄猎手的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>2 ~ 3级英雄猎手的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~3级英雄猎手的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/29">
-        <TimelineRow>1 ~ 3级英雄猎手的每秒伤害从108/120/132降至105/115/125。</TimelineRow>
+        <TimelineRow>1~3级英雄猎手的每秒伤害从108/120/132降至105/115/125。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
     <TimelineRow>修复了英雄猎手的淬毒效果持续时间计时不太准确的问题。</TimelineRow>

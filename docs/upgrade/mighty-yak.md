@@ -94,21 +94,21 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 15级大牦的升级费用降低。</TimelineRow>
+        <TimelineRow>2~15级大牦的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 15级大牦的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~15级大牦的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>2 ~ 13级大牦的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 15级大牦的升级费用降低。</TimelineRow>
+        <TimelineRow>2~13级大牦的升级时间减少。</TimelineRow>
+        <TimelineRow>2~15级大牦的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>4 ~ 10级大牦的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 15级大牦的升级费用降低。</TimelineRow>
+        <TimelineRow>4~10级大牦的升级时间减少。</TimelineRow>
+        <TimelineRow>2~15级大牦的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
-        <TimelineRow>15本新增11 ~ 15级大牦。</TimelineRow>
+        <TimelineRow>15本新增11~15级大牦。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/09/27">
         <TimelineRow>移除了大牦攻击时的溅射伤害。</TimelineRow>

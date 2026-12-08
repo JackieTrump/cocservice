@@ -69,7 +69,7 @@ canonical: /upgrade/super-barbarian
         <TimelineRow>12级超级野蛮人的每秒伤害减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/02/27">
-        <TimelineRow>10 ~ 12级超级野蛮人的生命值减少。</TimelineRow>
+        <TimelineRow>10~12级超级野蛮人的生命值减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，并在16本新增12级野蛮人，超级部队的等级也相应更新。</TimelineRow>

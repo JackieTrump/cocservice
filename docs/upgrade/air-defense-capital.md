@@ -32,7 +32,7 @@ canonical: /upgrade/air-defense-capital
 <SmallTitle>都城大本营的建筑数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 10" />
+    <BuildingNumRow title="大本等级" num="1-10" />
     <BuildingNumRow title="建筑数量" num="     4" />
 </BuildingNum>
 

@@ -95,19 +95,19 @@ const tableExtraInfo = [
         <TimelineRow>所有等级猛蜥的生命值提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/11/17">
-        <TimelineRow>17本新增11 ~ 15级猛蜥。</TimelineRow>
+        <TimelineRow>17本新增11~15级猛蜥。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 9级猛蜥的升级费用降低。</TimelineRow>
+        <TimelineRow>2~9级猛蜥的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 10级猛蜥的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~10级猛蜥的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>2 ~ 10级猛蜥的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~10级猛蜥的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>2 ~ 10级猛蜥的升级费用降低。</TimelineRow>
+        <TimelineRow>2~10级猛蜥的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/12/12">
         <TimelineRow>猛蜥寻找目标的范围增加0.5格，让它比较不会忽略附近的单位和英雄。</TimelineRow>

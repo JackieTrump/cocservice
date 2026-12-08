@@ -35,7 +35,7 @@ canonical: /upgrade/spell-tower
 <SmallTitle>各大本等级的法术塔数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 14, 15 - 18" />
+    <BuildingNumRow title="大本等级" num="1-14, 15-18" />
     <BuildingNumRow title="建筑数量" num="     0,       2" />
 </BuildingNum>
 
@@ -79,7 +79,7 @@ canonical: /upgrade/spell-tower
 <SmallTitle>各大本等级的法术塔数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 14, 15 - 18" />
+    <BuildingNumRow title="大本等级" num="1-14, 15-18" />
     <BuildingNumRow title="建筑数量" num="     0,       2" />
 </BuildingNum>
 
@@ -120,7 +120,7 @@ canonical: /upgrade/spell-tower
 <SmallTitle>各大本等级的法术塔数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 14, 15 - 18" />
+    <BuildingNumRow title="大本等级" num="1-14, 15-18" />
     <BuildingNumRow title="建筑数量" num="     0,       2" />
 </BuildingNum>
 
@@ -158,7 +158,7 @@ canonical: /upgrade/spell-tower
 <SmallTitle>各大本等级的法术塔数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 14, 15 - 18" />
+    <BuildingNumRow title="大本等级" num="1-14, 15-18" />
     <BuildingNumRow title="建筑数量" num="     0,       2" />
 </BuildingNum>
 
@@ -223,14 +223,14 @@ const tableExtraInfo = [
         <TimelineRow>3级法术塔的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>1 ~ 3级法术塔的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>1~3级法术塔的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>1 ~ 3级法术塔的升级费用降低。</TimelineRow>
+        <TimelineRow>1~3级法术塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>1 ~ 3级法术塔的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 3级法术塔的升级费用降低。</TimelineRow>
+        <TimelineRow>1~3级法术塔的升级时间减少。</TimelineRow>
+        <TimelineRow>2~3级法术塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>狂暴法术塔的法术范围从6格减少至5格。</TimelineRow>

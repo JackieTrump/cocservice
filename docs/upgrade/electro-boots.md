@@ -104,7 +104,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>15 ~ 27级雷电战靴对英雄的每秒回血值减小。</TimelineRow>
+        <TimelineRow>15~27级雷电战靴对英雄的每秒回血值减小。</TimelineRow>
         <TimelineRow>所有等级雷电战靴的光环伤害降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/12/11">

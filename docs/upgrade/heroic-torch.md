@@ -95,7 +95,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2026/01/12">
-        <TimelineRow>1 ~ 27级英雄火炬的持续时间、减伤比例、英雄回血增加值、英雄每秒伤害增加值、英雄生命值增加值提升。</TimelineRow>
+        <TimelineRow>1~27级英雄火炬的持续时间、减伤比例、英雄回血增加值、英雄每秒伤害增加值、英雄生命值增加值提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
         <TimelineRow>现在大守护者自身可以享受到英雄火炬的全部加成效果了。在此之前，大守护者只能享受到装备的减伤效果，不能享受其加速效果。</TimelineRow>

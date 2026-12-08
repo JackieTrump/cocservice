@@ -45,7 +45,7 @@ canonical: /upgrade/lightning-spell-capital
 
 <Timeline>
     <TimelineItem date="2023/09/14">
-        <TimelineRow>1 ~ 5级雷电法术的伤害增加25.</TimelineRow>
+        <TimelineRow>1~5级雷电法术的伤害增加25.</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/05/02">
         <TimelineRow>雷电法术随着部落都城玩法一同推出。</TimelineRow>

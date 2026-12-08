@@ -76,7 +76,7 @@ canonical: /upgrade/bag-of-frostmites-temp
         <TimelineRow>这次推出后，该法术改为6本解锁，而不是8本。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/21">
-        <TimelineRow>10 ~ 11级袋装小冰怪可生成的小冰怪数量由17/18减少到16/16.</TimelineRow>
+        <TimelineRow>10~11级袋装小冰怪可生成的小冰怪数量由17/18减少到16/16.</TimelineRow>
         <TimelineRow>袋装小冰怪生成小冰怪的间隔时间缩短。</TimelineRow>
         <TimelineRow>袋装小冰怪的持续时间整体缩短1秒，减速比例由50%降低至30%.</TimelineRow>
     </TimelineItem>

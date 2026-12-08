@@ -25,18 +25,18 @@ canonical: /upgrade/skeleton-trap
 
 <Panel>
     <UnitImgGroup title="地面模式" :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 2级" imgSrc="Skeleton_Trap1.png" />
-        <UnitImg imgTitle="3 - 4级" imgSrc="Skeleton_Trap3.png" />
+        <UnitImg imgTitle="1-2级" imgSrc="Skeleton_Trap1.png" />
+        <UnitImg imgTitle="3-4级" imgSrc="Skeleton_Trap3.png" />
         <UnitImg imgTitle="5级" imgSrc="Skeleton_Trap5.png" />
     </UnitImgGroup>
     <UnitImgGroup title="空中模式" :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 2级" imgSrc="Skeleton_Trap1_Air.png" />
-        <UnitImg imgTitle="3 - 4级" imgSrc="Skeleton_Trap3_Air.png" />
+        <UnitImg imgTitle="1-2级" imgSrc="Skeleton_Trap1_Air.png" />
+        <UnitImg imgTitle="3-4级" imgSrc="Skeleton_Trap3_Air.png" />
         <UnitImg imgTitle="5级" imgSrc="Skeleton_Trap5_Air.png" />
     </UnitImgGroup>
     <UnitImgGroup title="未重新布置" :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 2级" imgSrc="Skeleton_Trap1_unarmed.png" />
-        <UnitImg imgTitle="3 - 4级" imgSrc="Skeleton_Trap3_unarmed.png" />
+        <UnitImg imgTitle="1-2级" imgSrc="Skeleton_Trap1_unarmed.png" />
+        <UnitImg imgTitle="3-4级" imgSrc="Skeleton_Trap3_unarmed.png" />
         <UnitImg imgTitle="5级" imgSrc="Skeleton_Trap5_unarmed.png" />
     </UnitImgGroup>
 </Panel>
@@ -44,7 +44,7 @@ canonical: /upgrade/skeleton-trap
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 7, 8 - 9, 10 - 13, 14 - 18" />
+    <BuildingNumRow title="大本等级" num="1-7, 8-9, 10-13, 14-18" />
     <BuildingNumRow title="建筑数量" num="    0,     2,       3,       4" />
 </BuildingNum>
 
@@ -150,21 +150,21 @@ const tableExtraInfo = [
         <TimelineRow>18本推出，并在18本新增5级骷髅陷阱。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>3 ~ 4级骷髅陷阱的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 4级骷髅陷阱的升级费用降低。</TimelineRow>
+        <TimelineRow>3~4级骷髅陷阱的升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级骷髅陷阱的升级费用降低。</TimelineRow>
         <TimelineRow>对地模式的骷髅陷阱召唤出的骷髅占用的人口数由2调整为1，现在对空和对地骷髅的人口数统一为1了。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>所有等级骷髅陷阱的升级费用降低。</TimelineRow>
-        <TimelineRow>3 ~ 4级骷髅陷阱的升级时间减少。</TimelineRow>
+        <TimelineRow>3~4级骷髅陷阱的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>3 ~ 4级骷髅陷阱的升级费用降低。</TimelineRow>
+        <TimelineRow>3~4级骷髅陷阱的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>14本推出，并在14本新解锁一个骷髅陷阱。</TimelineRow>
-        <TimelineRow>2 ~ 4级骷髅陷阱的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 3级骷髅陷阱的升级费用降低。</TimelineRow>
+        <TimelineRow>2~4级骷髅陷阱的升级时间减少。</TimelineRow>
+        <TimelineRow>2~3级骷髅陷阱的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/12/09">
         <TimelineRow>13本推出，并在13本新增4级搜空地雷。</TimelineRow>

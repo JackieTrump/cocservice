@@ -94,20 +94,20 @@ const tableExtraInfo = [
         <TimelineRow>攻城机器的建造时间被取消。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 5级攻城气球的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~5级攻城气球的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
         <TimelineRow>5级攻城气球的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>2 ~ 5级攻城气球的升级时间减少。</TimelineRow>
+        <TimelineRow>2~5级攻城气球的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
         <TimelineRow>15本新增5级攻城气球。</TimelineRow>
-        <TimelineRow>2 ~ 4级攻城气球的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级攻城气球的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>2 ~ 4级攻城气球的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级攻城气球的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/10/12">
         <TimelineRow>如果您没有部署攻城机器，当其他军队都被消灭后，战斗不再会自动结束。</TimelineRow>

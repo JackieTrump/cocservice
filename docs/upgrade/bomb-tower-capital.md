@@ -29,7 +29,7 @@ canonical: /upgrade/bomb-tower-capital
 <SmallTitle>都城大本营的建筑数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num=" 1, 2, 3 - 10" />
+    <BuildingNumRow title="大本等级" num=" 1, 2, 3-10" />
     <BuildingNumRow title="建筑数量" num="    0, 1,   2" />
 </BuildingNum>
 
@@ -95,7 +95,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2023/09/14">
-        <TimelineRow>2 ~ 5级都城炸弹塔的每秒伤害降低。</TimelineRow>
+        <TimelineRow>2~5级都城炸弹塔的每秒伤害降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/05/02">
         <TimelineRow>炸弹塔随着部落都城玩法一同推出。</TimelineRow>

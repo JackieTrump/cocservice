@@ -91,8 +91,8 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2023/05/15">
-        <TimelineRow>1级和3级建筑大师大本营的生命值增加，4 ~ 9级建筑大师大本营的生命值减少。</TimelineRow>
-        <TimelineRow>5 ~ 9级建筑大师大本营的资源储量增加。</TimelineRow>
+        <TimelineRow>1级和3级建筑大师大本营的生命值增加，4~9级建筑大师大本营的生命值减少。</TimelineRow>
+        <TimelineRow>5~9级建筑大师大本营的资源储量增加。</TimelineRow>
         <TimelineRow>新增10级建筑大师大本营。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/06/18">

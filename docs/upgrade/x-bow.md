@@ -77,7 +77,7 @@ canonical: /upgrade/x-bow
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 8, 9, 10, 11 - 18" />
+    <BuildingNumRow title="大本等级" num="1-8, 9, 10, 11-18" />
     <BuildingNumRow title="建筑数量" num="    0, 2,  3,       4" />
 </BuildingNum>
 
@@ -151,12 +151,12 @@ const tableExtraInfo = [
         <TimelineRow>12级 X 连弩的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>7 ~ 11级 X 连弩的升级时间减少。</TimelineRow>
+        <TimelineRow>7~11级 X 连弩的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
         <TimelineRow>8级 X 连弩的升级费用和升级时间增加。</TimelineRow>
-        <TimelineRow>1 ~ 2、5 ~ 7、9 ~ 11级 X 连弩的升级时间减少。</TimelineRow>
-        <TimelineRow>2、6 ~ 7、10 ~ 11级 X 连弩的升级费用降低。</TimelineRow>
+        <TimelineRow>1~2、5~7、9~11级 X 连弩的升级时间减少。</TimelineRow>
+        <TimelineRow>2、6~7、10~11级 X 连弩的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>17本新增12级 X 连弩。</TimelineRow>
@@ -164,42 +164,42 @@ const tableExtraInfo = [
         <TimelineRow>8级 X 连弩的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>1 ~ 11级 X 连弩的升级时间减少。</TimelineRow>
-        <TimelineRow>6 ~ 11级 X 连弩的升级费用降低。</TimelineRow>
+        <TimelineRow>1~11级 X 连弩的升级时间减少。</TimelineRow>
+        <TimelineRow>6~11级 X 连弩的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/09/09">
         <TimelineRow>超级充能推出，X 连弩是第一批可以充能的建筑之一。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>9 ~ 10级 X 连弩的升级时间减少。</TimelineRow>
+        <TimelineRow>9~10级 X 连弩的升级时间减少。</TimelineRow>
         <TimelineRow>10级 X 连弩的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/03">
-        <TimelineRow>4 ~ 9级 X 连弩的每秒伤害降低。</TimelineRow>
+        <TimelineRow>4~9级 X 连弩的每秒伤害降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，并在16本新增11级 X 连弩。</TimelineRow>
-        <TimelineRow>9 ~ 10级 X 连弩的升级时间减少。</TimelineRow>
+        <TimelineRow>9~10级 X 连弩的升级时间减少。</TimelineRow>
         <TimelineRow>4、5、9级 X 连弩的升级费用降低。</TimelineRow>
-        <TimelineRow>6 ~ 10级 X 连弩的生命值减少。</TimelineRow>
-        <TimelineRow>7 ~ 10级 X 连弩的每秒伤害降低。</TimelineRow>
+        <TimelineRow>6~10级 X 连弩的生命值减少。</TimelineRow>
+        <TimelineRow>7~10级 X 连弩的每秒伤害降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/09/28">
-        <TimelineRow>4 ~ 9级 X 连弩的每秒伤害降低。</TimelineRow>
+        <TimelineRow>4~9级 X 连弩的每秒伤害降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
-        <TimelineRow>6 ~ 8级 X 连弩的升级时间减少。</TimelineRow>
-        <TimelineRow>6 ~ 8级 X 连弩的升级费用降低。</TimelineRow>
+        <TimelineRow>6~8级 X 连弩的升级时间减少。</TimelineRow>
+        <TimelineRow>6~8级 X 连弩的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增10级 X 连弩。</TimelineRow>
-        <TimelineRow>4 ~ 9级 X 连弩的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>4~9级 X 连弩的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/06/27">
-        <TimelineRow>6 ~ 7级 X 连弩的伤害降低。</TimelineRow>
+        <TimelineRow>6~7级 X 连弩的伤害降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>2 ~ 7级 X 连弩的升级费用降低。</TimelineRow>
+        <TimelineRow>2~7级 X 连弩的升级费用降低。</TimelineRow>
         <TimelineRow>4级 X 连弩的升级时间减少。</TimelineRow>
     </TimelineItem>
         <TimelineItem date="2021/09/27">
@@ -209,7 +209,7 @@ const tableExtraInfo = [
         <TimelineRow>X 连弩“陆空兼顾模式”的射程提升0.5格，从11.0格调整为11.5格。注：刚更新的时候游戏内的射程数据不会显示小数位，因此 X 连弩的射程仍会显示为11，但其实际射程为11.5，后来的版本支持显示小数位，也就没有这个问题了。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
-        <TimelineRow>1 ~ 5级 X 连弩的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>1~5级 X 连弩的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/12/07">
         <TimelineRow>13本新增8级 X 连弩。</TimelineRow>
@@ -218,8 +218,8 @@ const tableExtraInfo = [
         <TimelineRow>13本推出，并在13本新增7级 X 连弩。</TimelineRow>
     </TimelineItem>
         <TimelineItem date="2019/04/02">
-        <TimelineRow>1 ~ 5级 X 连弩的升级费用降低。</TimelineRow>
-        <TimelineRow>1 ~ 2级 X 连弩的升级时间减少。</TimelineRow>
+        <TimelineRow>1~5级 X 连弩的升级费用降低。</TimelineRow>
+        <TimelineRow>1~2级 X 连弩的升级时间减少。</TimelineRow>
         <TimelineRow>玩家上线后，X 连弩的弹药将自动被填充，填充不再需要花费圣水。然而，如果玩家不上线，X 连弩的弹药就不会被填充，所以你仍然可以攻击到 x 连弩的弹药用完的村庄。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/02/22">

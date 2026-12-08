@@ -85,13 +85,13 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 10级灵狐的升级费用降低。</TimelineRow>
+        <TimelineRow>2~10级灵狐的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 10级灵狐的升级费用降低。</TimelineRow>
+        <TimelineRow>2~10级灵狐的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/03/26">
-        <TimelineRow>1 ~ 10级灵狐的隐身效果冷却时间由5秒增加到6秒。</TimelineRow>
+        <TimelineRow>1~10级灵狐的隐身效果冷却时间由5秒增加到6秒。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/02/27">
         <TimelineRow>移除了灵狐进行攻击时的冰霜视觉效果。</TimelineRow>

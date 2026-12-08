@@ -32,7 +32,7 @@ canonical: /upgrade/pet-house
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 13, 14 - 17" />
+    <BuildingNumRow title="大本等级" num="1-13, 14-17" />
     <BuildingNumRow title="建筑数量" num="     0,       1" />
 </BuildingNum>
 
@@ -97,33 +97,33 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>1 ~ 10级战宠小屋的升级时间减少。</TimelineRow>
+        <TimelineRow>1~10级战宠小屋的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
         <TimelineRow>17本新增11级战宠小屋，可解锁新战宠：阿啾。</TimelineRow>
-        <TimelineRow>1 ~ 10级战宠小屋的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>1~10级战宠小屋的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">  
-        <TimelineRow>1 ~ 10级战宠小屋的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>1~10级战宠小屋的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>1 ~ 8级战宠小屋的升级时间减少。</TimelineRow>
-        <TimelineRow>3 ~ 8级战宠小屋的升级费用降低。</TimelineRow>
+        <TimelineRow>1~8级战宠小屋的升级时间减少。</TimelineRow>
+        <TimelineRow>3~8级战宠小屋的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/04/17">
         <TimelineRow>16本新增10级战宠小屋，可解锁新战宠：愤怒水母。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，并在16本新增9级战宠小屋，可解锁新战宠：灵狐。</TimelineRow>
-        <TimelineRow>1 ~ 8级战宠小屋的升级费用减少。</TimelineRow>
+        <TimelineRow>1~8级战宠小屋的升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/12/12">
         <TimelineRow>战宠小屋升级时战宠可继续升级。</TimelineRow>
-        <TimelineRow>1 ~ 5级战宠小屋的升级费用降低。</TimelineRow>
+        <TimelineRow>1~5级战宠小屋的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>15本推出，并在15本新增5 ~ 8级战宠小屋，可解锁四种新战宠。</TimelineRow>
-        <TimelineRow>1 ~ 4级战宠小屋的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>15本推出，并在15本新增5~8级战宠小屋，可解锁四种新战宠。</TimelineRow>
+        <TimelineRow>1~4级战宠小屋的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>14本推出，新建筑：战宠小屋，可解锁四种新战宠。</TimelineRow>

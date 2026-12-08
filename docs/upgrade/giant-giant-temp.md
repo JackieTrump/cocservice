@@ -74,7 +74,7 @@ canonical: /upgrade/giant-giant-temp
 </UnitTable>
 
 \* 1 - 3级的霸天巨人不能直接训练，需要在活动期间摧毁对手的兵营或者使用弓箭女皇的动作人偶装备才能获得。<br>
-\# 11 - 15级霸天巨人只能在活动期间训练。
+\# 11-15级霸天巨人只能在活动期间训练。
 
 <SmallTitle>更新历史</SmallTitle>
 
@@ -84,7 +84,7 @@ canonical: /upgrade/giant-giant-temp
         <TimelineRow>与上次推出时相比，大守护者对霸天巨人的跟随权重降低，天鹰火炮对霸天巨人的攻击权重降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/04/14">
-        <TimelineRow>14 ~ 15级霸天巨人的每秒伤害和生命值降低。</TimelineRow>
+        <TimelineRow>14~15级霸天巨人的每秒伤害和生命值降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/04/08">
         <TimelineRow>该兵种第1次推出，有效期至2025/04/29.</TimelineRow>

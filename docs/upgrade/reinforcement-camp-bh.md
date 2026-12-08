@@ -16,7 +16,7 @@ canonical: /upgrade/reinforcement-camp-bh
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 5, 6 - 8, 9 - 10" />
+    <BuildingNumRow title="大本等级" num="1-5, 6-8, 9-10" />
     <BuildingNumRow title="建筑数量" num="0, 1, 2" />
     <BuildingNumRow title="第一区域的建筑数量上限" num="\, 0, 0" />
     <BuildingNumRow title="第二区域的建筑数量上限" num="\, 1, 2" />

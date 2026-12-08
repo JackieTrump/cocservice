@@ -17,9 +17,9 @@ canonical: /upgrade/miner
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 2级" imgSrc="Miner1.png" />
-        <UnitImg imgTitle="3 - 4级" imgSrc="Miner3.png" />
-        <UnitImg imgTitle="5 - 6级" imgSrc="Miner5.png" />
+        <UnitImg imgTitle="1-2级" imgSrc="Miner1.png" />
+        <UnitImg imgTitle="3-4级" imgSrc="Miner3.png" />
+        <UnitImg imgTitle="5-6级" imgSrc="Miner5.png" />
         <UnitImg imgTitle="7级" imgSrc="Miner7.png" />
         <UnitImg imgTitle="8级" imgSrc="Miner8.png" />
         <UnitImg imgTitle="9级" imgSrc="Miner9.png" />
@@ -99,25 +99,25 @@ const tableExtraInfo = [
         <TimelineRow>11级掘地矿工的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>4 ~ 10级掘地矿工的升级时间减少。</TimelineRow>
+        <TimelineRow>4~10级掘地矿工的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/06/30">
-        <TimelineRow>8 ~ 11级掘地矿工的生命值增加。</TimelineRow>
-        <TimelineRow>10 ~ 11级掘地矿工的每秒伤害提升。</TimelineRow>
+        <TimelineRow>8~11级掘地矿工的生命值增加。</TimelineRow>
+        <TimelineRow>10~11级掘地矿工的每秒伤害提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>4 ~ 10级掘地矿工的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 4、6 ~ 10级掘地矿工的升级费用降低。</TimelineRow>
+        <TimelineRow>4~10级掘地矿工的升级时间减少。</TimelineRow>
+        <TimelineRow>2~4、6~10级掘地矿工的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>17本新增11级掘地矿工。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 10级掘地矿工的升级时间减少。</TimelineRow>
-        <TimelineRow>5 ~ 10级掘地矿工的升级费用降低。</TimelineRow>
+        <TimelineRow>2~10级掘地矿工的升级时间减少。</TimelineRow>
+        <TimelineRow>5~10级掘地矿工的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
         <TimelineRow>6、8、9级掘地矿工的升级时间减少。</TimelineRow>
@@ -125,32 +125,32 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，同时在16本新增10级掘地矿工。</TimelineRow>
-        <TimelineRow>2 ~ 3、5 ~ 9级掘地矿工的升级时间减少。</TimelineRow>
+        <TimelineRow>2~3、5~9级掘地矿工的升级时间减少。</TimelineRow>
         <TimelineRow>8级掘地矿工的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
-        <TimelineRow>6 ~ 7级掘地矿工的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>6~7级掘地矿工的升级费用和升级时间减少。</TimelineRow>
     <TimelineRow>9级掘地矿工的生命值由1200提升到1250。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/12/12">
         <TimelineRow>地下单位于地面上行走（不包含进攻半身冒出地面）的移动速度降低30%，会影响防守时的掘地矿工和参观村庄时在兵营等地方看到的地下单位。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>2 ~ 8级掘地矿工的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~8级掘地矿工的升级费用和升级时间减少。</TimelineRow>
         <TimelineRow>15本推出，并在15本新增9级掘地矿工。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>2 ~ 7级掘地矿工的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 6级掘地矿工的升级时间减少。</TimelineRow>
+        <TimelineRow>2~7级掘地矿工的升级费用降低。</TimelineRow>
+        <TimelineRow>2~6级掘地矿工的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/09/27">
         <TimelineRow>14本新增8级掘地矿工。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
-        <TimelineRow>2 ~ 5级掘地矿工的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~5级掘地矿工的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/03/30">
-        <TimelineRow>2 ~ 3级掘地矿工的升级费用降低。</TimelineRow>
+        <TimelineRow>2~3级掘地矿工的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/12/09">
         <TimelineRow>13本新增7级掘地矿工。</TimelineRow>

@@ -73,33 +73,33 @@ const tableExtraInfo = [
         <TimelineRow>法术的配置时间取消，但新增了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2、4 ~ 4级急速法术的升级时间减少。</TimelineRow>
+        <TimelineRow>2、4~4级急速法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>17本新增6级急速法术。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>3 ~ 5级急速法术的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 5级急速法术的升级费用降低。</TimelineRow>
+        <TimelineRow>3~5级急速法术的升级时间减少。</TimelineRow>
+        <TimelineRow>2~5级急速法术的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>4 ~ 5级急速法术的升级时间减少。</TimelineRow>
+        <TimelineRow>4~5级急速法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>2级急速法术的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>3 ~ 5级急速法术的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>3~5级急速法术的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>2 ~ 5级急速法术的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 4级急速法术的升级时间减少。</TimelineRow>
+        <TimelineRow>2~5级急速法术的升级费用降低。</TimelineRow>
+        <TimelineRow>2~4级急速法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
-        <TimelineRow>2 ~ 4级急速法术的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级急速法术的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/12/09">
-        <TimelineRow>2 ~ 5级急速法术的配置费用提高。</TimelineRow>
+        <TimelineRow>2~5级急速法术的配置费用提高。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/06/18">
         <TimelineRow>11本新增5级急速法术。</TimelineRow>

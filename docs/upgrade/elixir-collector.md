@@ -40,7 +40,7 @@ canonical: /upgrade/elixir-collector
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1, 2, 3, 4, 5, 6 - 8, 9 - 18" />
+    <BuildingNumRow title="大本等级" num="1, 2, 3, 4, 5, 6-8, 9-18" />
     <BuildingNumRow title="建筑数量" num="1, 2, 3, 4, 5,     6,      7" />
 </BuildingNum>
 
@@ -122,20 +122,20 @@ const tableExtraInfo = [
         <TimelineRow>新增17级圣水收集器，16本可解锁。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>14 ~ 15级圣水收集器的升级时间减少。</TimelineRow>
+        <TimelineRow>14~15级圣水收集器的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/06/16">
-        <TimelineRow>1 ~ 8级圣水收集器的生命值减少。</TimelineRow>
+        <TimelineRow>1~8级圣水收集器的生命值减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>1 ~ 16级圣水收集器的升级时间减少。</TimelineRow>
+        <TimelineRow>1~16级圣水收集器的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>2 ~ 10级圣水收集器的升级时间减少。</TimelineRow>
+        <TimelineRow>2~10级圣水收集器的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>6、7、9级圣水收集器的升级时间减少。</TimelineRow>
-        <TimelineRow>11 ~ 12级圣水收集器的升级费用降低。</TimelineRow>
+        <TimelineRow>11~12级圣水收集器的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/09/09">
         <TimelineRow>超级充能推出，圣水收集器是第一批可以充能的建筑之一。</TimelineRow>
@@ -153,15 +153,15 @@ const tableExtraInfo = [
         <TimelineRow>5级圣水收集器的升级费用从3500减少到3000，与5级金矿的升级费用相同（现在这两座建筑每一等级的升级费用都保持一致）</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
-        <TimelineRow>1 ~ 4级的圣水收集器/金矿的容量加倍，3小时不再能填满这些采集器。</TimelineRow>
-        <TimelineRow>10 ~ 14级圣水收集器的升级费用降低。</TimelineRow>
-        <TimelineRow>3 ~ 6、12 ~ 14级圣水收集器的升级时间减少。</TimelineRow>
+        <TimelineRow>1~4级的圣水收集器/金矿的容量加倍，3小时不再能填满这些采集器。</TimelineRow>
+        <TimelineRow>10~14级圣水收集器的升级费用降低。</TimelineRow>
+        <TimelineRow>3~6、12~14级圣水收集器的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/03/30">
         <TimelineRow>新增14级圣水收集器，11级大本营可解锁。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/04/02">
-        <TimelineRow>包含大量降低发展成本和提高发展速度的调整，其中7 ~ 13级圣水收集器的升级时间减少。</TimelineRow>
+        <TimelineRow>包含大量降低发展成本和提高发展速度的调整，其中7~13级圣水收集器的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

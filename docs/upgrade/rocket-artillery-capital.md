@@ -27,7 +27,7 @@ canonical: /upgrade/rocket-artillery-capital
 <SmallTitle>都城大本营的建筑数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 4, 5 - 7, 8 - 10" />
+    <BuildingNumRow title="大本等级" num="1-4, 5-7, 8-10" />
     <BuildingNumRow title="建筑数量" num="    0,     1,      2" />
 </BuildingNum>
 
@@ -52,7 +52,7 @@ canonical: /upgrade/rocket-artillery-capital
     <UnitProperty pKey="伤害类型" pValue="范围伤害" />
     <UnitProperty pKey="伤害半径" pValue="2格" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
-    <UnitProperty pKey="射程" pValue="3 ~ 12格" />
+    <UnitProperty pKey="射程" pValue="3~12格" />
     <UnitProperty pKey="攻速" pValue="4秒/次" />
 </UnitProperties>
 
@@ -90,7 +90,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2023/09/14">
-        <TimelineRow>2 ~ 5级火箭炮的每秒伤害降低</TimelineRow>
+        <TimelineRow>2~5级火箭炮的每秒伤害降低</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/30">
         <TimelineRow>所有等级火箭炮的每秒伤害减少10点。</TimelineRow>

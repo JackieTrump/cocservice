@@ -70,10 +70,10 @@ canonical: /upgrade/azure-dragon-temp
     <TimelineItem date="2026/02/09">
         <TimelineRow>该兵种第2次推出，有效期至2026/02/26.</TimelineRow>
         <TimelineRow>与上次推出时相比，驭水青龙新增了四个等级（1、2、12、13）。</TimelineRow>
-        <TimelineRow>与上次推出时相比，3 ~ 4、6 ~ 12级驭水青龙的伤害提升，6 ~ 12级驭水青龙的生命值提升。</TimelineRow>
+        <TimelineRow>与上次推出时相比，3~4、6~12级驭水青龙的伤害提升，6~12级驭水青龙的生命值提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/02/08">
-        <TimelineRow>该兵种第1次推出，设9个等级（3 ~ 11级），有效期至2024/02/22.</TimelineRow>
+        <TimelineRow>该兵种第1次推出，设9个等级（3~11级），有效期至2024/02/22.</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

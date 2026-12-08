@@ -17,10 +17,10 @@ canonical: /upgrade/night-witch-bh
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="9 - 11级" imgSrc="Night_Witch9.png" />
-        <UnitImg imgTitle="12 - 15级" imgSrc="Night_Witch12.png" />
-        <UnitImg imgTitle="16 - 17级" imgSrc="Night_Witch16.png" />
-        <UnitImg imgTitle="18 - 19级" imgSrc="Night_Witch18.png" />
+        <UnitImg imgTitle="9-11级" imgSrc="Night_Witch9.png" />
+        <UnitImg imgTitle="12-15级" imgSrc="Night_Witch12.png" />
+        <UnitImg imgTitle="16-17级" imgSrc="Night_Witch16.png" />
+        <UnitImg imgTitle="18-19级" imgSrc="Night_Witch18.png" />
         <UnitImg imgTitle="20级" imgSrc="Night_Witch20.png" />
         <UnitImg imgTitle="蝙蝠" imgSrc="Night_Witch_Bat1.png" />
     </UnitImgGroup>
@@ -120,7 +120,7 @@ const tableExtraInfo = [
         <TimelineRow>暗夜女巫召唤蝙蝠的冷却时间减少0.8秒。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/05/15">
-        <TimelineRow>新增19 - 20级暗夜女巫。</TimelineRow>
+        <TimelineRow>新增19-20级暗夜女巫。</TimelineRow>
         <TimelineRow>由于夜世界重做，部队的伤害、生命值等数据都有变化。</TimelineRow>
         <TimelineRow>现在暗夜女巫多了个一次性技能“蝙蝠召唤”，可以额外召唤一群蝙蝠，以前的召唤功能还在。</TimelineRow>
         <TimelineRow>暗夜女巫的兵种重量从12提升至14。</TimelineRow>

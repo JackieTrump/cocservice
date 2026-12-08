@@ -36,7 +36,7 @@ if (activeTabCookieValue === "temp-troops") {
 </SwitchTabs>
 
 <SwitchTabGroup id="cp-upgrade-crafted" class="cp-upgrade-item">
-    <ListItems title="2025 - 2026" imgFolder="temp_crafted">
+    <ListItems title="2025-2026" imgFolder="temp_crafted">
         <ListItem name="钩索塔" imgSrc="0900/Hook_Tower4.png" link="hook-tower-temp" :lazyLoading="false" />
         <ListItem name="旋转喷火器" imgSrc="0901/Flame_Spinner4.png" link="flame-spinner-temp" :lazyLoading="false" />
         <ListItem name="碎岩迫击炮" imgSrc="0902/Crusher_Mortar4.png" link="crusher-mortar-temp" :lazyLoading="false" />
@@ -56,7 +56,7 @@ if (activeTabCookieValue === "temp-troops") {
 </SwitchTabGroup>
 
 <SwitchTabGroup id="cp-upgrade-temp-troops" class="cp-upgrade-item">
-    <ListItems title="2012 - 2021" imgFolder="temp_troops">
+    <ListItems title="2012-2021" imgFolder="temp_troops">
         <ListItem name="寒冰法师" imgSrc="0e00/Ice_Wizard_thumb.png" link="ice-wizard-temp" />
         <ListItem name="野蛮人攻城槌" imgSrc="0e01/Battle_Ram_thumb.png" link="battle-ram-temp" />
         <ListItem name="南瓜野蛮人" imgSrc="0e02/Pumpkin_Barbarian_thumb.png" link="pumpkin-barbarian-temp" />
@@ -66,7 +66,7 @@ if (activeTabCookieValue === "temp-troops") {
         <ListItem name="派对法师" imgSrc="0e06/Party_Wizard_thumb.png" link="party-wizard-temp" />
         <ListItem name="皇家幽灵" imgSrc="0e07/Royal_Ghost_thumb.png" link="royal-ghost-temp" />
     </ListItems>
-    <ListItems title="2022 - 2024" imgFolder="temp_troops">
+    <ListItems title="2022-2024" imgFolder="temp_troops">
         <ListItem name="蛮羊骑士" imgSrc="0e08/Ram_Rider_thumb.png" link="ram-rider-temp" />
         <ListItem name="野蛮箭手" imgSrc="0e09/Barcher_thumb.png" link="barcher-temp" />
         <ListItem name="野猪法师" imgSrc="0e0a/Hog_Wizard_thumb.png" link="hog-wizard-temp" />
@@ -81,7 +81,7 @@ if (activeTabCookieValue === "temp-troops") {
         <ListItem name="扫帚女巫" imgSrc="0e13/Broom_Witch_thumb.png" link="broom-witch-temp" />
         <ListItem name="寒冰亡灵" imgSrc="0e14/Ice_Minion_thumb.png" link="ice-minion-temp" />
     </ListItems>
-    <ListItems title="2025 - 2026" imgFolder="temp_troops">
+    <ListItems title="2025-2026" imgFolder="temp_troops">
         <ListItem name="灵蛇飞桶" imgSrc="0e15/Snake_Barrel_thumb.png" link="snake-barrel-temp" />
         <ListItem name="战吼狂人" imgSrc="0e16/YEETer_thumb.png" link="yeeter-temp" />
         <ListItem name="霸天巨人" imgSrc="0e17/Giant_Giant_thumb.png" link="giant-giant-temp" />

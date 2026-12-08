@@ -19,8 +19,8 @@ canonical: /upgrade/hog-rider
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 2级" imgSrc="Hog_Rider1.png" />
-        <UnitImg imgTitle="3 - 4级" imgSrc="Hog_Rider3.png" />
+        <UnitImg imgTitle="1-2级" imgSrc="Hog_Rider1.png" />
+        <UnitImg imgTitle="3-4级" imgSrc="Hog_Rider3.png" />
         <UnitImg imgTitle="5级" imgSrc="Hog_Rider5.png" />
         <UnitImg imgTitle="6级" imgSrc="Hog_Rider6.png" />
         <UnitImg imgTitle="7级" imgSrc="Hog_Rider7.png" />
@@ -101,57 +101,57 @@ const tableExtraInfo = [
         <TimelineRow>14级野猪骑士的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>9 ~ 13级野猪骑士的升级时间减少。</TimelineRow>
+        <TimelineRow>9~13级野猪骑士的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
         <TimelineRow>在17本新增14级野猪骑士。</TimelineRow>
-        <TimelineRow>7 ~ 13级野猪骑士的升级时间减少。</TimelineRow>
+        <TimelineRow>7~13级野猪骑士的升级时间减少。</TimelineRow>
         <TimelineRow>10级野猪骑士的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>野猪骑士的训练时间由 0:45改为 0:42</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>3、4、6、10 ~ 13级野猪骑士的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 13级野猪骑士的升级费用降低。</TimelineRow>
+        <TimelineRow>3、4、6、10~13级野猪骑士的升级时间减少。</TimelineRow>
+        <TimelineRow>2~13级野猪骑士的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>6 ~ 9、11 ~ 12级野猪骑士的升级时间减少。</TimelineRow>
-        <TimelineRow>9、11 ~ 12级野猪骑士的升级费用降低。</TimelineRow>
+        <TimelineRow>6~9、11~12级野猪骑士的升级时间减少。</TimelineRow>
+        <TimelineRow>9、11~12级野猪骑士的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/03">
-        <TimelineRow>7 ~ 10级野猪骑士的每秒伤害提升。</TimelineRow>
+        <TimelineRow>7~10级野猪骑士的每秒伤害提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/02/27">
         <TimelineRow>16本新增13级野猪骑士。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>6 ~ 12级野猪骑士的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 6、11级野猪骑士的升级费用降低。</TimelineRow>
+        <TimelineRow>6~12级野猪骑士的升级时间减少。</TimelineRow>
+        <TimelineRow>2~6、11级野猪骑士的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
         <TimelineRow>15本新增12级野猪骑士。</TimelineRow>
-        <TimelineRow>8 ~ 10级野猪骑士的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>8~10级野猪骑士的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>6 ~ 11级野猪骑士的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>6~11级野猪骑士的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>2 ~ 6级野猪骑士的升级时间减少。</TimelineRow>
+        <TimelineRow>2~6级野猪骑士的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/09/27">
         <TimelineRow>14本新增11级野猪骑士。</TimelineRow>
-        <TimelineRow>3 ~ 5级野猪骑士的生命值提升。</TimelineRow>
+        <TimelineRow>3~5级野猪骑士的生命值提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
-        <TimelineRow>2 ~ 5、8级野猪骑士的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 8级野猪骑士的升级时间减少。</TimelineRow>
+        <TimelineRow>2~5、8级野猪骑士的升级费用降低。</TimelineRow>
+        <TimelineRow>2~8级野猪骑士的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/10/12">
-        <TimelineRow>2 ~ 8级野猪骑士的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~8级野猪骑士的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/03/30">
         <TimelineRow>6级野猪骑士的升级费用降低。</TimelineRow>
@@ -163,8 +163,8 @@ const tableExtraInfo = [
         <TimelineRow>9级野猪骑士的生命值由920降低至890。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/04/02">
-        <TimelineRow>1 ~ 8级野猪骑士的升级时间减少。</TimelineRow>
-        <TimelineRow>4 ~ 6级野猪骑士的训练费用降低。</TimelineRow>
+        <TimelineRow>1~8级野猪骑士的升级时间减少。</TimelineRow>
+        <TimelineRow>4~6级野猪骑士的训练费用降低。</TimelineRow>
         <TimelineRow>新增9级野猪骑士，10级实验室可解锁。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />

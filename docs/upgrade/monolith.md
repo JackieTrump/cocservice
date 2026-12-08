@@ -25,7 +25,7 @@ canonical: /upgrade/monolith
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 14, 15 - 18" />
+    <BuildingNumRow title="大本等级" num="1-14, 15-18" />
     <BuildingNumRow title="建筑数量" num="     0,       1" />
 </BuildingNum>
 
@@ -88,14 +88,14 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2025/03/24">
         <TimelineRow>17本新增4级巨石碑，并成为可以充能的建筑。</TimelineRow>
-        <TimelineRow>1 ~ 3级巨石碑的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>1~3级巨石碑的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>1 ~ 3级巨石碑的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 3级巨石碑的升级费用降低。</TimelineRow>
+        <TimelineRow>1~3级巨石碑的升级时间减少。</TimelineRow>
+        <TimelineRow>2~3级巨石碑的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>1 ~ 2级巨石碑的升级费用降低。</TimelineRow>
+        <TimelineRow>1~2级巨石碑的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/04/17">
         <TimelineRow>16本新增3级巨石碑。</TimelineRow>

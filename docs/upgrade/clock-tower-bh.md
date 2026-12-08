@@ -32,7 +32,7 @@ canonical: /upgrade/clock-tower-bh
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 3, 4 - 5, 6 - 10" />
+    <BuildingNumRow title="大本等级" num="1-3, 4-5, 6-10" />
     <BuildingNumRow title="合计" num="0, 1, 1" />
     <BuildingNumRow title="第一区域的建筑数量上限" num="\, \, 1" />
     <BuildingNumRow title="第二区域的建筑数量上限" num="\, \, 0" />
@@ -97,13 +97,13 @@ const tableExtraInfo = [
 <Timeline>
     <TimelineItem date="2023/05/15">
         <TimelineRow>夜世界重做，建筑的数值重新平衡，伤害、生命值等数据有变化。</TimelineRow>
-        <TimelineRow>5 ~ 9级时光钟楼的升级费用增加。</TimelineRow>
+        <TimelineRow>5~9级时光钟楼的升级费用增加。</TimelineRow>
         <TimelineRow>夜世界10本推出，时光钟楼可升至10级。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/05/15">
         <TimelineRow>考虑到部队训练时间和战争机器恢复时间都被移除，更新后，时光钟楼将主要作用于加速建筑和资源生产，具体调整如下：</TimelineRow>
         <TimelineRow>时光钟楼的提速效果从原来的8倍提升至10倍；</TimelineRow>
-        <TimelineRow>时光钟楼提速时长从原来的3 ~ 11分钟对应提升至14 ~ 30分钟；</TimelineRow>
+        <TimelineRow>时光钟楼提速时长从原来的3~11分钟对应提升至14~30分钟；</TimelineRow>
         <TimelineRow>时光钟楼提速冷却时间从7小时延长至22小时；</TimelineRow>
         <TimelineRow>跳过时光钟楼提速冷却时间所需的宝石数量减少。</TimelineRow>
     </TimelineItem>

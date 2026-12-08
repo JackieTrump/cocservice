@@ -66,7 +66,7 @@ canonical: /upgrade/mountain-golem-capital
     </TimelineItem>
     <TimelineItem date="2022/06/30">
         <TimelineRow>伤害半径从0.75增加到0.9格。</TimelineRow>
-        <TimelineRow>1 ~ 4级高山戈仑的生命值由2.8万/3.2万/3.6万/4万 增加到3万/3.35万/3.7万/4.05万。</TimelineRow>
+        <TimelineRow>1~4级高山戈仑的生命值由2.8万/3.2万/3.6万/4万 增加到3万/3.35万/3.7万/4.05万。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/05/02">
         <TimelineRow>高山戈仑随着部落都城玩法一同推出。</TimelineRow>

@@ -15,9 +15,9 @@ canonical: /upgrade/bomb-hive-temp
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="3 - 11级" imgSrc="Bomb_Hive1.png" />
-        <UnitImg imgTitle="12 - 20级" imgSrc="Bomb_Hive2.png" />
-        <UnitImg imgTitle="21 - 29级" imgSrc="Bomb_Hive3.png" />
+        <UnitImg imgTitle="3-11级" imgSrc="Bomb_Hive1.png" />
+        <UnitImg imgTitle="12-20级" imgSrc="Bomb_Hive2.png" />
+        <UnitImg imgTitle="21-29级" imgSrc="Bomb_Hive3.png" />
         <UnitImg imgTitle="30级" imgSrc="Bomb_Hive4.png" />
     </UnitImgGroup>
 </Panel>

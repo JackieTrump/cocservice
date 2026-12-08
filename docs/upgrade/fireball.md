@@ -103,7 +103,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>18 ~ 23级巨大火球的溅射半径减小。</TimelineRow>
+        <TimelineRow>18~23级巨大火球的溅射半径减小。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/03/11">
         <TimelineRow>新装备：巨大火球。</TimelineRow>

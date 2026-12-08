@@ -15,9 +15,9 @@ canonical: /upgrade/crusher-mortar-temp
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="3 - 11级" imgSrc="Crusher_Mortar1.png" />
-        <UnitImg imgTitle="12 - 20级" imgSrc="Crusher_Mortar2.png" />
-        <UnitImg imgTitle="21 - 29级" imgSrc="Crusher_Mortar3.png" />
+        <UnitImg imgTitle="3-11级" imgSrc="Crusher_Mortar1.png" />
+        <UnitImg imgTitle="12-20级" imgSrc="Crusher_Mortar2.png" />
+        <UnitImg imgTitle="21-29级" imgSrc="Crusher_Mortar3.png" />
         <UnitImg imgTitle="30级" imgSrc="Crusher_Mortar4.png" />
     </UnitImgGroup>
 </Panel>

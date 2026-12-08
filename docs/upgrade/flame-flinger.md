@@ -99,19 +99,19 @@ const tableExtraInfo = [
         <TimelineRow>攻城机器的建造时间被取消。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 5级攻城烈焰车的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~5级攻城烈焰车的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>2 ~ 4级攻城烈焰车的升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级攻城烈焰车的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/04/17">
         <TimelineRow>在16本新增5级攻城烈焰车。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>2 ~ 4级攻城烈焰车的升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级攻城烈焰车的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>2 ~ 4级攻城烈焰车的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级攻城烈焰车的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/06/27">
         <TimelineRow>攻城烈焰车击中目标后燃烧伤害的范围缩小。</TimelineRow>

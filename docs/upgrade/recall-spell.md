@@ -36,7 +36,7 @@ canonical: /upgrade/recall-spell
    - ③ 需要 [永恒书卷](/upgrade/eternal-tome) 装备。
 6. [镜像法术](/upgrade/clone-spell) 复制出的部队以及被 [凤凰](/upgrade/phoenix) 复活的英雄在召回后其有效时间会暂停。已知10级凤凰的无敌时间是8秒，如果你在女王复活5秒后召回，不管你等多久再重新部署，重新部署后都能剩下3秒的无敌时间。
 7. 如果召回时部队正受毒药效果<sup>④</sup>影响，那么重新部署之后部队仍然是中毒状态。如果部署后不吃毒，那么部队的中毒效果遵循走出毒药圈时的机制；如果部署后吃毒，那么部队遵循毒药叠加机制。参见：[【毒药法术原理】9项实验让你怀疑你从未用过毒药法术](/p/1505)。
-   - ④ 包括 [毒药法术](/upgrade/poison-spell) 的毒药效果、被 [英雄猎手](/upgrade/headhunter) 攻击的中毒效果和14 - 16级 [大本营](/upgrade/town-hall) 被摧毁后的毒雾效果。
+   - ④ 包括 [毒药法术](/upgrade/poison-spell) 的毒药效果、被 [英雄猎手](/upgrade/headhunter) 攻击的中毒效果和14-16级 [大本营](/upgrade/town-hall) 被摧毁后的毒雾效果。
 8. 如果部队被召回后没有再部署出去，战斗结束后部队会全部消失，不能回收到兵营。如果英雄或战宠被召回后没有再部署出去，战斗结束后英雄和战宠会恢复到满血状态。
 9.  回溯法术召回部队时是大单位的先被召回，重新部署到战场上时是大单位先出来，与 [城堡援军出来的顺序](/p/593) 相反。
 
@@ -90,26 +90,26 @@ const tableExtraInfo = [
         <TimelineRow>6级回溯法术的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>3 ~ 5级回溯法术的升级时间减少。</TimelineRow>
+        <TimelineRow>3~5级回溯法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>法术的配置时间取消，但新增了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>3 ~ 4级回溯法术的升级时间减少。</TimelineRow>
+        <TimelineRow>3~4级回溯法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增6级回溯法术。</TimelineRow>
         <TimelineRow>2、5级回溯法术的升级时间减少。</TimelineRow>
-        <TimelineRow>3 ~ 5级回溯法术的升级费用降低。</TimelineRow>
+        <TimelineRow>3~5级回溯法术的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
         <TimelineRow>4级回溯法术的升级时间减少。</TimelineRow>
-        <TimelineRow>3 ~ 4级回溯法术的升级费用降低。</TimelineRow>
+        <TimelineRow>3~4级回溯法术的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，并在16本新增5级回溯法术。</TimelineRow>
-        <TimelineRow>2 ~ 4级回溯法术的升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级回溯法术的升级时间减少。</TimelineRow>
         <TimelineRow>3级回溯法术的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/01/23">

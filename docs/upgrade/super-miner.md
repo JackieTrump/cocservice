@@ -69,8 +69,8 @@ canonical: /upgrade/super-miner
         <TimelineRow>18本推出，并在18本新增12级掘地矿工，超级部队的等级也相应更新。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/06/30">
-        <TimelineRow>7 ~ 11级超级矿工的生命值增加。</TimelineRow>
-        <TimelineRow>9 ~ 11级超级矿工的每秒伤害提升。</TimelineRow>
+        <TimelineRow>7~11级超级矿工的生命值增加。</TimelineRow>
+        <TimelineRow>9~11级超级矿工的每秒伤害提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>

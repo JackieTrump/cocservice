@@ -18,9 +18,9 @@ canonical: /upgrade/power-pekka-bh
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="13 - 15级" imgSrc="Power_P.E.K.K.A13.png" />
-        <UnitImg imgTitle="16 - 17级" imgSrc="Power_P.E.K.K.A16.png" />
-        <UnitImg imgTitle="18 - 19级" imgSrc="Power_P.E.K.K.A18.png" />
+        <UnitImg imgTitle="13-15级" imgSrc="Power_P.E.K.K.A13.png" />
+        <UnitImg imgTitle="16-17级" imgSrc="Power_P.E.K.K.A16.png" />
+        <UnitImg imgTitle="18-19级" imgSrc="Power_P.E.K.K.A18.png" />
         <UnitImg imgTitle="20级" imgSrc="Power_P.E.K.K.A20.png" />
     </UnitImgGroup>
 </Panel>
@@ -90,7 +90,7 @@ const tableExtraInfo = [
 <Timeline>
     <TimelineItem date="2023/05/15">
         <TimelineRow>“超级皮卡”更名为“雷霆皮卡”。</TimelineRow>
-        <TimelineRow>新增19 - 20级雷霆皮卡。</TimelineRow>
+        <TimelineRow>新增19-20级雷霆皮卡。</TimelineRow>
         <TimelineRow>由于夜世界重做，部队的伤害、生命值等数据都有变化。</TimelineRow>
         <TimelineRow>现在雷霆皮卡的“能量过载”技能可以由玩家手动触发了，不过手动触发的话死亡时就没有爆炸效果了。</TimelineRow>
         <TimelineRow>雷霆皮卡的兵种重量由25减少到22。</TimelineRow>

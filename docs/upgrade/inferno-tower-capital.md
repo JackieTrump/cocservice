@@ -29,7 +29,7 @@ canonical: /upgrade/inferno-tower-capital
 <SmallTitle>都城大本营的建筑数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 5, 6 - 8, 9 - 10" />
+    <BuildingNumRow title="大本等级" num="1-5, 6-8, 9-10" />
     <BuildingNumRow title="建筑数量" num="    0,     1,      2" />
 </BuildingNum>
 
@@ -95,7 +95,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2023/09/14">
-        <TimelineRow>4 ~ 5级地狱之塔的每秒伤害（第一阶段和第二阶段）降低。</TimelineRow>
+        <TimelineRow>4~5级地狱之塔的每秒伤害（第一阶段和第二阶段）降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/05/02">
         <TimelineRow>地狱之塔随着部落都城玩法一同推出。</TimelineRow>

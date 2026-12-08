@@ -57,10 +57,10 @@ canonical: /upgrade/giga-tesla
         <TimelineRow>取消巨型特斯拉电磁塔的等级，更新后的数据等于更新前的满级数据。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 5级巨型特斯拉电磁塔的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~5级巨型特斯拉电磁塔的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>2 ~ 5级巨型特斯拉电磁塔的升级时间减少。</TimelineRow>
+        <TimelineRow>2~5级巨型特斯拉电磁塔的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/03">
         <TimelineRow>所有等级巨型特斯拉电磁塔的每秒伤害降低。</TimelineRow>
@@ -70,10 +70,10 @@ canonical: /upgrade/giga-tesla
         <TimelineRow>所有等级巨型特斯拉电磁塔的每秒伤害降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>2 ~ 5级巨型特斯拉电磁塔的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~5级巨型特斯拉电磁塔的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>2 ~ 5级巨型特斯拉电磁塔的升级费用降低。</TimelineRow>
+        <TimelineRow>2~5级巨型特斯拉电磁塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

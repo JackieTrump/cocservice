@@ -28,7 +28,7 @@ canonical: /upgrade/multi-archer-tower
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 15, 16, 17 - 18" />
+    <BuildingNumRow title="大本等级" num="1-15, 16, 17-18" />
     <BuildingNumRow title="建筑数量" num="     0,  2,       3" />
 </BuildingNum>
 
@@ -46,7 +46,7 @@ canonical: /upgrade/multi-archer-tower
 <UnitProperties>
     <UnitProperty pKey="占地面积" pValue="3×3" />
     <UnitProperty pKey="判定面积" pValue="2×2" :isJudgeSquare="true" />
-    <UnitProperty pKey="伤害类型" pValue="同时攻击多个目标 （1 ~ 3个）" />
+    <UnitProperty pKey="伤害类型" pValue="同时攻击多个目标 （1~3个）" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
     <UnitProperty pKey="射程" pValue="10格" />
     <UnitProperty pKey="攻速" pValue="0.6秒/次" />
@@ -98,15 +98,15 @@ const tableExtraInfo = [
         <TimelineRow>3级多人箭塔的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>1 ~ 2级多人箭塔的升级时间减少。</TimelineRow>
+        <TimelineRow>1~2级多人箭塔的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>1 ~ 2级多人箭塔的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>1~2级多人箭塔的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增3级多人箭塔。</TimelineRow>
         <TimelineRow>17本新解锁一个多人箭塔。</TimelineRow>
-        <TimelineRow>1 ~ 2级多人箭塔的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>1~2级多人箭塔的升级费用和升级时间减少。</TimelineRow>
         <TimelineRow>多人箭塔成为第二批可以充能的建筑。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/03/26">

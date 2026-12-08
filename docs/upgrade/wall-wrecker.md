@@ -81,7 +81,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2026/01/12">
-        <TimelineRow>5 ~ 6级攻城战车的每秒伤害和生命值增加。</TimelineRow>
+        <TimelineRow>5~6级攻城战车的每秒伤害和生命值增加。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增6级攻城战车。</TimelineRow>
@@ -90,20 +90,20 @@ const tableExtraInfo = [
         <TimelineRow>攻城机器的建造时间被取消。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 5级攻城战车的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~5级攻城战车的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
         <TimelineRow>5级攻城战车的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>2 ~ 5级攻城战车的升级时间减少。</TimelineRow>
+        <TimelineRow>2~5级攻城战车的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
         <TimelineRow>15本新增5级攻城战车。</TimelineRow>
-        <TimelineRow>2 ~ 4级攻城战车的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级攻城战车的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>2 ~ 4级攻城战车的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级攻城战车的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/01/20">
         <TimelineRow>所有等级攻城战车的生命值提升。</TimelineRow>

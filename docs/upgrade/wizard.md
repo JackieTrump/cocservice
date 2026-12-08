@@ -17,8 +17,8 @@ canonical: /upgrade/wizard
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 2级" imgSrc="Wizard1.png" />
-        <UnitImg imgTitle="3 - 4级" imgSrc="Wizard3.png" />
+        <UnitImg imgTitle="1-2级" imgSrc="Wizard1.png" />
+        <UnitImg imgTitle="3-4级" imgSrc="Wizard3.png" />
         <UnitImg imgTitle="5级" imgSrc="Wizard5.png" />
         <UnitImg imgTitle="6级" imgSrc="Wizard6.png" />
         <UnitImg imgTitle="7级" imgSrc="Wizard7.png" />
@@ -96,19 +96,19 @@ const tableExtraInfo = [
         <TimelineRow>13级法师的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>8 ~ 11级法师的升级时间减少。</TimelineRow>
+        <TimelineRow>8~11级法师的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 5、8 ~ 12级法师的升级时间减少。</TimelineRow>
-        <TimelineRow>3 ~ 4、6 ~ 12级法师的升级费用降低。</TimelineRow>
+        <TimelineRow>2~5、8~12级法师的升级时间减少。</TimelineRow>
+        <TimelineRow>3~4、6~12级法师的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增13级法师。</TimelineRow>
-        <TimelineRow>3 ~ 4、6 ~ 7、9 ~ 12级法师的升级时间减少。</TimelineRow>
-        <TimelineRow>8 ~ 12级法师的升级费用降低。</TimelineRow>
+        <TimelineRow>3~4、6~7、9~12级法师的升级时间减少。</TimelineRow>
+        <TimelineRow>8~12级法师的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
         <TimelineRow>11级法师的升级时间减少。</TimelineRow>
@@ -116,31 +116,31 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，同时在16本新增12级法师。</TimelineRow>
-        <TimelineRow>7 ~ 11级法师的升级时间减少。</TimelineRow>
+        <TimelineRow>7~11级法师的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
-        <TimelineRow>9 ~ 10级法师的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>9~10级法师的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增11级法师。</TimelineRow>
-        <TimelineRow>7 ~ 10级法师的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>7~10级法师的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>2 ~ 10级法师的升级费用和升级时间减少。</TimelineRow>
-        <TimelineRow>4 ~ 7级法师的生命值提升。</TimelineRow>
+        <TimelineRow>2~10级法师的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>4~7级法师的生命值提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
-        <TimelineRow>3 ~ 9级法师的升级费用降低。</TimelineRow>
-        <TimelineRow>3 ~ 6、8 ~ 9级法师的升级时间减少。</TimelineRow>
+        <TimelineRow>3~9级法师的升级费用降低。</TimelineRow>
+        <TimelineRow>3~6、8~9级法师的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/10/12">
         <TimelineRow>13本新增10级法师。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/03/30">
-        <TimelineRow>5 ~ 7级法师的升级费用降低。</TimelineRow>
+        <TimelineRow>5~7级法师的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/04/02">
-        <TimelineRow>5 ~ 8级法师的升级时间减少。</TimelineRow>
+        <TimelineRow>5~8级法师的升级时间减少。</TimelineRow>
         <TimelineRow>所有等级法师的训练费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />

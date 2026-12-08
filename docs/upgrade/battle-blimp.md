@@ -85,16 +85,16 @@ const tableExtraInfo = [
         <TimelineRow>攻城机器的建造时间被取消。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 4级攻城飞艇的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级攻城飞艇的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>2 ~ 4级攻城飞艇的升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级攻城飞艇的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
-        <TimelineRow>2 ~ 4级攻城飞艇的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级攻城飞艇的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>2 ~ 4级攻城飞艇的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级攻城飞艇的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/05/02">
         <TimelineRow>现在攻城飞艇的下落位置距离大本营只有1.5格，以前是2格。</TimelineRow>

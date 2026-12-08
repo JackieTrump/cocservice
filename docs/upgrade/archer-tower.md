@@ -90,7 +90,7 @@ const tableExtraInfoFastAttackMode = tableExtraInfoStandardMode;
 <SmallTitle>各大本等级的箭塔数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1, 2 - 3, 4, 5 - 6,  7, 8, 9, 10, 11 - 15, 16, 17 - 18" />
+    <BuildingNumRow title="大本等级" num="1, 2-3, 4, 5-6,  7, 8, 9, 10, 11-15, 16, 17-18" />
     <BuildingNumRow title="建筑数量" num="0,     1, 2,     3,  4, 5, 6,  7,       8,  4,       2" />
 </BuildingNum>
 
@@ -170,7 +170,7 @@ const tableExtraInfoFastAttackMode = tableExtraInfoStandardMode;
 <SmallTitle>各大本等级的箭塔数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1, 2 - 3, 4, 5 - 6,  7, 8, 9, 10, 11 - 15, 16, 17 - 18" />
+    <BuildingNumRow title="大本等级" num="1, 2-3, 4, 5-6,  7, 8, 9, 10, 11-15, 16, 17-18" />
     <BuildingNumRow title="建筑数量" num="0,     1, 2,     3,  4, 5, 6,  7,       8,  4,       2" />
 </BuildingNum>
 
@@ -219,11 +219,11 @@ const tableExtraInfoFastAttackMode = tableExtraInfoStandardMode;
 
 <Timeline>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>16 ~ 21级箭塔的升级时间减少。</TimelineRow>
+        <TimelineRow>16~21级箭塔的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>1 ~ 5、7 ~ 9、11 ~ 12、14、16、18、20 ~ 21级箭塔的升级时间减少。</TimelineRow>
-        <TimelineRow>5 ~ 21级箭塔的升级费用降低。</TimelineRow>
+        <TimelineRow>1~5、7~9、11~12、14、16、18、20~21级箭塔的升级时间减少。</TimelineRow>
+        <TimelineRow>5~21级箭塔的升级费用降低。</TimelineRow>
         <TimelineRow>箭塔的改装费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
@@ -233,44 +233,44 @@ const tableExtraInfoFastAttackMode = tableExtraInfoStandardMode;
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，其中2个箭塔可以被合并为1个多人箭塔。</TimelineRow>
         <TimelineRow>17本新解锁一个箭塔。</TimelineRow>
-        <TimelineRow>7 ~ 9、12、14、16、18、20 ~ 21级箭塔的升级时间减少。</TimelineRow>
-        <TimelineRow>16 ~ 21级箭塔的升级费用降低。</TimelineRow>
+        <TimelineRow>7~9、12、14、16、18、20~21级箭塔的升级时间减少。</TimelineRow>
+        <TimelineRow>16~21级箭塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>14 ~ 21级箭塔的升级时间减少。</TimelineRow>
-        <TimelineRow>16 ~ 18、20 ~ 21级箭塔的升级费用降低。</TimelineRow>
+        <TimelineRow>14~21级箭塔的升级时间减少。</TimelineRow>
+        <TimelineRow>16~18、20~21级箭塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/03">
-        <TimelineRow>12 ~ 20级箭塔的每秒伤害降低。</TimelineRow>
+        <TimelineRow>12~20级箭塔的每秒伤害降低。</TimelineRow>
         <TimelineRow>自本次更新后，快速模式秒伤 = 2倍标准模式秒伤，标准模式次伤 = 快速模式次伤这两个规律不再成立。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/04/09">
-        <TimelineRow>16 ~ 17级箭塔的生命值减少。</TimelineRow>
+        <TimelineRow>16~17级箭塔的生命值减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，其中4个箭塔可以被合并为2个多人箭塔。</TimelineRow>
-        <TimelineRow>5 ~ 21级箭塔的升级时间减少。</TimelineRow>
-        <TimelineRow>6 ~ 12、14 ~ 15、20 ~ 21级箭塔的升级费用降低。</TimelineRow>
+        <TimelineRow>5~21级箭塔的升级时间减少。</TimelineRow>
+        <TimelineRow>6~12、14~15、20~21级箭塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
-        <TimelineRow>16 ~ 19级箭塔的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>16~19级箭塔的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增21级箭塔。</TimelineRow>
-        <TimelineRow>12 ~ 20级箭塔的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>12~20级箭塔的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/06/27">
-        <TimelineRow>16 ~ 17级箭塔的伤害降低。</TimelineRow>
+        <TimelineRow>16~17级箭塔的伤害降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>8 ~ 19级箭塔的升级费用降低。</TimelineRow>
+        <TimelineRow>8~19级箭塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/06/15">
         <TimelineRow>14本新增20级箭塔。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
-        <TimelineRow>8 ~ 13级箭塔的升级费用降低。</TimelineRow>
-        <TimelineRow>2、5、7、9 ~ 16级箭塔的升级时间减少。</TimelineRow>
+        <TimelineRow>8~13级箭塔的升级费用降低。</TimelineRow>
+        <TimelineRow>2、5、7、9~16级箭塔的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/01/20">
         <TimelineRow>修复了改装后的箭塔首发箭矢射出位置不合理的问题。</TimelineRow>
@@ -282,12 +282,12 @@ const tableExtraInfoFastAttackMode = tableExtraInfoStandardMode;
         <TimelineRow>13本新增18级箭塔。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/04/02">
-        <TimelineRow>10 ~ 16级箭塔的升级费用降低。</TimelineRow>
-        <TimelineRow>6 ~ 13、16级箭塔的升级时间减少。</TimelineRow>
+        <TimelineRow>10~16级箭塔的升级费用降低。</TimelineRow>
+        <TimelineRow>6~13、16级箭塔的升级时间减少。</TimelineRow>
         <TimelineRow>12级大本营新增17级箭塔。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/02/22">
-        <TimelineRow>10 ~ 16级箭塔的伤害降低。</TimelineRow>
+        <TimelineRow>10~16级箭塔的伤害降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

@@ -40,7 +40,7 @@ canonical: /upgrade/air-defense
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 3, 4 - 5, 6, 7 - 8, 9 - 18" />
+    <BuildingNumRow title="大本等级" num="1-3, 4-5, 6, 7-8, 9-18" />
     <BuildingNumRow title="建筑数量" num="    0,     1, 2,     3,      4" />
 </BuildingNum>
 
@@ -113,34 +113,34 @@ const tableExtraInfo = [
         <TimelineRow>14级防空火箭的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>1、3 ~ 6、14级防空火箭的升级时间减少。</TimelineRow>
-        <TimelineRow>3、10 ~ 14级防空火箭的升级费用降低。</TimelineRow>
+        <TimelineRow>1、3~6、14级防空火箭的升级时间减少。</TimelineRow>
+        <TimelineRow>3、10~14级防空火箭的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>1 ~ 2级防空火箭的升级时间减少。</TimelineRow>
+        <TimelineRow>1~2级防空火箭的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增15级防空火箭。</TimelineRow>
-        <TimelineRow>10 ~ 14级防空火箭的升级时间减少。</TimelineRow>
-        <TimelineRow>11 ~ 14级防空火箭的升级费用降低。</TimelineRow>
+        <TimelineRow>10~14级防空火箭的升级时间减少。</TimelineRow>
+        <TimelineRow>11~14级防空火箭的升级费用降低。</TimelineRow>
         <TimelineRow>防空火箭成为第二批可以充能的建筑。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>2 ~ 4、10 ~ 13级防空火箭的升级时间减少。</TimelineRow>
-        <TimelineRow>12 ~ 13级防空火箭的升级费用降低。</TimelineRow>
+        <TimelineRow>2~4、10~13级防空火箭的升级时间减少。</TimelineRow>
+        <TimelineRow>12~13级防空火箭的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，并在15本新增14级防空火箭。</TimelineRow>
-        <TimelineRow>2 ~ 13级防空火箭的升级时间减少。</TimelineRow>
-        <TimelineRow>5 ~ 6、8 ~ 9、12 ~ 13级防空火箭的升级费用降低。</TimelineRow>
+        <TimelineRow>2~13级防空火箭的升级时间减少。</TimelineRow>
+        <TimelineRow>5~6、8~9、12~13级防空火箭的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
-        <TimelineRow>10 ~ 11级防空火箭的升级时间减少。</TimelineRow>
-        <TimelineRow>10 ~ 11级防空火箭的升级费用降低。</TimelineRow>
+        <TimelineRow>10~11级防空火箭的升级时间减少。</TimelineRow>
+        <TimelineRow>10~11级防空火箭的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增13级防空火箭。</TimelineRow>
-        <TimelineRow>8 ~ 12级防空火箭的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>8~12级防空火箭的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/09/13">
         <TimelineRow>12级防空火箭的每秒伤害增加。</TimelineRow>
@@ -149,14 +149,14 @@ const tableExtraInfo = [
         <TimelineRow>12级防空火箭：生命值从1600提升至1650。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>6 ~ 11级防空火箭的升级费用降低。</TimelineRow>
+        <TimelineRow>6~11级防空火箭的升级费用降低。</TimelineRow>
     </TimelineItem>
         <TimelineItem date="2021/06/15">
         <TimelineRow>14本新增12级防空火箭。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
-        <TimelineRow>1、6 ~ 9级防空火箭的升级费用降低。</TimelineRow>
-        <TimelineRow>8 ~ 9级防空火箭的升级时间减少。</TimelineRow>
+        <TimelineRow>1、6~9级防空火箭的升级费用降低。</TimelineRow>
+        <TimelineRow>8~9级防空火箭的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/01/20">
         <TimelineRow>修复了11级防空火箭的命中效果。</TimelineRow>
@@ -168,8 +168,8 @@ const tableExtraInfo = [
         <TimelineRow>13本新增11级防空火箭。</TimelineRow>
     </TimelineItem>
         <TimelineItem date="2019/04/02">
-        <TimelineRow>7 ~ 10级防空火箭的升级费用降低。</TimelineRow>
-        <TimelineRow>3 ~ 7级防空火箭的升级时间减少。</TimelineRow>
+        <TimelineRow>7~10级防空火箭的升级费用降低。</TimelineRow>
+        <TimelineRow>3~7级防空火箭的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

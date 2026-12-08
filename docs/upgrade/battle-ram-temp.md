@@ -114,7 +114,7 @@ canonical: /upgrade/battle-ram-temp
         <TimelineRow>该兵种第3次推出，有效期至2025/08/19.</TimelineRow>
         <TimelineRow>与2017版相比，野蛮人攻城锤对城墙的伤害由4倍改为40倍。</TimelineRow>
         <TimelineRow>与2017版相比，野蛮人攻城锤及其分裂出的野蛮人的面板伤害降低，但生命值得到提升。</TimelineRow>
-        <TimelineRow>与2017版相比，这次推出新增了12 - 17本的数据（毕竟当年最高也就11本）。</TimelineRow>
+        <TimelineRow>与2017版相比，这次推出新增了12-17本的数据（毕竟当年最高也就11本）。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2017/08/31">
         <TimelineRow>该兵种第2次推出，有效期至2017/09/07.</TimelineRow>

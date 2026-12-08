@@ -54,8 +54,8 @@ const tableExtraInfoElectroMode = [
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="17 - 18级" imgSrc="Electrofire_Wizard17_Fire.png" />
-        <UnitImg imgTitle="19 - 20级" imgSrc="Electrofire_Wizard19_Fire.png" />
+        <UnitImg imgTitle="17-18级" imgSrc="Electrofire_Wizard17_Fire.png" />
+        <UnitImg imgTitle="19-20级" imgSrc="Electrofire_Wizard19_Fire.png" />
     </UnitImgGroup>
 </Panel>
 
@@ -106,8 +106,8 @@ const tableExtraInfoElectroMode = [
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="17 - 18级" imgSrc="Electrofire_Wizard17_Electro.png" />
-        <UnitImg imgTitle="19 - 20级" imgSrc="Electrofire_Wizard19_Electro.png" />
+        <UnitImg imgTitle="17-18级" imgSrc="Electrofire_Wizard17_Electro.png" />
+        <UnitImg imgTitle="19-20级" imgSrc="Electrofire_Wizard19_Electro.png" />
     </UnitImgGroup>
 </Panel>
 

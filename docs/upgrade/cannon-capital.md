@@ -32,7 +32,7 @@ canonical: /upgrade/cannon-capital
 <SmallTitle>都城大本营的建筑数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 5, 6, 7 - 10" />
+    <BuildingNumRow title="大本等级" num="1-5, 6, 7-10" />
     <BuildingNumRow title="建筑数量" num="    4, 5,      6" />
 </BuildingNum>
 
@@ -98,7 +98,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2023/09/14">
-        <TimelineRow>3 ~ 5级都城加农炮的生命值降低。</TimelineRow>
+        <TimelineRow>3~5级都城加农炮的生命值降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/05/02">
         <TimelineRow>加农炮随着部落都城玩法一同推出。</TimelineRow>

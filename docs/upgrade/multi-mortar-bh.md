@@ -34,7 +34,7 @@ canonical: /upgrade/multi-mortar-bh
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 4, 5 - 10" />
+    <BuildingNumRow title="大本等级" num="1-4, 5-10" />
     <BuildingNumRow title="建筑数量" num="    0,      1" />
 </BuildingNum>
 
@@ -46,7 +46,7 @@ canonical: /upgrade/multi-mortar-bh
     <UnitProperty pKey="伤害类型" pValue="范围伤害" />
     <UnitProperty pKey="伤害半径" pValue="1.5格" />
     <UnitProperty pKey="攻击的目标" pValue="仅地面目标" />
-    <UnitProperty pKey="射程" pValue="4 ~ 11格" />
+    <UnitProperty pKey="射程" pValue="4~11格" />
     <UnitProperty pKey="攻速" pValue="7秒/轮<sup>*</sup>" />
 </UnitProperties>
 
@@ -98,7 +98,7 @@ const tableExtraInfo = [
 <Timeline>
     <TimelineItem date="2023/05/15">
         <TimelineRow>夜世界重做，建筑的数值重新平衡，伤害、生命值等数据有变化。</TimelineRow>
-        <TimelineRow>6 ~ 9级多管迫击炮的升级时间增加。</TimelineRow>
+        <TimelineRow>6~9级多管迫击炮的升级时间增加。</TimelineRow>
         <TimelineRow>夜世界10本推出，多管迫击炮可升至10级。</TimelineRow>
     </TimelineItem>
         <TimelineItem date="2019/12/09">

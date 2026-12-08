@@ -104,9 +104,9 @@ const tableExtraInfo = [
         <TimelineRow>所有等级巨型手套装备的技能持续时间增加。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/09/09">
-        <TimelineRow>21 - 22、24 - 27级巨型手套的伤害减免比例降低。</TimelineRow>
-        <TimelineRow>19 - 27级巨型手套可以给英雄提供的每秒伤害加成减少。</TimelineRow>
-        <TimelineRow>20 - 27级巨型手套给英雄提供的自愈能力略微降低。</TimelineRow>
+        <TimelineRow>21-22、24-27级巨型手套的伤害减免比例降低。</TimelineRow>
+        <TimelineRow>19-27级巨型手套可以给英雄提供的每秒伤害加成减少。</TimelineRow>
+        <TimelineRow>20-27级巨型手套给英雄提供的自愈能力略微降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/18">
         <TimelineRow>新装备：巨型手套。</TimelineRow>

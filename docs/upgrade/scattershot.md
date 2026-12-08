@@ -37,14 +37,14 @@ canonical: /upgrade/scattershot
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 12, 13 - 18" />
+    <BuildingNumRow title="大本等级" num="1-12, 13-18" />
     <BuildingNumRow title="建筑数量" num="     0,       2" />
 </BuildingNum>
 
 <SmallTitle>重要说明</SmallTitle>
 
 1. 投石炮的溅射伤害会随着距离增加而减小。它会对瞄准的目标造成最大伤害，对距离目标1格的单位造成最小伤害。
-2. 投石炮击中目标后会爆炸，爆炸后会对攻击方向向前1 ~ 5格散射90° 并造成散射伤害，这个伤害随距离递减。最大散射伤害是对距离目标1格的单位造成的，最小散射伤害是对距离目标5格的单位造成的。
+2. 投石炮击中目标后会爆炸，爆炸后会对攻击方向向前1~5格散射90° 并造成散射伤害，这个伤害随距离递减。最大散射伤害是对距离目标1格的单位造成的，最小散射伤害是对距离目标5格的单位造成的。
 3. 投石炮的溅射伤害和散射伤害不能同时作用于地面目标和空中目标，瞄准地面目标就无法对空中目标造成伤害，反之亦然。
 4. 投石炮必须装弹才能工作，这个装弹操作会在玩家登录游戏时自动进行，但如果玩家长时间不登录，弹药就会用完，从而导致防御失效。
     - 用完投石炮的弹药需要4分51秒。
@@ -57,7 +57,7 @@ canonical: /upgrade/scattershot
     <UnitProperty pKey="伤害类型" pValue="范围伤害" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
     <UnitProperty pKey="伤害半径" pValue="1格" />
-    <UnitProperty pKey="射程" pValue="3 ~ 10格" />
+    <UnitProperty pKey="射程" pValue="3~10格" />
     <UnitProperty pKey="攻速" pValue="3.2秒/次<sup>*</sup>" />
     <UnitProperty pKey="目标切换速度" pValue="2.2秒" />
     <UnitProperty pKey="弹药数量" pValue="90" />
@@ -92,14 +92,14 @@ const tableExtraInfo = [
 
 | 等级 | 每秒伤害 |   溅射伤害   |  散射伤害  | 生命值 | 升级费用 |  升级时间  |升级后可<br>获得的经验|  所需<br>大本等级 |
 | ---- |   ---   |     ---     |    ---    |   ---  |   ---   |    ----   |        ---          |       ----      |
-|   1  |   125   |  300 - 400  | 100 - 300 |  3600  |     8M  |    6      |                     |        13       |
-|   2  |   150   |  360 - 480  | 120 - 360 |  4200  |     9M  |    7      |                     |        13       |
-|   3  |   170   |  380 - 544  | 130 - 380 |  4800  |    11M  |    7,12   |                     |        14       |
-|   4  |   175   |  400 - 560  | 140 - 400 |  5100  |  11.5M  |    8      |                     |        15       |
-|   5  |   180   |  420 - 576  | 150 - 420 |  5410  |    12M  |    8,12   |                     |        16       |
-|   6  |   185   |  440 - 592  | 155 - 440 |  5600  |  16.5M  |   10,12   |                     |        17       |
-| ⚡1  |   188   | 440 - 601.6 | 155 - 440 |  5600 |     11M  |    5      |                     |        17       |
-| ⚡2  |   188   | 440 - 601.6 | 155 - 440 |  5750 |      7M  |    7      |                     |        17       |
+|   1  |   125   |  300-400  | 100-300 |  3600  |     8M  |    6      |                     |        13       |
+|   2  |   150   |  360-480  | 120-360 |  4200  |     9M  |    7      |                     |        13       |
+|   3  |   170   |  380-544  | 130-380 |  4800  |    11M  |    7,12   |                     |        14       |
+|   4  |   175   |  400-560  | 140-400 |  5100  |  11.5M  |    8      |                     |        15       |
+|   5  |   180   |  420-576  | 150-420 |  5410  |    12M  |    8,12   |                     |        16       |
+|   6  |   185   |  440-592  | 155-440 |  5600  |  16.5M  |   10,12   |                     |        17       |
+| ⚡1  |   188   | 440 - 601.6 | 155-440 |  5600 |     11M  |    5      |                     |        17       |
+| ⚡2  |   188   | 440 - 601.6 | 155-440 |  5750 |      7M  |    7      |                     |        17       |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
@@ -109,22 +109,22 @@ const tableExtraInfo = [
         <TimelineRow>6级投石炮的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>1 ~ 5级投石炮的升级时间减少。</TimelineRow>
+        <TimelineRow>1~5级投石炮的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/06/30">
-        <TimelineRow>3 ~ 6级投石炮的每秒伤害值减少。</TimelineRow>
+        <TimelineRow>3~6级投石炮的每秒伤害值减少。</TimelineRow>
         <TimelineRow>投石炮充能提升的每秒伤害值减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>1 ~ 5级投石炮的升级时间减少。</TimelineRow>
-        <TimelineRow>3 ~ 5级投石炮的升级费用降低。</TimelineRow>
+        <TimelineRow>1~5级投石炮的升级时间减少。</TimelineRow>
+        <TimelineRow>3~5级投石炮的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>17本新增6级投石炮。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>1 ~ 5级投石炮的升级时间减少。</TimelineRow>
-        <TimelineRow>1 ~ 2、4 ~ 5级投石炮的升级费用降低。</TimelineRow>
+        <TimelineRow>1~5级投石炮的升级时间减少。</TimelineRow>
+        <TimelineRow>1~2、4~5级投石炮的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/09/09">
         <TimelineRow>超级充能推出，投石炮是第一批可以充能的建筑之一。</TimelineRow>
@@ -144,11 +144,11 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2023/06/12">
         <TimelineRow>15本新增4级投石炮。</TimelineRow>
-        <TimelineRow>1 ~ 2级投石炮的升级时间减少。</TimelineRow>
-        <TimelineRow>1 ~ 2级投石炮的升级费用降低。</TimelineRow>
+        <TimelineRow>1~2级投石炮的升级时间减少。</TimelineRow>
+        <TimelineRow>1~2级投石炮的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>1 ~ 3级投石炮的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>1~3级投石炮的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>14本推出，并在14本新增3级投石炮。</TimelineRow>

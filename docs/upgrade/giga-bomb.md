@@ -33,7 +33,7 @@ canonical: /upgrade/giga-bomb
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 16, 17 - 18" />
+    <BuildingNumRow title="大本等级" num="1-16, 17-18" />
     <BuildingNumRow title="建筑数量" num="     0,       1" />
 </BuildingNum>
 
@@ -98,7 +98,7 @@ const tableExtraInfo = [
         <TimelineRow>在18本推出4级终极炸弹。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/11/17">
-        <TimelineRow>2 ~ 3级终极炸弹的升级时间和升级费用减少。</TimelineRow>
+        <TimelineRow>2~3级终极炸弹的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，新陷阱：终极炸弹。</TimelineRow>

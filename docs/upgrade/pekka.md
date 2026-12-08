@@ -97,21 +97,21 @@ const tableExtraInfo = [
         <TimelineRow>12级皮卡超人的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>9 ~ 11级皮卡超人的升级时间减少。</TimelineRow>
+        <TimelineRow>9~11级皮卡超人的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>5 ~ 9、11级皮卡超人的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 6、8 ~ 11级皮卡超人的升级费用降低。</TimelineRow>
+        <TimelineRow>5~9、11级皮卡超人的升级时间减少。</TimelineRow>
+        <TimelineRow>2~6、8~11级皮卡超人的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>17本新增12级皮卡超人。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>4 ~ 11级皮卡超人的升级时间减少。</TimelineRow>
-        <TimelineRow>2、6 ~ 11级皮卡超人的升级费用降低。</TimelineRow>
+        <TimelineRow>4~11级皮卡超人的升级时间减少。</TimelineRow>
+        <TimelineRow>2、6~11级皮卡超人的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
         <TimelineRow>10级皮卡超人的升级时间减少。</TimelineRow>
@@ -119,39 +119,39 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，同时在16本新增11级皮卡超人。</TimelineRow>
-        <TimelineRow>5 ~ 10级皮卡超人的升级时间减少。</TimelineRow>
+        <TimelineRow>5~10级皮卡超人的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
         <TimelineRow>15本新增10级皮卡超人。</TimelineRow>
-        <TimelineRow>8 ~ 9级皮卡超人的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>8~9级皮卡超人的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>5 ~ 9级皮卡超人的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>5~9级皮卡超人的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/06/27">
-        <TimelineRow>2 ~ 7级皮卡超人的生命值增加。</TimelineRow>
+        <TimelineRow>2~7级皮卡超人的生命值增加。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>2 ~ 9级皮卡超人的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 7级皮卡超人的升级时间减少。</TimelineRow>
-        <TimelineRow>1 ~ 6级皮卡超人的生命值提升。</TimelineRow>
-        <TimelineRow>1 ~ 3级皮卡超人的伤害增加。</TimelineRow>
+        <TimelineRow>2~9级皮卡超人的升级费用降低。</TimelineRow>
+        <TimelineRow>2~7级皮卡超人的升级时间减少。</TimelineRow>
+        <TimelineRow>1~6级皮卡超人的生命值提升。</TimelineRow>
+        <TimelineRow>1~3级皮卡超人的伤害增加。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
-        <TimelineRow>2 ~ 7级皮卡超人的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 6级皮卡超人的升级时间减少。</TimelineRow>
+        <TimelineRow>2~7级皮卡超人的升级费用降低。</TimelineRow>
+        <TimelineRow>2~6级皮卡超人的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/10/12">
         <TimelineRow>13本新增9级皮卡超人。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/03/30">
-        <TimelineRow>2 ~ 7级皮卡超人的升级费用降低。</TimelineRow>
+        <TimelineRow>2~7级皮卡超人的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/12/09">
         <TimelineRow>8级皮卡超人有新模型。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/04/02">
-        <TimelineRow>2 ~ 3、5 ~ 7级皮卡超人的升级时间减少。</TimelineRow>
+        <TimelineRow>2~3、5~7级皮卡超人的升级时间减少。</TimelineRow>
         <TimelineRow>所有等级皮卡超人的训练费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />

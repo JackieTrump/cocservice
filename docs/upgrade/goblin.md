@@ -17,8 +17,8 @@ canonical: /upgrade/goblin
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 2级" imgSrc="Goblin1.png" />
-        <UnitImg imgTitle="3 - 4级" imgSrc="Goblin3.png" />
+        <UnitImg imgTitle="1-2级" imgSrc="Goblin1.png" />
+        <UnitImg imgTitle="3-4级" imgSrc="Goblin3.png" />
         <UnitImg imgTitle="5级" imgSrc="Goblin5.png" />
         <UnitImg imgTitle="6级" imgSrc="Goblin6.png" />
         <UnitImg imgTitle="7级" imgSrc="Goblin7.png" />
@@ -87,25 +87,25 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>8 ~ 9级哥布林的升级时间减少。</TimelineRow>
+        <TimelineRow>8~9级哥布林的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 9级哥布林的升级时间减少。</TimelineRow>
-        <TimelineRow>5 ~ 9级哥布林的升级费用降低。</TimelineRow>
+        <TimelineRow>2~9级哥布林的升级时间减少。</TimelineRow>
+        <TimelineRow>5~9级哥布林的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 3、6 ~ 9级哥布林的升级时间减少。</TimelineRow>
+        <TimelineRow>2~3、6~9级哥布林的升级时间减少。</TimelineRow>
         <TimelineRow>3、8、9级哥布林的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>7 ~ 9级哥布林的升级时间减少。</TimelineRow>
+        <TimelineRow>7~9级哥布林的升级时间减少。</TimelineRow>
         <TimelineRow>9级哥布林的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>7 ~ 9级哥布林的升级时间减少。</TimelineRow>
+        <TimelineRow>7~9级哥布林的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
         <TimelineRow>15本新增9级哥布林。</TimelineRow>
@@ -113,26 +113,26 @@ const tableExtraInfo = [
         <TimelineRow>8级哥布林的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>7 ~ 8级哥布林的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>7~8级哥布林的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>2 ~ 4，6 ~ 8级哥布林的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 7级哥布林的升级时间减少。</TimelineRow>
-        <TimelineRow>4 ~ 7级哥布林的生命值提升。</TimelineRow>
+        <TimelineRow>2~4，6~8级哥布林的升级费用降低。</TimelineRow>
+        <TimelineRow>2~7级哥布林的升级时间减少。</TimelineRow>
+        <TimelineRow>4~7级哥布林的生命值提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
-        <TimelineRow>3 ~ 8级的哥布林的升级费用降低。</TimelineRow>
-        <TimelineRow>3 ~ 7级哥布林的升级时间减少。</TimelineRow>
+        <TimelineRow>3~8级的哥布林的升级费用降低。</TimelineRow>
+        <TimelineRow>3~7级哥布林的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020-03-30">
-        <TimelineRow>5 ~ 7级哥布林的升级费用降低。</TimelineRow>
+        <TimelineRow>5~7级哥布林的升级费用降低。</TimelineRow>
     <TimelineRow>12本新增8级哥布林。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019-04-02">
-        <TimelineRow>包含大量降低发展成本和提高发展速度的调整，其中5 ~ 7级哥布林的升级时间下调。</TimelineRow>
+        <TimelineRow>包含大量降低发展成本和提高发展速度的调整，其中5~7级哥布林的升级时间下调。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019-02-22">
-        <TimelineRow>4 ~ 7级哥布林的生命值提高。</TimelineRow>
+        <TimelineRow>4~7级哥布林的生命值提高。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

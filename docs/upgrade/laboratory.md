@@ -39,7 +39,7 @@ canonical: /upgrade/laboratory
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 2, 3 - 18" />
+    <BuildingNumRow title="大本等级" num="1-2, 3-18" />
     <BuildingNumRow title="建筑数量" num="    0,      1" />
 </BuildingNum>
 
@@ -111,11 +111,11 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增15级实验室。</TimelineRow>    
-        <TimelineRow>12 ~ 14级实验室的升级时间减少。</TimelineRow>
+        <TimelineRow>12~14级实验室的升级时间减少。</TimelineRow>
         <TimelineRow>13级实验室的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>13 ~ 14级实验室的升级费用降低。</TimelineRow>
+        <TimelineRow>13~14级实验室的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>新增14级实验室，16级大本营可解锁。</TimelineRow>
@@ -126,23 +126,23 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>新增13级实验室，15级大本营可解锁。</TimelineRow>
-        <TimelineRow>8 ~ 12级实验室的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>8~12级实验室的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>3 ~ 11级实验室的升级费用降低。</TimelineRow>
+        <TimelineRow>3~11级实验室的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>新增12级实验室，14级大本营可解锁。</TimelineRow>
-        <TimelineRow>1 ~ 9级实验室的升级费用降低。。</TimelineRow>
-        <TimelineRow>2 ~ 11级实验室的升级时间减少。</TimelineRow>
+        <TimelineRow>1~9级实验室的升级费用降低。。</TimelineRow>
+        <TimelineRow>2~11级实验室的升级时间减少。</TimelineRow>
         <TimelineRow>升级实验室期间，之前在实验室内正在进行的升级会正常继续，且实验室的升级和实验室内的项目升级都可以使用宝石或魔法书完成。但实验室正在升级时，无法开始新的兵种或法术升级。</TimelineRow>
     </TimelineItem> 
     <TimelineItem date="2019/12/09">
         <TimelineRow>新增11级实验室，13级大本营可解锁。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/04/02">
-        <TimelineRow>1 ~ 2、4 ~ 8级实验室的升级时间减少。</TimelineRow>
-        <TimelineRow>7 ~ 8级实验室的升级费用降低。</TimelineRow>
+        <TimelineRow>1~2、4~8级实验室的升级时间减少。</TimelineRow>
+        <TimelineRow>7~8级实验室的升级费用降低。</TimelineRow>
     </TimelineItem>    
     <TimelineItem :historyBottom="true" />
 </Timeline>

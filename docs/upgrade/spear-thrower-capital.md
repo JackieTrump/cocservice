@@ -27,7 +27,7 @@ canonical: /upgrade/spear-thrower-capital
 <SmallTitle>都城大本营的建筑数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 5, 6, 7 - 10" />
+    <BuildingNumRow title="大本等级" num="1-5, 6, 7-10" />
     <BuildingNumRow title="建筑数量" num="    4, 5,      6" />
 </BuildingNum>
 
@@ -93,7 +93,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2023/09/14">
-        <TimelineRow>2 ~ 5级都城投矛器的每秒伤害降低。</TimelineRow>
+        <TimelineRow>2~5级都城投矛器的每秒伤害降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/05/02">
         <TimelineRow>投矛器随着部落都城玩法一同推出。</TimelineRow>

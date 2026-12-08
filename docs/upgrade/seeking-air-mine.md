@@ -17,10 +17,10 @@ canonical: /upgrade/seeking-air-mine
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 2级" imgSrc="Seeking_Air_Mine1.png" />
-        <UnitImg imgTitle="3 - 4级" imgSrc="Seeking_Air_Mine3.png" />
-        <UnitImg imgTitle="5 - 6级" imgSrc="Seeking_Air_Mine5.png" />
-        <UnitImg imgTitle="7 - 8级" imgSrc="Seeking_Air_Mine7.png" />
+        <UnitImg imgTitle="1-2级" imgSrc="Seeking_Air_Mine1.png" />
+        <UnitImg imgTitle="3-4级" imgSrc="Seeking_Air_Mine3.png" />
+        <UnitImg imgTitle="5-6级" imgSrc="Seeking_Air_Mine5.png" />
+        <UnitImg imgTitle="7-8级" imgSrc="Seeking_Air_Mine7.png" />
         <UnitImg imgTitle="未重新布置" imgSrc="Seeking_Air_Mine_unarmed.png" />
     </UnitImgGroup>
 </Panel>
@@ -28,7 +28,7 @@ canonical: /upgrade/seeking-air-mine
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 6, 7, 8, 9, 10 - 11, 12, 13, 14 - 16, 17 - 18" />
+    <BuildingNumRow title="大本等级" num="1-6, 7, 8, 9, 10-11, 12, 13, 14-16, 17-18" />
     <BuildingNumRow title="建筑数量" num="    0, 1, 2, 4,       5,  6,  7,       8,       9" />
 </BuildingNum>
 
@@ -90,16 +90,16 @@ const tableExtraInfo = [
         <TimelineRow>7级搜空地雷的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>4 ~ 6级搜空地雷的升级时间减少。</TimelineRow>
+        <TimelineRow>4~6级搜空地雷的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>4 ~ 6级搜空地雷的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 6级搜空地雷的升级费用降低。</TimelineRow>
+        <TimelineRow>4~6级搜空地雷的升级时间减少。</TimelineRow>
+        <TimelineRow>2~6级搜空地雷的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增7级搜空地雷。</TimelineRow>
         <TimelineRow>17本可以新解锁一个搜空地雷。</TimelineRow>
-        <TimelineRow>5 ~ 6级搜空地雷的升级费用和时间减少。</TimelineRow>
+        <TimelineRow>5~6级搜空地雷的升级费用和时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
         <TimelineRow>5级搜空地雷的升级时间减少。</TimelineRow>
@@ -109,8 +109,8 @@ const tableExtraInfo = [
         <TimelineRow>16本新增6级搜空地雷。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>2 ~ 4级搜空地雷的升级时间减少。</TimelineRow>
-        <TimelineRow>1 ~ 4级搜空地雷的升级费用降低。</TimelineRow>
+        <TimelineRow>2~4级搜空地雷的升级时间减少。</TimelineRow>
+        <TimelineRow>1~4级搜空地雷的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
         <TimelineRow>15本新增5级搜空地雷。</TimelineRow>
@@ -118,7 +118,7 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>4级搜空地雷的升级时间减少。</TimelineRow>
-        <TimelineRow>3 ~ 4级搜空地雷的升级费用降低。</TimelineRow>
+        <TimelineRow>3~4级搜空地雷的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/05/02">
         <TimelineRow>4级搜空地雷的伤害从2400提升至2500。</TimelineRow>
@@ -128,14 +128,14 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>14本推出，并在14本新解锁一个搜空地雷。</TimelineRow>
-        <TimelineRow>2 ~ 3级搜空地雷的升级费用降低。</TimelineRow>
+        <TimelineRow>2~3级搜空地雷的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/06/22">
         <TimelineRow>如果触发了搜空地雷的敌方单位在被地雷炸中之前就被消灭，搜空地雷不会再去追踪地图另一边的飞行单位。</TimelineRow>
         <TimelineRow>现在搜空地雷的最大追踪半径为其触发半径的2倍。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/03/30">
-        <TimelineRow>2 ~ 3级搜空地雷的升级费用降低。</TimelineRow>
+        <TimelineRow>2~3级搜空地雷的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/12/09">
         <TimelineRow>13本推出，并在13本新增4级搜空地雷。</TimelineRow>

@@ -15,8 +15,8 @@ canonical: /upgrade/pumpkin-barbarian-temp
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 2级" imgSrc="Pumpkin_Barbarian1.png" />
-        <UnitImg imgTitle="3 - 4级" imgSrc="Pumpkin_Barbarian3.png" />
+        <UnitImg imgTitle="1-2级" imgSrc="Pumpkin_Barbarian1.png" />
+        <UnitImg imgTitle="3-4级" imgSrc="Pumpkin_Barbarian3.png" />
         <UnitImg imgTitle="5级" imgSrc="Pumpkin_Barbarian5.png" />
         <UnitImg imgTitle="6级" imgSrc="Pumpkin_Barbarian6.png" />
         <UnitImg imgTitle="7级" imgSrc="Pumpkin_Barbarian7.png" />

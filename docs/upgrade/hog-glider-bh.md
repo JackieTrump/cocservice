@@ -42,7 +42,7 @@ const tableExtraGliderInfo = [
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="15 - 16级" imgSrc="Hog_Glider15.png" />
+        <UnitImg imgTitle="15-16级" imgSrc="Hog_Glider15.png" />
         <UnitImg imgTitle="17级" imgSrc="Hog_Glider17.png" />
         <UnitImg imgTitle="18级" imgSrc="Hog_Glider18.png" />
         <UnitImg imgTitle="19级" imgSrc="Hog_Glider19.png" />
@@ -97,7 +97,7 @@ const tableExtraGliderInfo = [
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="15 - 16级" imgSrc="Hog_Rider15.png" />
+        <UnitImg imgTitle="15-16级" imgSrc="Hog_Rider15.png" />
         <UnitImg imgTitle="17级" imgSrc="Hog_Rider17.png" />
         <UnitImg imgTitle="18级" imgSrc="Hog_Rider18.png" />
         <UnitImg imgTitle="19级" imgSrc="Hog_Rider19.png" />
@@ -138,7 +138,7 @@ const tableExtraGliderInfo = [
 
 <Timeline>
     <TimelineItem date="2023/05/15">
-        <TimelineRow>新增19 - 20级野猪飞骑。</TimelineRow>
+        <TimelineRow>新增19-20级野猪飞骑。</TimelineRow>
         <TimelineRow>由于夜世界重做，部队的伤害、生命值等数据都有变化。</TimelineRow>
         <TimelineRow>现在野猪飞骑一解锁就是15级，你不需要从1级开始升了。如果更新前部队高于15级，更新后等级不会重置。</TimelineRow>
     </TimelineItem>

@@ -90,19 +90,19 @@ const tableExtraInfo = [
         <TimelineRow>攻城机器的建造时间被取消。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 4级攻城滚木车的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级攻城滚木车的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/02/27">
         <TimelineRow>16本新增5级攻城滚木车。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>2 ~ 4级攻城滚木车的升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级攻城滚木车的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
-        <TimelineRow>2 ~ 4级攻城滚木车的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级攻城滚木车的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>2 ~ 4级攻城滚木车的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级攻城滚木车的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/12/07">
         <TimelineRow>13本可解锁新攻城机器：攻城滚木车。</TimelineRow>

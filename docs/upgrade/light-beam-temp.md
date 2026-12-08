@@ -15,9 +15,9 @@ canonical: /upgrade/light-beam-temp
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="3 - 11级" imgSrc="Light_Beam1.png" />
-        <UnitImg imgTitle="12 - 20级" imgSrc="Light_Beam2.png" />
-        <UnitImg imgTitle="21 - 29级" imgSrc="Light_Beam3.png" />
+        <UnitImg imgTitle="3-11级" imgSrc="Light_Beam1.png" />
+        <UnitImg imgTitle="12-20级" imgSrc="Light_Beam2.png" />
+        <UnitImg imgTitle="21-29级" imgSrc="Light_Beam3.png" />
         <UnitImg imgTitle="30级" imgSrc="Light_Beam4.png" />
     </UnitImgGroup>
 </Panel>
@@ -63,16 +63,16 @@ canonical: /upgrade/light-beam-temp
 
 | 等级 | 每次伤害  | 升级费用 | 升级时间 | 升级后可<br>获得的经验 |
 | ---- | --------- | -------- | -------- | ---------------------- |
-| 1    | 132 - 440 | \        | \        |                        |
-| 2    | 144 - 480 | 3M       | 1,12     |                        |
-| 3    | 156 - 520 | 3.5M     | 2        |                        |
-| 4    | 168 - 560 | 4M       | 2,12     |                        |
-| 5    | 180 - 600 | 4.5M     | 2,14     |                        |
-| 6    | 192 - 640 | 6M       | 2,16     |                        |
-| 7    | 204 - 680 | 7.5M     | 2,18     |                        |
-| 8    | 216 - 720 | 9M       | 2,20     |                        |
-| 9    | 228 - 760 | 10.5M    | 2,22     |                        |
-| 10   | 240 - 800 | 12M      | 3        |                        |
+| 1    | 132-440 | \        | \        |                        |
+| 2    | 144-480 | 3M       | 1,12     |                        |
+| 3    | 156-520 | 3.5M     | 2        |                        |
+| 4    | 168-560 | 4M       | 2,12     |                        |
+| 5    | 180-600 | 4.5M     | 2,14     |                        |
+| 6    | 192-640 | 6M       | 2,16     |                        |
+| 7    | 204-680 | 7.5M     | 2,18     |                        |
+| 8    | 216-720 | 9M       | 2,20     |                        |
+| 9    | 228-760 | 10.5M    | 2,22     |                        |
+| 10   | 240-800 | 12M      | 3        |                        |
 </UnitTable>
 
 <SmallTitle>可升级模组3：降低攻击的冷却时间</SmallTitle>

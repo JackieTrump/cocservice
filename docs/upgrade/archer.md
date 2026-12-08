@@ -19,8 +19,8 @@ canonical: /upgrade/archer
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 2级" imgSrc="Archer1.png" />
-        <UnitImg imgTitle="3 - 4级" imgSrc="Archer3.png" />
+        <UnitImg imgTitle="1-2级" imgSrc="Archer1.png" />
+        <UnitImg imgTitle="3-4级" imgSrc="Archer3.png" />
         <UnitImg imgTitle="5级" imgSrc="Archer5.png" />
         <UnitImg imgTitle="6级" imgSrc="Archer6.png" />
         <UnitImg imgTitle="7级" imgSrc="Archer7.png" />
@@ -104,27 +104,27 @@ const tableExtraInfo = [
         <TimelineRow>9、11、12级弓箭手的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/06/16">
-        <TimelineRow>1 ~ 3级弓箭手的生命值提升。</TimelineRow>
-        <TimelineRow>1 ~ 3级弓箭手的每秒伤害值提升。</TimelineRow>
+        <TimelineRow>1~3级弓箭手的生命值提升。</TimelineRow>
+        <TimelineRow>1~3级弓箭手的每秒伤害值提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 6、8 ~ 12级弓箭手的升级时间减少。</TimelineRow>
-        <TimelineRow>2、4 ~ 9、11 ~ 12级弓箭手的升级费用降低。</TimelineRow>
+        <TimelineRow>2~6、8~12级弓箭手的升级时间减少。</TimelineRow>
+        <TimelineRow>2、4~9、11~12级弓箭手的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>17本新增13级弓箭手。</TimelineRow>
         <TimelineRow>2级弓箭手的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>3 ~ 7、10 ~ 12级弓箭手的升级时间减少。</TimelineRow>
-        <TimelineRow>9 ~ 12级弓箭手的升级费用降低。</TimelineRow>
+        <TimelineRow>3~7、10~12级弓箭手的升级时间减少。</TimelineRow>
+        <TimelineRow>9~12级弓箭手的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，同时在16本新增12级弓箭手。</TimelineRow>
-        <TimelineRow>7 ~ 11级弓箭手的升级时间减少。</TimelineRow>
+        <TimelineRow>7~11级弓箭手的升级时间减少。</TimelineRow>
         <TimelineRow>10级弓箭手的升级花费降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
@@ -133,26 +133,26 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增11级弓箭手。</TimelineRow>
-        <TimelineRow>7 ~ 10级弓箭手的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>7~10级弓箭手的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>2 ~ 9级弓箭手的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 9级弓箭手的升级时间减少。</TimelineRow>
+        <TimelineRow>2~9级弓箭手的升级费用降低。</TimelineRow>
+        <TimelineRow>2~9级弓箭手的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>14本新增10级弓箭手。</TimelineRow>
-        <TimelineRow>1 ~ 2级弓箭手的训练费用：50/80圣水→ 30/60圣水</TimelineRow>
-        <TimelineRow>2 ~ 9级的弓箭手的升级费用降低。</TimelineRow>
-        <TimelineRow>4 ~ 8级弓箭手的升级时间减少。</TimelineRow>
+        <TimelineRow>1~2级弓箭手的训练费用：50/80圣水→ 30/60圣水</TimelineRow>
+        <TimelineRow>2~9级的弓箭手的升级费用降低。</TimelineRow>
+        <TimelineRow>4~8级弓箭手的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/06/22">
         <TimelineRow>12本新增9级弓箭手。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/03/30">
-        <TimelineRow>5 ~ 8级弓箭手的升级费用降低。</TimelineRow>
+        <TimelineRow>5~8级弓箭手的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/04/02">
-        <TimelineRow>包含大量降低发展成本和提高发展速度的调整，其中5 ~ 8级弓箭手的升级时间下调。</TimelineRow>
+        <TimelineRow>包含大量降低发展成本和提高发展速度的调整，其中5~8级弓箭手的升级时间下调。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

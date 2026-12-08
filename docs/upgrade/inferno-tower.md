@@ -96,7 +96,7 @@ const tableExtraInfoMultiMode = [
 <SmallTitle>各大本等级的地狱塔数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 9, 10 - 11, 12 - 18" />
+    <BuildingNumRow title="大本等级" num="1-9, 10-11, 12-18" />
     <BuildingNumRow title="建筑数量" num="    0,       2,       3" />
 </BuildingNum>
 
@@ -184,7 +184,7 @@ const tableExtraInfoMultiMode = [
 <SmallTitle>各大本等级的地狱塔数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 9, 10 - 11, 12 - 18" />
+    <BuildingNumRow title="大本等级" num="1-9, 10-11, 12-18" />
     <BuildingNumRow title="建筑数量" num="    0,       2,       3" />
 </BuildingNum>
 
@@ -245,12 +245,12 @@ const tableExtraInfoMultiMode = [
         <TimelineRow>11级及两个充能等级的地狱之塔的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>6 ~ 10级地狱之塔的升级时间减少。</TimelineRow>
+        <TimelineRow>6~10级地狱之塔的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
         <TimelineRow>17本新增11级地狱之塔。</TimelineRow>
-        <TimelineRow>1 ~ 4、6、8 ~ 10级地狱之塔的升级时间减少。</TimelineRow>
-        <TimelineRow>1 ~ 3、6、8 ~ 10级地狱之塔的升级费用降低。</TimelineRow>
+        <TimelineRow>1~4、6、8~10级地狱之塔的升级时间减少。</TimelineRow>
+        <TimelineRow>1~3、6、8~10级地狱之塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>5级地狱之塔的升级时间减少。</TimelineRow>
@@ -258,48 +258,48 @@ const tableExtraInfoMultiMode = [
         <TimelineRow>地狱之塔的充能时间和充能费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>4、6 ~ 10级地狱之塔的升级时间减少。</TimelineRow>
-        <TimelineRow>7 ~ 10级地狱之塔的升级费用降低。</TimelineRow>
+        <TimelineRow>4、6~10级地狱之塔的升级时间减少。</TimelineRow>
+        <TimelineRow>7~10级地狱之塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/09/09">
         <TimelineRow>超级充能推出，地狱之塔是第一批可以充能的建筑之一。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>6 ~ 9级地狱之塔的升级时间减少。</TimelineRow>
-        <TimelineRow>8 ~ 9级地狱之塔的升级费用降低。</TimelineRow>
+        <TimelineRow>6~9级地狱之塔的升级时间减少。</TimelineRow>
+        <TimelineRow>8~9级地狱之塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/03">
-        <TimelineRow>4 ~ 9级多头塔地狱塔的每秒伤害降低。</TimelineRow>
-        <TimelineRow>4级单头塔的初始伤害降低，5 ~ 9级单头塔的三段伤害都有降低。</TimelineRow>
+        <TimelineRow>4~9级多头塔地狱塔的每秒伤害降低。</TimelineRow>
+        <TimelineRow>4级单头塔的初始伤害降低，5~9级单头塔的三段伤害都有降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/02/27">
         <TimelineRow>16本新增10级地狱之塔。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>所有等级地狱之塔的升级时间减少。</TimelineRow>
-        <TimelineRow>1 ~ 6、8级地狱之塔的升级费用降低。</TimelineRow>
+        <TimelineRow>1~6、8级地狱之塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/09/28">
         <TimelineRow>所有等级地狱之塔的每秒伤害降低（含单头和多头模式）。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
-        <TimelineRow>6 ~ 7级地狱之塔的升级时间减少。</TimelineRow>
-        <TimelineRow>6 ~ 7级地狱之塔的升级费用降低。</TimelineRow>
+        <TimelineRow>6~7级地狱之塔的升级时间减少。</TimelineRow>
+        <TimelineRow>6~7级地狱之塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增9级地狱之塔。</TimelineRow>
-        <TimelineRow>1 ~ 8级地狱之塔的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>1~8级地狱之塔的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/06/27">
         <TimelineRow>6级地狱之塔的伤害降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>1 ~ 7级 地狱之塔的升级费用降低。</TimelineRow>
+        <TimelineRow>1~7级 地狱之塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>14本推出，并在14本新增8级地狱之塔。</TimelineRow>
         <TimelineRow>地狱塔在多目标模式下不再固定为5个目标了，8级地狱塔最多可以攻击6个目标。</TimelineRow>
-        <TimelineRow>1 ~ 5级地狱塔的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>1~5级地狱塔的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/05/20">
         <TimelineRow>7级地狱之塔处于单一目标模式时的每秒伤害（第三段伤害）降低100。</TimelineRow>
@@ -308,7 +308,7 @@ const tableExtraInfoMultiMode = [
         <TimelineRow>13本推出，并在13本新增7级地狱之塔。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/09/11">
-        <TimelineRow>2 ~ 3级地狱塔的伤害降低。</TimelineRow>
+        <TimelineRow>2~3级地狱塔的伤害降低。</TimelineRow>
     </TimelineItem>
         <TimelineItem date="2019/04/02">
         <TimelineRow>4级地狱之塔的升级费用降低。</TimelineRow>

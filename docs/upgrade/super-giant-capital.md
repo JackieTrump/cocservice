@@ -58,7 +58,7 @@ canonical: /upgrade/super-giant-capital
 
 <Timeline>
     <TimelineItem date="2023/09/14">
-        <TimelineRow>4 ~ 5级超级巨人的生命值由3900/4200增加到4000/4400.</TimelineRow>
+        <TimelineRow>4~5级超级巨人的生命值由3900/4200增加到4000/4400.</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/05/02">
         <TimelineRow>超级巨人随着部落都城玩法一同推出。</TimelineRow>

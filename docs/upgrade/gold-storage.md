@@ -42,7 +42,7 @@ canonical: /upgrade/gold-storage
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 2, 3 - 7, 8, 9 - 18" />
+    <BuildingNumRow title="大本等级" num="1-2, 3-7, 8, 9-18" />
     <BuildingNumRow title="建筑数量" num="    1,     2, 3,      4" />
 </BuildingNum>
 
@@ -120,38 +120,38 @@ const tableExtraInfo = [
         <TimelineRow>18级储金罐的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/06/16">
-        <TimelineRow>1 ~ 9级储金罐的生命值减少。</TimelineRow>
+        <TimelineRow>1~9级储金罐的生命值减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>3 ~ 6、8 ~ 17级储金罐的升级时间减少。</TimelineRow>
+        <TimelineRow>3~6、8~17级储金罐的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>17 ~ 18级储金罐的资源储量增加。</TimelineRow>
-        <TimelineRow>2 ~ 8级储金罐的升级时间减少。</TimelineRow>
+        <TimelineRow>17~18级储金罐的资源储量增加。</TimelineRow>
+        <TimelineRow>2~8级储金罐的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增18级储金罐。</TimelineRow>
-        <TimelineRow>15 ~ 17级储金罐的升级费用降低。</TimelineRow>
+        <TimelineRow>15~17级储金罐的升级费用降低。</TimelineRow>
         <TimelineRow>17级储金罐的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>12 ~ 16级储金罐的升级时间减少。</TimelineRow>
+        <TimelineRow>12~16级储金罐的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>新增17级储金罐，16级大本营可解锁。</TimelineRow>
         <TimelineRow>15级储金罐的升级费由550万降低到450万。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
-        <TimelineRow>13 ~ 14级储金罐的升级时间减少。</TimelineRow>
-        <TimelineRow>13 ~ 14级储金罐的升级费用降低。</TimelineRow>
+        <TimelineRow>13~14级储金罐的升级时间减少。</TimelineRow>
+        <TimelineRow>13~14级储金罐的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增16级储金罐。</TimelineRow>
-        <TimelineRow>12 ~ 15级储金罐的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>12~15级储金罐的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>14本推出，并在14本新增15级储金罐。</TimelineRow>
-        <TimelineRow>2 ~ 3级储金罐的升级时间减少。</TimelineRow>
+        <TimelineRow>2~3级储金罐的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/12/09">
         <TimelineRow>新增14级储金罐，13级大本营可解锁。</TimelineRow>
@@ -159,8 +159,8 @@ const tableExtraInfo = [
         <TimelineRow>12级大本营可掠夺的金币增加至50万（不含采集器和城堡）。</TimelineRow>
     </TimelineItem>
         <TimelineItem date="2019/04/02">
-        <TimelineRow>10 ~ 13级储金罐的升级时间减少。</TimelineRow>
-        <TimelineRow>12 ~ 13级储金罐的升级费用降低。</TimelineRow>
+        <TimelineRow>10~13级储金罐的升级时间减少。</TimelineRow>
+        <TimelineRow>12~13级储金罐的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

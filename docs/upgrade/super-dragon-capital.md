@@ -61,7 +61,7 @@ canonical: /upgrade/super-dragon-capital
 
 <Timeline>
     <TimelineItem date="2023/09/14">
-        <TimelineRow>2 ~ 5级超级飞龙的生命值由6100/6400/6700/7000增加到6300/6800/7200/7600.</TimelineRow>
+        <TimelineRow>2~5级超级飞龙的生命值由6100/6400/6700/7000增加到6300/6800/7200/7600.</TimelineRow>
         <TimelineRow>超级龙选择攻击位置的随机性被删除（使其路径更加一致）.</TimelineRow>
         <TimelineRow>防守方的超级飞龙没有应用上述改动，取而代之的是首次攻击的时机比原来慢了1秒。</TimelineRow>
     </TimelineItem>

@@ -94,7 +94,7 @@ canonical: /upgrade/inferno-dragon
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>14本推出，并在14本新增8级飞龙宝宝，超级部队的等级也相应更新。</TimelineRow>
-        <TimelineRow>7级地狱飞龙每秒伤害值从80 ~ 1600降低为79 ~ 1580，生命值降低50。</TimelineRow>
+        <TimelineRow>7级地狱飞龙每秒伤害值从80~1600降低为79~1580，生命值降低50。</TimelineRow>
         <TimelineRow>地狱飞龙烈焰射线冷却时间从0.5秒提高到0.6秒。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/12/07">

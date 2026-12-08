@@ -137,7 +137,7 @@ canonical: /upgrade/super-yeti
 <Timeline>
     <TimelineItem date="2025/05/12">
         <TimelineRow>超级大雪怪于2025年5月的“迷你大舞台”活动中正式推出，并作为永久兵种加入游戏。</TimelineRow>
-        <TimelineRow>与之前相比，6 - 7级超级大雪怪可分裂出的雷电小雪怪数量略微减少。</TimelineRow>
+        <TimelineRow>与之前相比，6-7级超级大雪怪可分裂出的雷电小雪怪数量略微减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>官方确认之前添加超级大雪怪并非有意为之，并移除了该兵种。</TimelineRow>

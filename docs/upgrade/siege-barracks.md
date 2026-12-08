@@ -88,19 +88,19 @@ const tableExtraInfo = [
         <TimelineRow>攻城机器的建造时间被取消。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 4级攻城训练营的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级攻城训练营的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/02/27">
         <TimelineRow>16本新增5级攻城训练营。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>2 ~ 4级攻城训练营的升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级攻城训练营的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
-        <TimelineRow>2 ~ 4级攻城训练营的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级攻城训练营的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>2 ~ 4级攻城训练营的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级攻城训练营的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>修复了攻城训练营持续时间计算不准确的问题，之前它实际的持续时间和信息界面显示的30秒有出入。</TimelineRow>

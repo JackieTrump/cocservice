@@ -15,11 +15,11 @@ canonical: /upgrade/drop-ship-bh
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="11 - 12级" imgSrc="Drop_Ship11.png" />
-        <UnitImg imgTitle="13 - 14级" imgSrc="Drop_Ship13.png" />
-        <UnitImg imgTitle="15 - 16级" imgSrc="Drop_Ship15.png" />
-        <UnitImg imgTitle="17 - 18级" imgSrc="Drop_Ship17.png" />
-        <UnitImg imgTitle="19 - 20级" imgSrc="Drop_Ship19.png" />
+        <UnitImg imgTitle="11-12级" imgSrc="Drop_Ship11.png" />
+        <UnitImg imgTitle="13-14级" imgSrc="Drop_Ship13.png" />
+        <UnitImg imgTitle="15-16级" imgSrc="Drop_Ship15.png" />
+        <UnitImg imgTitle="17-18级" imgSrc="Drop_Ship17.png" />
+        <UnitImg imgTitle="19-20级" imgSrc="Drop_Ship19.png" />
         <UnitImg imgTitle="骷髅" imgSrc="Skeleton1.png" />
     </UnitImgGroup>
 </Panel>
@@ -120,7 +120,7 @@ const tableExtraInfo = [
         <TimelineRow>骷髅气球的技能半径增加0.5格（原文就是这个意思，实际上好像没改任何半径/距离相关的属性）。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/05/15">
-        <TimelineRow>新增19 - 20级骷髅气球。</TimelineRow>
+        <TimelineRow>新增19-20级骷髅气球。</TimelineRow>
         <TimelineRow>由于夜世界重做，部队的伤害、生命值等数据都有变化。</TimelineRow>
         <TimelineRow>现在骷髅气球多了一个一次性技能“骷髅轰炸”，启用后骷髅气球会朝正下方丢炸弹，并召唤一群骷髅继续战斗。</TimelineRow>
         <TimelineRow>现在骷髅气球一解锁就是11级，你不需要从1级开始升了。如果更新前部队高于11级，更新后等级不会重置。</TimelineRow>

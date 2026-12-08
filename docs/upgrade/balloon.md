@@ -17,8 +17,8 @@ canonical: /upgrade/balloon
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 2级" imgSrc="Balloon1.png" />
-        <UnitImg imgTitle="3 - 4级" imgSrc="Balloon3.png" />
+        <UnitImg imgTitle="1-2级" imgSrc="Balloon1.png" />
+        <UnitImg imgTitle="3-4级" imgSrc="Balloon3.png" />
         <UnitImg imgTitle="5级" imgSrc="Balloon5.png" />
         <UnitImg imgTitle="6级" imgSrc="Balloon6.png" />
         <UnitImg imgTitle="7级" imgSrc="Balloon7.png" />
@@ -94,7 +94,7 @@ const tableExtraInfo = [
         <TimelineRow>12级气球兵的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>7 ~ 10级气球兵的升级时间减少。</TimelineRow>
+        <TimelineRow>7~10级气球兵的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/06/16">
         <TimelineRow>在17本新增12级气球兵。</TimelineRow>
@@ -103,31 +103,31 @@ const tableExtraInfo = [
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 3、9 ~ 11级气球兵的升级时间减少。</TimelineRow>
+        <TimelineRow>2~3、9~11级气球兵的升级时间减少。</TimelineRow>
         <TimelineRow>2、7、9、11级气球兵的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>6 ~ 11级气球兵的升级时间减少。</TimelineRow>
-        <TimelineRow>8 ~ 11级气球兵的升级费用降低。</TimelineRow>
+        <TimelineRow>6~11级气球兵的升级时间减少。</TimelineRow>
+        <TimelineRow>8~11级气球兵的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，同时在16本新增11级气球兵。</TimelineRow>
-        <TimelineRow>7 ~ 10级气球兵的升级时间减少。</TimelineRow>
-        <TimelineRow>4 ~ 5级气球兵的升级费用降低。</TimelineRow>
+        <TimelineRow>7~10级气球兵的升级时间减少。</TimelineRow>
+        <TimelineRow>4~5级气球兵的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
-        <TimelineRow>8 ~ 9级气球兵的升级时间减少。</TimelineRow>
-        <TimelineRow>8 ~ 9级气球兵的升级费用降低。</TimelineRow>
+        <TimelineRow>8~9级气球兵的升级时间减少。</TimelineRow>
+        <TimelineRow>8~9级气球兵的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>7 ~ 10级气球兵的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>7~10级气球兵的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/05/02">
         <TimelineRow>家乡所有空军的攻击距离减少0.5格（超级飞龙除外，这玩意削了1格）。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>2 ~ 8级气球兵的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 8级气球兵的升级时间减少。</TimelineRow>
+        <TimelineRow>2~8级气球兵的升级费用降低。</TimelineRow>
+        <TimelineRow>2~8级气球兵的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/06/15">
         <TimelineRow>14本新增10级气球兵。</TimelineRow>
@@ -140,8 +140,8 @@ const tableExtraInfo = [
         <TimelineRow>13本开放，新增9级气球兵。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/04/02">
-        <TimelineRow>5 ~ 7级气球兵的升级时间减少。</TimelineRow>
-        <TimelineRow>1 ~ 3级气球兵的训练费用降低。</TimelineRow>
+        <TimelineRow>5~7级气球兵的升级时间减少。</TimelineRow>
+        <TimelineRow>1~3级气球兵的训练费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

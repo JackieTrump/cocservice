@@ -211,7 +211,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2026/01/12">
-        <TimelineRow>21 ~ 27级熔岩气球玩偶召唤的熔岩气球数量由2增加到3.</TimelineRow>
+        <TimelineRow>21~27级熔岩气球玩偶召唤的熔岩气球数量由2增加到3.</TimelineRow>
         <TimelineRow>熔岩气球占据的人口数由23减少到21.</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/10/11">

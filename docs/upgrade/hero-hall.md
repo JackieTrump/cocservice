@@ -32,7 +32,7 @@ canonical: /upgrade/hero-hall
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 6, 7 - 17" />
+    <BuildingNumRow title="大本等级" num="1-6, 7-17" />
     <BuildingNumRow title="建筑数量" num="    0,      1" />
 </BuildingNum>
 
@@ -119,7 +119,7 @@ const tableExtraInfo = [
         </thead>
         <tbody>
         <tr>
-            <td>1 - 10</td>
+            <td>1-10</td>
             <td>-</td>
             <td>-</td>
             <td>-</td>
@@ -127,74 +127,74 @@ const tableExtraInfo = [
             <td>-</td>
         </tr>
         <tr>
-            <td>11 - 20</td>
-            <td>1 - 10</td>
+            <td>11-20</td>
+            <td>1-10</td>
             <td>-</td>
             <td>-</td>
             <td>2</td>
             <td>-</td>
         </tr>
         <tr>
-            <td>21 - 30</td>
-            <td>11 - 30</td>
+            <td>21-30</td>
+            <td>11-30</td>
             <td>-</td>
             <td>-</td>
             <td>3</td>
             <td>1</td>
         </tr>
         <tr>
-            <td>31 - 40</td>
-            <td>31 - 40</td>
+            <td>31-40</td>
+            <td>31-40</td>
             <td>-</td>
             <td>-</td>
             <td>4</td>
             <td>10</td>
         </tr>
         <tr>
-            <td>41 - 50</td>
-            <td>41 - 50</td>
-            <td>1 - 20</td>
+            <td>41-50</td>
+            <td>41-50</td>
+            <td>1-20</td>
             <td>-</td>
             <td>5</td>
             <td>20</td>
         </tr>
         <tr>
-            <td>51 - 65</td>
-            <td>51 - 65</td>
-            <td>21 - 40</td>
+            <td>51-65</td>
+            <td>51-65</td>
+            <td>21-40</td>
             <td>-</td>
             <td>6</td>
             <td>30</td>
         </tr>
         <tr>
-            <td>66 - 75</td>
-            <td>66 - 75</td>
-            <td>41 - 50</td>
-            <td>1 - 25</td>
+            <td>66-75</td>
+            <td>66-75</td>
+            <td>41-50</td>
+            <td>1-25</td>
             <td>7</td>
             <td>40</td>
         </tr>
         <tr>
-            <td>76 - 80</td>
-            <td>76 - 80</td>
-            <td>51 - 55</td>
-            <td>26 - 30</td>
+            <td>76-80</td>
+            <td>76-80</td>
+            <td>51-55</td>
+            <td>26-30</td>
             <td>8</td>
             <td>50</td>
         </tr>
         <tr>
-            <td>81 - 90</td>
-            <td>81 - 90</td>
-            <td>56 - 65</td>
-            <td>31 - 40</td>
+            <td>81-90</td>
+            <td>81-90</td>
+            <td>56-65</td>
+            <td>31-40</td>
             <td>9</td>
             <td>60</td>
         </tr>
         <tr>
-            <td>91 - 95</td>
-            <td>91 - 95</td>
-            <td>66 - 70</td>
-            <td>41 - 45</td>
+            <td>91-95</td>
+            <td>91-95</td>
+            <td>66-70</td>
+            <td>41-45</td>
             <td>10</td>
             <td>70</td>
         </tr>
@@ -206,12 +206,12 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>4 ~ 10级英雄殿堂的升级时间减少。</TimelineRow>
-        <TimelineRow>4 ~ 10级英雄殿堂的升级费用降低。</TimelineRow>
+        <TimelineRow>4~10级英雄殿堂的升级时间减少。</TimelineRow>
+        <TimelineRow>4~10级英雄殿堂的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>3、7 ~ 10级英雄殿堂的升级时间减少。</TimelineRow>
-        <TimelineRow>8 ~ 10级英雄殿堂的升级费用降低。</TimelineRow>
+        <TimelineRow>3、7~10级英雄殿堂的升级时间减少。</TimelineRow>
+        <TimelineRow>8~10级英雄殿堂的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，新建筑：英雄殿堂。</TimelineRow>

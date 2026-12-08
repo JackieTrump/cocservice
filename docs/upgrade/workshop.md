@@ -29,7 +29,7 @@ canonical: /upgrade/workshop
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 11, 12 - 18" />
+    <BuildingNumRow title="大本等级" num="1-11, 12-18" />
     <BuildingNumRow title="建筑数量" num="     0,       1" />
 </BuildingNum>
 
@@ -81,38 +81,38 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>3 ~ 8级攻城机器工坊的升级时间减少。</TimelineRow>
+        <TimelineRow>3~8级攻城机器工坊的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24"> 
-        <TimelineRow>1 ~ 3、5 ~ 8级攻城机器工坊的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 8级攻城机器工坊的升级费用降低。</TimelineRow>
+        <TimelineRow>1~3、5~8级攻城机器工坊的升级时间减少。</TimelineRow>
+        <TimelineRow>2~8级攻城机器工坊的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">  
         <TimelineRow>16本新增8级攻城机器工坊，新攻城机器：部队发射器。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">  
-        <TimelineRow>3 ~ 7级攻城机器工坊的升级时间减少。</TimelineRow>
-        <TimelineRow>1 ~ 3、7级攻城机器工坊的升级费用降低。</TimelineRow>
+        <TimelineRow>3~7级攻城机器工坊的升级时间减少。</TimelineRow>
+        <TimelineRow>1~3、7级攻城机器工坊的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>4 ~ 7级攻城机器工坊的升级时间减少。</TimelineRow>
+        <TimelineRow>4~7级攻城机器工坊的升级时间减少。</TimelineRow>
         <TimelineRow>7级攻城机器工坊的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>6 ~ 7级攻城机器工坊厂的升级时间减少。</TimelineRow>
+        <TimelineRow>6~7级攻城机器工坊厂的升级时间减少。</TimelineRow>
         <TimelineRow>6级攻城机器工坊厂的升级费用1650万减少到1400万。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
-        <TimelineRow>1 ~ 5级攻城机器工坊的升级时间减少。</TimelineRow>
-        <TimelineRow>1 ~ 5级攻城机器工坊的升级费用降低。</TimelineRow>
+        <TimelineRow>1~5级攻城机器工坊的升级时间减少。</TimelineRow>
+        <TimelineRow>1~5级攻城机器工坊的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>攻城机器工坊升级时兵种可继续建造攻城机器，但建造速度减半（建造时间翻倍）。</TimelineRow>
         <TimelineRow>15本推出，并在15本新增7级攻城机器工坊，可解锁新的攻城机器：攻城钻机。</TimelineRow>
-        <TimelineRow>1 ~ 6级攻城机器工坊的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>1~6级攻城机器工坊的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>1 ~ 2级攻城机器工坊的升级费用降低。</TimelineRow>
+        <TimelineRow>1~2级攻城机器工坊的升级费用降低。</TimelineRow>
         <TimelineRow>14本新增6级攻城机器工坊，新攻城机器：攻城烈焰车。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/12/07">

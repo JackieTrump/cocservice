@@ -40,7 +40,7 @@ canonical: /upgrade/wizard-tower
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 4, 5, 6 - 7, 8, 9 - 10, 11 - 17" />
+    <BuildingNumRow title="大本等级" num="1-4, 5, 6-7, 8, 9-10, 11-17" />
     <BuildingNumRow title="建筑数量" num="    0, 1,     2, 3,      4,       5" />
 </BuildingNum>
 
@@ -111,8 +111,8 @@ const tableExtraInfo = [
         <TimelineRow>16级法师塔的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>1、3 ~ 5、7 ~ 8、10 ~ 12、14 ~ 16级法师塔的升级时间减少。</TimelineRow>
-        <TimelineRow>1 ~ 16级法师塔的升级费用降低。</TimelineRow>
+        <TimelineRow>1、3~5、7~8、10~12、14~16级法师塔的升级时间减少。</TimelineRow>
+        <TimelineRow>1~16级法师塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>2、6、9、13级法师塔的升级时间减少。</TimelineRow>
@@ -120,39 +120,39 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增17级法师塔。</TimelineRow>
-        <TimelineRow>8 ~ 16级法师塔的升级时间减少。</TimelineRow>
-        <TimelineRow>7 ~ 16级法师塔的升级费用降低。</TimelineRow>
+        <TimelineRow>8~16级法师塔的升级时间减少。</TimelineRow>
+        <TimelineRow>7~16级法师塔的升级费用降低。</TimelineRow>
         <TimelineRow>法师塔成为第二批可以充能的建筑。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>11 ~ 15级法师塔的升级时间减少。</TimelineRow>
-        <TimelineRow>11 ~ 15级法师塔的升级费用降低。</TimelineRow>
+        <TimelineRow>11~15级法师塔的升级时间减少。</TimelineRow>
+        <TimelineRow>11~15级法师塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/03">
-        <TimelineRow>9 ~ 14级法师塔的生命值降低。</TimelineRow>
+        <TimelineRow>9~14级法师塔的生命值降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，并在16本新增16级法师塔。</TimelineRow>
-        <TimelineRow>2 ~ 15级法师塔的升级时间减少。</TimelineRow>
-        <TimelineRow>3 ~ 10、14级法师塔的升级费用降低。</TimelineRow>
+        <TimelineRow>2~15级法师塔的升级时间减少。</TimelineRow>
+        <TimelineRow>3~10、14级法师塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
-        <TimelineRow>11 ~ 13级法师塔的升级时间减少。</TimelineRow>
-        <TimelineRow>11 ~ 13级法师塔的升级费用降低。</TimelineRow>
+        <TimelineRow>11~13级法师塔的升级时间减少。</TimelineRow>
+        <TimelineRow>11~13级法师塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增15级法师塔。</TimelineRow>
-        <TimelineRow>8 ~ 14级法师塔的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>8~14级法师塔的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>1 ~ 6、8 ~ 13级法师塔的升级费用降低。</TimelineRow>
+        <TimelineRow>1~6、8~13级法师塔的升级费用降低。</TimelineRow>
     </TimelineItem>
         <TimelineItem date="2021/06/15">
         <TimelineRow>14本新增14级法师塔。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
-        <TimelineRow>3 ~ 8、10级法师塔的升级时间减少。</TimelineRow>
-        <TimelineRow>1 ~ 8、10级法师塔的升级费用降低。</TimelineRow>
+        <TimelineRow>3~8、10级法师塔的升级时间减少。</TimelineRow>
+        <TimelineRow>1~8、10级法师塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/06/22">
         <TimelineRow>13本新增13级法师塔。</TimelineRow>
@@ -161,11 +161,11 @@ const tableExtraInfo = [
         <TimelineRow>13本推出，并在13本新增12级法师塔。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/06/18">
-        <TimelineRow>8 ~ 9级法师塔的伤害降低。</TimelineRow>
+        <TimelineRow>8~9级法师塔的伤害降低。</TimelineRow>
     </TimelineItem>    
         <TimelineItem date="2019/04/02">
         <TimelineRow>所有等级法师塔的升级时间减少。</TimelineRow>
-        <TimelineRow>7 ~ 9级法师塔的升级费用降低。</TimelineRow>
+        <TimelineRow>7~9级法师塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

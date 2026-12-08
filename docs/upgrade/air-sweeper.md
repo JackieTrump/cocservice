@@ -28,7 +28,7 @@ canonical: /upgrade/air-sweeper
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 5, 6 - 8, 9 - 18" />
+    <BuildingNumRow title="大本等级" num="1-5, 6-8, 9-18" />
     <BuildingNumRow title="建筑数量" num="    0,     1,      2" />
 </BuildingNum>
 
@@ -39,7 +39,7 @@ canonical: /upgrade/air-sweeper
     <UnitProperty pKey="判定面积" pValue="1×1" :isJudgeSquare="true" />
     <UnitProperty pKey="作用类型" pValue="击退空中部队，无伤害" />
     <UnitProperty pKey="作用目标" pValue="仅空中目标" />
-    <UnitProperty pKey="射程" pValue="1 ~ 15格" />
+    <UnitProperty pKey="射程" pValue="1~15格" />
     <UnitProperty pKey="攻速" pValue="5秒/次" />
     <UnitProperty pKey="旋转时的调整角度" pValue="顺时针45°<sup>①</sup>" />
     <UnitProperty pKey="可攻击的范围角" pValue="105°<sup>②</sup>" />
@@ -47,7 +47,7 @@ canonical: /upgrade/air-sweeper
 </UnitProperties>
 
 ① 旋转时的调整角度是指玩家每次点击旋转按钮时调整的空气炮吹气口角度。<br>
-② 设定好方向后，空气炮可发现在1 ~ 15格范围内，且在空气炮的吹气口正前方正负52.5° 的目标。<br>
+② 设定好方向后，空气炮可发现在1~15格范围内，且在空气炮的吹气口正前方正负52.5° 的目标。<br>
 ③ 空气炮攻击时，可以发出45° 大小的扇形气流。
 
 <SmallTitle>升级数据</SmallTitle>
@@ -90,21 +90,21 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>1 ~ 4级空气炮的升级时间减少。</TimelineRow>
-        <TimelineRow>1 ~ 5级空气炮的升级费用降低。</TimelineRow>
+        <TimelineRow>1~4级空气炮的升级时间减少。</TimelineRow>
+        <TimelineRow>1~5级空气炮的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>6 ~ 7级空气炮的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>6~7级空气炮的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>6 ~ 7级空气炮的升级费用降低。</TimelineRow>
+        <TimelineRow>6~7级空气炮的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>所有等级空气炮的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>  
     <TimelineItem date="2019/04/02">
-        <TimelineRow>1 ~ 6级空气炮的升级时间减少。</TimelineRow>
-        <TimelineRow>4 ~ 7级空气炮的升级费用降低。</TimelineRow>
+        <TimelineRow>1~6级空气炮的升级时间减少。</TimelineRow>
+        <TimelineRow>4~7级空气炮的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

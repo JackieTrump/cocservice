@@ -112,7 +112,7 @@ canonical: /upgrade/flying-fortress-capital
         <TimelineRow>移除飞行堡垒选择目标时的随机性。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/12/09">
-        <TimelineRow>1 ~ 4级飞行堡垒的生命值从10000/12000/14000/16000提高到12000/13500/15000/16500.</TimelineRow>
+        <TimelineRow>1~4级飞行堡垒的生命值从10000/12000/14000/16000提高到12000/13500/15000/16500.</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/05/02">
         <TimelineRow>飞行堡垒随着部落都城玩法一同推出。</TimelineRow>

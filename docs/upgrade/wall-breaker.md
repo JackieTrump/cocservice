@@ -18,11 +18,11 @@ canonical: /upgrade/wall-breaker
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 2级" imgSrc="Wall_Breaker1.png" />
-        <UnitImg imgTitle="3 - 4级" imgSrc="Wall_Breaker3.png" />
+        <UnitImg imgTitle="1-2级" imgSrc="Wall_Breaker1.png" />
+        <UnitImg imgTitle="3-4级" imgSrc="Wall_Breaker3.png" />
         <UnitImg imgTitle="5级" imgSrc="Wall_Breaker5.png" />
         <UnitImg imgTitle="6级" imgSrc="Wall_Breaker6.png" />
-        <UnitImg imgTitle="7 - 9级" imgSrc="Wall_Breaker7.png" />
+        <UnitImg imgTitle="7-9级" imgSrc="Wall_Breaker7.png" />
         <UnitImg imgTitle="10级" imgSrc="Wall_Breaker10.png" />
         <UnitImg imgTitle="11级" imgSrc="Wall_Breaker11.png" />
         <UnitImg imgTitle="12级" imgSrc="Wall_Breaker12.png" />
@@ -113,48 +113,48 @@ const tableExtraInfo = [
         <TimelineRow>13级炸弹人的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>7 ~ 12级炸弹人的升级时间减少。</TimelineRow>
+        <TimelineRow>7~12级炸弹人的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/06/16">
-        <TimelineRow>1 ~ 4级炸弹人的主动伤害提升（死亡伤害不变）。</TimelineRow>
+        <TimelineRow>1~4级炸弹人的主动伤害提升（死亡伤害不变）。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 5、9 ~ 12级炸弹人的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 9、11 ~ 12级炸弹人的升级费用降低。</TimelineRow>
+        <TimelineRow>2~5、9~12级炸弹人的升级时间减少。</TimelineRow>
+        <TimelineRow>2~9、11~12级炸弹人的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增13级炸弹人。</TimelineRow>
-        <TimelineRow>3 ~ 7、9 ~ 12级炸弹人的升级时间减少。</TimelineRow>
-        <TimelineRow>7 ~ 12级炸弹人的升级费用降低。</TimelineRow>
+        <TimelineRow>3~7、9~12级炸弹人的升级时间减少。</TimelineRow>
+        <TimelineRow>7~12级炸弹人的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>8、10 ~ 11级炸弹人的升级时间减少。</TimelineRow>
-        <TimelineRow>10 ~ 11级炸弹人的升级费用降低。</TimelineRow>
+        <TimelineRow>8、10~11级炸弹人的升级时间减少。</TimelineRow>
+        <TimelineRow>10~11级炸弹人的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，同时在16本新增12级炸弹人。</TimelineRow>
-        <TimelineRow>6 ~ 11级炸弹人的升级时间减少。</TimelineRow>
+        <TimelineRow>6~11级炸弹人的升级时间减少。</TimelineRow>
         <TimelineRow>10级炸弹人的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
-        <TimelineRow>8 ~ 9级炸弹人的升级时间减少。</TimelineRow>
-        <TimelineRow>8 ~ 9级炸弹人的升级费用降低。</TimelineRow>
+        <TimelineRow>8~9级炸弹人的升级时间减少。</TimelineRow>
+        <TimelineRow>8~9级炸弹人的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增11级炸弹人。</TimelineRow>
-        <TimelineRow>6 ~ 10级炸弹人的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>6~10级炸弹人的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>4 ~ 9级炸弹人的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 9级炸弹人的升级时间减少。</TimelineRow>
+        <TimelineRow>4~9级炸弹人的升级费用降低。</TimelineRow>
+        <TimelineRow>2~9级炸弹人的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>14本推出，并在14本新增10级炸弹人。</TimelineRow>
-        <TimelineRow>6 ~ 8级的炸弹人的升级费用降低。</TimelineRow>
-        <TimelineRow>3 ~ 8级炸弹人的升级时间减少。</TimelineRow>
+        <TimelineRow>6~8级的炸弹人的升级费用降低。</TimelineRow>
+        <TimelineRow>3~8级炸弹人的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/10/23">
         <TimelineRow>炸弹人的爆炸半径由1.2格提升到1.5格。</TimelineRow>
@@ -168,15 +168,15 @@ const tableExtraInfo = [
         - 9级大本营及以上：6个炸弹人的死亡附加伤害可以摧毁1块10级及以上的城墙。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020-03-30">
-        <TimelineRow>5 ~ 6级炸弹人的升级费用降低。</TimelineRow>
+        <TimelineRow>5~6级炸弹人的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019-12-09">
         <TimelineRow>13本推出，并在13本新增9级炸弹人。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019-04-02">
-        <TimelineRow>5 ~ 6级炸弹人的升级时间减少。</TimelineRow>
+        <TimelineRow>5~6级炸弹人的升级时间减少。</TimelineRow>
         <TimelineRow>所有等级炸弹人的训练费用降低。</TimelineRow>
-        <TimelineRow>5 ~ 8级炸弹人的生命值提高。</TimelineRow>
+        <TimelineRow>5~8级炸弹人的生命值提高。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

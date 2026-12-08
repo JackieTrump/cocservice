@@ -91,22 +91,22 @@ const tableExtraInfo = [
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 4级守护者学徒的升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级守护者学徒的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>守护者学徒的训练时间由 4:00改为 2:50</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 4级守护者学徒的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级守护者学徒的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>3 ~ 4级守护者学徒的升级费用降低。</TimelineRow>
+        <TimelineRow>3~4级守护者学徒的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/03/26">
         <TimelineRow>所有等级守护者学徒的光环加血比例减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>3 ~ 4级守护者学徒的升级时间减少。</TimelineRow>
+        <TimelineRow>3~4级守护者学徒的升级时间减少。</TimelineRow>
     <TimelineRow>3级守护者学徒的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">

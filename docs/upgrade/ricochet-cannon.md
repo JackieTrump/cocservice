@@ -28,7 +28,7 @@ canonical: /upgrade/ricochet-cannon
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 15, 16 - 17, 18" />
+    <BuildingNumRow title="大本等级" num="1-15, 16-17, 18" />
     <BuildingNumRow title="建筑数量" num="     0,       2,  3" />
 </BuildingNum>
 
@@ -101,15 +101,15 @@ const tableExtraInfo = [
         <TimelineRow>3级跳弹加农炮的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>1 ~ 2级跳弹加农炮的升级时间减少。</TimelineRow>
+        <TimelineRow>1~2级跳弹加农炮的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>1 ~ 2级跳弹加农炮的升级费用和时间减少。</TimelineRow>
+        <TimelineRow>1~2级跳弹加农炮的升级费用和时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增3级跳弹加农炮。</TimelineRow>
         <TimelineRow>17本新解锁一个跳弹加农炮。</TimelineRow>
-        <TimelineRow>1 ~ 2级跳弹加农炮的升级费用和时间减少。</TimelineRow>
+        <TimelineRow>1~2级跳弹加农炮的升级费用和时间减少。</TimelineRow>
         <TimelineRow>跳弹加农炮成为第二批可以充能的建筑。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">

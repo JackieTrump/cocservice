@@ -77,8 +77,8 @@ canonical: /upgrade/rocket-balloon
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/04/09">
-        <TimelineRow>8 ~ 10级火箭气球兵的每秒伤害提升。</TimelineRow>
-        <TimelineRow>8 ~ 10级火箭气球兵的死亡伤害提升。</TimelineRow>
+        <TimelineRow>8~10级火箭气球兵的每秒伤害提升。</TimelineRow>
+        <TimelineRow>8~10级火箭气球兵的死亡伤害提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，并在16本新增11级气球兵，超级部队的等级也相应更新。</TimelineRow>

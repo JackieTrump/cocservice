@@ -98,13 +98,13 @@ const tableExtraInfo = [
         <TimelineRow>8级凤凰的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 10级凤凰的升级费用降低。</TimelineRow>
+        <TimelineRow>2~10级凤凰的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 10级凤凰的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~10级凤凰的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>2 ~ 10级凤凰的升级费用降低。</TimelineRow>
+        <TimelineRow>2~10级凤凰的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/05/15">
         <TimelineRow>修复使用战宠凤凰的英雄有时不会触发特斯拉电磁塔的问题。</TimelineRow>

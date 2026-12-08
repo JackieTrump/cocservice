@@ -19,14 +19,14 @@ canonical: /upgrade/super-dragon-post-capital
         <UnitImg imgTitle="1级" imgSrc="Super_Dragon_Post1.png" />
         <UnitImg imgTitle="2级" imgSrc="Super_Dragon_Post2.png" />
         <UnitImg imgTitle="3级" imgSrc="Super_Dragon_Post3.png" />
-        <UnitImg imgTitle="4 - 5级" imgSrc="Super_Dragon_Post4.png" />      
+        <UnitImg imgTitle="4-5级" imgSrc="Super_Dragon_Post4.png" />      
     </UnitImgGroup>
 </Panel>
 
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 9, 10" />
+    <BuildingNumRow title="大本等级" num="1-9, 10" />
     <BuildingNumRow title="建筑数量" num="0, 1" />
 </BuildingNum>
 

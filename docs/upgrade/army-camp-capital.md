@@ -82,7 +82,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2023/09/14">
-        <TimelineRow>3 ~ 5级都城兵营的生命值降低。</TimelineRow>
+        <TimelineRow>3~5级都城兵营的生命值降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/05/02">
         <TimelineRow>兵营随着部落都城玩法一同推出。</TimelineRow>

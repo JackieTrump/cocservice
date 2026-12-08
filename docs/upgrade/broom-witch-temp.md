@@ -133,7 +133,7 @@ canonical: /upgrade/broom-witch-temp
 <Timeline>
     <TimelineItem date="2025/08/11">
         <TimelineRow>该兵种第2次推出，有效期至2025/08/19.</TimelineRow>
-        <TimelineRow>与上次推出时相比，6 - 7本的扫帚女巫略微加强。</TimelineRow>
+        <TimelineRow>与上次推出时相比，6-7本的扫帚女巫略微加强。</TimelineRow>
         <TimelineRow>与上次推出时相比，6本的女巫精灵略微加强。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/08/08">

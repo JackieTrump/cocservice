@@ -97,26 +97,26 @@ const tableExtraInfo = [
         <TimelineRow>4级雷霆泰坦的生命值由8400提升到8700.</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>3 ~ 4级雷霆泰坦的升级时间减少。</TimelineRow>
+        <TimelineRow>3~4级雷霆泰坦的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 4级雷霆泰坦的升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级雷霆泰坦的升级时间减少。</TimelineRow>
         <TimelineRow>3级雷霆泰坦的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>雷霆泰坦的训练时间由 6:00改为 4:30</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 4级雷霆泰坦的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级雷霆泰坦的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/04/17">
         <TimelineRow>在16本新增4级雷霆泰坦。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>2 ~ 3级雷霆泰坦的升级时间减少。</TimelineRow>
+        <TimelineRow>2~3级雷霆泰坦的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/05/15">
         <TimelineRow>增加雷霆泰坦的「大守护者权重」，让大守护者更有可能跟随他们。</TimelineRow>

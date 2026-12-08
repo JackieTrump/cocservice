@@ -97,8 +97,8 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2025/11/17">
-        <TimelineRow>2 ~ 5级地狱火炮的升级时间减少。</TimelineRow>
-        <TimelineRow>3 ~ 5级地狱火炮的升级费用降低。</TimelineRow>
+        <TimelineRow>2~5级地狱火炮的升级时间减少。</TimelineRow>
+        <TimelineRow>3~5级地狱火炮的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，大本营自带地狱火炮。</TimelineRow>

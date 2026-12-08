@@ -41,7 +41,7 @@ canonical: /upgrade/spell-factory
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 4, 5 - 17" />
+    <BuildingNumRow title="大本等级" num="1-4, 5-17" />
     <BuildingNumRow title="建筑数量" num="    0,      1" />
 </BuildingNum>
 
@@ -93,12 +93,12 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>1 ~ 5、7 ~ 8级法术工厂的升级时间减少。</TimelineRow>
+        <TimelineRow>1~5、7~8级法术工厂的升级时间减少。</TimelineRow>
         <TimelineRow>8级法术工厂的升级费用降低。</TimelineRow>
     </TimelineItem> 
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在15本新增8级法术工厂。</TimelineRow>    
-        <TimelineRow>4 ~ 5、7级法术工厂的升级时间减少。</TimelineRow>
+        <TimelineRow>4~5、7级法术工厂的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>7级法术工厂的升级时间9天减少至8天。</TimelineRow>
@@ -106,20 +106,20 @@ const tableExtraInfo = [
     <TimelineItem date="2022/10/10">
         <TimelineRow>法术工厂升级时兵种可继续配置法术，但配置速度减半（配置时间翻倍）。</TimelineRow>
         <TimelineRow>15本推出，并在13本新增7级法术工厂，可解锁新法术：回溯法术（召回法术）。</TimelineRow>
-        <TimelineRow>5 ~ 7级法术工厂的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>5~7级法术工厂的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>1 ~ 3级法术工厂的升级费用降低。</TimelineRow>
+        <TimelineRow>1~3级法术工厂的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
-        <TimelineRow>4 ~ 5级法术工厂的升级费用降低。</TimelineRow>
+        <TimelineRow>4~5级法术工厂的升级费用降低。</TimelineRow>
         <TimelineRow>5级法术工厂的升级时间减少。</TimelineRow>
     </TimelineItem> 
     <TimelineItem date="2020/12/07">
         <TimelineRow>11本新增6级法术工厂，新法术：隐形法术。</TimelineRow>   
     </TimelineItem> 
         <TimelineItem date="2019/04/02">
-        <TimelineRow>包含大量降低发展成本和提高发展速度的调整，其中1 ~ 3级法术工厂的升级时间减少。</TimelineRow>     
+        <TimelineRow>包含大量降低发展成本和提高发展速度的调整，其中1~3级法术工厂的升级时间减少。</TimelineRow>     
     </TimelineItem>    
     <TimelineItem :historyBottom="true" />
 </Timeline>

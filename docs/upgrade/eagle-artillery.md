@@ -48,7 +48,7 @@ canonical: /upgrade/eagle-artillery
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 10, 11 - 16, 17 - 18" />
+    <BuildingNumRow title="大本等级" num="1-10, 11-16, 17-18" />
     <BuildingNumRow title="建筑数量" num="     0,       1,       0" />
 </BuildingNum>
 
@@ -74,7 +74,7 @@ canonical: /upgrade/eagle-artillery
     <UnitProperty pKey="判定面积" pValue="3×3" :isJudgeSquare="true" />
     <UnitProperty pKey="伤害类型" pValue="范围伤害<sup>①</sup>" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
-    <UnitProperty pKey="射程" pValue="7 ~ 50格" />
+    <UnitProperty pKey="射程" pValue="7~50格" />
     <UnitProperty pKey="攻速" pValue="11.53秒一轮<sup>②</sup>" />
     <UnitProperty pKey="触发所需的人口数" pValue="200" />
     <UnitProperty pKey="弹药数量" pValue="90" />
@@ -127,22 +127,22 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>4 ~ 7级天鹰火炮的升级时间减少。</TimelineRow>
+        <TimelineRow>4~7级天鹰火炮的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>3 ~ 7级天鹰火炮的升级时间减少。</TimelineRow>
-        <TimelineRow>1 ~ 7级天鹰火炮的升级费用降低。</TimelineRow>
+        <TimelineRow>3~7级天鹰火炮的升级时间减少。</TimelineRow>
+        <TimelineRow>1~7级天鹰火炮的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>升级17级大本营后，大本营和天鹰火炮会自动合并成为地狱火炮。升级17级大本营时要求天鹰火炮达到7级，升级完成后天鹰火炮会被移除。</TimelineRow>
-        <TimelineRow>1、3 ~ 7级天鹰火炮的升级时间减少。</TimelineRow>
-        <TimelineRow>1、4 ~ 7级天鹰火炮的升级费用降低。</TimelineRow>
+        <TimelineRow>1、3~7级天鹰火炮的升级时间减少。</TimelineRow>
+        <TimelineRow>1、4~7级天鹰火炮的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>5 ~ 6级天鹰火炮的升级费用降低。</TimelineRow>
+        <TimelineRow>5~6级天鹰火炮的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/03">
-        <TimelineRow>1 ~ 6级天鹰火炮的中心区域每次伤害降低。</TimelineRow>
+        <TimelineRow>1~6级天鹰火炮的中心区域每次伤害降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/04/17">
         <TimelineRow>16本新增7级天鹰火炮。</TimelineRow>
@@ -152,12 +152,12 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2023/06/12">
         <TimelineRow>15本新增6级天鹰火炮。</TimelineRow>
-        <TimelineRow>3 ~ 4级天鹰火炮的升级时间减少。</TimelineRow>
-        <TimelineRow>3 ~ 4级天鹰火炮的升级费用降低。</TimelineRow>
+        <TimelineRow>3~4级天鹰火炮的升级时间减少。</TimelineRow>
+        <TimelineRow>3~4级天鹰火炮的升级费用降低。</TimelineRow>
         <TimelineRow>降低天使对天鹰火炮的吸引力。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>1 ~ 5级天鹰火炮的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>1~5级天鹰火炮的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/06/27">
         <TimelineRow>天鹰火炮不分等级，触发所需部队空间皆调整为200。</TimelineRow>

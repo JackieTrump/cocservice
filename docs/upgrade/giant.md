@@ -19,8 +19,8 @@ canonical: /upgrade/giant
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 2级" imgSrc="Giant1.png" />
-        <UnitImg imgTitle="3 - 4级" imgSrc="Giant3.png" />
+        <UnitImg imgTitle="1-2级" imgSrc="Giant1.png" />
+        <UnitImg imgTitle="3-4级" imgSrc="Giant3.png" />
         <UnitImg imgTitle="5级" imgSrc="Giant5.png" />
         <UnitImg imgTitle="6级" imgSrc="Giant6.png" />
         <UnitImg imgTitle="7级" imgSrc="Giant7.png" />
@@ -99,64 +99,64 @@ const tableExtraInfo = [
         <TimelineRow>13级巨人的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>9 ~ 12级巨人的升级时间减少。</TimelineRow>
+        <TimelineRow>9~12级巨人的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/06/16">
-        <TimelineRow>1 ~ 5级巨人的生命值提升。</TimelineRow>
-        <TimelineRow>1 ~ 3级巨人的每秒伤害值提升。</TimelineRow>
+        <TimelineRow>1~5级巨人的生命值提升。</TimelineRow>
+        <TimelineRow>1~3级巨人的每秒伤害值提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 5、8 ~ 12级巨人的升级时间减少。</TimelineRow>
-        <TimelineRow>4 ~ 12级巨人的升级费用降低。</TimelineRow>
+        <TimelineRow>2~5、8~12级巨人的升级时间减少。</TimelineRow>
+        <TimelineRow>4~12级巨人的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增13级巨人。</TimelineRow>
-        <TimelineRow>5 ~ 9、11 ~ 12级巨人的升级时间减少。</TimelineRow>
-        <TimelineRow>9 ~ 12级巨人的升级费用降低。</TimelineRow>
+        <TimelineRow>5~9、11~12级巨人的升级时间减少。</TimelineRow>
+        <TimelineRow>9~12级巨人的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>8 ~ 11级巨人的升级时间减少。</TimelineRow>
+        <TimelineRow>8~11级巨人的升级时间减少。</TimelineRow>
         <TimelineRow>11级巨人的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，同时在16本新增12级巨人。</TimelineRow>
-        <TimelineRow>7 ~ 11级巨人的升级时间减少。</TimelineRow>
+        <TimelineRow>7~11级巨人的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
-        <TimelineRow>9 ~ 10级巨人的升级时间减少。</TimelineRow>
-        <TimelineRow>9 ~ 10级巨人的升级费用降低。</TimelineRow>
+        <TimelineRow>9~10级巨人的升级时间减少。</TimelineRow>
+        <TimelineRow>9~10级巨人的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增11级巨人。</TimelineRow>
-        <TimelineRow>7 ~ 10级巨人的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>7~10级巨人的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/06/27">
-        <TimelineRow>7 ~ 10级巨人的每秒伤害提高。</TimelineRow>
+        <TimelineRow>7~10级巨人的每秒伤害提高。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>2 ~ 10级巨人的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 9级巨人的升级时间减少。</TimelineRow>
-        <TimelineRow>3 ~ 7级巨人的生命值提升。</TimelineRow>
+        <TimelineRow>2~10级巨人的升级费用降低。</TimelineRow>
+        <TimelineRow>2~9级巨人的升级时间减少。</TimelineRow>
+        <TimelineRow>3~7级巨人的生命值提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
-        <TimelineRow>1 ~ 4级巨人的训练费用：250/750/1250/1750圣水→ 150/300/750/1500圣水。</TimelineRow>
-        <TimelineRow>2 ~ 9级的巨人的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 8级巨人的升级时间减少。</TimelineRow>
+        <TimelineRow>1~4级巨人的训练费用：250/750/1250/1750圣水→ 150/300/750/1500圣水。</TimelineRow>
+        <TimelineRow>2~9级的巨人的升级费用降低。</TimelineRow>
+        <TimelineRow>2~8级巨人的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/10/12">
         <TimelineRow>13本新增10级巨人。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020-03-30">
-        <TimelineRow>5 ~ 9级巨人的升级费用降低。</TimelineRow>
+        <TimelineRow>5~9级巨人的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019-12-09">
         <TimelineRow>13本开放，8到9级巨人的生命值从1480/1660增加到1500/1850。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019-04-02">
-        <TimelineRow>包含大量降低发展成本和提高发展速度的调整，其中5 ~ 8级巨人的升级时间下调。</TimelineRow>
+        <TimelineRow>包含大量降低发展成本和提高发展速度的调整，其中5~8级巨人的升级时间下调。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

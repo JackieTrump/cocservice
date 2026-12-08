@@ -75,8 +75,8 @@ canonical: /upgrade/the-disarmer-temp
 
 <Timeline>
     <TimelineItem date="2025/04/14">
-        <TimelineRow>6 - 12级铁臂终结者的每秒伤害降低。</TimelineRow>
-        <TimelineRow>5 - 12级铁臂终结者的生命值降低。</TimelineRow>
+        <TimelineRow>6-12级铁臂终结者的每秒伤害降低。</TimelineRow>
+        <TimelineRow>5-12级铁臂终结者的生命值降低。</TimelineRow>
         <TimelineRow>铁臂终结者在狂暴状态下的移动速度和伤害加成减半。</TimelineRow>
         <TimelineRow>进攻状态下的铁臂终结者不能再攻击空中目标。</TimelineRow>
         <TimelineRow>防守状态下的铁臂终结者现在可以复活两次（之前是只复活一次）。所谓防守状态下的铁臂终结者指的是活动期间摧毁兵营后爆出来的防守部队。</TimelineRow>

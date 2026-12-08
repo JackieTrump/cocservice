@@ -15,11 +15,11 @@ canonical: /upgrade/raged-barbarian-bh
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 4级" imgSrc="Raged_Barbarian1.png" />
-        <UnitImg imgTitle="5 - 8级" imgSrc="Raged_Barbarian5.png" />
-        <UnitImg imgTitle="9 - 12级" imgSrc="Raged_Barbarian9.png" />
-        <UnitImg imgTitle="13 - 16级" imgSrc="Raged_Barbarian13.png" />
-        <UnitImg imgTitle="17 - 20级" imgSrc="Raged_Barbarian17.png" />
+        <UnitImg imgTitle="1-4级" imgSrc="Raged_Barbarian1.png" />
+        <UnitImg imgTitle="5-8级" imgSrc="Raged_Barbarian5.png" />
+        <UnitImg imgTitle="9-12级" imgSrc="Raged_Barbarian9.png" />
+        <UnitImg imgTitle="13-16级" imgSrc="Raged_Barbarian13.png" />
+        <UnitImg imgTitle="17-20级" imgSrc="Raged_Barbarian17.png" />
     </UnitImgGroup>
 </Panel>
 
@@ -96,10 +96,10 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2023/10/09">
-        <TimelineRow>15 ~ 20级狂暴野蛮人的每秒伤害增加。</TimelineRow>
+        <TimelineRow>15~20级狂暴野蛮人的每秒伤害增加。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/05/15">
-        <TimelineRow>新增19 - 20级狂暴野蛮人。</TimelineRow>
+        <TimelineRow>新增19-20级狂暴野蛮人。</TimelineRow>
         <TimelineRow>由于夜世界重做，部队的伤害、生命值等数据都有变化。</TimelineRow>
         <TimelineRow>狂暴野蛮人的兵种重量从2提升至4.</TimelineRow>
         <TimelineRow>狂暴野蛮人的移动速度由16提升至19.2.</TimelineRow>

@@ -84,12 +84,12 @@ const tableExtraInfo = [
         <TimelineRow>地震金靴的地震效果可以对地面部队造成伤害了（同步地震法术的更改）。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>9 ~ 18级地震金靴的百分比伤害降低。</TimelineRow>
+        <TimelineRow>9~18级地震金靴的百分比伤害降低。</TimelineRow>
         <TimelineRow>地震金靴100点左右的固定伤害取消，现在地震金靴不能杀死骷髅了。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/09/09">
-        <TimelineRow>9 - 18级地震金靴装备的伤害百分比增加。</TimelineRow>
-        <TimelineRow>12 - 18级地震金靴装备可以给英雄加更多生命值。</TimelineRow>
+        <TimelineRow>9-18级地震金靴装备的伤害百分比增加。</TimelineRow>
+        <TimelineRow>12-18级地震金靴装备可以给英雄加更多生命值。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>游戏新增装备系统，地震金靴是第一批推出的装备。</TimelineRow>

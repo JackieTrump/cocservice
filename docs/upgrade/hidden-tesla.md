@@ -41,7 +41,7 @@ canonical: /upgrade/hidden-tesla
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 6, 7, 8, 9 - 11, 12 - 18" />
+    <BuildingNumRow title="大本等级" num="1-6, 7, 8, 9-11, 12-18" />
     <BuildingNumRow title="建筑数量" num="    0, 2, 3,      4,       5" />
 </BuildingNum>
 
@@ -115,11 +115,11 @@ const tableExtraInfo = [
         <TimelineRow>16级及两个充能等级的特斯拉电磁塔的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>13 ~ 15级特斯拉电磁塔的升级时间减少。</TimelineRow>
+        <TimelineRow>13~15级特斯拉电磁塔的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>3、7 ~ 11、13 ~ 15级特斯拉电磁塔的升级时间减少。</TimelineRow>
-        <TimelineRow>3 ~ 5、7、9 ~ 15级特斯拉电磁塔的升级费用降低。</TimelineRow>
+        <TimelineRow>3、7~11、13~15级特斯拉电磁塔的升级时间减少。</TimelineRow>
+        <TimelineRow>3~5、7、9~15级特斯拉电磁塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>17本新增16级特斯拉电磁塔。</TimelineRow>
@@ -127,37 +127,37 @@ const tableExtraInfo = [
         <TimelineRow>12级特斯拉电磁塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>7 ~ 8、11 ~ 15级特斯拉电磁塔的升级时间减少。</TimelineRow>
-        <TimelineRow>11 ~ 15级特斯拉电磁塔的升级费用降低。</TimelineRow>
+        <TimelineRow>7~8、11~15级特斯拉电磁塔的升级时间减少。</TimelineRow>
+        <TimelineRow>11~15级特斯拉电磁塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/09/09">
         <TimelineRow>超级充能推出，特斯拉电磁塔是第一批可以充能的建筑之一。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>10 ~ 14级特斯拉电磁塔的升级时间减少。</TimelineRow>
-        <TimelineRow>13 ~ 14级特斯拉电磁塔的升级费用降低。</TimelineRow>
+        <TimelineRow>10~14级特斯拉电磁塔的升级时间减少。</TimelineRow>
+        <TimelineRow>13~14级特斯拉电磁塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/02/27">
         <TimelineRow>16本新增15级特斯拉电磁塔。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>3 ~ 14级特斯拉电磁塔的升级时间减少。</TimelineRow>
-        <TimelineRow>1 ~ 9、13级特斯拉电磁塔的升级费用降低。</TimelineRow>
+        <TimelineRow>3~14级特斯拉电磁塔的升级时间减少。</TimelineRow>
+        <TimelineRow>1~9、13级特斯拉电磁塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
         <TimelineRow>15本新增14级特斯拉电磁塔。</TimelineRow>
-        <TimelineRow>10 ~ 12级特斯拉电磁塔的升级时间减少。</TimelineRow>
-        <TimelineRow>10 ~ 12级特斯拉电磁塔的升级费用降低。</TimelineRow>
+        <TimelineRow>10~12级特斯拉电磁塔的升级时间减少。</TimelineRow>
+        <TimelineRow>10~12级特斯拉电磁塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>8 ~ 13级特斯拉电磁塔的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>8~13级特斯拉电磁塔的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>2 ~ 12级特斯拉电磁塔的升级费用降低。</TimelineRow>
+        <TimelineRow>2~12级特斯拉电磁塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>14本推出，并在14本新增13级特斯拉电磁塔。</TimelineRow>
-        <TimelineRow>1 ~ 9级特斯拉电磁塔的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>1~9级特斯拉电磁塔的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/10/12">
         <TimelineRow>13本新增12级特斯拉电磁塔。</TimelineRow>
@@ -169,8 +169,8 @@ const tableExtraInfo = [
         <TimelineRow>10级特斯拉电磁塔的生命值由950提高到980。</TimelineRow>
     </TimelineItem>
         <TimelineItem date="2019/04/02">
-        <TimelineRow>1 ~ 8级电塔的升级时间减少。</TimelineRow>
-        <TimelineRow>1 ~ 9级电塔的升级费用降低。</TimelineRow>
+        <TimelineRow>1~8级电塔的升级时间减少。</TimelineRow>
+        <TimelineRow>1~9级电塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

@@ -84,7 +84,7 @@ canonical: /upgrade/super-dragon
         <TimelineRow>17本推出，并在17本新增12级飞龙，超级部队的等级也相应更新。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/02/27">
-        <TimelineRow>10 ~ 11级超级飞龙的生命值提升。</TimelineRow>
+        <TimelineRow>10~11级超级飞龙的生命值提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，并在16本新增11级飞龙，超级部队的等级也相应更新。</TimelineRow>

@@ -90,13 +90,13 @@ const tableExtraInfo = [
         <TimelineRow>现在地兽不仅可以瘫痪防御建筑，还可以瘫痪部队和英雄了（更新前只能瘫痪防御建筑）。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 10级地兽的升级费用降低。</TimelineRow>
+        <TimelineRow>2~10级地兽的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 10级地兽的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~10级地兽的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>2 ~ 10级地兽的升级费用降低。</TimelineRow>
+        <TimelineRow>2~10级地兽的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，可解锁四个新宠物，地兽是其中之一。</TimelineRow>

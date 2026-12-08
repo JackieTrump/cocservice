@@ -62,7 +62,7 @@ canonical: /upgrade/super-barbarian-capital
 
 <Timeline>
     <TimelineItem date="2023/09/14">
-        <TimelineRow>4 ~ 5级超级野蛮人的生命值由1100/1200增加到1120/1240.</TimelineRow>
+        <TimelineRow>4~5级超级野蛮人的生命值由1100/1200增加到1120/1240.</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/05/02">
         <TimelineRow>超级野蛮人随着部落都城玩法一同推出。</TimelineRow>

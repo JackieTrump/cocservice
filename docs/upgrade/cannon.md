@@ -94,7 +94,7 @@ const tableExtraInfoGearUpMode = tableExtraInfoStandardMode;
 <SmallTitle>各大本等级的加农炮数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1, 2 - 4, 5 - 6,  7 - 9, 10, 11 - 15, 16, 17 - 18" />
+    <BuildingNumRow title="大本等级" num="1, 2-4, 5-6,  7-9, 10, 11-15, 16, 17-18" />
     <BuildingNumRow title="建筑数量" num="1,     2,     3,      5,  6,       7,  3,       0" />
 </BuildingNum>
 
@@ -178,7 +178,7 @@ const tableExtraInfoGearUpMode = tableExtraInfoStandardMode;
 <SmallTitle>各大本等级的加农炮数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1, 2 - 4, 5 - 6,  7 - 9, 10, 11 - 15, 16, 17 - 18" />
+    <BuildingNumRow title="大本等级" num="1, 2-4, 5-6,  7-9, 10, 11-15, 16, 17-18" />
     <BuildingNumRow title="建筑数量" num="1,     2,     3,      5,  6,       7,  3,       0" />
 </BuildingNum>
 
@@ -231,15 +231,15 @@ const tableExtraInfoGearUpMode = tableExtraInfoStandardMode;
 
 <Timeline>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>18 ~ 21级加农炮的升级时间减少。</TimelineRow>
+        <TimelineRow>18~21级加农炮的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/06/16">
-        <TimelineRow>1 ~ 6级加农炮的生命值减少。</TimelineRow>
-        <TimelineRow>1 ~ 6级加农炮的每秒伤害降低。</TimelineRow>
+        <TimelineRow>1~6级加农炮的生命值减少。</TimelineRow>
+        <TimelineRow>1~6级加农炮的每秒伤害降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>1 ~ 9、11 ~ 12、14 ~ 16、18、20 ~ 21级加农炮的升级时间减少。</TimelineRow>
-        <TimelineRow>6 ~ 16、18、20 ~ 21级加农炮的升级费用降低。</TimelineRow>
+        <TimelineRow>1~9、11~12、14~16、18、20~21级加农炮的升级时间减少。</TimelineRow>
+        <TimelineRow>6~16、18、20~21级加农炮的升级费用降低。</TimelineRow>
         <TimelineRow>加农炮的改装费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
@@ -248,37 +248,37 @@ const tableExtraInfoGearUpMode = tableExtraInfoStandardMode;
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，其中2个加农炮可以被合并为1个跳弹加农炮。</TimelineRow>
-        <TimelineRow>8 ~ 9、12 ~ 21级加农炮的升级时间减少。</TimelineRow>
-        <TimelineRow>15 ~ 21级加农炮的升级费用降低。</TimelineRow>
+        <TimelineRow>8~9、12~21级加农炮的升级时间减少。</TimelineRow>
+        <TimelineRow>15~21级加农炮的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>14 ~ 21级加农炮的升级时间减少。</TimelineRow>
-        <TimelineRow>16 ~ 21级加农炮的升级费用降低。</TimelineRow>
+        <TimelineRow>14~21级加农炮的升级时间减少。</TimelineRow>
+        <TimelineRow>16~21级加农炮的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/03">
-        <TimelineRow>14 ~ 19级加农炮的每秒伤害降低。</TimelineRow>
+        <TimelineRow>14~19级加农炮的每秒伤害降低。</TimelineRow>
         <TimelineRow>自本次更新后，连发模式秒伤 = 1.35倍快速模式秒伤，标准模式次伤 = 连发模式次伤这两个规律不再成立。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，其中4个加农炮可以被合并为2个跳弹加农炮。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/09/28">
-        <TimelineRow>12 ~ 20级加农炮的每秒伤害降低。</TimelineRow>
+        <TimelineRow>12~20级加农炮的每秒伤害降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
-        <TimelineRow>16 ~ 19级加农炮的升级时间减少。</TimelineRow>
-        <TimelineRow>16 ~ 19级加农炮的升级费用降低。</TimelineRow>
+        <TimelineRow>16~19级加农炮的升级时间减少。</TimelineRow>
+        <TimelineRow>16~19级加农炮的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增21级加农炮。</TimelineRow>
-        <TimelineRow>12 ~ 20级加农炮的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>12~20级加农炮的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>8 ~ 19级加农炮的升级费用降低。</TimelineRow>
+        <TimelineRow>8~19级加农炮的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>14本推出，并在14本新增20级加农炮。</TimelineRow>
-        <TimelineRow>2 ~ 14级加农炮的升级时间减少。</TimelineRow>
+        <TimelineRow>2~14级加农炮的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/06/22">
         <TimelineRow>13本新增19级加农炮。</TimelineRow>
@@ -290,12 +290,12 @@ const tableExtraInfoGearUpMode = tableExtraInfoStandardMode;
         <TimelineRow>13本推出，并在13本新增18级加农炮。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/04/02">
-        <TimelineRow>10 ~ 16级加农炮的升级费用降低。</TimelineRow>
-        <TimelineRow>7 ~ 13、16级加农炮的升级时间减少。</TimelineRow>
+        <TimelineRow>10~16级加农炮的升级费用降低。</TimelineRow>
+        <TimelineRow>7~13、16级加农炮的升级时间减少。</TimelineRow>
         <TimelineRow>12级大本营新增17级加农炮。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/02/22">
-        <TimelineRow>10 ~ 16级加农炮的伤害降低。</TimelineRow>
+        <TimelineRow>10~16级加农炮的伤害降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

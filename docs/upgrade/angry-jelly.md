@@ -84,10 +84,10 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 10级愤怒水母的升级费用降低。</TimelineRow>
+        <TimelineRow>2~10级愤怒水母的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 10级愤怒水母的升级费用降低。</TimelineRow>
+        <TimelineRow>2~10级愤怒水母的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/04/17">
         <TimelineRow>新战宠：愤怒水母。</TimelineRow>

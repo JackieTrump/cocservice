@@ -18,7 +18,7 @@ canonical: /upgrade/lava-hound
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 2级" imgSrc="Lava_Hound1.png" />
+        <UnitImg imgTitle="1-2级" imgSrc="Lava_Hound1.png" />
         <UnitImg imgTitle="3级" imgSrc="Lava_Hound3.png" />
         <UnitImg imgTitle="4级" imgSrc="Lava_Hound4.png" />
         <UnitImg imgTitle="5级" imgSrc="Lava_Hound5.png" />
@@ -116,43 +116,43 @@ const tableExtraInfo = [
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>3 ~ 6级熔岩猎犬的升级时间减少。</TimelineRow>
+        <TimelineRow>3~6级熔岩猎犬的升级时间减少。</TimelineRow>
         <TimelineRow>迷你熔岩猎犬、迷你寒冰猎犬和迷你熔岩气球犬占用的人口数由2调整为1.</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>熔岩猎犬的训练时间由 5:00改为 4:20</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 5级熔岩猎犬的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 6级熔岩猎犬的升级费用降低。</TimelineRow>
+        <TimelineRow>2~5级熔岩猎犬的升级时间减少。</TimelineRow>
+        <TimelineRow>2~6级熔岩猎犬的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>3 ~ 4级熔岩猎犬的升级时间减少。</TimelineRow>
+        <TimelineRow>3~4级熔岩猎犬的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>3、5 ~ 6级熔岩猎犬的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 3级熔岩猎犬的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 6级熔岩猎犬防守时分裂出的小狗数量减少。</TimelineRow>
+        <TimelineRow>3、5~6级熔岩猎犬的升级时间减少。</TimelineRow>
+        <TimelineRow>2~3级熔岩猎犬的升级费用降低。</TimelineRow>
+        <TimelineRow>2~6级熔岩猎犬防守时分裂出的小狗数量减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
-        <TimelineRow>5 ~ 6级熔岩猎犬的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>5~6级熔岩猎犬的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/05/15">
         <TimelineRow>修复远程地面部队在试图瞄准防御中且飞出游戏地图的迷你熔岩猎犬时，偶尔会卡住的问题。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>3 ~ 6级熔岩猎犬的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>3~6级熔岩猎犬的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/05/02">
         <TimelineRow>家乡所有空军的攻击距离减少0.5格（超级飞龙除外，这玩意削了1格）。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>如果熔岩猎犬和寒冰猎犬在选择目标时，场上剩余的防空火箭都被隐形了，它们不会忘记锁定之前没有看到的防空火箭。</TimelineRow>
-        <TimelineRow>2 ~ 5级熔岩猎犬的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 3级熔岩猎犬的升级时间减少。</TimelineRow>
+        <TimelineRow>2~5级熔岩猎犬的升级费用降低。</TimelineRow>
+        <TimelineRow>2~3级熔岩猎犬的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/10/12">
-        <TimelineRow>2 ~ 4级熔岩猎犬的升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级熔岩猎犬的升级时间减少。</TimelineRow>
         <TimelineRow>2级和4级熔岩猎犬的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/06/22">

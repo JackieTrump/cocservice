@@ -76,10 +76,10 @@ const tableExtraInfo = [
         <TimelineRow>在18本新增5级复苏法术。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/11/17">
-        <TimelineRow>3 ~ 4级复苏法术的升级时间和升级费用减少。</TimelineRow>
+        <TimelineRow>3~4级复苏法术的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>2 ~ 3级复苏法术的升级时间减少。</TimelineRow>
+        <TimelineRow>2~3级复苏法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>法术的配置时间取消，但新增了捐赠费用。</TimelineRow>

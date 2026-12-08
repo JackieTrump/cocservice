@@ -26,8 +26,8 @@ canonical: /upgrade/witch
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 2级" imgSrc="Witch1.png" />
-        <UnitImg imgTitle="3 - 4级" imgSrc="Witch3.png" />
+        <UnitImg imgTitle="1-2级" imgSrc="Witch1.png" />
+        <UnitImg imgTitle="3-4级" imgSrc="Witch3.png" />
         <UnitImg imgTitle="5级" imgSrc="Witch5.png" />
         <UnitImg imgTitle="6级" imgSrc="Witch6.png" />
         <UnitImg imgTitle="7级" imgSrc="Witch7.png" />
@@ -135,52 +135,52 @@ const tableExtraInfo = [
         <TimelineRow>添加了2级骷髅。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>4 ~ 7级女巫的升级时间减少。</TimelineRow>
+        <TimelineRow>4~7级女巫的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 7级女巫的升级时间减少。</TimelineRow>
+        <TimelineRow>2~7级女巫的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>女巫的训练时间由 2:00改为 1:40</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 7级女巫的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~7级女巫的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
         <TimelineRow>6级女巫的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/03">
-        <TimelineRow>4 ~ 5级女巫的每秒伤害提升。</TimelineRow>
-        <TimelineRow>4 ~ 6级女巫的生命值提升。</TimelineRow>
+        <TimelineRow>4~5级女巫的每秒伤害提升。</TimelineRow>
+        <TimelineRow>4~6级女巫的生命值提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>新增16本，并在16本新增7级女巫。</TimelineRow>
-        <TimelineRow>5 ~ 6级女巫的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 3级女巫的升级费用降低。</TimelineRow>
+        <TimelineRow>5~6级女巫的升级时间减少。</TimelineRow>
+        <TimelineRow>2~3级女巫的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
         <TimelineRow>5级女巫的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>新增15本，并在15本新增6级女巫。</TimelineRow>
-        <TimelineRow>3 ~ 5级女巫的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>3~5级女巫的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>2 ~ 3级女巫的升级时间减少。</TimelineRow>
+        <TimelineRow>2~3级女巫的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>女巫的训练时间由360秒减少到240秒。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/10/12">
-        <TimelineRow>2 ~ 4级女巫的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级女巫的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/04/02">
-        <TimelineRow>2 ~ 4级女巫的升级时间减少。</TimelineRow>
-        <TimelineRow>1 ~ 4级女巫的训练费用降低。</TimelineRow>
-        <TimelineRow>3 ~ 4级女巫的升级费用降低。</TimelineRow>
+        <TimelineRow>2~4级女巫的升级时间减少。</TimelineRow>
+        <TimelineRow>1~4级女巫的训练费用降低。</TimelineRow>
+        <TimelineRow>3~4级女巫的升级费用降低。</TimelineRow>
         <TimelineRow>12本新增5级女巫，4级女巫下放到11本，3级下放到10本。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />

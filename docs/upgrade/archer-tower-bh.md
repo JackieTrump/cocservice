@@ -63,7 +63,7 @@ const tableExtraInfoFastAttackMode = tableExtraInfoStandardMode;
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1, 2 - 3, 4 - 5, 6 - 10" />
+    <BuildingNumRow title="大本等级" num="1, 2-3, 4-5, 6-10" />
     <BuildingNumRow title="建筑数量" num="0,     2,     2,      3" />
 </BuildingNum>
 
@@ -123,7 +123,7 @@ const tableExtraInfoFastAttackMode = tableExtraInfoStandardMode;
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1, 2 - 3, 4 - 5, 6 - 10" />
+    <BuildingNumRow title="大本等级" num="1, 2-3, 4-5, 6-10" />
     <BuildingNumRow title="建筑数量" num="0,     2,     2,      3" />
 </BuildingNum>
 
@@ -164,7 +164,7 @@ const tableExtraInfoFastAttackMode = tableExtraInfoStandardMode;
 <Timeline>
     <TimelineItem date="2023/05/15">
         <TimelineRow>夜世界重做，建筑的数值重新平衡，伤害、生命值等数据有变化。</TimelineRow>
-        <TimelineRow>6 ~ 9级箭塔的升级时间增加。</TimelineRow>
+        <TimelineRow>6~9级箭塔的升级时间增加。</TimelineRow>
         <TimelineRow>夜世界10本推出，箭塔可升至10级。</TimelineRow>
         <TimelineRow>为配合更小的地图，箭塔在标准模式下的射程由11格降低到10格。</TimelineRow>
     </TimelineItem>

@@ -30,7 +30,7 @@ canonical: /upgrade/hidden-mega-tesla-capital
 <SmallTitle>都城大本营的建筑数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 3, 4, 5 - 10" />
+    <BuildingNumRow title="大本等级" num="1-3, 4, 5-10" />
     <BuildingNumRow title="建筑数量" num="    0, 1,      2" />
 </BuildingNum>
 

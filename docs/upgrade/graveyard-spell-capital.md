@@ -77,7 +77,7 @@ canonical: /upgrade/graveyard-spell-capital
 
 <Timeline>
     <TimelineItem date="2023/09/14">
-        <TimelineRow>2 ~ 4级骷髅召唤法术召唤的骷髅兵数量从25/29/32减少至24/27/29.</TimelineRow>
+        <TimelineRow>2~4级骷髅召唤法术召唤的骷髅兵数量从25/29/32减少至24/27/29.</TimelineRow>
         <TimelineRow>将触发陷阱所需的骷髅数量从1个增加到2.</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/01/23">

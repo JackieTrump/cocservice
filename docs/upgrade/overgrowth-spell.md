@@ -72,20 +72,20 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>3 ~ 4级蔓生法术的升级时间减少。</TimelineRow>
+        <TimelineRow>3~4级蔓生法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>法术的配置时间取消，但新增了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 4级蔓生法术的升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级蔓生法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>2、4级蔓生法术的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 4级蔓生法术的升级费用降低。</TimelineRow>
+        <TimelineRow>2~4级蔓生法术的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/09/09">
-        <TimelineRow>2 - 4级蔓生法术的持续时间减少。</TimelineRow>
+        <TimelineRow>2-4级蔓生法术的持续时间减少。</TimelineRow>
         <TimelineRow>蔓生法术的作用半径减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/02/27">

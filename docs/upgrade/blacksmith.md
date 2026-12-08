@@ -15,10 +15,10 @@ canonical: /upgrade/blacksmith
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 2级" imgSrc="Blacksmith1.png" />
-        <UnitImg imgTitle="3 - 4级" imgSrc="Blacksmith3.png" />
-        <UnitImg imgTitle="5 - 6级" imgSrc="Blacksmith5.png" />
-        <UnitImg imgTitle="7 - 8级" imgSrc="Blacksmith7.png" />
+        <UnitImg imgTitle="1-2级" imgSrc="Blacksmith1.png" />
+        <UnitImg imgTitle="3-4级" imgSrc="Blacksmith3.png" />
+        <UnitImg imgTitle="5-6级" imgSrc="Blacksmith5.png" />
+        <UnitImg imgTitle="7-8级" imgSrc="Blacksmith7.png" />
         <UnitImg imgTitle="9级" imgSrc="Blacksmith9.png" />
     </UnitImgGroup>
 </Panel>
@@ -26,7 +26,7 @@ canonical: /upgrade/blacksmith
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 7, 8 - 18" />
+    <BuildingNumRow title="大本等级" num="1-7, 8-18" />
     <BuildingNumRow title="建筑数量" num="    0,      1" />
 </BuildingNum>
 
@@ -106,11 +106,11 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>6 ~ 9级铁匠铺的升级时间减少。</TimelineRow>
+        <TimelineRow>6~9级铁匠铺的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>1 ~ 6、8 ~ 9级铁匠铺的升级时间减少。</TimelineRow>
-        <TimelineRow>1 ~ 2、5 ~ 9级铁匠铺的升级费用降低。</TimelineRow>
+        <TimelineRow>1~6、8~9级铁匠铺的升级时间减少。</TimelineRow>
+        <TimelineRow>1~2、5~9级铁匠铺的升级费用降低。</TimelineRow>
         <TimelineRow>5级铁匠铺可以再解锁一个装备：贵族哑铃。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
@@ -121,7 +121,7 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2024/02/27">
         <TimelineRow>铁匠铺改为使用圣水升级。</TimelineRow>
-        <TimelineRow>现在7 ~ 8级铁匠铺可以解锁新装备了。</TimelineRow>
+        <TimelineRow>现在7~8级铁匠铺可以解锁新装备了。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，新建筑：铁匠铺，共设9个等级。其中前6个等级可解锁新装备，后3个等级不解锁任何装备。</TimelineRow>

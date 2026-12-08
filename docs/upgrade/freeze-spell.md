@@ -73,27 +73,27 @@ const tableExtraInfo = [
         <TimelineRow>法术的配置时间取消，但新增了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 7级冰冻法术的升级时间减少。</TimelineRow>
+        <TimelineRow>2~7级冰冻法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>3 ~ 7级冰冻法术的升级时间减少。</TimelineRow>
+        <TimelineRow>3~7级冰冻法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>4 ~ 7级冰冻法术的升级时间减少。</TimelineRow>
+        <TimelineRow>4~7级冰冻法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
         <TimelineRow>7级冰冻法术的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>3 ~ 7级冰冻法术的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>3~7级冰冻法术的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>2 ~ 5级冰冻法术的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 4级冰冻法术的升级时间减少。</TimelineRow>
+        <TimelineRow>2~5级冰冻法术的升级费用降低。</TimelineRow>
+        <TimelineRow>2~4级冰冻法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
-        <TimelineRow>2 ~ 4、6级冰冻法术的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 5级冰冻法术的升级时间减少。</TimelineRow>
+        <TimelineRow>2~4、6级冰冻法术的升级费用降低。</TimelineRow>
+        <TimelineRow>2~5级冰冻法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/03/30">
         <TimelineRow>5级冰冻法术的升级费用降低。</TimelineRow>

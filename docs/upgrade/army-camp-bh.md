@@ -26,7 +26,7 @@ canonical: /upgrade/army-camp-bh
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1, 2, 3, 4 - 5, 6, 7 - 10" />
+    <BuildingNumRow title="大本等级" num="1, 2, 3, 4-5, 6, 7-10" />
     <BuildingNumRow title="建筑数量" num="1, 2, 3, 4, 5, 6" />
     <BuildingNumRow title="第一区域的建筑数量上限" num="\, \, \, \, 4, 4" />
     <BuildingNumRow title="第二区域的建筑数量上限" num="\, \, \, \, 1, 2" />
@@ -88,7 +88,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2023/05/15">    
-        <TimelineRow>5 ~ 6级兵营的升级费用增加。</TimelineRow>
+        <TimelineRow>5~6级兵营的升级费用增加。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

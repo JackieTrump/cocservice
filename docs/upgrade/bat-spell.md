@@ -106,10 +106,10 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2025/03/24">
         <TimelineRow>17本新增7级蝙蝠法术。</TimelineRow>
-        <TimelineRow>2 ~ 6级蝙蝠法术的升级时间减少。</TimelineRow>
+        <TimelineRow>2~6级蝙蝠法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 6级蝙蝠法术的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~6级蝙蝠法术的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
         <TimelineRow>3级和6级蝙蝠法术的升级时间减少。</TimelineRow>
@@ -123,15 +123,15 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增6级蝙蝠法术。</TimelineRow>
-        <TimelineRow>2 ~ 5级蝙蝠法术的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~5级蝙蝠法术的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>4 ~ 5级蝙蝠法术的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 3级蝙蝠法术的升级时间减少。</TimelineRow>
+        <TimelineRow>4~5级蝙蝠法术的升级费用降低。</TimelineRow>
+        <TimelineRow>2~3级蝙蝠法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
-        <TimelineRow>2 ~ 3级蝙蝠法术的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 4级蝙蝠法术的升级时间减少。</TimelineRow>
+        <TimelineRow>2~3级蝙蝠法术的升级费用降低。</TimelineRow>
+        <TimelineRow>2~4级蝙蝠法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

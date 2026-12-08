@@ -33,7 +33,7 @@ canonical: /upgrade/giant-cannon-capital
 <SmallTitle>都城大本营的建筑数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 4, 5 - 6, 7 - 10" />
+    <BuildingNumRow title="大本等级" num="1-4, 5-6, 7-10" />
     <BuildingNumRow title="建筑数量" num="    0,     1,      2" />
 </BuildingNum>
 

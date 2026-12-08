@@ -88,18 +88,18 @@ const tableExtraInfo = [
         <TimelineRow>所有等级疗伤法术的治疗次数由40增加至41。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>9 ~ 10级疗伤法术的升级时间减少。</TimelineRow>
+        <TimelineRow>9~10级疗伤法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>法术的配置时间取消，但新增了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 6、9 ~ 10级疗伤法术的升级时间减少。</TimelineRow>
+        <TimelineRow>2~6、9~10级疗伤法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增11级疗伤法术。</TimelineRow>
-        <TimelineRow>6 ~ 8、10级疗伤法术的升级时间减少。</TimelineRow>
-        <TimelineRow>8 ~ 10级疗伤法术的升级费用降低。</TimelineRow>
+        <TimelineRow>6~8、10级疗伤法术的升级时间减少。</TimelineRow>
+        <TimelineRow>8~10级疗伤法术的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
         <TimelineRow>9级疗伤法术的升级时间减少。</TimelineRow>
@@ -107,28 +107,28 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，并在16本新增10级疗伤法术。</TimelineRow>
-        <TimelineRow>6 ~ 9级疗伤法术的升级时间减少。</TimelineRow>
+        <TimelineRow>6~9级疗伤法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
         <TimelineRow>8级疗伤法术的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增9级疗伤法术。</TimelineRow>
-        <TimelineRow>7 ~ 8级疗伤法术的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>7~8级疗伤法术的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>3 ~ 7级疗伤法术的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 7级疗伤法术的升级时间减少。</TimelineRow>
+        <TimelineRow>3~7级疗伤法术的升级费用降低。</TimelineRow>
+        <TimelineRow>2~7级疗伤法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
-        <TimelineRow>2 ~ 7级疗伤法术的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~7级疗伤法术的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/12/09">
         <TimelineRow>13本新增8级疗伤法术。</TimelineRow>
         <TimelineRow>游戏中对部队的治疗量和对英雄的治疗量分别显示在了面板上。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/04/02">
-        <TimelineRow>包含大量降低发展成本和提高发展速度的调整，其中5 ~ 6级疗伤法术的升级时间减少。</TimelineRow>
+        <TimelineRow>包含大量降低发展成本和提高发展速度的调整，其中5~6级疗伤法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

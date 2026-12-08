@@ -33,7 +33,7 @@ canonical: /upgrade/gold-storage-bh
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 5, 6 - 10" />
+    <BuildingNumRow title="大本等级" num="1-5, 6-10" />
     <BuildingNumRow title="合计" num="1, 2" />
     <BuildingNumRow title="第一区域的建筑数量上限" num="\, 1" />
     <BuildingNumRow title="第二区域的建筑数量上限" num="\, 1" />
@@ -96,7 +96,7 @@ const tableExtraInfo = [
 <Timeline>
     <TimelineItem date="2023/05/15">
         <TimelineRow>夜世界重做，建筑的数值重新平衡，伤害、生命值等数据有变化。</TimelineRow>
-        <TimelineRow>5 ~ 9级储金罐的升级费用增加。</TimelineRow>
+        <TimelineRow>5~9级储金罐的升级费用增加。</TimelineRow>
         <TimelineRow>夜世界10本推出，储金罐可升至10级。</TimelineRow>
     </TimelineItem>
      <TimelineItem date="2019/06/18">

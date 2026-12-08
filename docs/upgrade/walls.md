@@ -43,7 +43,7 @@ canonical: /upgrade/walls
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1,  2,  3,  4,   5,   6,   7,   8,   9,  10, 11 - 13, 14 - 18" />
+    <BuildingNumRow title="大本等级" num="1,  2,  3,  4,   5,   6,   7,   8,   9,  10, 11-13, 14-18" />
     <BuildingNumRow title="建筑数量" num="0, 25, 50, 75, 100, 125, 175, 225, 250, 275,     300,     325" />
 </BuildingNum>
 
@@ -118,14 +118,14 @@ const tableExtraInfo = [
         <TimelineRow>18级城墙的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/06/30">
-        <TimelineRow>13 ~ 18级城墙的生命值减少。</TimelineRow>
+        <TimelineRow>13~18级城墙的生命值减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/06/16">
-        <TimelineRow>1 ~ 7级城墙的生命值减少。</TimelineRow>
+        <TimelineRow>1~7级城墙的生命值减少。</TimelineRow>
         <TimelineRow>17本现可解锁全部18级城墙。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>13 ~ 17级城墙的升级费用降低。</TimelineRow>
+        <TimelineRow>13~17级城墙的升级费用降低。</TimelineRow>
         <TimelineRow>17本新解锁75块18级城墙（共250块）。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
@@ -134,10 +134,10 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增18级城墙，目前游戏只开放了100块18级城墙。</TimelineRow>
-        <TimelineRow>16 ~ 17级城墙的升级费用降低。</TimelineRow>
+        <TimelineRow>16~17级城墙的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>15 ~ 16级城墙的升级费用降低。</TimelineRow>
+        <TimelineRow>15~16级城墙的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/04/17">
         <TimelineRow>16本可解锁全部17级城墙（共325块）。</TimelineRow>
@@ -147,21 +147,21 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，可升级150块17级城墙。</TimelineRow>
-        <TimelineRow>14 ~ 15级城墙的升级费用降低。</TimelineRow>
+        <TimelineRow>14~15级城墙的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
         <TimelineRow>现在你可以把所有的城墙都升到16级了。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增16级城墙，目前游戏只开放了200块16级城墙。</TimelineRow>
-        <TimelineRow>13 ~ 14级城墙的升级费用减少。</TimelineRow>
+        <TimelineRow>13~14级城墙的升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/06/27">
-        <TimelineRow>9 ~ 14级城墙的生命值减少。</TimelineRow>
+        <TimelineRow>9~14级城墙的生命值减少。</TimelineRow>
         <TimelineRow>从5级大本营开始，就可以选择使用金币或圣水升级城墙（以前是9级大本营）。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>6 ~ 14级城墙的升级费用降低。</TimelineRow>
+        <TimelineRow>6~14级城墙的升级费用降低。</TimelineRow>
         <TimelineRow>14本解锁全部15级城墙（325块）。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/09/27">
@@ -184,8 +184,8 @@ const tableExtraInfo = [
         <TimelineRow>13本可以再刷50块14级墙（合计200块）。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/03/30">
-        <TimelineRow>5 ~ 12级城墙的升级费用降低。</TimelineRow>
-        <TimelineRow>11 ~ 12级城墙需要的戒指减少。</TimelineRow>
+        <TimelineRow>5~12级城墙的升级费用降低。</TimelineRow>
+        <TimelineRow>11~12级城墙需要的戒指减少。</TimelineRow>
         <TimelineRow>13本可以再刷50块14级墙（合计150块）。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/12/09">

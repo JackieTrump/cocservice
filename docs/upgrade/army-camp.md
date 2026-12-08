@@ -37,7 +37,7 @@ canonical: /upgrade/army-camp
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 2, 3 - 4, 5 - 6, 7 - 18" />
+    <BuildingNumRow title="大本等级" num="1-2, 3-4, 5-6, 7-18" />
     <BuildingNumRow title="建筑数量" num="    1,     2,     3,      4" />
 </BuildingNum>
 
@@ -97,18 +97,18 @@ const tableExtraInfo = [
         <TimelineRow>13级兵营的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>9 ~ 12级兵营的升级时间减少。</TimelineRow>
+        <TimelineRow>9~12级兵营的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/06/16">
-        <TimelineRow>1 ~ 6级兵营的生命值减少。</TimelineRow>
+        <TimelineRow>1~6级兵营的生命值减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
         <TimelineRow>17本新增13级兵营。</TimelineRow>
-        <TimelineRow>1 ~ 5级兵营的升级时间减少。</TimelineRow>
+        <TimelineRow>1~5级兵营的升级时间减少。</TimelineRow>
         <TimelineRow>6、11、12级兵营的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">  
-        <TimelineRow>9 ~ 12级兵营的升级时间减少。</TimelineRow>
+        <TimelineRow>9~12级兵营的升级时间减少。</TimelineRow>
         <TimelineRow>10、12级兵营的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
@@ -119,16 +119,16 @@ const tableExtraInfo = [
         <TimelineRow>12级兵营的升级时间16天减少到12天12小时。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
-        <TimelineRow>10 ~ 11级兵营的升级时间减少。</TimelineRow>
-        <TimelineRow>10 ~ 11级兵营的升级费用降低。</TimelineRow>
+        <TimelineRow>10~11级兵营的升级时间减少。</TimelineRow>
+        <TimelineRow>10~11级兵营的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增12级兵营。</TimelineRow>
-        <TimelineRow>8 ~ 11级兵营的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>8~11级兵营的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>14本推出，并在14本新增15级兵营。</TimelineRow>
-        <TimelineRow>2 ~ 3级兵营的升级时间减少。</TimelineRow>
+        <TimelineRow>2~3级兵营的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/10/12">
         <TimelineRow>13本新增11级兵营。</TimelineRow>
@@ -137,8 +137,8 @@ const tableExtraInfo = [
         <TimelineRow>兵营的占地面积由5*5改为4*4。</TimelineRow>
     </TimelineItem>
         <TimelineItem date="2019/04/02">
-        <TimelineRow>8 ~ 9级兵营的升级费用降低。</TimelineRow>
-        <TimelineRow>5 ~ 9级兵营的升级时间减少。</TimelineRow>
+        <TimelineRow>8~9级兵营的升级费用降低。</TimelineRow>
+        <TimelineRow>5~9级兵营的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

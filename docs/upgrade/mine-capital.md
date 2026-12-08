@@ -36,7 +36,7 @@ canonical: /upgrade/mine-capital
 <SmallTitle>都城大本营的建筑数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1, 2, 3, 4 - 10" />
+    <BuildingNumRow title="大本等级" num="1, 2, 3, 4-10" />
     <BuildingNumRow title="建筑数量" num="2, 4, 6,      8" />
 </BuildingNum>
 

@@ -90,18 +90,18 @@ const tableExtraInfo = [
         <TimelineRow>12级雷电法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>10 ~ 11级雷电法术的升级时间减少。</TimelineRow>
+        <TimelineRow>10~11级雷电法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>法术的配置时间取消，但新增了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 4、6、8 ~ 11级雷电法术的升级时间减少。</TimelineRow>
+        <TimelineRow>2~4、6、8~11级雷电法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增12级雷电法术。</TimelineRow>
-        <TimelineRow>6 ~ 9、11级雷电法术的升级时间减少。</TimelineRow>
-        <TimelineRow>10 ~ 11级雷电法术的升级费用降低。</TimelineRow>
+        <TimelineRow>6~9、11级雷电法术的升级时间减少。</TimelineRow>
+        <TimelineRow>10~11级雷电法术的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
         <TimelineRow>10级雷电法术的升级时间减少。</TimelineRow>
@@ -109,22 +109,22 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，并在16本新增11级雷电法术。</TimelineRow>
-        <TimelineRow>6 ~ 10级雷电法术的升级时间减少。</TimelineRow>
+        <TimelineRow>6~10级雷电法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
         <TimelineRow>9级雷电法术的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增10级雷电法术。</TimelineRow>
-        <TimelineRow>7 ~ 9级雷电法术的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>7~9级雷电法术的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>2 ~ 8级雷电法术的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 7级雷电法术的升级时间减少。</TimelineRow>
+        <TimelineRow>2~8级雷电法术的升级费用降低。</TimelineRow>
+        <TimelineRow>2~7级雷电法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
-        <TimelineRow>2 ~ 7级雷电法术的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 8级雷电法术的升级时间减少。</TimelineRow>
+        <TimelineRow>2~7级雷电法术的升级费用降低。</TimelineRow>
+        <TimelineRow>2~8级雷电法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/12/07">
         <TimelineRow>雷电法术不再对部落城堡造成伤害。</TimelineRow>
@@ -140,10 +140,10 @@ const tableExtraInfo = [
         <TimelineRow>7级雷电法术的升级时间由10天降为9天。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/03/30">
-        <TimelineRow>6 ~ 7级雷电法术的升级费用降低。</TimelineRow>
+        <TimelineRow>6~7级雷电法术的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/04/02">
-        <TimelineRow>包含大量降低发展成本和提高发展速度的调整，其中6 ~ 7级雷电法术的升级时间减少。</TimelineRow>
+        <TimelineRow>包含大量降低发展成本和提高发展速度的调整，其中6~7级雷电法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

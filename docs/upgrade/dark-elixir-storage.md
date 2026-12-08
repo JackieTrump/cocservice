@@ -34,7 +34,7 @@ canonical: /upgrade/dark-elixir-storage
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 6, 7 - 18" />
+    <BuildingNumRow title="大本等级" num="1-6, 7-18" />
     <BuildingNumRow title="建筑数量" num="     0,     1" />
 </BuildingNum>
 
@@ -106,46 +106,46 @@ const tableExtraInfo = [
         <TimelineRow>12级暗黑重油罐的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>8 ~ 11级暗黑重油罐的升级时间减少。</TimelineRow>
+        <TimelineRow>8~11级暗黑重油罐的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>7 ~ 11级暗黑重油罐的升级时间减少。</TimelineRow>
-        <TimelineRow>6、9 ~ 11级暗黑重油罐的升级费用降低。</TimelineRow>
+        <TimelineRow>7~11级暗黑重油罐的升级时间减少。</TimelineRow>
+        <TimelineRow>6、9~11级暗黑重油罐的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>10 ~ 12级暗黑重油罐的资源储量增加。</TimelineRow>
+        <TimelineRow>10~12级暗黑重油罐的资源储量增加。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增12级暗黑重油罐。</TimelineRow>
-        <TimelineRow>5、10 ~ 11级暗黑重油罐的升级时间减少。</TimelineRow>
+        <TimelineRow>5、10~11级暗黑重油罐的升级时间减少。</TimelineRow>
         <TimelineRow>10级暗黑重油罐的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>8 ~ 10级暗黑重油罐的升级时间减少。</TimelineRow>
-        <TimelineRow>9 ~ 10级暗黑重油罐的升级费用降低。</TimelineRow>
+        <TimelineRow>8~10级暗黑重油罐的升级时间减少。</TimelineRow>
+        <TimelineRow>9~10级暗黑重油罐的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>新增10级暗黑重油罐，16级大本营可解锁。</TimelineRow>
-        <TimelineRow>6, 8 ~ 10级暗黑重油罐的升级费用降低。</TimelineRow>
+        <TimelineRow>6, 8~10级暗黑重油罐的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
         <TimelineRow>8级暗黑重油罐的升级时间减少。</TimelineRow>
-        <TimelineRow>7 ~ 8级暗黑重油罐的升级费用降低。</TimelineRow>
+        <TimelineRow>7~8级暗黑重油罐的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增10级暗黑重油罐。</TimelineRow>
-        <TimelineRow>7 ~ 9级暗黑重油罐的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>7~9级暗黑重油罐的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>14本推出，并在14本新增9级暗黑重油罐。</TimelineRow>
-        <TimelineRow>1 ~ 2级暗黑重油罐的升级时间减少。</TimelineRow>
+        <TimelineRow>1~2级暗黑重油罐的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/12/09">
         <TimelineRow>新增14级暗黑重油罐，8级大本营可解锁。</TimelineRow>
         <TimelineRow>12级大本营可掠夺的黑油增加至4000（不含采集器和城堡）。</TimelineRow>
     </TimelineItem>
         <TimelineItem date="2019/04/02">
-        <TimelineRow>1 ~ 6级暗黑重油罐的升级费用降低，7级暗黑重油罐的升级费用提升。</TimelineRow>
+        <TimelineRow>1~6级暗黑重油罐的升级费用降低，7级暗黑重油罐的升级费用提升。</TimelineRow>
         <TimelineRow>所有等级暗黑重油罐的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />

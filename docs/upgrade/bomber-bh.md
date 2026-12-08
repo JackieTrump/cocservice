@@ -17,12 +17,12 @@ canonical: /upgrade/bomber-bh
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="5 - 7级" imgSrc="Bomber5.png" />
-        <UnitImg imgTitle="8 - 9级" imgSrc="Bomber8.png" />
-        <UnitImg imgTitle="10 - 11级" imgSrc="Bomber10.png" />
-        <UnitImg imgTitle="12 - 13级" imgSrc="Bomber12.png" />
-        <UnitImg imgTitle="14 - 17级" imgSrc="Bomber14.png" />
-        <UnitImg imgTitle="18 - 19级" imgSrc="Bomber18.png" />
+        <UnitImg imgTitle="5-7级" imgSrc="Bomber5.png" />
+        <UnitImg imgTitle="8-9级" imgSrc="Bomber8.png" />
+        <UnitImg imgTitle="10-11级" imgSrc="Bomber10.png" />
+        <UnitImg imgTitle="12-13级" imgSrc="Bomber12.png" />
+        <UnitImg imgTitle="14-17级" imgSrc="Bomber14.png" />
+        <UnitImg imgTitle="18-19级" imgSrc="Bomber18.png" />
         <UnitImg imgTitle="20级" imgSrc="Bomber20.png" />
     </UnitImgGroup>
 </Panel>
@@ -101,7 +101,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2023/05/15">
-        <TimelineRow>新增19 - 20级炸弹兵。</TimelineRow>
+        <TimelineRow>新增19-20级炸弹兵。</TimelineRow>
         <TimelineRow>由于夜世界重做，部队的伤害、生命值等数据都有变化。</TimelineRow>
         <TimelineRow>炸弹兵的技能改为“弹跳炸弹”，启用后炸弹兵的下一次攻击会弹跳两次。</TimelineRow>
         <TimelineRow>炸弹兵的移动速度由16（2格/秒） 提升至19.2（2.4格/秒）。</TimelineRow>

@@ -75,7 +75,7 @@ canonical: /upgrade/super-wizard
         <TimelineRow>18本推出，并在18本新增14级法师，超级部队的等级也相应更新。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/06/30">
-        <TimelineRow>11 ~ 13级超级法师的每秒伤害提升。</TimelineRow>
+        <TimelineRow>11~13级超级法师的每秒伤害提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>

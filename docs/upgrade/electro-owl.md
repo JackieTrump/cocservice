@@ -95,18 +95,18 @@ const tableExtraInfo = [
         <TimelineRow>8级闪枭的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 14级闪枭的升级费用降低。</TimelineRow>
+        <TimelineRow>2~14级闪枭的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 11级闪枭的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 15级闪枭的升级费用降低。</TimelineRow>
+        <TimelineRow>2~11级闪枭的升级时间减少。</TimelineRow>
+        <TimelineRow>2~15级闪枭的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/02/27">
-        <TimelineRow>16本新增11 ~ 15级闪枭。</TimelineRow>
+        <TimelineRow>16本新增11~15级闪枭。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>4 ~ 10级闪枭的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 15级闪枭的升级费用降低。</TimelineRow>
+        <TimelineRow>4~10级闪枭的升级时间减少。</TimelineRow>
+        <TimelineRow>2~15级闪枭的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/05/02">
         <TimelineRow>家乡所有空军的攻击距离减少0.5格（超级飞龙除外，这玩意削了1格）。</TimelineRow>

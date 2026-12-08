@@ -23,8 +23,8 @@ canonical: /upgrade/druid
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 2级" imgSrc="Druid1.png" />
-        <UnitImg imgTitle="3 - 4级" imgSrc="Druid3.png" />
+        <UnitImg imgTitle="1-2级" imgSrc="Druid1.png" />
+        <UnitImg imgTitle="3-4级" imgSrc="Druid3.png" />
         <UnitImg imgTitle="5级" imgSrc="Druid5.png" imgHd="Druid5_hd.png" />
     </UnitImgGroup>
 </Panel>
@@ -101,8 +101,8 @@ const tableExtraInfo = [
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 2级" imgSrc="Bear1.png" />
-        <UnitImg imgTitle="3 - 4级" imgSrc="Bear3.png" />
+        <UnitImg imgTitle="1-2级" imgSrc="Bear1.png" />
+        <UnitImg imgTitle="3-4级" imgSrc="Bear3.png" />
         <UnitImg imgTitle="5级" imgSrc="Bear5.png" imgHd="Bear5_hd.png" />
     </UnitImgGroup>
 </Panel>
@@ -157,13 +157,13 @@ const tableExtraInfo = [
     <TimelineItem date="2026/01/12">
         <TimelineRow>德鲁伊在人类形态下最多可存活的时间由25秒增加至30秒。</TimelineRow>
         <TimelineRow>所有等级德鲁伊在人类形态下的治疗量增加。</TimelineRow>
-        <TimelineRow>4 ~ 5级德鲁伊在巨熊形态下的每秒伤害和生命值增加。</TimelineRow>
+        <TimelineRow>4~5级德鲁伊在巨熊形态下的每秒伤害和生命值增加。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>5级德鲁伊的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>3 ~ 4级德鲁伊的升级时间减少。</TimelineRow>
+        <TimelineRow>3~4级德鲁伊的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/06/16">
         <TimelineRow>在17本新增5级德鲁伊。</TimelineRow>
@@ -172,7 +172,7 @@ const tableExtraInfo = [
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 4级德鲁伊的升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级德鲁伊的升级时间减少。</TimelineRow>
         <TimelineRow>德鲁伊在巨熊形态下占用的人口数由16调整为10.</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
@@ -180,7 +180,7 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>4级德鲁伊的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 4级德鲁伊的升级费用降低。</TimelineRow>
+        <TimelineRow>2~4级德鲁伊的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/10/02">
         <TimelineRow>德鲁伊在人类形态下的每秒治疗量减少约42%.</TimelineRow>

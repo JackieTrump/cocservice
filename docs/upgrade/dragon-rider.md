@@ -81,16 +81,16 @@ const tableExtraInfo = [
         <TimelineRow>5级龙骑士的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>2 ~ 3级龙骑士的升级时间减少。</TimelineRow>
+        <TimelineRow>2~3级龙骑士的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/06/30">
-        <TimelineRow>4 ~ 5级龙骑士的生命值增加。</TimelineRow>
+        <TimelineRow>4~5级龙骑士的生命值增加。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 4级龙骑士的升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级龙骑士的升级时间减少。</TimelineRow>
         <TimelineRow>4级龙骑士的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
@@ -98,7 +98,7 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增5级龙骑士。</TimelineRow>
-        <TimelineRow>2 ~ 4级龙骑士的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级龙骑士的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，同时在16本新增4级龙骑士。</TimelineRow>
@@ -108,13 +108,13 @@ const tableExtraInfo = [
         <TimelineRow>2级龙骑士的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>2 ~ 3级龙骑士的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~3级龙骑士的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/05/02">
         <TimelineRow>家乡所有空军的攻击距离减少0.5格（超级飞龙除外，这玩意削了1格）。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/01/20">
-        <TimelineRow>2 ~ 3级龙骑士的生命值减少。</TimelineRow>
+        <TimelineRow>2~3级龙骑士的生命值减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/09/27">
         <TimelineRow>龙骑士的射程降低0.5格。射程的降低意味着龙骑士需要更加靠近攻击目标才能发起远程攻击。</TimelineRow>

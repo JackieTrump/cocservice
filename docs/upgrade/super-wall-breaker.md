@@ -102,7 +102,7 @@ canonical: /upgrade/super-wall-breaker
         <TimelineRow>15本推出，并在15本新增11级炸弹人，超级部队的等级也相应更新。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/06/27">
-        <TimelineRow>为配合城墙的生命值调整，7 ~ 9级超级炸弹人被摧毁时造成的伤害也一起降低。</TimelineRow>
+        <TimelineRow>为配合城墙的生命值调整，7~9级超级炸弹人被摧毁时造成的伤害也一起降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>14本推出，并在14本新增10级炸弹人，超级部队的等级也相应更新。</TimelineRow>

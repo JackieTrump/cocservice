@@ -26,7 +26,7 @@ canonical: /upgrade/firespitter
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 16, 17 - 18" />
+    <BuildingNumRow title="大本等级" num="1-16, 17-18" />
     <BuildingNumRow title="建筑数量" num="     0,       2" />
 </BuildingNum>
 
@@ -92,10 +92,10 @@ const tableExtraInfo = [
     <TimelineItem date="2026/02/23">
         <TimelineRow>在18本添加了3级火焰喷射器</TimelineRow>
         <TimelineRow>移除了火焰喷射器的充能等级。</TimelineRow>
-        <TimelineRow>更改了1 ~ 2级火焰喷射器在游戏面板中显示的伤害值（实际伤害没变，只是更改了显示算法）。</TimelineRow>
+        <TimelineRow>更改了1~2级火焰喷射器在游戏面板中显示的伤害值（实际伤害没变，只是更改了显示算法）。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/11/17">
-        <TimelineRow>1 ~ 2级及两个充能等级的火焰喷射器的升级时间和升级费用减少。</TimelineRow>
+        <TimelineRow>1~2级及两个充能等级的火焰喷射器的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增火焰喷射器。</TimelineRow>

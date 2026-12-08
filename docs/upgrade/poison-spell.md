@@ -19,7 +19,7 @@ canonical: /upgrade/poison-spell
 2. 毒药法术不能对建筑造成伤害，也不能减缓建筑的攻击速度。
 3. 中毒状态下，兵种的每次伤害和非中毒状态一致，并不会因为攻速变慢而产生更高的每次伤害。
 4. 毒药法术的伤害成二次函数递增，约8秒达到最大伤害。离开毒药范围后伤害递减，递减速度是增加的两倍。详见：[【毒药法术原理】9项实验让你怀疑你从未用过毒药法术](/p/1505)。
-5. 毒药 [法术塔](/upgrade/spell-tower)、[猛蜥](/upgrade/poison-lizard) 和14 - 16级 [大本营](/upgrade/town-hall) 爆炸后的毒药也具有和毒药法术类似的伤害递增特性，但是这些毒药的属性和毒药法术不同。
+5. 毒药 [法术塔](/upgrade/spell-tower)、[猛蜥](/upgrade/poison-lizard) 和14-16级 [大本营](/upgrade/town-hall) 爆炸后的毒药也具有和毒药法术类似的伤害递增特性，但是这些毒药的属性和毒药法术不同。
 6. [英雄猎手](/upgrade/headhunter) 的攻击也具有和毒药法术类似的减速效果，但中毒伤害不是随时间递增的，而是会立即达到最大伤害。
 7. 毒药法术的毒药效果和其他具有毒药效果的单位叠加时取效果最强的那个。
 
@@ -81,48 +81,48 @@ const tableExtraInfo = [
         <TimelineRow>11级毒药法术的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>8 ~ 10级毒药法术的升级时间减少。</TimelineRow>
+        <TimelineRow>8~10级毒药法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>法术的配置时间取消，但新增了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 3、5 ~ 10级毒药法术的升级时间减少。</TimelineRow>
+        <TimelineRow>2~3、5~10级毒药法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>17本新增11级毒药法术。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>4、6、7、9、10级毒药法术的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 10级毒药法术的升级费用降低。</TimelineRow>
+        <TimelineRow>2~10级毒药法术的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>8 ~ 9级毒药法术的升级时间减少。</TimelineRow>
-        <TimelineRow>8 ~ 9级毒药法术的升级费用降低。</TimelineRow>
+        <TimelineRow>8~9级毒药法术的升级时间减少。</TimelineRow>
+        <TimelineRow>8~9级毒药法术的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，并在16本新增10级毒药法术。</TimelineRow>
-        <TimelineRow>5 ~ 9级毒药法术的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 3、8级毒药法术的升级费用降低。</TimelineRow>
+        <TimelineRow>5~9级毒药法术的升级时间减少。</TimelineRow>
+        <TimelineRow>2~3、8级毒药法术的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
-        <TimelineRow>6 ~ 7级毒药法术的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>6~7级毒药法术的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增9级毒药法术。</TimelineRow>
-        <TimelineRow>4 ~ 8级毒药法术的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>4~8级毒药法术的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/02/15">
         <TimelineRow>“毒药法术”的简体中文名称改为“伤害药水法术”，网站仍然使用旧名称。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>2 ~ 6级毒药法术的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 4级毒药法术的升级时间减少。</TimelineRow>
+        <TimelineRow>2~6级毒药法术的升级费用降低。</TimelineRow>
+        <TimelineRow>2~4级毒药法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>14本推出，并在14本新增8级毒药法术。</TimelineRow>
-        <TimelineRow>2 ~ 3级毒药法术的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 5级毒药法术的升级时间减少。</TimelineRow>
+        <TimelineRow>2~3级毒药法术的升级费用降低。</TimelineRow>
+        <TimelineRow>2~5级毒药法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/03/30">
         <TimelineRow>13本新增7级毒药法术。</TimelineRow>

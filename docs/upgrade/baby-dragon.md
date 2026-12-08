@@ -18,7 +18,7 @@ canonical: /upgrade/baby-dragon
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 2级" imgSrc="Baby_Dragon1.png" />
+        <UnitImg imgTitle="1-2级" imgSrc="Baby_Dragon1.png" />
         <UnitImg imgTitle="3级" imgSrc="Baby_Dragon3.png" />
         <UnitImg imgTitle="4级" imgSrc="Baby_Dragon4.png" />
         <UnitImg imgTitle="5级" imgSrc="Baby_Dragon5.png" />
@@ -100,22 +100,22 @@ const tableExtraInfo = [
         <TimelineRow>11级飞龙宝宝的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>5 ~ 10级飞龙宝宝的升级时间减少。</TimelineRow>
+        <TimelineRow>5~10级飞龙宝宝的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>3 ~ 10级飞龙宝宝的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 7、9 ~ 10级飞龙宝宝的升级费用降低。</TimelineRow>
+        <TimelineRow>3~10级飞龙宝宝的升级时间减少。</TimelineRow>
+        <TimelineRow>2~7、9~10级飞龙宝宝的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>飞龙宝宝的训练时间由 1:30改为 1:25</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增11级飞龙宝宝。</TimelineRow>
-        <TimelineRow>2 ~ 10级飞龙宝宝的升级时间减少。</TimelineRow>
-        <TimelineRow>5、8 ~ 10级飞龙宝宝的升级费用降低。</TimelineRow>
+        <TimelineRow>2~10级飞龙宝宝的升级时间减少。</TimelineRow>
+        <TimelineRow>5、8~10级飞龙宝宝的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
         <TimelineRow>9级飞龙宝宝的升级时间减少。</TimelineRow>
@@ -125,35 +125,35 @@ const tableExtraInfo = [
         <TimelineRow>16本新增10级飞龙宝宝。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>4 ~ 9级飞龙宝宝的升级时间减少。</TimelineRow>
+        <TimelineRow>4~9级飞龙宝宝的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
         <TimelineRow>15本新增9级飞龙宝宝。</TimelineRow>
-        <TimelineRow>6 ~ 7级飞龙宝宝的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>6~7级飞龙宝宝的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>3 ~ 8级飞龙宝宝的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>3~8级飞龙宝宝的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/05/02">
         <TimelineRow>家乡所有空军的攻击距离减少0.5格（超级飞龙除外，这玩意削了1格）。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>2 ~ 5、7级飞龙宝宝的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 4、7级飞龙宝宝的升级时间减少。</TimelineRow>
+        <TimelineRow>2~5、7级飞龙宝宝的升级费用降低。</TimelineRow>
+        <TimelineRow>2~4、7级飞龙宝宝的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>14本推出，并在14本新增8级飞龙宝宝。</TimelineRow>
-        <TimelineRow>2 ~ 5级飞龙宝宝的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 3、5 ~ 6级飞龙宝宝的升级时间减少。</TimelineRow>
+        <TimelineRow>2~5级飞龙宝宝的升级费用降低。</TimelineRow>
+        <TimelineRow>2~3、5~6级飞龙宝宝的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/06/22">
         <TimelineRow>13本新增7级飞龙宝宝。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/03/30">
-        <TimelineRow>2 ~ 4级飞龙宝宝的升级费用降低。</TimelineRow>
+        <TimelineRow>2~4级飞龙宝宝的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/04/02">
-        <TimelineRow>2 ~ 6级飞龙宝宝的升级时间减少。</TimelineRow>
+        <TimelineRow>2~6级飞龙宝宝的升级时间减少。</TimelineRow>
         <TimelineRow>所有等级飞龙宝宝的训练费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />

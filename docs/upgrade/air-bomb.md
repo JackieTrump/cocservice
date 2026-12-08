@@ -19,12 +19,12 @@ canonical: /upgrade/air-bomb
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 2级" imgSrc="Air_Bomb1.png" />
-        <UnitImg imgTitle="3 - 4级" imgSrc="Air_Bomb3.png" />
-        <UnitImg imgTitle="5 - 6级" imgSrc="Air_Bomb5.png" />
-        <UnitImg imgTitle="7 - 8级" imgSrc="Air_Bomb7.png" />
-        <UnitImg imgTitle="9 - 10级" imgSrc="Air_Bomb9.png" />
-        <UnitImg imgTitle="11 - 12级" imgSrc="Air_Bomb11.png" />
+        <UnitImg imgTitle="1-2级" imgSrc="Air_Bomb1.png" />
+        <UnitImg imgTitle="3-4级" imgSrc="Air_Bomb3.png" />
+        <UnitImg imgTitle="5-6级" imgSrc="Air_Bomb5.png" />
+        <UnitImg imgTitle="7-8级" imgSrc="Air_Bomb7.png" />
+        <UnitImg imgTitle="9-10级" imgSrc="Air_Bomb9.png" />
+        <UnitImg imgTitle="11-12级" imgSrc="Air_Bomb11.png" />
         <UnitImg imgTitle="13级" imgSrc="Air_Bomb13.png" />
         <UnitImg imgTitle="未重新布置" imgSrc="Air_Bomb_unarmed.png" />
     </UnitImgGroup>
@@ -33,7 +33,7 @@ canonical: /upgrade/air-bomb
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 4, 5 - 7, 8 - 9, 10 - 11, 12 - 13, 14 - 18" />
+    <BuildingNumRow title="大本等级" num="1-4, 5-7, 8-9, 10-11, 12-13, 14-18" />
     <BuildingNumRow title="建筑数量" num="    0,     2,     4,       5,       6,       7" />
 </BuildingNum>
 
@@ -98,11 +98,11 @@ const tableExtraInfo = [
         <TimelineRow>12级空中炸弹的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>7 ~ 9级空中炸弹的升级时间减少。</TimelineRow>
+        <TimelineRow>7~9级空中炸弹的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 7、9 ~ 11级空中炸弹的升级时间减少。</TimelineRow>
-        <TimelineRow>3 ~ 11级空中炸弹的升级费用降低。</TimelineRow>
+        <TimelineRow>2~7、9~11级空中炸弹的升级时间减少。</TimelineRow>
+        <TimelineRow>3~11级空中炸弹的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>8级空中炸弹的升级时间减少。</TimelineRow>
@@ -110,31 +110,31 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增12级空中炸弹。</TimelineRow>
-        <TimelineRow>4 ~ 11级空中炸弹的升级时间减少。</TimelineRow>
-        <TimelineRow>9 ~ 11级空中炸弹的升级费用降低。</TimelineRow>
+        <TimelineRow>4~11级空中炸弹的升级时间减少。</TimelineRow>
+        <TimelineRow>9~11级空中炸弹的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>8 ~ 10级空中炸弹的升级时间减少。</TimelineRow>
+        <TimelineRow>8~10级空中炸弹的升级时间减少。</TimelineRow>
         <TimelineRow>10级空中炸弹的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，并在16本新增11级空中炸弹。</TimelineRow>
-        <TimelineRow>2 ~ 9级空中炸弹的升级时间减少。</TimelineRow>
-        <TimelineRow>3 ~ 5、7 ~ 9级空中炸弹的升级费用降低。</TimelineRow>
+        <TimelineRow>2~9级空中炸弹的升级时间减少。</TimelineRow>
+        <TimelineRow>3~5、7~9级空中炸弹的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
-        <TimelineRow>6 ~ 8级空中炸弹的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>6~8级空中炸弹的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增10级空中炸弹。</TimelineRow>
-        <TimelineRow>7 ~ 9级空中炸弹的升级时间减少。</TimelineRow>
-        <TimelineRow>5 ~ 9级空中炸弹的升级费用降低。</TimelineRow>
+        <TimelineRow>7~9级空中炸弹的升级时间减少。</TimelineRow>
+        <TimelineRow>5~9级空中炸弹的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/06/27">
-        <TimelineRow>5 ~ 9级空中炸弹的伤害提高。</TimelineRow>
+        <TimelineRow>5~9级空中炸弹的伤害提高。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>4 ~ 5级空中炸弹的升级费用降低。</TimelineRow>
+        <TimelineRow>4~5级空中炸弹的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/06/15">
         <TimelineRow>14本新增9级空中炸弹。</TimelineRow>

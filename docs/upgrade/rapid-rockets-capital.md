@@ -29,7 +29,7 @@ canonical: /upgrade/rapid-rockets-capital
 <SmallTitle>都城大本营的建筑数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 3, 4, 5, 6, 7 - 10" />
+    <BuildingNumRow title="大本等级" num="1-3, 4, 5, 6, 7-10" />
     <BuildingNumRow title="建筑数量" num="    0, 2, 4, 6, 8" />
 </BuildingNum>
 
@@ -95,7 +95,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2023/09/14">
-        <TimelineRow>2 ~ 5级疾速火箭的每秒伤害降低。</TimelineRow>
+        <TimelineRow>2~5级疾速火箭的每秒伤害降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/05/02">
         <TimelineRow>疾速火箭随着部落都城玩法一同推出。</TimelineRow>

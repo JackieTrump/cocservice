@@ -75,24 +75,24 @@ const tableExtraInfo = [
         <TimelineRow>2级弹跳法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 5级弹跳法术的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~5级弹跳法术的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
         <TimelineRow>5级弹跳法术的升级时间减少。</TimelineRow>
         <TimelineRow>5级弹跳法术的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>2 ~ 5级弹跳法术的升级时间减少。</TimelineRow>
+        <TimelineRow>2~5级弹跳法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
         <TimelineRow>4级弹跳法术的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增5级弹跳法术。</TimelineRow>
-        <TimelineRow>3 ~ 4级弹跳法术的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>3~4级弹跳法术的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>2 ~ 4级弹跳法术的升级费用降低。</TimelineRow>
+        <TimelineRow>2~4级弹跳法术的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/06/22">
         <TimelineRow>走出弹跳法术效果范围的部队不会再重新选择目标，这是为了避免部队卡在其法术效果范围内。</TimelineRow>

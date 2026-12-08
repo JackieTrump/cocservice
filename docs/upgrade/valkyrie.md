@@ -18,10 +18,10 @@ canonical: /upgrade/valkyrie
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 2级" imgSrc="Valkyrie1.png" />
-        <UnitImg imgTitle="3 - 4级" imgSrc="Valkyrie3.png" />
+        <UnitImg imgTitle="1-2级" imgSrc="Valkyrie1.png" />
+        <UnitImg imgTitle="3-4级" imgSrc="Valkyrie3.png" />
         <UnitImg imgTitle="5级" imgSrc="Valkyrie5.png" />
-        <UnitImg imgTitle="6 - 7级" imgSrc="Valkyrie6.png" />
+        <UnitImg imgTitle="6-7级" imgSrc="Valkyrie6.png" />
         <UnitImg imgTitle="8级" imgSrc="Valkyrie8.png" />
         <UnitImg imgTitle="9级" imgSrc="Valkyrie9.png" />
         <UnitImg imgTitle="10级" imgSrc="Valkyrie10.png" />
@@ -87,63 +87,63 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>5 ~ 11级瓦基丽武神的升级时间减少。</TimelineRow>
+        <TimelineRow>5~11级瓦基丽武神的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2、4 ~ 11级瓦基丽武神的升级时间减少。</TimelineRow>
+        <TimelineRow>2、4~11级瓦基丽武神的升级时间减少。</TimelineRow>
         <TimelineRow>9级瓦基丽武神的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>瓦基丽武神的训练时间由 1:30改为 1:10</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 11级瓦基丽武神的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~11级瓦基丽武神的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/09/09">
         <TimelineRow>11级瓦基丽武神的生命值减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>9 ~ 10级瓦基丽武神的升级时间减少。</TimelineRow>
-        <TimelineRow>9 ~ 10级瓦基丽武神的升级费用降低。</TimelineRow>
+        <TimelineRow>9~10级瓦基丽武神的升级时间减少。</TimelineRow>
+        <TimelineRow>9~10级瓦基丽武神的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/03">
-        <TimelineRow>6 ~ 8级瓦基丽武神的每秒伤害提升。</TimelineRow>
+        <TimelineRow>6~8级瓦基丽武神的每秒伤害提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，并在16本新增11级瓦基丽武神。</TimelineRow>
-        <TimelineRow>5 ~ 10级瓦基丽武神的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 5、9级瓦基丽武神的升级费用降低。</TimelineRow>
+        <TimelineRow>5~10级瓦基丽武神的升级时间减少。</TimelineRow>
+        <TimelineRow>2~5、9级瓦基丽武神的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
         <TimelineRow>15本新增10级瓦基丽武神。</TimelineRow>
-        <TimelineRow>7 ~ 8级瓦基丽武神的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>7~8级瓦基丽武神的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>5 ~ 9级瓦基丽武神的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>5~9级瓦基丽武神的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/06/27">
-        <TimelineRow>5 ~ 9级瓦基丽武神的生命值增加。</TimelineRow>
+        <TimelineRow>5~9级瓦基丽武神的生命值增加。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>2 ~ 7级瓦基丽武神的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 6级瓦基丽武神的生命值提升。</TimelineRow>
+        <TimelineRow>2~7级瓦基丽武神的升级时间减少。</TimelineRow>
+        <TimelineRow>2~6级瓦基丽武神的生命值提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/08/12">
         <TimelineRow>9级瓦基丽武神的生命值从1850提升至1900。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>14本推出，并在14本新增9级瓦基丽武神。</TimelineRow>
-        <TimelineRow>2 ~ 7级瓦基丽武神的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 4、7级瓦基丽武神的升级时间减少。</TimelineRow>
+        <TimelineRow>2~7级瓦基丽武神的升级费用降低。</TimelineRow>
+        <TimelineRow>2~4、7级瓦基丽武神的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/10/12">
-        <TimelineRow>2 ~ 6级瓦基丽武神的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~6级瓦基丽武神的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/03/30">
-        <TimelineRow>2 ~ 5级瓦基丽武神的升级费用降低。</TimelineRow>
+        <TimelineRow>2~5级瓦基丽武神的升级费用降低。</TimelineRow>
         <TimelineRow>13本新增8级瓦基丽武神。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/12/09">

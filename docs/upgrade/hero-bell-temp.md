@@ -15,9 +15,9 @@ canonical: /upgrade/hero-bell-temp
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="3 - 11级" imgSrc="Hero_Bell1.png" />
-        <UnitImg imgTitle="12 - 20级" imgSrc="Hero_Bell2.png" />
-        <UnitImg imgTitle="21 - 29级" imgSrc="Hero_Bell3.png" />
+        <UnitImg imgTitle="3-11级" imgSrc="Hero_Bell1.png" />
+        <UnitImg imgTitle="12-20级" imgSrc="Hero_Bell2.png" />
+        <UnitImg imgTitle="21-29级" imgSrc="Hero_Bell3.png" />
         <UnitImg imgTitle="30级" imgSrc="Hero_Bell4.png" />
     </UnitImgGroup>
 </Panel>

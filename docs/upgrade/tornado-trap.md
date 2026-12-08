@@ -18,14 +18,14 @@ canonical: /upgrade/tornado-trap
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
         <UnitImg imgTitle="1级" imgSrc="Tornado_Trap1.png" />
-        <UnitImg imgTitle="2 - 3级" imgSrc="Tornado_Trap2.png" />
+        <UnitImg imgTitle="2-3级" imgSrc="Tornado_Trap2.png" />
     </UnitImgGroup>
 </Panel>
 
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 10, 11 - 18" />
+    <BuildingNumRow title="大本等级" num="1-10, 11-18" />
     <BuildingNumRow title="建筑数量" num="     0,       1" />
 </BuildingNum>
 
@@ -83,10 +83,10 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 3级飓风陷阱的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~3级飓风陷阱的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>2 ~ 3级飓风陷阱的升级费用降低。</TimelineRow>
+        <TimelineRow>2~3级飓风陷阱的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
         <TimelineRow>1级飓风陷阱的建造费用降低。</TimelineRow>

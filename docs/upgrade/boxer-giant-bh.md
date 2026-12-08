@@ -17,10 +17,10 @@ canonical: /upgrade/boxer-giant-bh
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="3 - 7级" imgSrc="Boxer_Giant3.png" />
-        <UnitImg imgTitle="8 - 11级" imgSrc="Boxer_Giant8.png" />
-        <UnitImg imgTitle="12 - 15级" imgSrc="Boxer_Giant12.png" />
-        <UnitImg imgTitle="16 - 19级" imgSrc="Boxer_Giant16.png" />
+        <UnitImg imgTitle="3-7级" imgSrc="Boxer_Giant3.png" />
+        <UnitImg imgTitle="8-11级" imgSrc="Boxer_Giant8.png" />
+        <UnitImg imgTitle="12-15级" imgSrc="Boxer_Giant12.png" />
+        <UnitImg imgTitle="16-19级" imgSrc="Boxer_Giant16.png" />
         <UnitImg imgTitle="20级" imgSrc="Boxer_Giant20.png" />
     </UnitImgGroup>
 </Panel>
@@ -105,7 +105,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2023/05/15">
-        <TimelineRow>新增19 - 20级巨人拳击手。</TimelineRow>
+        <TimelineRow>新增19-20级巨人拳击手。</TimelineRow>
         <TimelineRow>由于夜世界重做，部队的伤害、生命值等数据都有变化。</TimelineRow>
         <TimelineRow>巨人拳击手现在有两个技能了，本次更新在原有“重拳出击”技能的基础上加了个一次性技能“拳手格挡”。</TimelineRow>
         <TimelineRow>巨人拳击手的兵种重量从8提升至18。</TimelineRow>

@@ -17,7 +17,7 @@ canonical: /upgrade/bowler
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 2级" imgSrc="Bowler1.png" />
+        <UnitImg imgTitle="1-2级" imgSrc="Bowler1.png" />
         <UnitImg imgTitle="3级" imgSrc="Bowler3.png" />
         <UnitImg imgTitle="4级" imgSrc="Bowler4.png" />
         <UnitImg imgTitle="5级" imgSrc="Bowler5.png" />
@@ -93,13 +93,13 @@ const tableExtraInfo = [
         <TimelineRow>9级巨石投手的每秒伤害和生命值增加。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>4 ~ 8级巨石投手的升级时间减少。</TimelineRow>
+        <TimelineRow>4~8级巨石投手的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>3 ~ 8级巨石投手的升级时间减少。</TimelineRow>
+        <TimelineRow>3~8级巨石投手的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>17本新增9级巨石投手。</TimelineRow>
@@ -108,43 +108,43 @@ const tableExtraInfo = [
         <TimelineRow>巨石投手的训练时间由 1:00改为 0:50</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 8级巨石投手的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~8级巨石投手的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>6 ~ 7级巨石投手的升级时间减少。</TimelineRow>
-        <TimelineRow>6 ~ 7级巨石投手的升级费用降低。</TimelineRow>
+        <TimelineRow>6~7级巨石投手的升级时间减少。</TimelineRow>
+        <TimelineRow>6~7级巨石投手的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/03">
-        <TimelineRow>2 ~ 6级巨石投手的每秒伤害提升。</TimelineRow>
-        <TimelineRow>2 ~ 7级巨石投手的生命值提升。</TimelineRow>
+        <TimelineRow>2~6级巨石投手的每秒伤害提升。</TimelineRow>
+        <TimelineRow>2~7级巨石投手的生命值提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/02/27">
         <TimelineRow>16本新增8级巨石投手。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>2 ~ 7级巨石投手的升级时间减少。</TimelineRow>
+        <TimelineRow>2~7级巨石投手的升级时间减少。</TimelineRow>
         <TimelineRow>6级巨石投手的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
         <TimelineRow>15本新增7级巨石投手。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>2 ~ 6级巨石投手的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~6级巨石投手的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/06/27">
-        <TimelineRow>1 ~ 5级巨石投手的生命值增加。</TimelineRow>
+        <TimelineRow>1~5级巨石投手的生命值增加。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>2 ~ 5级巨石投手的升级时间减少。</TimelineRow>
+        <TimelineRow>2~5级巨石投手的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/09/27">
         <TimelineRow>14本新增6级巨石投手。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
-        <TimelineRow>2 ~ 3级巨石投手的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~3级巨石投手的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/10/12">
-        <TimelineRow>2 ~ 3级巨石投手的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~3级巨石投手的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/12/09">
         <TimelineRow>13本开放，新增5级巨石投手。</TimelineRow>

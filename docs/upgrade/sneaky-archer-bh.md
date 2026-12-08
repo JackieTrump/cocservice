@@ -15,11 +15,11 @@ canonical: /upgrade/sneaky-archer-bh
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 4级" imgSrc="Sneaky_Archer1.png" />
-        <UnitImg imgTitle="5 - 8级" imgSrc="Sneaky_Archer5.png" />
-        <UnitImg imgTitle="9 - 12级" imgSrc="Sneaky_Archer9.png" />
-        <UnitImg imgTitle="13 - 16级" imgSrc="Sneaky_Archer13.png" />
-        <UnitImg imgTitle="17 - 20级" imgSrc="Sneaky_Archer17.png" />
+        <UnitImg imgTitle="1-4级" imgSrc="Sneaky_Archer1.png" />
+        <UnitImg imgTitle="5-8级" imgSrc="Sneaky_Archer5.png" />
+        <UnitImg imgTitle="9-12级" imgSrc="Sneaky_Archer9.png" />
+        <UnitImg imgTitle="13-16级" imgSrc="Sneaky_Archer13.png" />
+        <UnitImg imgTitle="17-20级" imgSrc="Sneaky_Archer17.png" />
     </UnitImgGroup>
 </Panel>
 
@@ -94,7 +94,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2023/05/15">
-        <TimelineRow>新增19 - 20级隐秘弓箭手。</TimelineRow>
+        <TimelineRow>新增19-20级隐秘弓箭手。</TimelineRow>
         <TimelineRow>由于夜世界重做，部队的伤害、生命值等数据都有变化。</TimelineRow>
         <TimelineRow>隐秘弓箭手的兵种重量从2提升至3.</TimelineRow>
         <TimelineRow>隐秘弓箭手的移动速度由24（3格/秒）提升至28.8（3.6格/秒）。</TimelineRow>

@@ -16,9 +16,9 @@ canonical: /upgrade/hook-tower-temp
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="3 - 11级" imgSrc="Hook_Tower1.png" />
-        <UnitImg imgTitle="12 - 20级" imgSrc="Hook_Tower2.png" />
-        <UnitImg imgTitle="21 - 29级" imgSrc="Hook_Tower3.png" />
+        <UnitImg imgTitle="3-11级" imgSrc="Hook_Tower1.png" />
+        <UnitImg imgTitle="12-20级" imgSrc="Hook_Tower2.png" />
+        <UnitImg imgTitle="21-29级" imgSrc="Hook_Tower3.png" />
         <UnitImg imgTitle="30级" imgSrc="Hook_Tower4.png" />
     </UnitImgGroup>
 </Panel>
@@ -39,7 +39,7 @@ canonical: /upgrade/hook-tower-temp
     <UnitProperty pKey="判定面积" pValue="2×2" :isJudgeSquare="true" />
     <UnitProperty pKey="伤害类型" pValue="单体伤害" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
-    <UnitProperty pKey="攻击距离" pValue="4 - 15格" />
+    <UnitProperty pKey="攻击距离" pValue="4-15格" />
     <UnitProperty pKey="每次伤害" pValue="1" />
     <UnitProperty pKey="推出时的最高大本等级" pValue="17" />
 </UnitProperties>

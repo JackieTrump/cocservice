@@ -36,7 +36,7 @@ canonical: /upgrade/clan-castle
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 2, 3 - 18" />
+    <BuildingNumRow title="大本等级" num="1-2, 3-18" />
     <BuildingNumRow title="建筑数量" num="    0,      1" />
 </BuildingNum>
 
@@ -104,10 +104,10 @@ const tableExtraInfo = [
 
 <SwitchTabs contentClass="cp-upgrade-clan-level">
     <SwitchTab tabId="cp-upgrade-clan-0" :activeTab="true">无部落或1级部落</SwitchTab>
-    <SwitchTab tabId="cp-upgrade-clan-2">2 ~ 3级部落</SwitchTab>
-    <SwitchTab tabId="cp-upgrade-clan-4">4 ~ 5级部落</SwitchTab>
-    <SwitchTab tabId="cp-upgrade-clan-6">6 ~ 7级部落</SwitchTab>
-    <SwitchTab tabId="cp-upgrade-clan-8">8 ~ 9级部落</SwitchTab>
+    <SwitchTab tabId="cp-upgrade-clan-2">2~3级部落</SwitchTab>
+    <SwitchTab tabId="cp-upgrade-clan-4">4~5级部落</SwitchTab>
+    <SwitchTab tabId="cp-upgrade-clan-6">6~7级部落</SwitchTab>
+    <SwitchTab tabId="cp-upgrade-clan-8">8~9级部落</SwitchTab>
     <SwitchTab tabId="cp-upgrade-clan-10">10级及以上部落</SwitchTab>
 </SwitchTabs>
 
@@ -281,35 +281,35 @@ const tableExtraInfo = [
         <TimelineRow>13级部落城堡的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/06/16">
-        <TimelineRow>1 ~ 3级部落城堡的生命值减少。</TimelineRow>
+        <TimelineRow>1~3级部落城堡的生命值减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2、5 ~ 8、11 ~ 12级部落城堡的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 3、5 ~ 12级部落城堡的升级费用降低。</TimelineRow>
+        <TimelineRow>2、5~8、11~12级部落城堡的升级时间减少。</TimelineRow>
+        <TimelineRow>2~3、5~12级部落城堡的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增13级部落城堡。</TimelineRow>
-        <TimelineRow>6 ~ 12级部落城堡的升级时间减少。</TimelineRow>
-        <TimelineRow>8、11 ~ 12级部落城堡的升级费用降低。</TimelineRow>
+        <TimelineRow>6~12级部落城堡的升级时间减少。</TimelineRow>
+        <TimelineRow>8、11~12级部落城堡的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>8 ~ 11级部落城堡的升级时间减少。</TimelineRow>
+        <TimelineRow>8~11级部落城堡的升级时间减少。</TimelineRow>
         <TimelineRow>11级部落城堡的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/04/17">
         <TimelineRow>在16本新增12级部落城堡。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>10 ~ 11级部落城堡的升级时间减少。</TimelineRow>
+        <TimelineRow>10~11级部落城堡的升级时间减少。</TimelineRow>
         <TimelineRow>10级部落城堡的升级费用1800万减少至1260万。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
-        <TimelineRow>8 ~ 9级部落城堡的升级时间减少。</TimelineRow>
-        <TimelineRow>8 ~ 9级部落城堡的升级费用降低。</TimelineRow>
+        <TimelineRow>8~9级部落城堡的升级时间减少。</TimelineRow>
+        <TimelineRow>8~9级部落城堡的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增11级部落城堡。</TimelineRow>
-        <TimelineRow>6 ~ 10级部落城堡的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>6~10级部落城堡的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/06/27">
         <TimelineRow>现在所有等级的部落城堡均需使用圣水升级，所需圣水的数量与之前所需的金币数相同。</TimelineRow>
@@ -317,7 +317,7 @@ const tableExtraInfo = [
     <TimelineItem date="2021/04/12">
         <TimelineRow>14本推出，并在14本新增10级部落城堡。</TimelineRow>
         <TimelineRow>现在部落城堡可收到的兵种等级有限制，援兵无法再碾压低本了。</TimelineRow>
-        <TimelineRow>4 ~ 7级部落城堡的升级费用降低。</TimelineRow>
+        <TimelineRow>4~7级部落城堡的升级费用降低。</TimelineRow>
         <TimelineRow>7级部落城堡的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/12/07">
@@ -328,8 +328,8 @@ const tableExtraInfo = [
         <TimelineRow>12级大本营的城堡可存储的资源量增加。</TimelineRow>
     </TimelineItem>
         <TimelineItem date="2019/04/02">
-        <TimelineRow>6 ~ 7级部落城堡的升级费用降低。</TimelineRow>
-        <TimelineRow>2级部落城堡的升级时间增加，4 ~ 6级部落城堡的升级时间减少。</TimelineRow>
+        <TimelineRow>6~7级部落城堡的升级费用降低。</TimelineRow>
+        <TimelineRow>2级部落城堡的升级时间增加，4~6级部落城堡的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

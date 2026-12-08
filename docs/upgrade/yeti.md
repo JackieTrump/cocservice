@@ -27,7 +27,7 @@ canonical: /upgrade/yeti
     <UnitImgGroup :folder="$frontmatter.imgFolder">
         <UnitImg imgTitle="1级" imgSrc="Yeti1.png" />
         <UnitImg imgTitle="2级" imgSrc="Yeti2.png" />
-        <UnitImg imgTitle="3 - 4级" imgSrc="Yeti3.png" />
+        <UnitImg imgTitle="3-4级" imgSrc="Yeti3.png" />
         <UnitImg imgTitle="5级" imgSrc="Yeti5.png" />
         <UnitImg imgTitle="6级" imgSrc="Yeti6.png" />
         <UnitImg imgTitle="7级" imgSrc="Yeti7.png" imgHd="Yeti7_hd.png" />
@@ -98,7 +98,7 @@ const tableExtraInfo = [
     <UnitImgGroup :folder="$frontmatter.imgFolder">
         <UnitImg imgTitle="1级" imgSrc="Yetimite1.png" />
         <UnitImg imgTitle="2级" imgSrc="Yetimite2.png" />
-        <UnitImg imgTitle="3 - 5级" imgSrc="Yetimite3.png" />
+        <UnitImg imgTitle="3-5级" imgSrc="Yetimite3.png" />
         <UnitImg imgTitle="6级" imgSrc="Yetimite6.png" />
         <UnitImg imgTitle="7级" imgSrc="Yetimite7.png" imgHd="Yetimite7_hd.png" />
     </UnitImgGroup>
@@ -157,7 +157,7 @@ const tableExtraInfo = [
         <TimelineRow>7级大雪怪的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>2 ~ 6级大雪怪的升级时间减少。</TimelineRow>
+        <TimelineRow>2~6级大雪怪的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/04/14">
         <TimelineRow>小雪怪占据的人口数由1调整为2.</TimelineRow>
@@ -167,31 +167,31 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2025/03/24">
         <TimelineRow>在17本新增7级大雪怪。</TimelineRow>
-        <TimelineRow>2 ~ 6级大雪怪的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 3、5 ~ 6级大雪怪的升级费用降低。</TimelineRow>
+        <TimelineRow>2~6级大雪怪的升级时间减少。</TimelineRow>
+        <TimelineRow>2~3、5~6级大雪怪的升级费用降低。</TimelineRow>
         <TimelineRow>小雪怪和小冰怪占据的人口数由3调整为1.</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>大雪怪的训练时间由 3:00改为 2:30</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 6级大雪怪的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~6级大雪怪的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>4 ~ 5级大雪怪的升级时间减少。</TimelineRow>
+        <TimelineRow>4~5级大雪怪的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/04/17">
         <TimelineRow>在16本新增6级大雪怪。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>2 ~ 5级大雪怪的升级时间减少。</TimelineRow>
+        <TimelineRow>2~5级大雪怪的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
         <TimelineRow>15本新增5级大雪怪。</TimelineRow>
-        <TimelineRow>2 ~ 3级大雪怪的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~3级大雪怪的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>2 ~ 4级大雪怪的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级大雪怪的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
         <TimelineRow>2级大雪怪的升级时间减少。</TimelineRow>

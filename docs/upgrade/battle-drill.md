@@ -92,17 +92,17 @@ const tableExtraInfo = [
         <TimelineRow>攻城机器的建造时间被取消。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>3 ~ 4级攻城钻机的升级时间减少。</TimelineRow>
+        <TimelineRow>3~4级攻城钻机的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增5级攻城钻机。</TimelineRow>
-        <TimelineRow>2 ~ 4级攻城钻机的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级攻城钻机的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>2 ~ 4级攻城钻机的升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级攻城钻机的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>3 ~ 4级攻城钻机的升级时间减少。</TimelineRow>
+        <TimelineRow>3~4级攻城钻机的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增攻城机器：攻城钻机。</TimelineRow>

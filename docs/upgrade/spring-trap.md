@@ -17,25 +17,25 @@ canonical: /upgrade/spring-trap
 
 <Panel>
     <UnitImgGroup title="常规模型" :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 2级" imgSrc="Spring_Trap1.png" />
-        <UnitImg imgTitle="3 - 4级" imgSrc="Spring_Trap3.png" />
-        <UnitImg imgTitle="5 - 6级" imgSrc="Spring_Trap5.png" />
-        <UnitImg imgTitle="7 - 8级" imgSrc="Spring_Trap7.png" />
-        <UnitImg imgTitle="9 - 10级" imgSrc="Spring_Trap9.png" />
-        <UnitImg imgTitle="11 - 12级" imgSrc="Spring_Trap11.png" />
+        <UnitImg imgTitle="1-2级" imgSrc="Spring_Trap1.png" />
+        <UnitImg imgTitle="3-4级" imgSrc="Spring_Trap3.png" />
+        <UnitImg imgTitle="5-6级" imgSrc="Spring_Trap5.png" />
+        <UnitImg imgTitle="7-8级" imgSrc="Spring_Trap7.png" />
+        <UnitImg imgTitle="9-10级" imgSrc="Spring_Trap9.png" />
+        <UnitImg imgTitle="11-12级" imgSrc="Spring_Trap11.png" />
         <UnitImg imgTitle="13级" imgSrc="Spring_Trap13.png" />
     </UnitImgGroup>
     <UnitImgGroup title="未重新布置" :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 2级" imgSrc="Spring_Trap1_unarmed.png" />
-        <UnitImg imgTitle="3 - 6级" imgSrc="Spring_Trap3_unarmed.png" />
-        <UnitImg imgTitle="7 - 13级" imgSrc="Spring_Trap7_unarmed.png" />
+        <UnitImg imgTitle="1-2级" imgSrc="Spring_Trap1_unarmed.png" />
+        <UnitImg imgTitle="3-6级" imgSrc="Spring_Trap3_unarmed.png" />
+        <UnitImg imgTitle="7-13级" imgSrc="Spring_Trap7_unarmed.png" />
     </UnitImgGroup>
 </Panel>
 
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 3, 4 - 5, 6 - 7, 8 - 11, 12, 13 - 18" />
+    <BuildingNumRow title="大本等级" num="1-3, 4-5, 6-7, 8-11, 12, 13-18" />
     <BuildingNumRow title="建筑数量" num="    0,     2,     4,      6,  8,       9" />
 </BuildingNum>
 
@@ -119,8 +119,8 @@ const tableExtraInfo = [
         <TimelineRow>5级隐形弹簧的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 5级隐形弹簧的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 4级隐形弹簧的升级费用降低。</TimelineRow>
+        <TimelineRow>2~5级隐形弹簧的升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级隐形弹簧的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>4级隐形弹簧的升级时间减少。</TimelineRow>
@@ -129,22 +129,22 @@ const tableExtraInfo = [
         <TimelineRow>5级隐形弹簧的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>2 ~ 5级隐形弹簧的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~5级隐形弹簧的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>5级隐形弹簧的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>4 ~ 5级隐形弹簧的升级费用降低。</TimelineRow>
+        <TimelineRow>4~5级隐形弹簧的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
-        <TimelineRow>2 ~ 4级隐形弹簧的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级隐形弹簧的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/06/22">
         <TimelineRow>13本新增一个隐形弹簧。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/03/30">
-        <TimelineRow>3 ~ 5级隐形弹簧的升级费用降低。</TimelineRow>
+        <TimelineRow>3~5级隐形弹簧的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/02/28">
         <TimelineRow>隐形弹簧的触发半径由0.7格调整为0.8格。</TimelineRow>

@@ -73,37 +73,37 @@ const tableExtraInfo = [
         <TimelineRow>法术的配置时间取消，但新增了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>4 ~ 5、7 ~ 8级镜像法术的升级时间减少。</TimelineRow>
+        <TimelineRow>4~5、7~8级镜像法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>2 ~ 8级镜像法术的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~8级镜像法术的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>6 ~ 8级镜像法术的升级时间减少。</TimelineRow>
-        <TimelineRow>7 ~ 8级镜像法术的升级费用降低。</TimelineRow>
+        <TimelineRow>6~8级镜像法术的升级时间减少。</TimelineRow>
+        <TimelineRow>7~8级镜像法术的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>3 ~ 8级镜像法术的升级时间减少。</TimelineRow>
+        <TimelineRow>3~8级镜像法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
         <TimelineRow>15本新增8级镜像法术。</TimelineRow>
         <TimelineRow>6级镜像法术的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>2 ~ 6级镜像法术的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~6级镜像法术的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/06/27">
-        <TimelineRow>1 ~ 4级镜像法术可复制的部队人口数增加。</TimelineRow>
+        <TimelineRow>1~4级镜像法术可复制的部队人口数增加。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>2 ~ 6级镜像法术的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 5级镜像法术的升级时间减少。</TimelineRow>
+        <TimelineRow>2~6级镜像法术的升级费用降低。</TimelineRow>
+        <TimelineRow>2~5级镜像法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>14本推出，并在14本新增7级镜像法术。</TimelineRow>
         <TimelineRow>6级镜像法术可复制的部队单位从33提高到34。</TimelineRow>
-        <TimelineRow>2 ~ 5级镜像法术的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 3级镜像法术的升级时间减少。</TimelineRow>
+        <TimelineRow>2~5级镜像法术的升级费用降低。</TimelineRow>
+        <TimelineRow>2~3级镜像法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/06/22">
         <TimelineRow>13本新增6级镜像法术。</TimelineRow>

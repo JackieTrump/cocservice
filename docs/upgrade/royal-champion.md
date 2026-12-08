@@ -129,17 +129,17 @@ const tableExtraInfo = [
 
 | 飞盾战神等级 | 开启技能后生命值恢复 |
 |     ---     |         ---        |
-|    1 - 4    |         400        |
-|    5 - 9    |         500        |
-|   10 - 14   |         600        |
-|   15 - 19   |         700        |
-|   20 - 24   |         800        |
-|   25 - 29   |         900        |
-|   30 - 34   |        1000        |
-|   35 - 39   |        1100        |
-|   40 - 44   |        1200        |
-|   45 - 49   |        1300        |
-|   50 - 54   |        1400        |
+|    1-4    |         400        |
+|    5-9    |         500        |
+|   10-14   |         600        |
+|   15-19   |         700        |
+|   20-24   |         800        |
+|   25-29   |         900        |
+|   30-34   |        1000        |
+|   35-39   |        1100        |
+|   40-44   |        1200        |
+|   45-49   |        1300        |
+|   50-54   |        1400        |
 |      55     |        1500        |
 </Table>
 
@@ -147,42 +147,42 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2025/11/17">
-        <TimelineRow>18本推出，并在18本新增51 ~ 55级飞盾战神。</TimelineRow>
+        <TimelineRow>18本推出，并在18本新增51~55级飞盾战神。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>2 ~ 4、7 ~ 45级飞盾战神的升级时间减少。</TimelineRow>
-        <TimelineRow>11 ~ 45级飞盾战神的升级费用降低。</TimelineRow>
+        <TimelineRow>2~4、7~45级飞盾战神的升级时间减少。</TimelineRow>
+        <TimelineRow>11~45级飞盾战神的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>取消英雄的恢复时间，现在英雄可以像战宠一样瞬间恢复。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 44级飞盾战神的升级费用降低。</TimelineRow>
+        <TimelineRow>2~44级飞盾战神的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>英雄的升级操作被整合进英雄殿堂，取消王座，同时引入英雄栏位和战旗的概念。</TimelineRow>
         <TimelineRow>英雄不再拥有警戒半径，遇到敌人后头顶不会冒问号，而是直接反击。</TimelineRow>
-        <TimelineRow>在17本新增46 - 50级飞盾战神。</TimelineRow>
-        <TimelineRow>8 ~ 30级飞盾战神的升级时间减少。</TimelineRow>
-        <TimelineRow>1 ~ 45级飞盾战神的升级费用降低。</TimelineRow>
+        <TimelineRow>在17本新增46-50级飞盾战神。</TimelineRow>
+        <TimelineRow>8~30级飞盾战神的升级时间减少。</TimelineRow>
+        <TimelineRow>1~45级飞盾战神的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>6 ~ 40级飞盾战神的升级时间减少。</TimelineRow>
+        <TimelineRow>6~40级飞盾战神的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>16本推出，同时在16本新增41 ~ 45级飞盾战神。</TimelineRow>
+        <TimelineRow>16本推出，同时在16本新增41~45级飞盾战神。</TimelineRow>
         <TimelineRow>所有等级飞盾战神的每秒伤害和生命值降低。</TimelineRow>
         <TimelineRow>所有等级的升级时间和升级成本降低。</TimelineRow>
         <TimelineRow>废除原来的技能系统，用装备系统代替。</TimelineRow>
         <TimelineRow>现在所有英雄开启技能后都会回血了。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
-        <TimelineRow>15本新增36 ~ 40级飞盾战神。</TimelineRow>
+        <TimelineRow>15本新增36~40级飞盾战神。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>15本推出，并在15本新增31 ~ 35级飞盾战神。</TimelineRow>
-        <TimelineRow>2 ~ 30级飞盾战神的升级费用降低。</TimelineRow>
-        <TimelineRow>4 ~ 25级飞盾战神的升级时间减少。</TimelineRow>
+        <TimelineRow>15本推出，并在15本新增31~35级飞盾战神。</TimelineRow>
+        <TimelineRow>2~30级飞盾战神的升级费用降低。</TimelineRow>
+        <TimelineRow>4~25级飞盾战神的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/09/13">
         <TimelineRow>从25级开始，飞盾战神开技能之后恢复的血量减少。</TimelineRow>
@@ -191,16 +191,16 @@ const tableExtraInfo = [
         <TimelineRow>英雄引入额外生命值概念，战斗时先消耗额外生命值再消耗本身的生命值，也就是说你可以连续打两场。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>1 ~ 6级飞盾战神的升级花费降低。</TimelineRow>
-        <TimelineRow>2 ~ 5级飞盾战神的升级时间减少。</TimelineRow>
+        <TimelineRow>1~6级飞盾战神的升级花费降低。</TimelineRow>
+        <TimelineRow>2~5级飞盾战神的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>现在英雄可以搭配战宠了。</TimelineRow>
-        <TimelineRow>14本推出，并在14本新增26 ~ 30级飞盾战神。</TimelineRow>
+        <TimelineRow>14本推出，并在14本新增26~30级飞盾战神。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/12/07">
         <TimelineRow>战斗结束时，如果英雄的技能尚未使用，英雄会自动恢复一部分生命值（数值等于他们使用技能时可恢复的生命值）。这样就缩短了英雄的冷却时间，让他们可以更快投入下一场战斗！</TimelineRow>
-        <TimelineRow>13本新增21 ~ 25级飞盾战神。</TimelineRow>
+        <TimelineRow>13本新增21~25级飞盾战神。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/10/12">
         <TimelineRow>更新后，英雄会一直处于防御状态，而且在进行防御后会自动恢复为满血状态。“正在防御”和“正在休息”两种模式间的切换功能已被移除。</TimelineRow>

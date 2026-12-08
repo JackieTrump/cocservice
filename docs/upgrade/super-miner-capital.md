@@ -65,7 +65,7 @@ canonical: /upgrade/super-miner-capital
         <TimelineRow>2级超级矿工的秒伤由190-380-570减少到170-370-660.</TimelineRow>
         <TimelineRow>3级超级矿工的秒伤由210-420-630减少到180-400-690.</TimelineRow>
         <TimelineRow>4级超级矿工的秒伤由230-460-690减少到190-430-720.</TimelineRow>
-        <TimelineRow>2 ~ 4级超级矿工的生命值由4000/4300/4600减少到3900/4100/4300.</TimelineRow>
+        <TimelineRow>2~4级超级矿工的生命值由4000/4300/4600减少到3900/4100/4300.</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/10/09">
         <TimelineRow>都城新增超级矿工，推出4个等级。</TimelineRow>

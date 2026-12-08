@@ -59,7 +59,7 @@ canonical: /upgrade/sneaky-archer-capital
 
 <Timeline>
     <TimelineItem date="2023/09/14">
-        <TimelineRow>4 ~ 5级隐秘弓箭手的每秒伤害由72/16减少到71/74.</TimelineRow>
+        <TimelineRow>4~5级隐秘弓箭手的每秒伤害由72/16减少到71/74.</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/05/02">
         <TimelineRow>隐秘弓箭手随着部落都城玩法一同推出。</TimelineRow>

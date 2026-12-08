@@ -82,8 +82,8 @@ const tableExtraInfo = [
         <TimelineRow>法术的配置时间取消，但新增了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 6级狂暴法术的升级时间减少。</TimelineRow>
-        <TimelineRow>4 ~ 5级狂暴法术的升级费用降低。</TimelineRow>
+        <TimelineRow>2~6级狂暴法术的升级时间减少。</TimelineRow>
+        <TimelineRow>4~5级狂暴法术的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>6级狂暴法术的升级费用和升级时间减少。</TimelineRow>
@@ -98,16 +98,16 @@ const tableExtraInfo = [
         <TimelineRow>6级狂暴法术的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>2 ~ 5级狂暴法术的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~5级狂暴法术的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
-        <TimelineRow>2 ~ 4级狂暴法术的升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级狂暴法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/06/18">
         <TimelineRow>12本新增6级狂暴法术。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/04/02">
-        <TimelineRow>4 ~ 5级狂暴法术的升级时间减少。</TimelineRow>
+        <TimelineRow>4~5级狂暴法术的升级时间减少。</TimelineRow>
         <TimelineRow>所有等级狂暴法术的配置费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />

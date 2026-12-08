@@ -55,7 +55,7 @@ $$
 \begin{align}
     1 \times 29\% + \frac{(1 - 1)^2}{20} = 29\%  \\
     \frac{1}{2} \times 29\% + \frac{(2 - 1)^2}{20} = 19.5\% \\
-    \frac{1}{3} \times 29\% + \frac{(3 - 1)^2}{20} \approx 29.67\%
+    \frac{1}{3} \times 29\% + \frac{(3-1)^2}{20} \approx 29.67\%
 \end{align}
 $$
 
@@ -172,32 +172,32 @@ const tableExtraInfo = [
 <Timeline>
     <TimelineItem date="2026/02/23">
         <TimelineRow>现在地震法术可以对部队造成伤害了。</TimelineRow>
-        <TimelineRow>推出6 ~ 8级地震法术。</TimelineRow>
+        <TimelineRow>推出6~8级地震法术。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>法术的配置时间取消，但新增了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 5级地震法术的升级时间减少。</TimelineRow>
+        <TimelineRow>2~5级地震法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>5级地震法术的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 5级地震法术的升级费用降低。</TimelineRow>
+        <TimelineRow>2~5级地震法术的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
         <TimelineRow>5级地震法术的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>2 ~ 3级地震法术的升级费用降低。</TimelineRow>
+        <TimelineRow>2~3级地震法术的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>4 ~ 5级地震法术的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>4~5级地震法术的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>2 ~ 4级地震法术的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级地震法术的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
-        <TimelineRow>2 ~ 4级地震法术的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~4级地震法术的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/06/18">
         <TimelineRow>11本新增5级地震法术。</TimelineRow>

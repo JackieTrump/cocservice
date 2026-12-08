@@ -41,10 +41,10 @@ const tableExtraInfoMortarMode = tableExtraInfoStandardMode;
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="7 - 11级" imgSrc="Cannon_Cart7.png" />
-        <UnitImg imgTitle="12 - 15级" imgSrc="Cannon_Cart12.png" />
-        <UnitImg imgTitle="16 - 17级" imgSrc="Cannon_Cart16.png" />
-        <UnitImg imgTitle="18 - 20级" imgSrc="Cannon_Cart18.png" />
+        <UnitImg imgTitle="7-11级" imgSrc="Cannon_Cart7.png" />
+        <UnitImg imgTitle="12-15级" imgSrc="Cannon_Cart12.png" />
+        <UnitImg imgTitle="16-17级" imgSrc="Cannon_Cart16.png" />
+        <UnitImg imgTitle="18-20级" imgSrc="Cannon_Cart18.png" />
     </UnitImgGroup>
 </Panel>
 
@@ -104,10 +104,10 @@ const tableExtraInfoMortarMode = tableExtraInfoStandardMode;
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="7 - 11级" imgSrc="Mortar_Cart7.png" />
-        <UnitImg imgTitle="12 - 15级" imgSrc="Mortar_Cart12.png" />
-        <UnitImg imgTitle="16 - 17级" imgSrc="Mortar_Cart16.png" />
-        <UnitImg imgTitle="18 - 20级" imgSrc="Mortar_Cart18.png" />
+        <UnitImg imgTitle="7-11级" imgSrc="Mortar_Cart7.png" />
+        <UnitImg imgTitle="12-15级" imgSrc="Mortar_Cart12.png" />
+        <UnitImg imgTitle="16-17级" imgSrc="Mortar_Cart16.png" />
+        <UnitImg imgTitle="18-20级" imgSrc="Mortar_Cart18.png" />
     </UnitImgGroup>
 </Panel>
 
@@ -164,7 +164,7 @@ const tableExtraInfoMortarMode = tableExtraInfoStandardMode;
 
 <Timeline>
     <TimelineItem date="2023/05/15">
-        <TimelineRow>新增19 - 20级加农炮战车。</TimelineRow>
+        <TimelineRow>新增19-20级加农炮战车。</TimelineRow>
         <TimelineRow>由于夜世界重做，部队的伤害、生命值等数据都有变化。</TimelineRow>
         <TimelineRow>废除以前的“奋战到底”技能，改为两种模式切换的技能。</TimelineRow>
         <TimelineRow>加农炮战车的移动速度由16（2格/秒）提升至19.2（2.4格/秒）。</TimelineRow>

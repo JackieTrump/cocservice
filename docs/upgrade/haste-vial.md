@@ -81,7 +81,7 @@ const tableExtraInfo = [
         <TimelineRow>所有等级急速药水瓶装备的技能持续时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/04/17">
-        <TimelineRow>9 - 18级急速药水瓶给飞盾战神（非技能状态下）的攻击速度加成降低。</TimelineRow>
+        <TimelineRow>9-18级急速药水瓶给飞盾战神（非技能状态下）的攻击速度加成降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/02/27">
         <TimelineRow>在15本新增急速药水瓶装备。</TimelineRow>

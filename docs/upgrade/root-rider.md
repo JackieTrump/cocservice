@@ -74,13 +74,13 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>2 ~ 3级根蔓骑士的升级时间减少。</TimelineRow>
+        <TimelineRow>2~3级根蔓骑士的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>2 ~ 3级根蔓骑士的升级时间减少。</TimelineRow>
+        <TimelineRow>2~3级根蔓骑士的升级时间减少。</TimelineRow>
         <TimelineRow>2级根蔓骑士的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
@@ -88,7 +88,7 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>3级根蔓骑士的升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 3级根蔓骑士的升级费用降低。</TimelineRow>
+        <TimelineRow>2~3级根蔓骑士的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/03">
         <TimelineRow>所有等级根蔓骑士的每秒伤害降低（190/210/230 => 95/105/115）。</TimelineRow>

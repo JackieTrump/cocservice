@@ -39,7 +39,7 @@ canonical: /upgrade/dark-spell-factory
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 7, 8 - 18" />
+    <BuildingNumRow title="大本等级" num="1-7, 8-18" />
     <BuildingNumRow title="建筑数量" num="    0,      1" />
 </BuildingNum>
 
@@ -100,14 +100,14 @@ const tableExtraInfo = [
         <TimelineRow>2级暗黑法术工厂的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">  
-        <TimelineRow>5 ~ 6级暗黑法术工厂的升级时间减少。</TimelineRow>
+        <TimelineRow>5~6级暗黑法术工厂的升级时间减少。</TimelineRow>
         <TimelineRow>6级暗黑法术工厂的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/02/27">
         <TimelineRow>新增6级暗黑法术工厂，12本可解锁。新法术：蔓生法术。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>1 ~ 2级暗黑法术工厂的升级费用150k/300k 减少至130k/260k。</TimelineRow>
+        <TimelineRow>1~2级暗黑法术工厂的升级费用150k/300k 减少至130k/260k。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>法术工厂升级时兵种可继续配置法术，但配置速度减半（配置时间翻倍）。</TimelineRow>
@@ -119,7 +119,7 @@ const tableExtraInfo = [
         <TimelineRow>所有等级暗黑法术工厂的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem> 
         <TimelineItem date="2019/04/02">
-        <TimelineRow>1 ~ 4级暗黑法术工厂的升级时间减少。</TimelineRow>
+        <TimelineRow>1~4级暗黑法术工厂的升级时间减少。</TimelineRow>
         <TimelineRow>所有等级暗黑法术工厂的升级费用降低。</TimelineRow>
     </TimelineItem>    
     <TimelineItem :historyBottom="true" />

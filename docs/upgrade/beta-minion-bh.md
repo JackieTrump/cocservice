@@ -19,11 +19,11 @@ canonical: /upgrade/beta-minion-bh
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="3 - 6级" imgSrc="Beta_Minion3.png" />
-        <UnitImg imgTitle="7 - 10级" imgSrc="Beta_Minion7.png" />
-        <UnitImg imgTitle="11 - 14级" imgSrc="Beta_Minion11.png" />
-        <UnitImg imgTitle="15 - 18级" imgSrc="Beta_Minion15.png" />
-        <UnitImg imgTitle="19 - 20级" imgSrc="Beta_Minion19.png" />
+        <UnitImg imgTitle="3-6级" imgSrc="Beta_Minion3.png" />
+        <UnitImg imgTitle="7-10级" imgSrc="Beta_Minion7.png" />
+        <UnitImg imgTitle="11-14级" imgSrc="Beta_Minion11.png" />
+        <UnitImg imgTitle="15-18级" imgSrc="Beta_Minion15.png" />
+        <UnitImg imgTitle="19-20级" imgSrc="Beta_Minion19.png" />
     </UnitImgGroup>
 </Panel>
 
@@ -97,7 +97,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2023/05/15">
-        <TimelineRow>新增19 - 20级异变亡灵。</TimelineRow>
+        <TimelineRow>新增19-20级异变亡灵。</TimelineRow>
         <TimelineRow>由于夜世界重做，部队的伤害、生命值等数据都有变化。</TimelineRow>
         <TimelineRow>异变亡灵的移动速度由32（4格/秒） 提升至38.4（4.8格/秒）。</TimelineRow>
         <TimelineRow>现在异变亡灵一解锁就是3级，你不需要从1级开始升了。如果更新前部队高于3级，更新后等级不会重置。</TimelineRow>

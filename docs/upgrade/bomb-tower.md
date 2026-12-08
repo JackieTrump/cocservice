@@ -36,7 +36,7 @@ canonical: /upgrade/bomb-tower
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1 - 7, 8 - 9, 11 - 18" />
+    <BuildingNumRow title="大本等级" num="1-7, 8-9, 11-18" />
     <BuildingNumRow title="建筑数量" num="    0,     1,       2" />
 </BuildingNum>
 
@@ -106,11 +106,11 @@ const tableExtraInfo = [
         <TimelineRow>12级炸弹塔的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>10 ~ 11级炸弹塔的升级时间减少。</TimelineRow>
+        <TimelineRow>10~11级炸弹塔的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>1 ~ 5、7 ~ 11级炸弹塔的升级时间减少。</TimelineRow>
-        <TimelineRow>3 ~ 5、7 ~ 11级炸弹塔的升级费用降低。</TimelineRow>
+        <TimelineRow>1~5、7~11级炸弹塔的升级时间减少。</TimelineRow>
+        <TimelineRow>3~5、7~11级炸弹塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>6级炸弹塔的升级时间减少。</TimelineRow>
@@ -118,46 +118,46 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增12级炸弹塔。</TimelineRow>
-        <TimelineRow>5、7 ~ 11级炸弹塔的升级时间减少。</TimelineRow>
-        <TimelineRow>6、8 ~ 11级炸弹塔的升级费用降低。</TimelineRow>
+        <TimelineRow>5、7~11级炸弹塔的升级时间减少。</TimelineRow>
+        <TimelineRow>6、8~11级炸弹塔的升级费用降低。</TimelineRow>
         <TimelineRow>炸弹塔成为第二批可以充能的建筑。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>7 ~ 10级炸弹塔的升级时间减少。</TimelineRow>
-        <TimelineRow>7 ~ 10级炸弹塔的升级费用降低。</TimelineRow>
+        <TimelineRow>7~10级炸弹塔的升级时间减少。</TimelineRow>
+        <TimelineRow>7~10级炸弹塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，并在16本新增11级炸弹塔。</TimelineRow>
         <TimelineRow>所有等级炸弹塔的升级时间减少。</TimelineRow>
-        <TimelineRow>1 ~ 6、9级炸弹塔的升级费用降低。</TimelineRow>
+        <TimelineRow>1~6、9级炸弹塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
-        <TimelineRow>7 ~ 8级炸弹塔的升级时间减少。</TimelineRow>
-        <TimelineRow>7 ~ 8级炸弹塔的升级费用降低。</TimelineRow>
+        <TimelineRow>7~8级炸弹塔的升级时间减少。</TimelineRow>
+        <TimelineRow>7~8级炸弹塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增10级炸弹塔。</TimelineRow>
-        <TimelineRow>4 ~ 9级炸弹塔的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>4~9级炸弹塔的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>1 ~ 8级炸弹塔的升级费用降低。</TimelineRow>
+        <TimelineRow>1~8级炸弹塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>14本推出，并在14本新增9级炸弹塔。</TimelineRow>
-        <TimelineRow>2 ~ 6级炸弹塔的升级时间减少。</TimelineRow>
-        <TimelineRow>1 ~ 6级炸弹塔的升级费用降低。</TimelineRow>
+        <TimelineRow>2~6级炸弹塔的升级时间减少。</TimelineRow>
+        <TimelineRow>1~6级炸弹塔的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/03/30">
         <TimelineRow>13本新增8级炸弹塔。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/02/28">
-        <TimelineRow>5 ~ 7级炸弹塔的血量由1000/1200/1400调整为1050/1300/1600。</TimelineRow>
-        <TimelineRow>5 ~ 7级炸弹塔的每秒伤害由46/52/60调整为48/56/64。</TimelineRow>
-        <TimelineRow>6 ~ 7级炸弹塔的摧毁爆炸伤害由340/380调整为350/400。</TimelineRow>
+        <TimelineRow>5~7级炸弹塔的血量由1000/1200/1400调整为1050/1300/1600。</TimelineRow>
+        <TimelineRow>5~7级炸弹塔的每秒伤害由46/52/60调整为48/56/64。</TimelineRow>
+        <TimelineRow>6~7级炸弹塔的摧毁爆炸伤害由340/380调整为350/400。</TimelineRow>
     </TimelineItem> 
         <TimelineItem date="2019/04/02">
-        <TimelineRow>1 ~ 6级炸弹塔的升级费用降低。</TimelineRow>
-        <TimelineRow>1 ~ 5级炸弹塔的升级时间减少。</TimelineRow>
+        <TimelineRow>1~6级炸弹塔的升级费用降低。</TimelineRow>
+        <TimelineRow>1~5级炸弹塔的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

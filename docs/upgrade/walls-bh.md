@@ -34,7 +34,7 @@ canonical: /upgrade/walls-bh
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num=" 1,  2,  3,  4,   5,   6,   7,   8, 9 - 10" />
+    <BuildingNumRow title="大本等级" num=" 1,  2,  3,  4,   5,   6,   7,   8, 9-10" />
     <BuildingNumRow title="建筑数量" num="10, 20, 50, 75, 100, 120, 140, 160,    180" />
 </BuildingNum>
 
@@ -98,7 +98,7 @@ const tableExtraInfo = [
         <TimelineRow>夜世界10本推出，城墙可升至10级。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/06/18">
-        <TimelineRow>升级6 ~ 8级夜世界城墙所需的壁垒之戒减少。</TimelineRow>
+        <TimelineRow>升级6~8级夜世界城墙所需的壁垒之戒减少。</TimelineRow>
         <TimelineRow>夜世界9本推出，城墙可升至9级。</TimelineRow>
         <TimelineRow>夜世界9本新增4组城墙。</TimelineRow>
     </TimelineItem>

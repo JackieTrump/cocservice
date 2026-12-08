@@ -15,10 +15,10 @@ canonical: /upgrade/healer
 
 <Panel>
     <UnitImgGroup :folder="$frontmatter.imgFolder">
-        <UnitImg imgTitle="1 - 2级" imgSrc="Healer1.png" />
+        <UnitImg imgTitle="1-2级" imgSrc="Healer1.png" />
         <UnitImg imgTitle="3级" imgSrc="Healer3.png" />
         <UnitImg imgTitle="4级" imgSrc="Healer4.png" />
-        <UnitImg imgTitle="5 - 6级" imgSrc="Healer5.png" />
+        <UnitImg imgTitle="5-6级" imgSrc="Healer5.png" />
         <UnitImg imgTitle="7级" imgSrc="Healer7.png" />
         <UnitImg imgTitle="8级" imgSrc="Healer8.png" />
         <UnitImg imgTitle="9级" imgSrc="Healer9.png" />
@@ -96,31 +96,31 @@ const tableExtraInfo = [
         <TimelineRow>10级天使的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
-        <TimelineRow>7 ~ 9级天使的升级时间减少。</TimelineRow>
+        <TimelineRow>7~9级天使的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/06/30">
-        <TimelineRow>8 ~ 10级天使对英雄的每秒治疗量增加。</TimelineRow>
+        <TimelineRow>8~10级天使对英雄的每秒治疗量增加。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>5 ~ 9级天使的升级时间减少。</TimelineRow>
-        <TimelineRow>4 ~ 6、8 ~ 9级天使的升级时间减少。</TimelineRow>
+        <TimelineRow>5~9级天使的升级时间减少。</TimelineRow>
+        <TimelineRow>4~6、8~9级天使的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>17本新增10级天使。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
-        <TimelineRow>6 ~ 9级天使的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>6~9级天使的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/06/18">
-        <TimelineRow>7 ~ 8级天使的升级时间减少。</TimelineRow>
+        <TimelineRow>7~8级天使的升级时间减少。</TimelineRow>
         <TimelineRow>8级天使的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，同时在16本新增9级天使。</TimelineRow>
-        <TimelineRow>5 ~ 8级天使的升级时间减少。</TimelineRow>
+        <TimelineRow>5~8级天使的升级时间减少。</TimelineRow>
         <TimelineRow>7级天使的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
@@ -133,7 +133,7 @@ const tableExtraInfo = [
         <TimelineRow>优化天使的 AI，当附近同时有受伤单位和未受伤单位时，会更加一致地选择治疗受伤单位。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
-        <TimelineRow>5 ~ 7级天使的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>5~7级天使的升级费用和升级时间减少。</TimelineRow>
         <TimelineRow>天使不会再跟随炸弹人、超级炸弹人和小雪怪。</TimelineRow>
         <TimelineRow>天使跟随大守护者、戈仑石人、小戈仑石人、戈仑冰人及英雄猎手的几率降低。天使跟随飞盾战神或野蛮人之王的几率也稍微降低。</TimelineRow>
     </TimelineItem>
@@ -141,15 +141,15 @@ const tableExtraInfo = [
         <TimelineRow>天使的手长减少0.5格。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12/09">
-        <TimelineRow>2 ~ 6级天使的升级费用和升级时间减少。</TimelineRow>
-        <TimelineRow>2 ~ 3级天使的生命值提升。</TimelineRow>
-        <TimelineRow>1 ~ 4级天使的治疗量增加。</TimelineRow>
+        <TimelineRow>2~6级天使的升级费用和升级时间减少。</TimelineRow>
+        <TimelineRow>2~3级天使的生命值提升。</TimelineRow>
+        <TimelineRow>1~4级天使的治疗量增加。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>14本推出，并在14本新增7级天使。</TimelineRow>
         <TimelineRow>防守天使的治疗溅射效果不再能够给防御建筑加血。</TimelineRow>
-        <TimelineRow>2 ~ 3级天使的升级费用降低。</TimelineRow>
-        <TimelineRow>2 ~ 5级天使的升级时间减少。</TimelineRow>
+        <TimelineRow>2~3级天使的升级费用降低。</TimelineRow>
+        <TimelineRow>2~5级天使的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/12/09">
         <TimelineRow>13本开放，新增6级天使。</TimelineRow>
@@ -160,7 +160,7 @@ const tableExtraInfo = [
         <TimelineRow>天使的治疗半径从2格减少至1.5格。（这里指的是奶打到地上的范围，不是天使的手长）</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/04/02">
-        <TimelineRow>3 ~ 4级天使的升级时间减少。</TimelineRow>
+        <TimelineRow>3~4级天使的升级时间减少。</TimelineRow>
         <TimelineRow>5级天使的训练费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
