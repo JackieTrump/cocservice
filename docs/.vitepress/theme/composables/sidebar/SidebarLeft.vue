@@ -318,7 +318,7 @@ if (inBrowser) {
 .cp-sidebar-left-list .cp-module-item {
     display: flex;
     align-items: center;
-    min-height: 2.75rem; /* 保证至少 44px 触控高度 */
+    min-height: 3rem; // 48px，满足多数触控尺寸标准
     padding: 0.5rem;
     line-height: 1.75;
     width: 100%;
@@ -328,8 +328,6 @@ if (inBrowser) {
     border-radius: 0.25rem;
     border: none;
     cursor: pointer;
-    background-color: var(--cp-page-bg-light);
-    color: var(--cp-grey-text-light);
 
     a {
         width: 100%;
@@ -474,9 +472,9 @@ if (inBrowser) {
 
 /* 菜单列表 */
 .cp-sidebar-left-list li {
-    margin: 0 0 0.25rem 0;
+    margin: 0 0 0.5rem 0; // 一级菜单项间距提高到 8px
     display: grid;
-    grid-template-rows: minmax(2.75rem, auto) 0fr;
+    grid-template-rows: minmax(3rem, auto) 0fr;
     transition: grid-template-rows 0.2s cubic-bezier(0, 0, 0.3, 1);
     overflow-y: hidden;
 
@@ -490,7 +488,7 @@ if (inBrowser) {
         transition: margin 0.3s cubic-bezier(0, 0, 0.3, 1);
 
         li {
-            margin: 0 0 0.25rem 0; /* 给子菜单项之间留出间距，避免紧贴 */
+            margin: 0 0 0.5rem 0; // 子菜单项间距提高到 8px
         }
 
         li:last-child {
@@ -511,7 +509,7 @@ if (inBrowser) {
 
 /* 展开的菜单列表 */
 .cp-sidebar-left-list li.cp-module-sublist-expanded {
-    grid-template-rows: minmax(2.75rem, auto) 1fr; /* 与折叠态保持自适应首行高度 */
+   grid-template-rows: minmax(3rem, auto) 1fr; /* 与折叠态保持自适应首行高度 */
 
     ul {
         margin: 0.25rem 0 0.25rem 1rem;
