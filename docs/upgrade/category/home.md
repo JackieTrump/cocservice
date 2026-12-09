@@ -183,6 +183,7 @@ if (activeTabCookieValue === "home-techniques") {
         <ListItem name="回溯法术" imgSrc="0107/Recall_Spell.png" link="recall-spell" />
         <ListItem name="复苏法术" imgSrc="0108/Revive_Spell_thumb.png" link="revive-spell" />
         <ListItem name="图腾法术" imgSrc="0109/Totem_Spell_thumb.png" link="totem-spell"/>
+        <ListItem name="英勇法术" imgSrc="heroic-spell/heroic-spell.webp" link="heroic-spell"/>
         <ListItem name="毒药法术" imgSrc="0180/Poison_Spell.png" link="poison-spell" />
         <ListItem name="地震法术" imgSrc="0181/Earthquake_Spell.png" link="earthquake-spell" />
         <ListItem name="急速法术" imgSrc="0182/Haste_Spell.png" link="haste-spell" />
