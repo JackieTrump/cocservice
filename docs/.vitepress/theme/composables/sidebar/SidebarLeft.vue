@@ -328,6 +328,8 @@ if (inBrowser) {
     border-radius: 0.25rem;
     border: none;
     cursor: pointer;
+    background-color: var(--cp-page-bg-light);
+    color: var(--cp-grey-text-light);
 
     a {
         width: 100%;
