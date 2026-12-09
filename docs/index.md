@@ -181,12 +181,14 @@ onBeforeUnmount(() => {
 <div class="homepage-recommend-item">
 <SmallTitle>最新动态</SmallTitle>
 
-- 19级大本营新建筑：[尖刺塔](/upgrade/spiky-tower)、[守卫神殿](/upgrade/guardian-shrine)、[烟花炮手塔](/upgrade/firecracker-tower)
-- 新法术：[英勇法术](/upgrade/heroic-spell)
-- 新英雄：[飞龙公爵](/upgrade/dragon-duke)
-- 新战宠：[贪婪渡鸦](/upgrade/greedy-raven)
-- 新装备：[木棍马驹](/upgrade/stick-horse)、[烈焰之心](/upgrade/fire-heart)、[助燃器](/upgrade/flame-blower)、[爆震器](/upgrade/stun-blaster)
-- 守卫开放新等级：[粉碎者](/upgrade/smasher) 新增6~10级
+- 19级大本营更新：
+  - 新建筑：[尖刺塔](/upgrade/spiky-tower)、[守卫神殿](/upgrade/guardian-shrine)、[烟花炮手塔](/upgrade/firecracker-tower)
+  - 新法术：[英勇法术](/upgrade/heroic-spell)
+  - 守卫开放新等级：[粉碎者](/upgrade/smasher) 新增6~10级
+- 2026年2-3月更新：
+  - 新英雄：[飞龙公爵](/upgrade/dragon-duke)
+  - 新战宠：[贪婪渡鸦](/upgrade/greedy-raven)
+  - 新装备：[木棍马驹](/upgrade/stick-horse)、[烈焰之心](/upgrade/fire-heart)、[助燃器](/upgrade/flame-blower)、[爆震器](/upgrade/stun-blaster)
 - 新文章：
   - [部落冲突19本「泰坦大战」2026年更新汇总](/p/7030)
   - [老版本coc的杯段是怎么分的？有相关数据留存吗？](/p/7029)
