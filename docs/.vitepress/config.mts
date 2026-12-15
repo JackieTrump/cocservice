@@ -141,6 +141,7 @@ export default defineConfig({
         "settings",
         "p/260",
         "p/1828",
+        "upgrade/category/level"
       ]
       const filteredItems = items.filter(item => {
         // 原写法为 const itemUrl = item.url;（不处理斜杠，格式一变就会失效）
