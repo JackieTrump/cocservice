@@ -2,14 +2,15 @@
 title: "英勇法术升级数据 - 部落冲突"
 navTitle: "英勇法术"
 shownTitle: "英勇法术"
-description: "法师征服了魔法领域的八个角落，酿造出世上最英勇的药水。英勇法术装在瓶中，可提升范围内我方部队的抗伤能力、移动速度，并赋予地面部队穿墙能力。"
+description: "部落冲突（COC）英勇法术升级数据与属性表，涵盖各级伤害减免、移速加成、持续时间、升级花费与实验室等级要求，助你快速查阅伤害减免与穿墙机制。"
+flavorText: "法师征服了魔法领域的八个角落，酿造出世上最英勇的药水。英勇法术装在瓶中，可提升范围内我方部队的抗伤能力、移动速度，并赋予地面部队穿墙能力。"
 module: upgrade-home
 imgFolder: home_tech/heroic-spell
 wiki: https://clashofclans.fandom.com/wiki/Heroic_Spell
 canonical: /upgrade/heroic-spell
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="heroic-spell.webp" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="heroic-spell.webp" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>重要说明</SmallTitle>
 
