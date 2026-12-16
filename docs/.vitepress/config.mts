@@ -5,13 +5,14 @@ import fs from "fs";
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   title: "部落驿站",
-  description: "部落冲突玩家的必备助手，coc 的中文百科全书。",
+  description: "部落驿站（原部落冲突指导）是专注部落冲突（COC）的综合资料与攻略站，提供国际服及私服安装包下载、全兵种建筑升级数据、机制讲解与流派攻略，方便玩家随时查阅。",
   lang: "zh-Hans",
   cleanUrls: true,
   ignoreDeadLinks: true,
   head: [
     ["meta", { name: "format-detection", content: "telephone=no" }],
     ["meta", { property: "og:site_name", content: "部落驿站" }],
+    ["meta", { name: "keywords", content: "部落冲突,COC,部落冲突安装包,部落冲突升级数据,部落冲突攻略,部落驿站,部落冲突指导" }],
     ["link", { rel: "preconnect", href: "https://www.googletagmanager.com" }],
     ["link", { rel: "icon", href: "/favicon.ico" }],
     ["link", { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" }],
