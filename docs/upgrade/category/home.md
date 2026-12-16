@@ -283,6 +283,7 @@ if (activeTabCookieValue === "home-techniques") {
         <ListItem name="英雄殿堂" imgSrc="0489/Hero_Hall12.png" link="hero-hall" />
         <ListItem name="精制台" imgSrc="048a/Crafting_Station_thumb.png" link="crafting-station" />
         <ListItem name="守卫神殿" imgSrc="guardian-shrine/guardian-shrine.webp" link="guardian-shrine" />
+        <ListItem name="小队训练营" imgSrc="squad-barracks/squad-barracks-12.webp" link="squad-barracks" />
     </ListItems>
     <ListItems title="其他建筑" imgFolder="home_buildings">
         <ListItem name="小博木屋" imgSrc="0501/B.O.Bs_Hut.png" link="bobs-hut" />

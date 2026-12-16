@@ -15,12 +15,12 @@ head:
         "@type": "WebSite",
         "name": "部落驿站",
         "alternateName": ["部落冲突驿站", "部落冲突指导", "COC驿站"],
-        "url": "https://www.cocservice.top",
+        "url": "https://www.cocservice.top/",
         "inLanguage": "zh-Hans",
         "publisher": {
           "@type": "Organization",
           "name": "部落驿站",
-          "url": "https://www.cocservice.top",
+          "url": "https://www.cocservice.top/",
           "logo": "https://www.cocservice.top/favicon-512.png"
         }
       }
@@ -31,6 +31,7 @@ import { onMounted, nextTick, onBeforeUnmount } from "vue";
 import FeaturedCardGrid from "@/components/card/FeaturedCardGrid.vue";
 import FeaturedCard from "@/components/card/FeaturedCard.vue";
 import { calcAllCountdowns } from "@/assets/homepage-countdown.js";
+import Callout from "@/components/Callout.vue"; //提示tip
 
 // 首屏三张模块卡片配置：桌面端并排同处首屏，均设 fetchpriority="high" 覆盖双端 LCP
 const featuredModules = [
@@ -119,10 +120,15 @@ onBeforeUnmount(() => {
 });
 </script>
 
+<!-- <Callout type="warning" class="homepage-domain-notice">
+    部落驿站（原部落冲突指导）唯一官方域名为 www.cocservice.top，其他任何域名、站点均与本站无关。请认准官方域名，并将本站加入书签，防止走丢。
+</Callout> -->
+
 <div id="homepage-site-name">
     <h1>部落驿站</h1>
 </div>
 <div id="homepage-site-description">部落冲突玩家的得力助手，下载游戏、找数据、看攻略都来这。</div>
+
 
 <SmallTitle>网站模块</SmallTitle>
 <FeaturedCardGrid>
@@ -168,11 +174,13 @@ onBeforeUnmount(() => {
 <div class="homepage-recommend-item">
 <SmallTitle>你知道吗</SmallTitle>
 
-- 2026/11/16「泰坦大战」上线 [19级大本营](/upgrade/town-hall)：
+- [19级大本营](/upgrade/town-hall) 的新机制：
   - 大本营支持驻扎部队并切换四种形态，个人资料页会展示主阵型的驻军外观。
-  - 8本起可建造小队训练营，19本专属升级小队后可解锁6种全新技能。
-- 新防御尖刺塔只有敌军进入11格范围蓄力启动后，受击才会触发反击，且摧毁它的最后一击不会触发反击。
-- [粉碎者](/upgrade/smasher) 已从大本营移入独立的[守卫神殿](/upgrade/guardian-shrine)，最高可升至10级。
+  - 8本起可建造[小队训练营](/upgrade/squad-barracks)，19本专属升级小队后可解锁6种全新技能。
+  - 兵种、法术、英雄、战宠、防御和资源建筑新增等级，大量旧等级降价、缩短时间。
+  - 同次更新：出了新等级的建筑移除超级充能；粉碎者新增6-10级，其余守卫2-5级降价；冰霜晶片新增对飞盾战神的伤害加成。
+- 新防御[尖刺塔](/upgrade/spiky-tower)只有敌军进入11格范围蓄力启动后，受击才会触发反击，且摧毁它的最后一击不会触发反击。
+- 粉碎者已从大本营移入独立的[守卫神殿](/upgrade/guardian-shrine)，最高可升至10级。
 - 守卫共三名：[远袭者](/upgrade/longshot)、[粉碎者](/upgrade/smasher)、[滚木手](/upgrade/logger)，同一时间只能派出一名参与防守。
 - 如果 [愤怒水母](/upgrade/angry-jelly) 和 [阿啾](/upgrade/sneezy) 跟随的英雄未被击倒，则不占用回溯法术的空间。
 
@@ -181,11 +189,11 @@ onBeforeUnmount(() => {
 <div class="homepage-recommend-item">
 <SmallTitle>最新动态</SmallTitle>
 
-- 19级大本营更新：
-  - 新建筑：[尖刺塔](/upgrade/spiky-tower)、[守卫神殿](/upgrade/guardian-shrine)、[烟花炮手塔](/upgrade/firecracker-tower)
+- 2026/11/16「泰坦大战」上线[19级大本营](/upgrade/town-hall)：
+  - 新建筑：[尖刺塔](/upgrade/spiky-tower)、[守卫神殿](/upgrade/guardian-shrine)、[烟花炮手塔](/upgrade/firecracker-tower)、[小队训练营](/upgrade/squad-barracks)
   - 新法术：[英勇法术](/upgrade/heroic-spell)
-  - 守卫开放新等级：[粉碎者](/upgrade/smasher) 新增6~10级
-- 2026年2-3月更新：
+  - 守卫开放新等级：[粉碎者](/upgrade/smasher)新增6-10级
+- 2026年2-3月官方更新：
   - 新英雄：[飞龙公爵](/upgrade/dragon-duke)
   - 新战宠：[贪婪渡鸦](/upgrade/greedy-raven)
   - 新装备：[木棍马驹](/upgrade/stick-horse)、[烈焰之心](/upgrade/fire-heart)、[助燃器](/upgrade/flame-blower)、[爆震器](/upgrade/stun-blaster)
@@ -309,5 +317,9 @@ main#layout-index {
 /* 覆盖默认的图片样式 */
 .cp-featured-card img {
     margin: inherit
+}
+/* 顶部tip样式 */
+.homepage-domain-notice{
+  margin: 1rem 0 -0.5rem 0;
 }
 </style>
