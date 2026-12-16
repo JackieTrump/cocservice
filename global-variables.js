@@ -18,7 +18,6 @@ export const maintenancePosts = [6540];
 export const notificationInfo = {
     "hasNotification": true,
     "notificationCount": 1,
-    "currentNotificationId": 14,
-  "notificationHTML": " 本站于2026年10月已完成续费,网站仍然会运行,作者精力有限,陆续维护更新,同时欢迎大家通过<a href=\"/faq\">联系我们</a>。提交反馈或内容投稿,请耐心等待,更新维护中……"
-    
+    "currentNotificationId": 15,
+  "notificationHTML": "部落驿站（原部落冲突指导）于2026年10月已完成续费，网站仍将运行，并持续维护更新。同时欢迎大家通过<a href=\"/faq\">联系我们</a>提交反馈或内容投稿，请耐心等待更新。"    
 }
