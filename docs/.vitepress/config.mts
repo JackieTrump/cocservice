@@ -55,7 +55,7 @@ export default defineConfig({
     const canonical = pageData.frontmatter.canonical;
     let pageUrl = "";
     if (canonical) {
-      pageUrl = canonical === "/" ? SITE_HOST : SITE_HOST + canonical;
+      pageUrl = canonical === "/" ? SITE_HOST + "/" : SITE_HOST + canonical;
     } else {
       const cleanPath = pageData.relativePath
         .replace(/(^|\/)index\.md$/, "$1")

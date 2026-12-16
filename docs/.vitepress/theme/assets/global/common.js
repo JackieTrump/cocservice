@@ -95,7 +95,7 @@ export function changeHeader(robotsMetaValue, canonicalLink) {
         // 确定完整的规范链接
         let canonicalLinkFull;
         if (canonicalLink === "/") {
-          canonicalLinkFull = "https://www.cocservice.top";
+          canonicalLinkFull = "https://www.cocservice.top/";
         } else {
           canonicalLinkFull = "https://www.cocservice.top" + canonicalLink;
         }
