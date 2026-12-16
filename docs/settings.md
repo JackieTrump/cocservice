@@ -130,7 +130,7 @@ function saveSettings() {
 
     let newGpCookieValue = (gpDiscountTraining === "0" && gpDiscountResearch === "0" && gpDiscountBuilding === "0") ? null : (gpDiscountTraining + "-" + gpDiscountResearch + "-" + gpDiscountBuilding);
     let newTheme = pageThemeValue === "1" ? "light" : (pageThemeValue === "2" ? "dark" : null);
-    let newSearch = searchProviderValue === "1" ? "Google" : (searchProviderValue === "2" ? "DuckDuckGo" : (searchProviderValue === "3" ? "Yandex" : (searchProviderValue === "4" ? "Yahoo" : null)));
+    let newSearch = searchProviderValue === "1" ? "Bing" : (searchProviderValue === "2" ? "DuckDuckGo" : (searchProviderValue === "3" ? "Yandex" : (searchProviderValue === "4" ? "Yahoo" : null)));
 
     // 2. 【直接取反 / 只要有一项发生改变】
     const hasChanged = (newGpCookieValue !== oldGpCookieValue) || (newTheme !== oldTheme) || (newSearch !== oldSearch);
@@ -155,7 +155,7 @@ function saveSettings() {
         deleteCookie("cp-preferred-theme");
     }
     if (searchProviderValue === "1") {
-        setCookie("cp-search-provider", "Google", "10", "years");
+        setCookie("cp-search-provider", "Bing", "10", "years");
     } else if (searchProviderValue === "2") {
         setCookie("cp-search-provider", "DuckDuckGo", "10", "years");
     } else if (searchProviderValue === "3") {
@@ -230,7 +230,7 @@ if (preferredTheme) {
 const searchProvider = inBrowser ? getCookie("cp-search-provider") : null;
 let searchProviderActiveValue = 0;
 if (searchProvider) {
-    if (searchProvider === "Google") {
+    if (searchProvider === "Bing") {
         searchProviderActiveValue = 1;
     } else if (searchProvider === "DuckDuckGo") {
         searchProviderActiveValue = 2;
@@ -283,11 +283,12 @@ if (searchProvider) {
 
 ## 搜索服务
 
+<!-- 选项 0 对应没有 cookie，与 Head.vue 的 DEFAULT_PROVIDER 保持一致 -->
 <SelectContainer title="搜索服务提供商" selectId="cp-select-search-provider" aria-label="搜索服务提供商的菜单"
     :activeValue="searchProviderActiveValue" selectWidth="12rem"
     description="由于中国大陆的搜索引擎极少收录境外网站，即使提供了百度、搜狗这些选项也不能用，因此这里就不提供了。">
-    <Option text="必应（默认）" value="0" />
-    <Option text="谷歌" value="1" />
+    <Option text="谷歌（默认）" value="0" /> 
+    <Option text="必应" value="1" />
     <Option text="DuckDuckGo" value="2" />
     <Option text="Yandex" value="3" />
     <Option text="雅虎" value="4" />

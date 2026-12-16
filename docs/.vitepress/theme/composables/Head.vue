@@ -13,6 +13,23 @@ import Close from "@/components/icon/Close.vue";
 const notificationCountIconRef = ref(0);
 const searchProviderRef = ref();
 
+// 搜索服务提供商：名称 + 跳转地址，新增引擎只需要在这里加一行
+const SEARCH_PROVIDERS = {
+    Google:     { name: "谷歌",       url: q => "https://www.google.com/search?q=" + q },
+    Bing:       { name: "必应",       url: q => "https://www.bing.com/search?q=" + q },
+    DuckDuckGo: { name: "DuckDuckGo", url: q => "https://duckduckgo.com/?q=" + q },
+    Yandex:     { name: "Yandex",     url: q => "https://www.yandex.com/search?text=" + q },
+    Yahoo:      { name: "雅虎",       url: q => "https://search.yahoo.com/search?p=" + q }
+};
+const DEFAULT_PROVIDER = "Google"; //默认搜索引擎
+
+// cookie 为空或值不认识时，使用默认引擎
+function getProvider() {
+    const key = getCookie("cp-search-provider");
+    const valid = Object.prototype.hasOwnProperty.call(SEARCH_PROVIDERS, key);
+    return SEARCH_PROVIDERS[valid ? key : DEFAULT_PROVIDER];
+}
+
 const hasNotification = notificationInfo.hasNotification;
 const notificationCount = notificationInfo.notificationCount;
 const currentNotificationId = notificationInfo.currentNotificationId;
@@ -68,23 +85,10 @@ function showSearchDialogEvent() {
 function startSearching() {
     const inputText = document.getElementById("cp-search-input").value;
     const searchText = inputText + " site:cocservice.top";
-    const searchTextEncoded = encodeURI(searchText.replaceAll(" ", "+"));
+    const searchTextEncoded = encodeURIComponent(searchText).replaceAll("%20", "+"); // 解决查询串会被截断或变形，更稳妥的写法
 
-    // 确定搜索服务提供商，并跳转到指定网站
-    const searchProvider = getCookie("cp-search-provider");
-    let url;
-    if (searchProvider === "Google") {
-        url = "https://www.google.com/search?q=" + searchTextEncoded;
-    } else if (searchProvider === "DuckDuckGo") {
-        url = "https://duckduckgo.com/?q=" + searchTextEncoded;
-    } else if (searchProvider === "Yandex") {
-        url = "https://www.yandex.com/search?text=" + searchTextEncoded;
-    } else if (searchProvider === "Yahoo") {
-        url = "https://search.yahoo.com/search?p=" + searchTextEncoded;
-    } else {
-        url = "https://www.bing.com/search?q=" + searchTextEncoded;
-    }
-    window.open(url, "_self", "noreferrer");
+    // 按用户设置的搜索服务提供商跳转，未设置时使用默认引擎
+    window.open(getProvider().url(searchTextEncoded), "_self", "noreferrer"); 
 }
 
 // 清空搜索框中输入的内容
@@ -198,20 +202,7 @@ onMounted(() => {
         window.addEventListener("keydown", event => searchshortcutClickEvent(event));
 
         // 在搜索弹窗中写出当前使用的搜索服务提供商
-        const searchProviderCookie = getCookie("cp-search-provider");
-        let searchProviderText;
-        if (searchProviderCookie === "Google") {
-            searchProviderText = "谷歌";
-        } else if (searchProviderCookie === null) {
-            searchProviderText = "必应";
-        } else if (searchProviderCookie === "Yahoo") {
-            searchProviderText = "雅虎";
-        } else {
-            // 没有翻译，直接把原文填上去
-            searchProviderText = searchProviderCookie;
-        }
-        const searchProviderDom = searchProviderRef.value;
-        searchProviderDom.innerText = searchProviderText;
+        searchProviderRef.value.innerText = getProvider().name;
     });
 });
 
@@ -271,7 +262,7 @@ onBeforeUnmount(() => {
             </form>
         </div>
         <div id="cp-search-input-tip">
-            当前的搜索服务提供商为【<span ref="searchProviderRef">???</span>】，可 <a href="/settings">前往设置</a> 修改。
+            当前的搜索服务提供商为【<span ref="searchProviderRef">???</span>】，可前往 <a href="/settings">设置</a> 修改。
         </div>
     </Dialog>
 </template>
