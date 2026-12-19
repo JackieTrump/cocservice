@@ -39,7 +39,7 @@
     --cp-error-text-dark: rgb(254, 192, 192);
     --cp-error-bg-light: rgb(254, 231, 231);
     --cp-error-bg-dark: rgb(60, 31, 31);
-    --cp-error-border-light: 0.05rem solid rgb(254, 202, 202)
+    --cp-error-border-light: 0.05rem solid rgb(254, 202, 202);
     --cp-error-border-dark: 0.05rem solid rgb(112, 75, 75);
     --cp-gold-color-light: rgb(255, 114, 0);
     --cp-gold-color-dark: rgb(255, 215, 0);
@@ -135,7 +135,7 @@ button.btn-primary {
 
 button.btn-secondary {
     border: var(--cp-border-light);
-    background-color: var(--cp-bg-light);
+    background-color: transparent;
 
     &:hover {
         background-color: var(--cp-grey-bg-light);
@@ -187,7 +187,7 @@ button:disabled, button:disabled:hover {
 
     button.btn-secondary {
         border: var(--cp-border-dark);
-        background-color: var(--cp-bg-dark);
+        background-color: transparent;
 
         &:hover {
             background-color: var(--cp-grey-bg-dark);
