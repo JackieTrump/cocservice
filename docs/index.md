@@ -27,12 +27,43 @@ head:
 ---
 
 <script setup>
-import { onMounted, nextTick, onBeforeUnmount } from "vue";
+import { ref,onMounted, nextTick, onBeforeUnmount } from "vue";
 import FeaturedCardGrid from "@/components/card/FeaturedCardGrid.vue";
 import FeaturedCard from "@/components/card/FeaturedCard.vue";
 import { calcAllCountdowns } from "@/assets/homepage-countdown.js";
 import Callout from "@/components/Callout.vue"; //提示tip
+import { generateToast } from "@/components/dialog/Toast.vue";
 
+const copied = ref(false); // 控制按钮文字：复制网址 / 已复制
+let copyTimer = null; // 记录定时器句柄，便于重置和卸载清理
+// 复制网址：优先用剪贴板接口，不可用时退回旧方法，都失败则提示手动复制
+async function copyUrl() {
+    const url = "https://www.cocservice.top";
+    try {
+        if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(url);
+        } else {
+            const textarea = document.createElement("textarea");
+            textarea.value = url;
+            textarea.style.position = "fixed";
+            textarea.style.opacity = "0";
+            document.body.appendChild(textarea);
+            textarea.select();
+            const ok = document.execCommand("copy");
+            document.body.removeChild(textarea);
+            if (!ok) throw new Error("copy failed");
+        }
+        copied.value = true;
+        if (copyTimer) clearTimeout(copyTimer);
+        copyTimer = setTimeout(() => {
+            copied.value = false;
+            copyTimer = null;
+        }, 2000);
+        generateToast("网址已复制，可粘贴到浏览器打开", { type: "success", showDuration: 3000 });
+    } catch (e) {
+        generateToast("复制失败，请长按网址手动复制", { type: "warning", showDuration: 3000 });
+    }
+}
 // 首屏三张模块卡片配置：桌面端并排同处首屏，均设 fetchpriority="high" 覆盖双端 LCP
 const featuredModules = [
     {
@@ -117,12 +148,20 @@ onBeforeUnmount(() => {
         clearInterval(intervalId);
         intervalId = null;
     }
+    if (copyTimer) {
+        clearTimeout(copyTimer);
+        copyTimer = null;
+    }
 });
 </script>
 
-<!-- <Callout type="warning" class="homepage-domain-notice">
-    部落驿站（原部落冲突指导）唯一官方域名为 www.cocservice.top，其他任何域名、站点均与本站无关。请认准官方域名，并将本站加入书签，防止走丢。
-</Callout> -->
+<Callout type="warning" class="homepage-domain-notice">
+    本站唯一官方网址：<a href="https://www.cocservice.top">www.cocservice.top</a>，请加入书签。
+    <button type="button" class="homepage-domain-btn" title="点击复制官方网址" @click="copyUrl">
+        <span class="copy-btn-label" :class="{ 'is-hidden': copied }" :aria-hidden="copied">复制网址</span>
+        <span class="copy-btn-label" :class="{ 'is-hidden': !copied }" :aria-hidden="!copied">已复制</span>
+    </button>
+</Callout>
 
 <div id="homepage-site-name">
     <h1>部落驿站</h1>
@@ -210,6 +249,7 @@ onBeforeUnmount(() => {
     <ul>
         <li>倒计时功能依赖设备时间，请确保设备的时间正确。</li>
         <li>最新动态功能是手动维护的，不能自动读取最新发布的内容。</li>
+        <li>本站唯一官方网址：<a href="https://www.cocservice.top">www.cocservice.top</a>，其他任何网址、站点均与本站无关。</li>
     </ul>
 </div>
 
@@ -301,16 +341,16 @@ main#layout-index {
     padding: 1rem 1.5rem;
 }
 
-@media (min-width: 1624px) {
+@media (min-width: $cp-col-deskop) { //  调换断点顺序，避免覆盖 1624px 超宽屏边距
     main#layout-index {
-        /* 1.5rem - (100% - $cp-col-deskop)) / 2 = 824px - 50% */
-        padding: 1rem calc(824px - 50%);
+        padding: 1rem 0.5rem;
     }
 }
 
-@media (min-width: $cp-col-deskop) {
+@media (min-width: 1624px) { //  调换断点顺序至 $cp-col-deskop 之后
     main#layout-index {
-        padding: 1rem 0.5rem;
+        /* 1.5rem - (100% - $cp-col-deskop)) / 2 = 824px - 50% */
+        padding: 1rem calc(824px - 50%);
     }
 }
 
@@ -321,5 +361,106 @@ main#layout-index {
 /* 顶部tip样式 */
 .homepage-domain-notice{
   margin: 1rem 0 -0.5rem 0;
+  a{
+    font-weight:600;
+    overflow-wrap: anywhere;
+  }
+  /* 新增：防止内容区在 flex 容器中溢出 */
+  .cp-callout-content {
+    flex: 1;
+    min-width: 0;
+    line-height: 1.45; // 顶部tip提示的行距收紧到1.45 
+  }
+}
+/*  保留 inline-grid 叠字锁宽防移位，同时去掉底色块与固定高度 */
+.homepage-domain-btn { 
+    display: inline-grid;  //  恢复网格叠字，防止「复制网址」切「已复制」时左右移位
+    place-items: center;  // 叠放文案居中对齐
+    vertical-align: baseline;  //  贴合行内基线，减少视觉突兀感
+    margin-left: 0.35rem;
+    padding: 0 0.3rem;
+    border: 1px dashed currentColor;
+    border-radius: 0.25rem;  // 覆盖 style.scss 里 button 默认的胶囊形圆角，和提示条里的链接外框一致
+    background: none;
+    color: inherit;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    line-height: inherit;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: opacity 0.15s ease;
+    min-height: 0;   // 覆盖全局button样式的2.5rem，避免撑高顶部tip行框
+
+    &:hover {
+        opacity: 0.85;
+    }
+
+    &:active {
+        opacity: 0.55;
+    }
+}
+.copy-btn-label {
+    grid-area: 1 / 1; // 新增：两段文案重叠在同格保留最大占位
+    transition: opacity 0.15s ease;
+
+    &.is-hidden {
+        opacity: 0;
+        pointer-events: none;
+    }
+}
+
+/* 顶部tip按钮的文字颜色：style.scss 里有一条给所有元素设置文字颜色的规则（选择器是 *），会让这个按钮的文字颜色和提示条不一致。这里用 inherit，让按钮文字跟随提示条的颜色 */
+.homepage-domain-notice .homepage-domain-btn,
+.homepage-domain-notice .homepage-domain-btn .copy-btn-label {
+    color: inherit;
+}
+
+/* 顶部tip按钮的键盘焦点框：只在用 Tab 键选中时显示，样式和提示条里链接的外框保持一致。鼠标悬停不显示外框，避免手机点击后方框残留 */
+.homepage-domain-btn:focus-visible {
+    outline: 0.1rem solid var(--cp-primary-light);
+    outline-offset: 0.25rem;
+}
+
+.cp-theme-dark .homepage-domain-btn:focus-visible {
+    outline-color: var(--cp-primary-dark);
+}
+
+/* 顶部tip里的链接：Callout.vue 让所有链接悬停时显示外框，这里只在这个提示条里取消悬停外框（键盘焦点框仍然保留） */
+.homepage-domain-notice.cp-callout a:hover {
+    outline: none;
+}
+
+@media (max-width: 640px) {  // 兜底窄屏折行时的顶对齐，避免与 index.md 层叠顺序打架
+.homepage-domain-notice.cp-callout { // 提升选择器权重，防止被 Callout.vue 居中规则覆盖
+        align-items: flex-start; // 手机端折行后改回顶对齐，避免图标悬在多行中间
+    }
+  .cp-callout {
+        align-items: flex-start; // 手机端折行后改回顶对齐，避免图标悬在多行中间
+    }
+    .homepage-domain-notice {
+        margin: 0.5rem 0 -0.25rem 0;
+        padding: 0.4rem 0.6rem;
+        font-size: 0.875rem;
+
+        .cp-callout-icon {
+            margin-right: 0.3rem;
+            margin-top: 0.125rem; // 对齐首行中文视觉中心
+
+            .cp-icon {
+                width: 1.25rem;
+                height: 1.25rem;
+            }
+        }
+    }
+
+    .homepage-domain-btn { //  窄屏仅微调字号与间距，随文字撑开
+        margin-left: 0.25rem;
+        font-size: 0.75rem;
+    }
+
+    .homepage-domain-btn:focus:not(:focus-visible) {
+        outline: none;
+    }
 }
 </style>
