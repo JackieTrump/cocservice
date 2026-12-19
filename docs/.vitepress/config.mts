@@ -20,9 +20,7 @@ export default defineConfig({
     ["link", { rel: "manifest", href: "/manifest.webmanifest" }],
     ['script', { defer: "", src: "/browser-check/very-old-browser-check-v11.min.js" }],
     // 百度资源平台带www域验证
-    ['meta', { id: "baidu-verify-www", name: "baidu-site-verification", content: "codeva-W40JwrssEQ" }],
-    // 百度资源平台根域验证
-    ['meta', { id: "baidu-verify-apex", name: "baidu-site-verification", content: "codeva-NJxumpI4Ki" }],
+    ['meta', { name: "baidu-site-verification", content: "codeva-W40JwrssEQ" }],
     // 加上这一行，解决第三方外链图片防盗链/裂开问题
     ['meta', { name: "referrer", content: "no-referrer" }],
   ],
@@ -118,7 +116,16 @@ export default defineConfig({
     head.push(["meta", { property: "og:url", content: pageUrl }]);
     head.push(["meta", { property: "og:image", content: ogImage }]);
   },
-
+  transformHtml(code) {
+    // 百度要求标准 meta 形式，不能加 id 等额外属性；用 transformHtml 注入第二条避免被 head 去重覆盖
+    if (!code.includes('codeva-NJxumpI4Ki')) {
+      code = code.replace(
+        '</head>',
+        '  <meta name="baidu-site-verification" content="codeva-NJxumpI4Ki">\n</head>'
+      );
+    }
+    return code;
+  },
   markdown: {
     math: true,
     image: {
