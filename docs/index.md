@@ -170,7 +170,7 @@ onBeforeUnmount(() => {
 </script>
 
 <Callout type="warning" class="homepage-domain-notice">
-    本站唯一官方网址：<a href="https://www.cocservice.top" @click="openOfficialSite">www.cocservice.top</a>，请加入书签。
+    本站唯一官方网址：<a href="https://www.cocservice.top" target="_self" @click="openOfficialSite">www.cocservice.top</a>，请加入书签。
     <button type="button" class="homepage-domain-btn" title="点击复制官方网址" @click="copyUrl">
         <span class="copy-btn-label" :class="{ 'is-hidden': copied }" :aria-hidden="copied">复制网址</span>
         <span class="copy-btn-label" :class="{ 'is-hidden': !copied }" :aria-hidden="!copied">已复制</span>
@@ -263,7 +263,7 @@ onBeforeUnmount(() => {
     <ul>
         <li>倒计时功能依赖设备时间，请确保设备的时间正确。</li>
         <li>最新动态功能是手动维护的，不能自动读取最新发布的内容。</li>
-        <li>本站唯一官方网址：<a href="https://www.cocservice.top" @click="openOfficialSite">www.cocservice.top</a>，其他任何网址、站点均与本站无关。</li>
+        <li>本站唯一官方网址：<a href="https://www.cocservice.top" target="_self" @click="openOfficialSite">www.cocservice.top</a>，其他任何网址、站点均与本站无关。</li>
     </ul>
 </div>
 
