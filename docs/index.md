@@ -64,6 +64,20 @@ async function copyUrl() {
         generateToast("复制失败，请长按网址手动复制", { type: "warning", showDuration: 3000 });
     }
 }
+
+// 点击官方网址：复制；仅在嵌套（iframe）时尝试跳到顶层，避免正常站内无意义刷新
+function openOfficialSite(event) {
+  if (event && (event.ctrlKey || event.metaKey || event.shiftKey)) return;  // 保留新标签/新窗口打开
+    if (event && event.preventDefault) event.preventDefault();
+    copyUrl();
+    try {
+        if (window.top !== window.self) {
+            window.top.location.href = "https://www.cocservice.top";
+        }
+    } catch (e) {
+        // 跨域限制导致读/写 top 失败时忽略
+    }
+}
 // 首屏三张模块卡片配置：桌面端并排同处首屏，均设 fetchpriority="high" 覆盖双端 LCP
 const featuredModules = [
     {
@@ -156,7 +170,7 @@ onBeforeUnmount(() => {
 </script>
 
 <Callout type="warning" class="homepage-domain-notice">
-    本站唯一官方网址：<a href="https://www.cocservice.top">www.cocservice.top</a>，请加入书签。
+    本站唯一官方网址：<a href="https://www.cocservice.top" @click="openOfficialSite">www.cocservice.top</a>，请加入书签。
     <button type="button" class="homepage-domain-btn" title="点击复制官方网址" @click="copyUrl">
         <span class="copy-btn-label" :class="{ 'is-hidden': copied }" :aria-hidden="copied">复制网址</span>
         <span class="copy-btn-label" :class="{ 'is-hidden': !copied }" :aria-hidden="!copied">已复制</span>
@@ -249,7 +263,7 @@ onBeforeUnmount(() => {
     <ul>
         <li>倒计时功能依赖设备时间，请确保设备的时间正确。</li>
         <li>最新动态功能是手动维护的，不能自动读取最新发布的内容。</li>
-        <li>本站唯一官方网址：<a href="https://www.cocservice.top">www.cocservice.top</a>，其他任何网址、站点均与本站无关。</li>
+        <li>本站唯一官方网址：<a href="https://www.cocservice.top" @click="openOfficialSite">www.cocservice.top</a>，其他任何网址、站点均与本站无关。</li>
     </ul>
 </div>
 
