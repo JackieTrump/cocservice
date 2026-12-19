@@ -19,14 +19,16 @@ export default defineConfig({
     ["link", { rel: "apple-touch-icon", href: "/apple-touch-icon.png" }],
     ["link", { rel: "manifest", href: "/manifest.webmanifest" }],
     ['script', { defer: "", src: "/browser-check/very-old-browser-check-v11.min.js" }],
-    // 百度站长工具
-    ['meta', { name: 'baidu-site-verification', content: 'codeva-W40JwrssEQ' }],
+    // 百度资源平台带www域验证
+    ['meta', { id: "baidu-verify-www", name: "baidu-site-verification", content: "codeva-W40JwrssEQ" }],
+    // 百度资源平台根域验证
+    ['meta', { id: "baidu-verify-apex", name: "baidu-site-verification", content: "codeva-NJxumpI4Ki" }],
     // 加上这一行，解决第三方外链图片防盗链/裂开问题
-    ['meta', { name: 'referrer', content: 'no-referrer' }],
+    ['meta', { name: "referrer", content: "no-referrer" }],
   ],
   transformPageData(pageData, { siteConfig }) {
     const SITE_HOST = "https://www.cocservice.top"; // 替换为你的主站完整域名（带 www，末尾无斜杠）
-    const STATIC_HOST = "https://www.cocservice.top"; // 替换为你的 R2 静态域名（带 static，末尾无斜杠）
+    const STATIC_HOST = "https://www.cocservice.top"; // 替换为你的 R2 静态域名（cf并未启用二级专用域名，故使用带www，并设置cf代理，末尾无斜杠）
     const siteTitle = siteConfig.site.title || "部落驿站";
     const siteDesc = siteConfig.site.description || "";
     // 标题规范化：旧格式「部落冲突 coc X升级数据」统一为「X升级数据 - 部落冲突」
