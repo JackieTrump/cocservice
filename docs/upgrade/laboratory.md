@@ -11,7 +11,7 @@ canonical: /upgrade/laboratory
 
 - *如想查看夜世界的星空实验室，请访问：[夜世界星空实验室](/upgrade/star-laboratory-bh)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Laboratory16_hd.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="laboratory.webp" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 
@@ -33,19 +33,22 @@ canonical: /upgrade/laboratory
         <UnitImg imgTitle="14级" imgSrc="Laboratory14.png" />
         <UnitImg imgTitle="15级" imgSrc="Laboratory15.png" />
         <UnitImg imgTitle="16级" imgSrc="Laboratory16.png" imgHd="Laboratory16_hd.png" />
+        <UnitImg imgTitle="17级" imgSrc="laboratory-17.webp" imgHd="laboratory.webp" />
     </UnitImgGroup>
 </Panel>
 
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1-2, 3-18" />
+    <BuildingNumRow title="大本等级" num="1-2, 3-19" />
     <BuildingNumRow title="建筑数量" num="    0,      1" />
 </BuildingNum>
 
 <SmallTitle>重要说明</SmallTitle>
 
 战宠不在实验室中升级，而是在 [战宠小屋](/upgrade/pet-house) 中升级，战宠升级时既不占用实验室时间，也不占用建筑时间。您可以用英雄之书或英雄之锤升级战宠。
+
+19本推出的小队需要先在[小队训练营](/upgrade/squad-barracks)解锁，小队能力的升级则在实验室进行（需要 17 级实验室）。
 
 <SmallTitle>属性</SmallTitle>
 
@@ -97,11 +100,16 @@ const tableExtraInfo = [
 |   14 |  1400 |    13M  |  9       |                      |       16        |
 |   15 |  1450 |    18M  | 10       |                      |       17        |
 |   16 |  1500 |    27M  | 16       |                      |       18        |
+|   17 |  1550 |  3050W  | 15       |                      |       19        |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本推出，并在19本新增17级实验室。</TimelineRow>
+        <TimelineRow>新增小队，小队能力的升级在实验室进行。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增16级实验室。</TimelineRow>
         <TimelineRow>15级实验室的升级时间和升级费用减少。</TimelineRow>
