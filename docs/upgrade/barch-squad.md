@@ -14,7 +14,7 @@ canonical: /upgrade/barch-squad
 
 <SmallTitle>重要说明</SmallTitle>
 
-&emsp;&emsp;在[小队训练营](/upgrade/squad-barracks)解锁后，小队成员沿用对应兵种的研究等级。混合小队中尚未解锁的兵种以1级出战。小队不能捐赠，19本可在实验室研究小队能力。
+&emsp;&emsp;在[小队训练营](/upgrade/squad-barracks)解锁后，小队成员沿用对应兵种的研究等级。混合小队中尚未解锁的兵种以1级出战。小队不能捐赠，19本可在[实验室](/upgrade/laboratory)研究小队能力。
 
 <SmallTitle>属性</SmallTitle>
 
@@ -53,7 +53,7 @@ const tableExtraInfo = [
 
 </UnitTable>
 
-① **溅射抗性**：受到**敌方**范围伤害（如：[迫击炮](/upgrade/mortar)、[投石炮](/upgrade/scattershot)、[法师塔](/upgrade/wizard-tower)等）时，一次爆炸最多只能命中小队内一定数量的单位；升级数据表中所对应的数值就是该上限，数值越小抗性越强。
+① **溅射抗性**：受到**敌方**范围伤害（如：[迫击炮](/upgrade/mortar)、[投石炮](/upgrade/scattershot)等）时，一次爆炸最多只能命中小队内一定数量的单位；升级数据表中所对应的数值就是该上限，数值越小抗性越强。
 
 <SmallTitle>更新历史</SmallTitle>
 

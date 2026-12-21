@@ -174,9 +174,17 @@ if (activeTabCookieValue === "home-techniques") {
     </ListItems>
     <ListItems title="小队" imgFolder="home_tech">
         <ListItem name="野蛮人弓箭手小队" imgSrc="squads/barch-squad.webp" link="barch-squad" />
-        <!-- <ListItem name="巨人法师小队" imgSrc="squads/giant-wizard-squad.webp" link="giant-wizard-squad" />
+        <ListItem name="巨人法师小队" imgSrc="squads/giant-wizard-squad.webp" link="giant-wizard-squad" />
         <ListItem name="炸弹人小队" imgSrc="squads/wall-breaker-squad.webp" link="wall-breaker-squad" />
-        <ListItem name="亡灵小队" imgSrc="squads/minion-squad.webp" link="minion-squad" /> -->
+        <ListItem name="亡灵小队" imgSrc="squads/minion-squad.webp" link="minion-squad" />
+        <ListItem name="气球兵小队" imgSrc="squads/balloon-squad.webp" link="balloon-squad" />
+        <ListItem name="女巫戈仑小队" imgSrc="squads/golem-witch-squad.webp" link="golem-witch-squad" />
+        <ListItem name="野猪骑士小队" imgSrc="squads/hog-rider-squad.webp" link="hog-rider-squad" />
+        <ListItem name="掘地矿工小队" imgSrc="squads/miner-squad.webp" link="miner-squad" />
+        <ListItem name="天使小队" imgSrc="squads/healer-squad.webp" link="healer-squad" />
+        <ListItem name="皮卡泰坦小队" imgSrc="squads/pekka-titan-squad.webp" link="pekka-titan-squad" />
+        <ListItem name="飞龙小队" imgSrc="squads/dragon-squad.webp" link="dragon-squad" />
+        <ListItem name="飞龙宝宝小队" imgSrc="squads/baby-dragon-squad.webp" link="baby-dragon-squad" />
     </ListItems>
     <ListItems title="法术" imgFolder="home_tech">
         <ListItem name="雷电法术" imgSrc="0100/Lightning_Spell.png" link="lightning-spell" />

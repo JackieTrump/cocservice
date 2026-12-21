@@ -1,0 +1,55 @@
+---
+title: "野猪骑士小队升级数据 - 部落冲突"
+navTitle: "野猪骑士小队"
+shownTitle: "野猪骑士小队"
+description: "部落冲突（COC）野猪骑士小队升级数据与属性，包含各等级占据人口、陷阱感知、升级花费、升级时间、所需大本等级与实验室等级。"
+flavorText: "这哪是什么小队，分明是猪群狂奔！"
+module: upgrade-home
+imgFolder: home_tech/squads
+wiki: https://clashofclans.fandom.com/wiki/Hog_Rider_Squad
+canonical: /upgrade/hog-rider-squad
+---
+
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="hog-rider-squad.webp" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description"/>
+
+<SmallTitle>重要说明</SmallTitle>
+
+&emsp;&emsp;在[小队训练营](/upgrade/squad-barracks)解锁后，小队成员沿用对应兵种的研究等级。混合小队中尚未解锁的兵种以1级出战。小队不能捐赠，19本可在[实验室](/upgrade/laboratory)研究小队能力。
+
+<SmallTitle>属性</SmallTitle>
+
+<UnitProperties>
+    <UnitProperty pKey="小队成员" pValue="<span style='line-height: 1'><a href='/upgrade/hog-rider'>野猪骑士</a>×12 </span>" />
+    <UnitProperty pKey="所需小队训练营等级" pValue="7" />
+    <UnitProperty pKey="所需大本等级" pValue="14" />
+</UnitProperties>
+
+<SmallTitle>升级数据</SmallTitle>
+
+<script setup>
+const tableExtraInfo = [
+    { "column": 3, "type": "cost", "gpClass": "research", "icon": "Dark_Elixir" },
+    { "column": 4, "type": "time", "gpClass": "research" }
+];
+</script>
+
+<UnitTable :tableExtraInfo="tableExtraInfo">
+
+| 等级 | 占据人口 | 陷阱感知<sup>①</sup> | 升级花费 | 升级时间 | 所需实验室等级 | 所需大本等级 |
+| ---- | -------- | -------- | -------- | -------- | ------------ | ------------ |
+| 1    | 48 | \ | \ | \ | \ | 14 |
+| 2    | 48 | 30% | 415K | 12,12 | 17 | 14 |
+| 3    | 48 | 40% | 480K | 15 | 17 | 14 |
+
+</UnitTable>
+
+① **陷阱感知**：小队成员受到的陷阱伤害降低；表中为降低比例。
+
+<SmallTitle>更新历史</SmallTitle>
+
+<Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>推出野猪骑士小队，共3级。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem :historyBottom="true" />
+</Timeline>
