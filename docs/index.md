@@ -244,6 +244,7 @@ onBeforeUnmount(() => {
 
 - 2026/11/16「泰坦大战」上线[19级大本营](/upgrade/town-hall)：
   - 新建筑：[尖刺塔](/upgrade/spiky-tower)、[守卫神殿](/upgrade/guardian-shrine)、[烟花炮手塔](/upgrade/firecracker-tower)、[小队训练营](/upgrade/squad-barracks)
+  - 新小队：[野蛮人弓箭手小队](/upgrade/barch-squad)、巨人法师小队、炸弹人小队、亡灵小队、气球兵小队、女巫戈仑小队、野猪骑士小队、掘地矿工小队、天使小队、皮卡泰坦小队、飞龙小队、飞龙宝宝小队
   - 新法术：[英勇法术](/upgrade/heroic-spell)
   - 守卫开放新等级：[粉碎者](/upgrade/smasher)新增6-10级
 - 2026年2-3月官方更新：

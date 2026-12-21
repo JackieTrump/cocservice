@@ -172,6 +172,12 @@ if (activeTabCookieValue === "home-techniques") {
         <ListItem name="寒冰猎犬" imgSrc="060a/Ice_Hound_thumb.png" link="ice-hound" />
         <ListItem name="超级巨石投手" imgSrc="060c/Super_Bowler_thumb.png" link="super-bowler" />
     </ListItems>
+    <ListItems title="小队" imgFolder="home_tech">
+        <ListItem name="野蛮人弓箭手小队" imgSrc="squads/barch-squad.webp" link="barch-squad" />
+        <!-- <ListItem name="巨人法师小队" imgSrc="squads/giant-wizard-squad.webp" link="giant-wizard-squad" />
+        <ListItem name="炸弹人小队" imgSrc="squads/wall-breaker-squad.webp" link="wall-breaker-squad" />
+        <ListItem name="亡灵小队" imgSrc="squads/minion-squad.webp" link="minion-squad" /> -->
+    </ListItems>
     <ListItems title="法术" imgFolder="home_tech">
         <ListItem name="雷电法术" imgSrc="0100/Lightning_Spell.png" link="lightning-spell" />
         <ListItem name="疗伤法术" imgSrc="0101/Healing_Spell.png" link="healing-spell" />
