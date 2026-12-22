@@ -35,7 +35,7 @@ const tableExtraInfo = [
 
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 | 占据人口 | 陷阱感知<sup>①</sup> | 升级花费 | 升级时间 | 所需实验室等级 | 所需大本等级 |
+| 等级 | 占据人口 | 陷阱感知<sup id="ref-1" style="scroll-margin-top: 100px"><a href="#fn-1" title="查看脚注">①</a></sup> | 升级花费 | 升级时间 | 所需实验室等级 | 所需大本等级 |
 | ---- | -------- | -------- | -------- | -------- | ------------ | ------------ |
 | 1    | 48 | \ | \ | \ | \ | 14 |
 | 2    | 48 | 30% | 415K | 12,12 | 17 | 14 |
@@ -43,7 +43,7 @@ const tableExtraInfo = [
 
 </UnitTable>
 
-① **陷阱感知**：小队成员受到的陷阱伤害降低；表中为降低比例。
+<span id="fn-1" style="scroll-margin-top: 100px">①</span> **陷阱感知**：小队成员受到的陷阱伤害降低；表中为降低比例。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

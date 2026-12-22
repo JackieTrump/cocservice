@@ -943,3 +943,26 @@ input[type=search] {
 .cp-theme-dark .cp-upgrade-table table tbody tr:nth-child(even):not(:hover) td {
     background-color: rgba(255, 255, 255, 0.04);
 }
+
+/* 表格脚注锚点标记（① 链接）不占位，让原数字与同列其他数字对齐 */
+table td sup[id^="ref-"] {
+    margin-right: -1em;
+}
+
+/* 表头脚注标记：给 ① 预留空间，并让它不影响标题的水平和垂直居中 */
+table th:has(sup[id^="ref-"]) {
+    padding-left: 22px;
+    padding-right: 22px;
+}
+
+table th sup[id^="ref-"] {
+    margin-right: -1em;
+    height: 0;
+    line-height: 0;
+    vertical-align: top;
+}
+
+/* 表头脚注标记高于标题约 8px（类似 giant 的 ① 上标效果） */
+table th sup[id^="ref-"] {
+    transform: translateY(-0.75rem) translateX(0.25rem);
+}
