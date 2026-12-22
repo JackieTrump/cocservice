@@ -36,11 +36,11 @@ canonical: /upgrade/skeleton-barrel-temp
     <UnitProperty pKey="攻击距离" pValue="0.5格" />
     <UnitProperty pKey="所需训练营等级" pValue="6" />
     <UnitProperty pKey="所需大本等级" pValue="4" />
-    <UnitProperty pKey="特殊技能" pValue="见说明<sup>*</sup>" />
+    <UnitProperty pKey="特殊技能" pValue="见说明<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="训练时间" pValue="30" trainingSystem="legacy" />
 </UnitProperties>
 
-\* 部署骷髅飞桶后，它会走向最近的建筑并释放骷髅。如果在死亡前未成功释放骷髅，则在死亡时释放。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 部署骷髅飞桶后，它会走向最近的建筑并释放骷髅。如果在死亡前未成功释放骷髅，则在死亡时释放。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -54,9 +54,11 @@ const tableExtraInfo = [
 ];
 </script>
 
+<span id="ref-2" style="scroll-margin-top: 160px"></span>
+<span id="ref-3" style="scroll-margin-top: 160px"></span>
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-|等级<sup>①</sup>| 伤害 |分裂出的<br>骷髅数量|训练费用<sup>②</sup>| 生命值|对应的<br>大本等级|
+|等级<sup><a href="#fn-2" title="查看脚注">②</a></sup>| 伤害 |分裂出的<br>骷髅数量|训练费用<sup><a href="#fn-3" title="查看脚注">③</a></sup>| 生命值|对应的<br>大本等级|
 |       ---      |  --- |       ----       |        ---        |  ---  |      ----      |
 |        1       |   96 |         8        |        2500       |  180  |        4       |
 |        2       |  144 |         9        |        3000       |  216  |        6       |
@@ -68,8 +70,8 @@ const tableExtraInfo = [
 |        8       |  768 |        15        |        6000       |  940  |       12       |
 </UnitTable>
 
-① 表格中的“等级”对应游戏内显示的等级，骷髅飞桶没有1级。<br>
-② 2022年6月更新后，训练部队、配置法术、建造攻城机器不需要资源了，而该兵种最后一次推出时训练费用尚未取消。<br>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 表格中的“等级”对应游戏内显示的等级，骷髅飞桶没有1级。 <a href="#ref-2" title="返回升级数据">↩</a><br>
+<span id="fn-3" style="scroll-margin-top: 160px">③</span> 2022年6月更新后，训练部队、配置法术、建造攻城机器不需要资源了，而该兵种最后一次推出时训练费用尚未取消。 <a href="#ref-3" title="返回升级数据">↩</a><br>
 
 <SmallTitle>更新历史</SmallTitle>
 

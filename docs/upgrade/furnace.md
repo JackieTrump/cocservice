@@ -45,14 +45,14 @@ canonical: /upgrade/furnace
     <UnitProperty pKey="部队类型" pValue="地面辅助单位" />
     <UnitProperty pKey="占据人口" pValue="18" />
     <UnitProperty pKey="移动速度" pValue="0 （无法移动）" />
-    <UnitProperty pKey="最长存活时间" pValue="60秒<sup>*</sup>" />
+    <UnitProperty pKey="最长存活时间" pValue="60秒<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="所需暗黑训练营等级" pValue="12" />
     <UnitProperty pKey="所需大本等级" pValue="15" />
     <UnitProperty pKey="训练时间" pValue="无" trainingSystem="2025" />
     <UnitProperty pKey="捐赠费用" pValue="9,9,405,Dark_Elixir" :isDonationCost="true" />
 </UnitProperties>
 
-\* 这是烈焰熔炉未受到伤害时的存活时间。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 这是烈焰熔炉未受到伤害时的存活时间。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -109,16 +109,16 @@ const tableExtraInfo = [
     <UnitProperty pKey="攻击偏好" pValue="无" />
     <UnitProperty pKey="伤害类型" pValue="范围伤害" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
-    <UnitProperty pKey="占据人口" pValue="1<sup>①</sup>" />
-    <UnitProperty pKey="攻击时机" pValue="到达目标后0.5秒<sup>②</sup>" />
+    <UnitProperty pKey="占据人口" pValue="1<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
+    <UnitProperty pKey="攻击时机" pValue="到达目标后0.5秒<sup id='ref-3' style='scroll-margin-top: 160px'><a href='#fn-3' title='查看脚注'>③</a></sup>" />
     <UnitProperty pKey="移动速度" pValue="4格/秒" />
     <UnitProperty pKey="火坑持续时间" pValue="10秒" />
     <UnitProperty pKey="普攻伤害半径" pValue="0.1格" />
     <UnitProperty pKey="火坑灼烧半径" pValue="0.8格" />
 </UnitProperties>
 
-① 在考虑小火怪与 [隐形弹簧](/upgrade/spring-trap)、[镜像法术](/upgrade/clone-spell) 或 [回溯法术](/upgrade/recall-spell) 的相互作用时，小火怪应被视为1人口。<br>
-② 根据解析安装包的结果，小火怪的攻击速度是一秒一次，但实际上小火怪的首次攻击时机为到达目标后0.5秒，且攻击一次后就会死亡，因此其攻速值无意义。
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 在考虑小火怪与 [隐形弹簧](/upgrade/spring-trap)、[镜像法术](/upgrade/clone-spell) 或 [回溯法术](/upgrade/recall-spell) 的相互作用时，小火怪应被视为1人口。 <a href="#ref-2" title="返回升级数据">↩</a><br>
+<span id="fn-3" style="scroll-margin-top: 160px">③</span> 根据解析安装包的结果，小火怪的攻击速度是一秒一次，但实际上小火怪的首次攻击时机为到达目标后0.5秒，且攻击一次后就会死亡，因此其攻速值无意义。 <a href="#ref-3" title="返回升级数据">↩</a>
 
 <UnitTable>
 

@@ -37,20 +37,20 @@ canonical: /upgrade/shrink-trap-temp
 
 <UnitProperties>
     <UnitProperty pKey="占地面积" pValue="2×2" />
-    <UnitProperty pKey="作用类型" pValue="详见说明<sup>①</sup>" />
+    <UnitProperty pKey="作用类型" pValue="详见说明<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="作用目标" pValue="地面和空中目标" />
     <UnitProperty pKey="触发半径" pValue="2格" />
     <UnitProperty pKey="作用半径" pValue="3格" />
     <UnitProperty pKey="作用时间" pValue="20秒" />
     <UnitProperty pKey="建造费用" pValue="12 500" :isUpgradeCost="true" resourceType="Gold" :noGoldPass="true" />
-    <UnitProperty pKey="重新布置费用" pValue="2 500<sup>*</sup>" :isUpgradeCost="true" resourceType="Gold" :noGoldPass="true" />
+    <UnitProperty pKey="重新布置费用" pValue="2 500<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" :isUpgradeCost="true" resourceType="Gold" :noGoldPass="true" />
     <UnitProperty pKey="建造时间" pValue="无 （立即完成）" />
     <UnitProperty pKey="新建获得的经验值" pValue="0" />
     <UnitProperty pKey="所需大本等级" pValue="4" />
 </UnitProperties>
 
-① 触发玲珑陷阱后，20秒内兵种的生命值和移动速度降低50%.<br>
-② 在2019年2月更新之前，陷阱被触发后， 需要玩家花费金币手动布置。这次更新后，玩家上线后即可自动重新布置陷阱，并且是免费的。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 触发玲珑陷阱后，20秒内兵种的生命值和移动速度降低50%. <a href="#ref-1" title="返回升级数据">↩</a><br>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 在2019年2月更新之前，陷阱被触发后， 需要玩家花费金币手动布置。这次更新后，玩家上线后即可自动重新布置陷阱，并且是免费的。 <a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

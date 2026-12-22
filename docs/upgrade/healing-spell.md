@@ -28,7 +28,7 @@ canonical: /upgrade/healing-spell
     <UnitProperty pKey="作用类型" pValue="范围内脉冲赋能" />
     <UnitProperty pKey="作用目标" pValue="我方部队和英雄" />
     <UnitProperty pKey="治疗次数" pValue="41" />
-    <UnitProperty pKey="两次治疗的间隔时间" pValue="0.3秒<sup>*</sup>" />
+    <UnitProperty pKey="两次治疗的间隔时间" pValue="0.3秒<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="法术持续时间" pValue="12秒" />
     <UnitProperty pKey="占用的法术空间" pValue="2" />
     <UnitProperty pKey="所需法术工厂等级" pValue="2" />
@@ -37,7 +37,7 @@ canonical: /upgrade/healing-spell
     <UnitProperty pKey="捐赠费用" pValue="6,6,18000,Elixir" :isDonationCost="true" />
 </UnitProperties>
 
-\* 疗伤法术的治疗方式是每隔0.3秒给法术作用范围内兵种增加部分生命值。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 疗伤法术的治疗方式是每隔0.3秒给法术作用范围内兵种增加部分生命值。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -57,9 +57,11 @@ const tableExtraInfo = [
 ];
 </script>
 
+<span id="ref-2" style="scroll-margin-top: 160px"></span>
+<span id="ref-3" style="scroll-margin-top: 160px"></span>
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 |最大总治疗量<br>（部队）<sup>①</sup>|最大总治疗量<br>（英雄）| 升级花费 |  升级时间  |所需实验室<br>等级<sup>②</sup>|所需<br>大本等级|
+| 等级 |最大总治疗量<br>（部队）<sup><a href="#fn-2" title="查看脚注">②</a></sup>|最大总治疗量<br>（英雄）| 升级花费 |  升级时间  |所需实验室<br>等级<sup><a href="#fn-3" title="查看脚注">③</a></sup>|所需<br>大本等级|
 | ---- |              ----              |         ----        |   ----  |    ----   |             ----            |      ----     |
 |   1  |               615              |          338.25     |     \   |     \     |              2              |       6       |
 |   2  |               820              |          451        |    75K  |    0, 3   |              2              |       6       |
@@ -75,8 +77,8 @@ const tableExtraInfo = [
 |  12  |              3075              |         1691.25     |    29M  |   15      |             16              |      18       |
 </UnitTable>
 
-① 表格中的总治疗量指的是每个兵都可以享受这么多治疗量。<br>
-② 如果玩家升级到6级大本营并且解锁了疗伤法术，即使玩家没有立即升实验室也可以升级疗伤法术。
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 表格中的总治疗量指的是每个兵都可以享受这么多治疗量。 <a href="#ref-2" title="返回升级数据">↩</a><br>
+<span id="fn-3" style="scroll-margin-top: 160px">③</span> 如果玩家升级到6级大本营并且解锁了疗伤法术，即使玩家没有立即升实验室也可以升级疗伤法术。 <a href="#ref-3" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 
