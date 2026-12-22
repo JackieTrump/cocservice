@@ -31,6 +31,7 @@ canonical: /upgrade/giant
         <UnitImg imgTitle="12级" imgSrc="Giant12.png" />
         <UnitImg imgTitle="13级" imgSrc="Giant13.png" />
         <UnitImg imgTitle="14级" imgSrc="Giant14.png" imgHd="Giant14_hd.png" />
+        <UnitImg imgTitle="15级" imgSrc="giant-15.webp" />
     </UnitImgGroup>
 </Panel>
 
@@ -82,11 +83,12 @@ const tableExtraInfo = [
 |   7  |    55   |   110   |  1300  |   2.3M  |    1,12   |      8      |     10      |
 |   8  |    62   |   124   |  1500  |   2.6M  |    2      |      9      |     11      |
 |   9  |    70   |   140   |  1850  |   3.4M  |    2, 6   |     10      |     12      |
-|  10  |    78   |   156   |  2000  |     5M  |    3      |     11      |     13      |
-|  11  |    86   |   172   |  2200  |   7.5M  |    4      |     13      |     15      |
-|  12  |    94   |   188   |  2400  |    10M  |    5,12   |     14      |     16      |
-|  13  |   102   |   204   |  2600  |    15M  |    9,12   |     15      |     17      |
-|  14  |   114   |   228   |  3000  |    25M  |  13,12   |     16      |     18      |
+|  10  |    78   |   156   |  2000  |   4.6M  |    2,18   |     11      |     13      |
+|  11  |    86   |   172   |  2200  |   6.5M  |    3,12   |     13      |     15      |
+|  12  |    94   |   188   |  2400  |     8M  |    4      |     14      |     16      |
+|  13  |   104   |   208   |  2700  |  10.5M  |    6,12   |     15      |     17      |
+|  14  |   114   |   228   |  3000  |    20M  |    8      |     16      |     18      |
+|  15  |   124   |   248   |  3600  |  29.5M  |   13      |     17      |     19      |
 </UnitTable>
 
 \# 根据安装包解析的结果，玩家可以在1本把训练营升到3级以解锁巨人，但这仅仅是理论上的，实际上新手教程会直接引导玩家升到2本，根本没有在1本升级训练营的机会。
@@ -94,6 +96,9 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增15级巨人；部分旧等级的升级费用和升级时间下调。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增14级巨人。</TimelineRow>
         <TimelineRow>13级巨人的升级时间和升级费用减少。</TimelineRow>

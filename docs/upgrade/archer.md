@@ -31,6 +31,7 @@ canonical: /upgrade/archer
         <UnitImg imgTitle="12级" imgSrc="Archer12.png" />
         <UnitImg imgTitle="13级" imgSrc="Archer13.png" imgHd="Archer13_hd.png" />
         <UnitImg imgTitle="14级" imgSrc="Archer14.png" imgHd="Archer14_hd.png" />
+        <UnitImg imgTitle="15级" imgSrc="archer-15.webp" />
     </UnitImgGroup>
 </Panel>
 
@@ -82,11 +83,12 @@ const tableExtraInfo = [
 |   7  |    25   |    25   |    48  |   1.5M  |    1      |      8      |     10      |
 |   8  |    28   |    28   |    52  |   2.3M  |    1,12   |      9      |     11      |
 |   9  |    31   |    31   |    56  |     3M  |    2      |     10      |     12      |
-|  10  |    34   |    34   |    60  |   4.5M  |    3,12   |     12      |     14      |
-|  11  |    37   |    37   |    64  |   6.5M  |    4      |     13      |     15      |
-|  12  |    40   |    40   |    68  |     9M  |    5      |     14      |     16      |
-|  13  |    43   |    43   |    72  |    14M  |    9      |     15      |     17      |
-|  14  |    46   |    46   |    76  |    25M  |    13,12  |     16      |     18      |
+|  10  |    34   |    34   |    60  |   3.8M  |    2,12   |     12      |     14      |
+|  11  |    37   |    37   |    64  |   5.5M  |    3,12   |     13      |     15      |
+|  12  |    40   |    40   |    68  |     8M  |    4      |     14      |     16      |
+|  13  |    43   |    43   |    72  |    11M  |    7      |     15      |     17      |
+|  14  |    46   |    46   |    76  |    19M  |    9      |     16      |     18      |
+|  15  |    49   |    49   |    80  |    31M  |   14      |     17      |     19      |
 </UnitTable>
 
 \# 根据安装包解析的结果，玩家可以在1本把训练营升到2级以解锁弓箭手，但这仅仅是理论上的，实际上新手教程会直接引导玩家升到2本，根本没有在1本升级训练营的机会。
@@ -94,6 +96,9 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增15级弓箭手；部分旧等级的升级费用和升级时间下调。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/02/23">
         <TimelineRow>在18本新增14级弓箭手。</TimelineRow>
     </TimelineItem>

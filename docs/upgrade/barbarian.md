@@ -30,6 +30,8 @@ canonical: /upgrade/barbarian
         <UnitImg imgTitle="10级" imgSrc="Barbarian10.png" />
         <UnitImg imgTitle="11级" imgSrc="Barbarian11.png" />
         <UnitImg imgTitle="12级" imgSrc="Barbarian12.png" />
+        <UnitImg imgTitle="13级" imgSrc="barbarian-13.webp" />
+        <UnitImg imgTitle="14级" imgSrc="barbarian-14.webp" />
     </UnitImgGroup>
 </Panel>
 
@@ -82,13 +84,21 @@ const tableExtraInfo = [
 |   8  |    34   |    34   |   205  |   1.5M  |   1       |      9      |    11     |
 |   9  |    38   |    38   |   230  |   2.5M  |   1,12    |     10      |    12     |
 |  10  |    42   |    42   |   250  |   4.3M  |   2       |     12      |    14     |
-|  11  |    45   |    45   |   270  |     6M  |   3       |     13      |    15     |
-|  12  |    48   |    48   |   290  |     8M  |   4,12    |     14      |    16     |
+|  11  |    45   |    45   |   270  |     5M  |   2,12    |     13      |    15     |
+|  12  |    48   |    48   |   290  |     6M  |   3       |     14      |    16     |
+|  13  |    51   |    51   |   310  |    18M  |   9       |     16      |    18     |
+|  14  |    54   |    54   |   330  |    30M  |   13,12   |     17      |    19     |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增14级野蛮人；部分旧等级的升级费用和升级时间下调。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/04/27">
+        <TimelineRow>新增13级野蛮人；12级野蛮人的升级时间缩短。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/10/06">
         <TimelineRow>9~12级野蛮人的升级时间减少。</TimelineRow>
     </TimelineItem>
