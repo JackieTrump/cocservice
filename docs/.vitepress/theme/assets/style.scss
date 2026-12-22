@@ -951,7 +951,7 @@ table td sup {
 }
 
 /* 表头脚注标记：给 ① 预留空间，并让它不影响标题的水平和垂直居中 */
-table th:has(sup:has(> a[href^="#fn-"])) {
+table th:has(sup > a[href^="#fn-"]) {
     padding-left: 22px;
     padding-right: 22px;
 }
