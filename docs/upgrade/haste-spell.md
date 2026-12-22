@@ -47,9 +47,10 @@ const tableExtraInfo = [
 ];
 </script>
 
+<span id="ref-1" style="scroll-margin-top: 160px"></span>
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 |速度提升<sup>①</sup>| 持续时间 |作用半径| 升级花费 | 升级时间 |所需<br>实验室等级|所需<br>大本等级|
+| 等级 |速度提升<sup><a href="#fn-1" title="查看脚注">①</a></sup>| 持续时间 |作用半径| 升级花费 | 升级时间 |所需<br>实验室等级|所需<br>大本等级|
 | ---- |        ----       |   ---   |   ---  |  ---   |  ----   |       ----      |      ----     |
 |   1  |         28        |  10秒  |  4格  |   \    |    \    |         1       |        9      |
 |   2  |         34        |  15秒  |  4格  |   8K   |    1    |         7       |        9      |
@@ -60,7 +61,7 @@ const tableExtraInfo = [
 |   7  |         56        |  30秒  |  5格  | 320K  | 12,12   |        16       |       18      |
 </UnitTable>
 
-① 表格中每8点速度值代表1格/秒。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 表格中每8点速度值代表1格/秒。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

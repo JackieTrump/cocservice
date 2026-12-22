@@ -49,9 +49,10 @@ const tableExtraInfo = [
 ];
 </script>
 
+<span id="ref-1" style="scroll-margin-top: 160px"></span>
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 |减速比例<sup>①</sup>|减速<br>持续时间|每秒伤害<br>增加|升级费用|升级费用|升级费用|所需<br>铁匠铺等级|所需<br>大本等级|
+| 等级 |减速比例<sup><a href="#fn-1" title="查看脚注">①</a></sup>|减速<br>持续时间|每秒伤害<br>增加|升级费用|升级费用|升级费用|所需<br>铁匠铺等级|所需<br>大本等级|
 | ---- |        ---        |      ---      |      ---     |   ---  |   ---  |  ---  |       ---       |      ---      |
 |   1  |        25%        |    0.75秒    |       35     |    \   |    \   |   \   |        1        |       8       |
 |   2  |        25%        |       1秒    |       40     |   120  |    -   |   -   |        1        |       8       |
@@ -82,7 +83,7 @@ const tableExtraInfo = [
 |  27  |        65%        |       3秒    |      168     |  3600  |   600  |  150  |        9        |      16       |
 </UnitTable>
 
-① 攻击速度和移动速度的减速比例相同。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 攻击速度和移动速度的减速比例相同。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 注意：如果升级费用中有多种资源，则同时需要多种资源才能升级。
 

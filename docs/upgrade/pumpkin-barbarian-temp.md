@@ -57,9 +57,10 @@ const tableExtraInfo = [
 ];
 </script>
 
+<span id="ref-1" style="scroll-margin-top: 160px"></span>
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 | 每秒伤害 | 每次伤害 | 生命值 |南瓜头套的<br>生命值|训练花费<sup>①</sup>|对应的<br>大本等级|
+| 等级 | 每秒伤害 | 每次伤害 | 生命值 |南瓜头套的<br>生命值|训练花费<sup><a href="#fn-1" title="查看脚注">①</a></sup>|对应的<br>大本等级|
 | ---- |  ----   |  ----   |   ---  |        ---       |        ---         |       ---      |
 |   1  |    8    |    8    |    45  |         15       |         25         |        1       |
 |   2  |   11    |   11    |    54  |         18       |         40         |        3       |
@@ -70,7 +71,7 @@ const tableExtraInfo = [
 |   7  |   30    |   30    |   125  |         42       |        250         |        8       |
 </UnitTable>
 
-① 2022年6月更新后，训练部队、配置法术、建造攻城机器不需要资源了，而该兵种最后一次推出时训练费用尚未取消。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 2022年6月更新后，训练部队、配置法术、建造攻城机器不需要资源了，而该兵种最后一次推出时训练费用尚未取消。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

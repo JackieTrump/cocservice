@@ -33,9 +33,10 @@ const tableExtraInfo = [
 ];
 </script>
 
+<span id="ref-1" style="scroll-margin-top: 160px"></span>
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 | 占据人口 | 集火攻击<sup id="ref-1" style="scroll-margin-top: 100px"><a href="#fn-1" title="查看脚注">①</a></sup> | 升级花费 | 升级时间 | 所需实验室等级 | 所需大本等级 |
+| 等级 | 占据人口 | 集火攻击<sup><a href="#fn-1" title="查看脚注">①</a></sup> | 升级花费 | 升级时间 | 所需实验室等级 | 所需大本等级 |
 | ---- | -------- | -------- | -------- | -------- | ------------ | ------------ |
 | 1    | 46 | \ | \ | \ | \ | 17 |
 | 2    | 46 | 攻击同一目标 | 2800W | 13,6 | 17 | 17 |
@@ -43,7 +44,7 @@ const tableExtraInfo = [
 
 </UnitTable>
 
-<span id="fn-1" style="scroll-margin-top: 100px">①</span> **集火攻击**：小队成员会攻击同一个目标。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> **集火攻击**：小队成员会攻击同一个目标。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

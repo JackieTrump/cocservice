@@ -76,9 +76,10 @@ const tableExtraInfo = [
 ];
 </script>
 
+<span id="ref-1" style="scroll-margin-top: 160px"></span>
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 |每秒伤害<sup>①</sup>| 每次伤害 | 生命值 | 升级费用 | 升级时间 |升级后可<br>获得的经验|所需夜世界<br>大本等级|
+| 等级 |每秒伤害<sup><a href="#fn-1" title="查看脚注">①</a></sup>| 每次伤害 | 生命值 | 升级费用 | 升级时间 |升级后可<br>获得的经验|所需夜世界<br>大本等级|
 |  --- |        ---        |   ---   |  ---   |   ---   |    ---  |         ---         |         ---        |
 |   1  |         84        |    50   |   600  |    20k  |  0,0,10 |                     |          2         |
 |   2  |         92        |    55   |   690  |    50k  |  0,1    |                     |          3         |
@@ -93,7 +94,7 @@ const tableExtraInfo = [
 
 </UnitTable>
 
-① 这里的每秒伤害数据是游戏中显示的近似值，如果双管加农炮在攻击期间被打断，则实际的每秒伤害就会降低。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 这里的每秒伤害数据是游戏中显示的近似值，如果双管加农炮在攻击期间被打断，则实际的每秒伤害就会降低。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

@@ -33,9 +33,10 @@ const tableExtraInfo = [
 ];
 </script>
 
+<span id="ref-1" style="scroll-margin-top: 160px"></span>
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 | 占据人口 | 溅射抗性<sup id="ref-1" style="scroll-margin-top: 100px"><a href="#fn-1" title="查看脚注">①</a></sup> | 升级花费 | 升级时间 | 所需实验室等级 | 所需大本等级 |
+| 等级 | 占据人口 | 溅射抗性<sup><a href="#fn-1" title="查看脚注">①</a></sup> | 升级花费 | 升级时间 | 所需实验室等级 | 所需大本等级 |
 | ---- | -------- | -------- | -------- | -------- | ------------ | ------------ |
 | 1    | 55 | \ | \ | \ | \ | 13 |
 | 2    | 55 | 3 | 420K | 13 | 17 | 13 |
@@ -43,7 +44,7 @@ const tableExtraInfo = [
 
 </UnitTable>
 
-<span id="fn-1" style="scroll-margin-top: 100px">①</span> **溅射抗性**：受到**敌方**范围伤害（如：[巨型炸弹](/upgrade/giant-bomb)、[隐形炸弹](/upgrade/bomb)等）时，一次爆炸最多只能命中小队内一定数量的单位；升级数据表中所对应的数值就是该上限，数值越小抗性越强。女巫召唤的骷髅兵和戈仑石人生成的小戈仑石人不具有溅射抗性。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> **溅射抗性**：受到**敌方**范围伤害（如：[巨型炸弹](/upgrade/giant-bomb)、[隐形炸弹](/upgrade/bomb)等）时，一次爆炸最多只能命中小队内一定数量的单位；升级数据表中所对应的数值就是该上限，数值越小抗性越强。女巫召唤的骷髅兵和戈仑石人生成的小戈仑石人不具有溅射抗性。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

@@ -33,9 +33,10 @@ const tableExtraInfo = [
 ];
 </script>
 
+<span id="ref-1" style="scroll-margin-top: 160px"></span>
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 | 占据人口 | 护盾开场<sup id="ref-1" style="scroll-margin-top: 100px"><a href="#fn-1" title="查看脚注">①</a></sup> | 升级花费 | 升级时间 | 所需实验室等级 | 所需大本等级 |
+| 等级 | 占据人口 | 护盾开场<sup><a href="#fn-1" title="查看脚注">①</a></sup> | 升级花费 | 升级时间 | 所需实验室等级 | 所需大本等级 |
 | ---- | -------- | -------- | -------- | -------- | ------------ | ------------ |
 | 1    | 85 | \ | \ | \ | \ | 18 |
 | 2    | 85 | 2秒 | 2950W | 14 | 17 | 18 |
@@ -43,7 +44,7 @@ const tableExtraInfo = [
 
 </UnitTable>
 
-<span id="fn-1" style="scroll-margin-top: 100px">①</span> **护盾开场**：小队成员部署后的一段时间内无敌；表中为无敌时长。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> **护盾开场**：小队成员部署后的一段时间内无敌；表中为无敌时长。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 
