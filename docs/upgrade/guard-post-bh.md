@@ -42,13 +42,13 @@ canonical: /upgrade/guard-post-bh
 <UnitProperties>
     <UnitProperty pKey="占地面积" pValue="2×2" />
     <UnitProperty pKey="判定面积" pValue="1×1" :isJudgeSquare="true" />
-    <UnitProperty pKey="追击距离" pValue="7格<sup>①</sup>" />
-    <UnitProperty pKey="巡逻距离" pValue="3格<sup>②</sup>" />
+    <UnitProperty pKey="追击距离" pValue="7格<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="巡逻距离" pValue="3格<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
     <UnitProperty pKey="防守的部队" pValue="<div style='line-height: 2'><a href='/upgrade/raged-barbarian-bh'>狂暴野蛮人</a> ×1<br><a href='/upgrade/sneaky-archer-bh'>隐秘弓箭手</a> ×1</div>" />
 </UnitProperties>
 
-① 当敌军进入这个范围时，守卫岗哨中的部队会追击敌军。<br>
-② 当部队未进入追击距离时，守卫岗哨中的兵种会在建筑周围3格行走。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 当敌军进入这个范围时，守卫岗哨中的部队会追击敌军。 <a href="#ref-1" title="返回升级数据">↩</a><br>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 当部队未进入追击距离时，守卫岗哨中的兵种会在建筑周围3格行走。 <a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

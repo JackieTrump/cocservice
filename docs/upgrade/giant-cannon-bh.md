@@ -45,15 +45,15 @@ canonical: /upgrade/giant-cannon-bh
 <UnitProperties>
     <UnitProperty pKey="占地面积" pValue="3×3" />
     <UnitProperty pKey="判定面积" pValue="2×2" :isJudgeSquare="true" />
-    <UnitProperty pKey="伤害类型" pValue="穿透伤害<sup>①</sup>" />
+    <UnitProperty pKey="伤害类型" pValue="穿透伤害<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="伤害半径" pValue="1.2格" />
     <UnitProperty pKey="攻击的目标" pValue="仅地面目标" />
-    <UnitProperty pKey="射程" pValue="9.5格<sup>②</sup>" />
+    <UnitProperty pKey="射程" pValue="9.5格<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
     <UnitProperty pKey="攻速" pValue="5秒/次" />
 </UnitProperties>
 
-① 穿透伤害：对炮弹经过的目标都造成伤害。<br>
-② 巨型加农炮只能发现9.5格以内的目标并进行攻击，但它的炮弹会一直穿过整个地图， 并对被炮弹击中的目标造成伤害。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 穿透伤害：对炮弹经过的目标都造成伤害。 <a href="#ref-1" title="返回升级数据">↩</a><br>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 巨型加农炮只能发现9.5格以内的目标并进行攻击，但它的炮弹会一直穿过整个地图， 并对被炮弹击中的目标造成伤害。 <a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

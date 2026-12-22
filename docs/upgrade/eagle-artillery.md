@@ -72,18 +72,18 @@ canonical: /upgrade/eagle-artillery
 <UnitProperties>
     <UnitProperty pKey="占地面积" pValue="4×4" />
     <UnitProperty pKey="判定面积" pValue="3×3" :isJudgeSquare="true" />
-    <UnitProperty pKey="伤害类型" pValue="范围伤害<sup>①</sup>" />
+    <UnitProperty pKey="伤害类型" pValue="范围伤害<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
     <UnitProperty pKey="射程" pValue="7~50格" />
-    <UnitProperty pKey="攻速" pValue="11.53秒一轮<sup>②</sup>" />
+    <UnitProperty pKey="攻速" pValue="11.53秒一轮<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
     <UnitProperty pKey="触发所需的人口数" pValue="200" />
     <UnitProperty pKey="弹药数量" pValue="90" />
     <UnitProperty pKey="触发后的攻击延迟" pValue="1.25秒" />
     <UnitProperty pKey="击退距离" pValue="0.5格" />
 </UnitProperties>
 
-① 天鹰火炮会在炮弹中心0.75格之内造成高伤害，0.75 ~ 3格造成低伤害。在下方升级数据的表格中，0.75格之内的区域称为“中心区域”，0.75 ~ 3格的区域称为“外围区域”。<br>
-② 天鹰火炮的实际攻速约为11.53秒3发炮弹，比游戏面板显示的10秒3发要慢。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 天鹰火炮会在炮弹中心0.75格之内造成高伤害，0.75 ~ 3格造成低伤害。在下方升级数据的表格中，0.75格之内的区域称为“中心区域”，0.75 ~ 3格的区域称为“外围区域”。 <a href="#ref-1" title="返回升级数据">↩</a><br>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 天鹰火炮的实际攻速约为11.53秒3发炮弹，比游戏面板显示的10秒3发要慢。 <a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -108,9 +108,10 @@ const tableExtraInfo = [
 ];
 </script>
 
+<span id="ref-3" style="scroll-margin-top: 160px"></span>
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 |中心区域<br>每次伤害|外围区域<br>每次伤害|平均秒伤<sup>③</sup>| 生命值 | 升级费用 | 升级时间 |升级后可<br>获得的经验| 所需<br>大本等级 |
+| 等级 |中心区域<br>每次伤害|外围区域<br>每次伤害|平均秒伤<sup><a href="#fn-3" title="查看脚注">③</a></sup>| 生命值 | 升级费用 | 升级时间 |升级后可<br>获得的经验| 所需<br>大本等级 |
 | ---- |       ---        |        ---        |         ---       |   ---  |   ---   |   ----  |        ---          |      ----      |
 |   1  |       225        |         20        |        82.5       |  4000  |    5M   |   4     |                     |       11       |
 |   2  |       250        |         25        |        97.5       |  4400  |    6M   |   5     |                     |       11       |
@@ -121,7 +122,7 @@ const tableExtraInfo = [
 |   7  |       525        |         50        |       157.5       |  6200  |   14M   |   9,12  |                     |       16       |
 </UnitTable>
 
-③ 这里的平均秒伤是以10秒一轮为攻速计算出的，由于天鹰火炮的实际攻速比游戏面板慢，因此实际秒伤会低于这个值。
+<span id="fn-3" style="scroll-margin-top: 160px">③</span> 这里的平均秒伤是以10秒一轮为攻速计算出的，由于天鹰火炮的实际攻速比游戏面板慢，因此实际秒伤会低于这个值。 <a href="#ref-3" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

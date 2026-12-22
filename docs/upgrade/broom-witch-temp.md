@@ -98,14 +98,14 @@ canonical: /upgrade/broom-witch-temp
     <UnitProperty pKey="伤害类型" pValue="范围伤害" />
     <UnitProperty pKey="伤害半径" pValue="0.8格" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
-    <UnitProperty pKey="占据人口" pValue="1<sup>①</sup>" />
+    <UnitProperty pKey="占据人口" pValue="1<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="移动速度" pValue="5格/秒" />
-    <UnitProperty pKey="攻击时机" pValue="到达目标后0.5秒<sup>②</sup>" />
+    <UnitProperty pKey="攻击时机" pValue="到达目标后0.5秒<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
     <UnitProperty pKey="攻击距离" pValue="2格" />
 </UnitProperties>
 
-① 在考虑女巫精灵与 [隐形弹簧](/upgrade/spring-trap)、[镜像法术](/upgrade/clone-spell) 或 [回溯法术](/upgrade/recall-spell) 的相互作用时，女巫精灵应被视为1人口。<br>
-② 根据解析安装包的结果，女巫精灵的攻击速度是一秒一次，但实际上女巫精灵的首次攻击时机为到达目标后0.5秒，且攻击一次后就会死亡，因此其攻速值无意义。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 在考虑女巫精灵与 [隐形弹簧](/upgrade/spring-trap)、[镜像法术](/upgrade/clone-spell) 或 [回溯法术](/upgrade/recall-spell) 的相互作用时，女巫精灵应被视为1人口。 <a href="#ref-1" title="返回升级数据">↩</a><br>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 根据解析安装包的结果，女巫精灵的攻击速度是一秒一次，但实际上女巫精灵的首次攻击时机为到达目标后0.5秒，且攻击一次后就会死亡，因此其攻速值无意义。 <a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

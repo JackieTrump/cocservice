@@ -20,8 +20,8 @@ canonical: /upgrade/jump-spell
 <UnitProperties>
     <UnitProperty pKey="作用半径" pValue="3.5格" />
     <UnitProperty pKey="作用类型" pValue="范围内脉冲赋能" />
-    <UnitProperty pKey="作用目标" pValue="我方地面部队<sup>①</sup>" />
-    <UnitProperty pKey="两次脉冲的间隔时间" pValue="0.3秒<sup>②</sup>" />
+    <UnitProperty pKey="作用目标" pValue="我方地面部队<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="两次脉冲的间隔时间" pValue="0.3秒<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
     <UnitProperty pKey="每次脉冲持续时间" pValue="0.4秒" />
     <UnitProperty pKey="占用的法术空间" pValue="2" />
     <UnitProperty pKey="所需法术工厂等级" pValue="4" />
@@ -30,8 +30,8 @@ canonical: /upgrade/jump-spell
     <UnitProperty pKey="捐赠费用" pValue="6,6,18000,Elixir" :isDonationCost="true" />
 </UnitProperties>
 
-① 弹跳法术对我方英雄有效，对攻城机器无效。弹跳法术的弹跳能力不能与 [野猪骑士](/upgrade/hog-rider) 这类兵种自带的跳墙能力叠加，也不能让 [掘地矿工](/upgrade/miner) 改变钻地的机制。<br>
-② 脉冲效果和 [狂暴法术](/upgrade/rage-spell) 一样是给士兵提供增益。游戏中有可能出现兵种离开弹跳法术范围，但是仍然跳过了下一堵墙的现象，这是因为兵种移动过快导致在离开法术半径的0.1 ~ 0.4秒内跳过了墙。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 弹跳法术对我方英雄有效，对攻城机器无效。弹跳法术的弹跳能力不能与 [野猪骑士](/upgrade/hog-rider) 这类兵种自带的跳墙能力叠加，也不能让 [掘地矿工](/upgrade/miner) 改变钻地的机制。 <a href="#ref-1" title="返回升级数据">↩</a><br>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 脉冲效果和 [狂暴法术](/upgrade/rage-spell) 一样是给士兵提供增益。游戏中有可能出现兵种离开弹跳法术范围，但是仍然跳过了下一堵墙的现象，这是因为兵种移动过快导致在离开法术半径的0.1 ~ 0.4秒内跳过了墙。 <a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

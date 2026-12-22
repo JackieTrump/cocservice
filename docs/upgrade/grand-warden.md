@@ -33,18 +33,18 @@ canonical: /upgrade/grand-warden
     <UnitProperty pKey="占据人口" pValue="25" />
     <UnitProperty pKey="移动速度" pValue="2格/秒" />
     <UnitProperty pKey="攻击速度" pValue="1.8秒/次" />
-    <UnitProperty pKey="攻击距离" pValue="7格<sup>①</sup>" />
+    <UnitProperty pKey="攻击距离" pValue="7格<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="所需大本等级" pValue="11" />
-    <UnitProperty pKey="搜索半径" pValue="10格<sup>②</sup>" />
-    <UnitProperty pKey="巡逻半径" pValue="2格<sup>③</sup>" />
+    <UnitProperty pKey="搜索半径" pValue="10格<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
+    <UnitProperty pKey="巡逻半径" pValue="2格<sup id='ref-3' style='scroll-margin-top: 160px'><a href='#fn-3' title='查看脚注'>③</a></sup>" />
     <UnitProperty pKey="技能持续时间" pValue="与具体装备有关" />
-    <UnitProperty pKey="光环半径" pValue="9格<sup>④</sup>" />
+    <UnitProperty pKey="光环半径" pValue="9格<sup id='ref-4' style='scroll-margin-top: 160px'><a href='#fn-4' title='查看脚注'>④</a></sup>" />
 </UnitProperties>
 
-① 地面模式为7格，空中模式进攻时约6.6格。注意：6.6这个数据是玩家自行测试得到的，并非官方数据。<br>
-② 如果敌军进入这个范围，英雄会奔向敌军，并进行反击。<br>
-③ 在没有敌人的情况下，英雄也会走动，而这个走动的范围叫巡逻半径。<br>
-④ 这个光环半径是诸多装备的有效范围。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 地面模式为7格，空中模式进攻时约6.6格。注意：6.6这个数据是玩家自行测试得到的，并非官方数据。 <a href="#ref-1" title="返回升级数据">↩</a><br>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 如果敌军进入这个范围，英雄会奔向敌军，并进行反击。 <a href="#ref-2" title="返回升级数据">↩</a><br>
+<span id="fn-3" style="scroll-margin-top: 160px">③</span> 在没有敌人的情况下，英雄也会走动，而这个走动的范围叫巡逻半径。 <a href="#ref-3" title="返回升级数据">↩</a><br>
+<span id="fn-4" style="scroll-margin-top: 160px">④</span> 这个光环半径是诸多装备的有效范围。 <a href="#ref-4" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

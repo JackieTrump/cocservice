@@ -36,7 +36,7 @@ canonical: /upgrade/drop-ship-bh
     <UnitProperty pKey="攻击速度" pValue="3.5秒/次" />
     <UnitProperty pKey="攻击距离" pValue="0.5格" />
     <UnitProperty pKey="每次召唤的骷髅数量" pValue="3" />
-    <UnitProperty pKey="骷髅上限" pValue="9<sup>①</sup>" />
+    <UnitProperty pKey="骷髅上限" pValue="9<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="死亡伤害半径" pValue="2格" />
     <UnitProperty pKey="死亡伤害延时" pValue="0.416秒" />
     <UnitProperty pKey="每个兵营的部队数量" pValue="1" />
@@ -44,18 +44,18 @@ canonical: /upgrade/drop-ship-bh
     <UnitProperty pKey="所需夜世界大本等级" pValue="7" />
 </UnitProperties>
 
-① 每个骷髅气球召唤的骷髅最多能有9个在场上存在。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 每个骷髅气球召唤的骷髅最多能有9个在场上存在。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>特殊技能的属性</SmallTitle>
 
 <UnitProperties>
     <UnitProperty pKey="技能名称" pValue="骷髅轰炸" />
     <UnitProperty pKey="技能类型" pValue="一次性技能" />
-    <UnitProperty pKey="技能描述" pValue="见说明<sup>②</sup>" />
+    <UnitProperty pKey="技能描述" pValue="见说明<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
     <UnitProperty pKey="技能爆炸半径" pValue="2.25格" />
 </UnitProperties>
 
-② 骷髅轰炸：使用技能时，骷髅气球会朝正下方丢下炸弹，造成范围伤害并对城墙造成额外伤害。此外，爆炸效果还会召唤出骷髅兵进行后续的地面攻击。
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 骷髅轰炸：使用技能时，骷髅气球会朝正下方丢下炸弹，造成范围伤害并对城墙造成额外伤害。此外，爆炸效果还会召唤出骷髅兵进行后续的地面攻击。 <a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>骷髅的属性</SmallTitle>
 

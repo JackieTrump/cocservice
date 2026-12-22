@@ -30,13 +30,13 @@ canonical: /upgrade/recall-spell
     - 如果 [阿啾](/upgrade/sneezy) 跟随的英雄未被击倒，则不占用空间。当阿啾跟随的英雄被召回时，阿啾会被一同召回。
 3. 回溯法术可以召回蝙蝠、骷髅、大宝宝等派生兵种。
 4. 召回的兵种可保留状态，比如说召回时不满血的兵种重新部署后仍然不满血。
-5. [蛮王](/upgrade/barbarian-king) 开大后蛮王和野蛮人的狂暴效果<sup>①</sup>、[女王](/upgrade/archer-queen) 开大的隐身效果<sup>②</sup>、[大守护者](/upgrade/grand-warden) 的无敌效果<sup>③</sup>在召回后有效时间不会暂停。已知18级隐形药水瓶装备的技能持续时间为7.8秒，如果你在女王开大的瞬间就召回，并且等5秒再部署出去，那么女王技能还剩2.8秒。
-   - ① 需要 [野蛮人木偶](/upgrade/barbarian-puppet) 装备。
-   - ② 需要 [隐形药水瓶](/upgrade/invisibility-vial) 装备。
-   - ③ 需要 [永恒书卷](/upgrade/eternal-tome) 装备。
+5. [蛮王](/upgrade/barbarian-king) 开大后蛮王和野蛮人的狂暴效果<sup id="ref-1" style="scroll-margin-top: 160px"><a href="#fn-1" title="查看脚注">①</a></sup>、[女王](/upgrade/archer-queen) 开大的隐身效果<sup id="ref-2" style="scroll-margin-top: 160px"><a href="#fn-2" title="查看脚注">②</a></sup>、[大守护者](/upgrade/grand-warden) 的无敌效果<sup id="ref-3" style="scroll-margin-top: 160px"><a href="#fn-3" title="查看脚注">③</a></sup>在召回后有效时间不会暂停。已知18级隐形药水瓶装备的技能持续时间为7.8秒，如果你在女王开大的瞬间就召回，并且等5秒再部署出去，那么女王技能还剩2.8秒。
+   - <span id="fn-1" style="scroll-margin-top: 160px">①</span> 需要 [野蛮人木偶](/upgrade/barbarian-puppet) 装备。 <a href="#ref-1" title="返回升级数据">↩</a>
+   - <span id="fn-2" style="scroll-margin-top: 160px">②</span> 需要 [隐形药水瓶](/upgrade/invisibility-vial) 装备。 <a href="#ref-2" title="返回升级数据">↩</a>
+   - <span id="fn-3" style="scroll-margin-top: 160px">③</span> 需要 [永恒书卷](/upgrade/eternal-tome) 装备。 <a href="#ref-3" title="返回升级数据">↩</a>
 6. [镜像法术](/upgrade/clone-spell) 复制出的部队以及被 [凤凰](/upgrade/phoenix) 复活的英雄在召回后其有效时间会暂停。已知10级凤凰的无敌时间是8秒，如果你在女王复活5秒后召回，不管你等多久再重新部署，重新部署后都能剩下3秒的无敌时间。
-7. 如果召回时部队正受毒药效果<sup>④</sup>影响，那么重新部署之后部队仍然是中毒状态。如果部署后不吃毒，那么部队的中毒效果遵循走出毒药圈时的机制；如果部署后吃毒，那么部队遵循毒药叠加机制。参见：[【毒药法术原理】9项实验让你怀疑你从未用过毒药法术](/p/1505)。
-   - ④ 包括 [毒药法术](/upgrade/poison-spell) 的毒药效果、被 [英雄猎手](/upgrade/headhunter) 攻击的中毒效果和14-16级 [大本营](/upgrade/town-hall) 被摧毁后的毒雾效果。
+7. 如果召回时部队正受毒药效果<sup id="ref-4" style="scroll-margin-top: 160px"><a href="#fn-4" title="查看脚注">④</a></sup>影响，那么重新部署之后部队仍然是中毒状态。如果部署后不吃毒，那么部队的中毒效果遵循走出毒药圈时的机制；如果部署后吃毒，那么部队遵循毒药叠加机制。参见：[【毒药法术原理】9项实验让你怀疑你从未用过毒药法术](/p/1505)。
+   - <span id="fn-4" style="scroll-margin-top: 160px">④</span> 包括 [毒药法术](/upgrade/poison-spell) 的毒药效果、被 [英雄猎手](/upgrade/headhunter) 攻击的中毒效果和14-16级 [大本营](/upgrade/town-hall) 被摧毁后的毒雾效果。 <a href="#ref-4" title="返回升级数据">↩</a>
 8. 如果部队被召回后没有再部署出去，战斗结束后部队会全部消失，不能回收到兵营。如果英雄或战宠被召回后没有再部署出去，战斗结束后英雄和战宠会恢复到满血状态。
 9.  回溯法术召回部队时是大单位的先被召回，重新部署到战场上时是大单位先出来，与 [城堡援军出来的顺序](/p/593) 相反。
 

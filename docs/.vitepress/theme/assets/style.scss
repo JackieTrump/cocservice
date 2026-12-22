@@ -952,8 +952,8 @@ table td sup {
 
 /* 表头脚注标记：给 ① 预留空间，并让它不影响标题的水平和垂直居中 */
 table th:has(sup > a[href^="#fn-"]) {
-    padding-left: 22px;
-    padding-right: 22px;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
 }
 
 table th sup:has(> a[href^="#fn-"]) {
@@ -965,10 +965,16 @@ table th sup:has(> a[href^="#fn-"]) {
 
 /* 表头脚注标记高于标题约 8px（类似 giant 的 ① 上标效果） */
 table th sup:has(> a[href^="#fn-"]) {
-    transform: translateY(-0.75rem) translateX(0.25rem);
+    transform: translateY(-0.75rem) translateX(0.375rem);
 }
 
 /* 表头脚注标记在带图标的列（花费/时间等）中恢复正常占位，避免压住图标 */
 table th:has(.cp-img-container) sup:has(> a[href^="#fn-"]) {
     margin-right: 0;
+}
+
+/* 属性行内的脚注标记：与表头脚注一致，留 6px 间隙并上移 8px */
+.cp-unit-property-value sup:has(> a[href^="#fn-"]) {
+    margin-left: 0.375rem;
+    transform: translateY(-0.5rem);
 }
