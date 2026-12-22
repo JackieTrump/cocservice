@@ -397,7 +397,7 @@ export function reloadResource(event) {
         if (retryTimes === 0) {
             // 根据用户是否支持 webp，决定要抓取的 url
             const imgWebpSource = img.parentNode.querySelector("source");
-            const srcWebp = imgWebpSource.getAttribute("srcset").split(",")[0];
+            const srcWebp = imgWebpSource ? imgWebpSource.getAttribute("srcset").split(",")[0] : srcOriginal;
             const useWebp = isSupportWebp() && imgWebpSource;
             const srcUsed = useWebp ? srcWebp : srcOriginal;
             fetch(srcUsed).then(response => {
