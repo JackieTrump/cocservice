@@ -42,13 +42,13 @@ canonical: /upgrade/barcher-temp
 <SmallTitle>特殊技能的属性</SmallTitle>
 
 <UnitProperties>
-    <UnitProperty pKey="特殊技能" pValue="狂暴披风<sup>*</sup>" />
+    <UnitProperty pKey="特殊技能" pValue="狂暴披风<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="伤害提升" pValue="100%" />
     <UnitProperty pKey="攻速提升" pValue="100%" />
     <UnitProperty pKey="移速提升" pValue="2.5格/秒" />
 </UnitProperties>
 
-\* 部署后的5秒内对防御建筑隐身，并提升攻击速度！
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 部署后的5秒内对防御建筑隐身，并提升攻击速度！ <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

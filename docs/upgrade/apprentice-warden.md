@@ -26,8 +26,8 @@ canonical: /upgrade/apprentice-warden
 
 <SmallTitle>重要说明</SmallTitle>
 
-1. 守护者学徒拥有和 [大守护者](/upgrade/grand-warden)<sup>*</sup> 类似的生命光环效果，这个光环效果可以为周围的部队提供生命值加成。
-   - \* 这里指带上 [生命宝石](/upgrade/life-gem) 这个初始装备后的大守护者，下同。
+1. 守护者学徒拥有和 [大守护者](/upgrade/grand-warden)<sup id="ref-1" style="scroll-margin-top: 160px"><a href="#fn-1" title="查看脚注">①</a></sup> 类似的生命光环效果，这个光环效果可以为周围的部队提供生命值加成。
+   - <span id="fn-1" style="scroll-margin-top: 160px">①</span> 这里指带上 [生命宝石](/upgrade/life-gem) 这个初始装备后的大守护者，下同。 <a href="#ref-1" title="返回升级数据">↩</a>
 2. 和大守护者类似，守护者学徒的光环对自己无效，但对附近的其他守护者学徒有效。如果使用多个守护者学徒，他们可以互相加血。
 3. 守护者学徒的光环对英雄有效。
 4. 守护者学徒的光环加成没有上限，4级守护者学徒能实实在在地给95级 [蛮王](/upgrade/barbarian-king) 加2900多血，而大守护者由于上限的存在，只能给加575血。

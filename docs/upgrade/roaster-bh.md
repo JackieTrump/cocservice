@@ -44,10 +44,10 @@ canonical: /upgrade/roaster-bh
     <UnitProperty pKey="伤害半径" pValue="1.2格" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
     <UnitProperty pKey="射程" pValue="7格" />
-    <UnitProperty pKey="攻速" pValue="3.76秒/轮<sup>*</sup>" />
+    <UnitProperty pKey="攻速" pValue="3.76秒/轮<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
 </UnitProperties>
 
-\* 熔岩火炮的攻击节奏是：0.14秒一发，15发之后冷却1.8秒。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 熔岩火炮的攻击节奏是：0.14秒一发，15发之后冷却1.8秒。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

@@ -93,13 +93,13 @@ canonical: /upgrade/x-bow
     <UnitProperty pKey="占地面积" pValue="3×3" />
     <UnitProperty pKey="判定面积" pValue="2×2" :isJudgeSquare="true" />
     <UnitProperty pKey="伤害类型" pValue="单体伤害" />
-    <UnitProperty pKey="攻击的目标" pValue="可调整<sup>*</sup>" />
+    <UnitProperty pKey="攻击的目标" pValue="可调整<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="射程" pValue="14格 （地面）<br>11.5格 （地空）" />
     <UnitProperty pKey="攻速" pValue="0.128秒/次" />
     <UnitProperty pKey="弹药数量" pValue="1 500" />
 </UnitProperties>
 
-\* X连弩有两种模式：地面模式和地空模式，两种模式由玩家选择。在地面模式下，X连弩只能攻击地面目标，而地空模式下既可以攻击地面目标，又可以攻击空中目标。但是地空模式下的射程要比地面模式小。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> X连弩有两种模式：地面模式和地空模式，两种模式由玩家选择。在地面模式下，X连弩只能攻击地面目标，而地空模式下既可以攻击地面目标，又可以攻击空中目标。但是地空模式下的射程要比地面模式小。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

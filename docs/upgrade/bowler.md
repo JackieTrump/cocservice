@@ -41,14 +41,14 @@ canonical: /upgrade/bowler
     <UnitProperty pKey="移动速度" pValue="1.75格/秒" />
     <UnitProperty pKey="攻击速度" pValue="2.2秒/次" />
     <UnitProperty pKey="首次进攻时机" pValue="到达目标后1.2秒" />
-    <UnitProperty pKey="攻击距离" pValue="3格<sup>*</sup>" />
+    <UnitProperty pKey="攻击距离" pValue="3格<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="所需暗黑训练营等级" pValue="7" />
     <UnitProperty pKey="所需大本等级" pValue="10" />
     <UnitProperty pKey="训练时间" pValue="无" trainingSystem="2025" />
     <UnitProperty pKey="捐赠费用" pValue="3,3,135,Dark_Elixir" :isDonationCost="true" />
 </UnitProperties>
 
-\* 巨石投手扔出去的石头落地后还能再次弹起来，对建筑造成二次伤害。石头的第一个落地距离蓝胖3格，第二个落点距离蓝胖7格。巨石投手只能看到第一个目标，二次范围伤害是顺带的，巨石投手并不知道石头会溅到哪儿。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 巨石投手扔出去的石头落地后还能再次弹起来，对建筑造成二次伤害。石头的第一个落地距离蓝胖3格，第二个落点距离蓝胖7格。巨石投手只能看到第一个目标，二次范围伤害是顺带的，巨石投手并不知道石头会溅到哪儿。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

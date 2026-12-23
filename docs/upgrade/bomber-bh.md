@@ -49,13 +49,13 @@ canonical: /upgrade/bomber-bh
 <UnitProperties>
     <UnitProperty pKey="技能名称" pValue="弹跳炸弹" />
     <UnitProperty pKey="技能类型" pValue="冷却型技能" />
-    <UnitProperty pKey="技能描述" pValue="见说明<sup>*</sup>" />
+    <UnitProperty pKey="技能描述" pValue="见说明<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="技能下的攻速" pValue="2.5秒/次" />
     <UnitProperty pKey="伤害类型" pValue="连锁伤害" />
     <UnitProperty pKey="连锁半径" pValue="4格" />
 </UnitProperties>
 
-\* 弹跳炸弹：使用技能时，炸弹兵的下一次攻击会弹跳2次，产生巨大爆炸并对城墙造成高额伤害。该技能在冷却时间结束后可以重复使用。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 弹跳炸弹：使用技能时，炸弹兵的下一次攻击会弹跳2次，产生巨大爆炸并对城墙造成高额伤害。该技能在冷却时间结束后可以重复使用。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

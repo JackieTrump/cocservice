@@ -58,12 +58,12 @@ canonical: /upgrade/scattershot
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
     <UnitProperty pKey="伤害半径" pValue="1格" />
     <UnitProperty pKey="射程" pValue="3~10格" />
-    <UnitProperty pKey="攻速" pValue="3.2秒/次<sup>*</sup>" />
+    <UnitProperty pKey="攻速" pValue="3.2秒/次<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="目标切换速度" pValue="2.2秒" />
     <UnitProperty pKey="弹药数量" pValue="90" />
 </UnitProperties>
 
-\* 按照官方说法，投石炮的攻速为3.228秒/次，但经实测，这个零头并不存在，其实际攻速就是3.2秒/次。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 按照官方说法，投石炮的攻速为3.228秒/次，但经实测，这个零头并不存在，其实际攻速就是3.2秒/次。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

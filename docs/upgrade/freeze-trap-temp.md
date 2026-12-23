@@ -42,13 +42,13 @@ canonical: /upgrade/freeze-trap-temp
     <UnitProperty pKey="冰冻半径" pValue="3格" />
     <UnitProperty pKey="冰冻时间" pValue="5秒" />
     <UnitProperty pKey="建造费用" pValue="12 500" :isUpgradeCost="true" resourceType="Gold" :noGoldPass="true" />
-    <UnitProperty pKey="重新布置费用" pValue="2 000<sup>*</sup>" :isUpgradeCost="true" resourceType="Gold" :noGoldPass="true" />
+    <UnitProperty pKey="重新布置费用" pValue="2 000<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" :isUpgradeCost="true" resourceType="Gold" :noGoldPass="true" />
     <UnitProperty pKey="建造时间" pValue="无 （立即完成）" />
     <UnitProperty pKey="新建获得的经验值" pValue="0" />
     <UnitProperty pKey="所需大本等级" pValue="5" />
 </UnitProperties>
 
-\* 在2019年2月更新之前，陷阱被触发后， 需要玩家花费金币手动布置。这次更新后，玩家上线后即可自动重新布置陷阱，并且是免费的。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 在2019年2月更新之前，陷阱被触发后， 需要玩家花费金币手动布置。这次更新后，玩家上线后即可自动重新布置陷阱，并且是免费的。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

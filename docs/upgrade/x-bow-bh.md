@@ -45,12 +45,12 @@ canonical: /upgrade/x-bow-bh
     <UnitProperty pKey="占地面积" pValue="3×3" />
     <UnitProperty pKey="判定面积" pValue="2×2" :isJudgeSquare="true" />
     <UnitProperty pKey="伤害类型" pValue="单体伤害" />
-    <UnitProperty pKey="攻击的目标" pValue="可调对地和对空<sup>*</sup>" />
+    <UnitProperty pKey="攻击的目标" pValue="可调对地和对空<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="射程" pValue="12格" />
     <UnitProperty pKey="攻速" pValue="0.192秒/次" />
 </UnitProperties>
 
-\* 夜世界的X连弩要么只对空，要么只对地，没有家乡那种空地两用的模式。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 夜世界的X连弩要么只对空，要么只对地，没有家乡那种空地两用的模式。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

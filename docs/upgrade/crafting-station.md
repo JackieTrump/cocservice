@@ -39,9 +39,9 @@ canonical: /upgrade/crafting-station
 <UnitProperties>
     <UnitProperty pKey="占地面积" pValue="3×3" />
     <UnitProperty pKey="判定面积" pValue="2×2" :isJudgeSquare="true" />
-    <UnitProperty pKey="生命值" pValue="1 000<sup>*</sup>" />
+    <UnitProperty pKey="生命值" pValue="1 000<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="升级费用" pValue="无" />
     <UnitProperty pKey="升级时间" pValue="无" />
 </UnitProperties>
 
-\* 只有当玩家没有选择精工防御时，精制台的生命值才是1 000. 如果玩家已选择精工防御，则精制台的生命值等于精工防御的生命值。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 只有当玩家没有选择精工防御时，精制台的生命值才是1 000. 如果玩家已选择精工防御，则精制台的生命值等于精工防御的生命值。 <a href="#ref-1" title="返回升级数据">↩</a>

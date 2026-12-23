@@ -19,7 +19,7 @@ canonical: /upgrade/haste-spell
     <UnitProperty pKey="作用类型" pValue="范围内脉冲赋能" />
     <UnitProperty pKey="作用目标" pValue="我方部队和英雄" />
     <UnitProperty pKey="每次脉冲间隔时间" pValue="0.3秒" />
-    <UnitProperty pKey="脉冲有效时间" pValue="1秒<sup>*</sup>" />
+    <UnitProperty pKey="脉冲有效时间" pValue="1秒<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="占用的法术空间" pValue="1" />
     <UnitProperty pKey="所需暗黑法术工厂等级" pValue="3" />
     <UnitProperty pKey="所需大本等级" pValue="9" />
@@ -27,7 +27,7 @@ canonical: /upgrade/haste-spell
     <UnitProperty pKey="捐赠费用" pValue="3,3,135,Dark_Elixir" :isDonationCost="true" />
 </UnitProperties>
 
-\* 脉冲有效时间比脉冲间隔时间要长，这意味着部队离开法术范围后，仍然会保持效果0.7到1秒。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 脉冲有效时间比脉冲间隔时间要长，这意味着部队离开法术范围后，仍然会保持效果0.7到1秒。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -47,10 +47,10 @@ const tableExtraInfo = [
 ];
 </script>
 
-<span id="ref-1" style="scroll-margin-top: 160px"></span>
+<span id="ref-2" style="scroll-margin-top: 160px"></span>
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 |速度提升<sup><a href="#fn-1" title="查看脚注">①</a></sup>| 持续时间 |作用半径| 升级花费 | 升级时间 |所需<br>实验室等级|所需<br>大本等级|
+| 等级 |速度提升<sup><a href="#fn-2" title="查看脚注">②</a></sup>| 持续时间 |作用半径| 升级花费 | 升级时间 |所需<br>实验室等级|所需<br>大本等级|
 | ---- |        ----       |   ---   |   ---  |  ---   |  ----   |       ----      |      ----     |
 |   1  |         28        |  10秒  |  4格  |   \    |    \    |         1       |        9      |
 |   2  |         34        |  15秒  |  4格  |   8K   |    1    |         7       |        9      |
@@ -61,7 +61,7 @@ const tableExtraInfo = [
 |   7  |         56        |  30秒  |  5格  | 320K  | 12,12   |        16       |       18      |
 </UnitTable>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 表格中每8点速度值代表1格/秒。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 表格中每8点速度值代表1格/秒。 <a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

@@ -53,11 +53,11 @@ canonical: /upgrade/log-trap-capital
     <UnitProperty pKey="占地面积" pValue="2×2" />
     <UnitProperty pKey="伤害类型" pValue="范围伤害" />
     <UnitProperty pKey="伤害目标" pValue="仅地面目标" />
-    <UnitProperty pKey="触发距离" pValue="9格<sup>*</sup>" />
+    <UnitProperty pKey="触发距离" pValue="9格<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="穿透区域宽度" pValue="1格" />
 </UnitProperties>
 
-\* 只有当兵种站在陷阱前方时才能触发。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 只有当兵种站在陷阱前方时才能触发。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

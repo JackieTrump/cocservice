@@ -43,13 +43,13 @@ canonical: /upgrade/crusher-bh
     <UnitProperty pKey="占地面积" pValue="3×3" />
     <UnitProperty pKey="判定面积" pValue="2×2" :isJudgeSquare="true" />
     <UnitProperty pKey="伤害类型" pValue="范围伤害" />
-    <UnitProperty pKey="伤害半径" pValue="2.8格<sup>*</sup>" />
+    <UnitProperty pKey="伤害半径" pValue="2.8格<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="攻击的目标" pValue="仅地面目标" />
     <UnitProperty pKey="射程" pValue="2.3格" />
     <UnitProperty pKey="攻速" pValue="3.5秒/次" />
 </UnitProperties>
 
-\* 不同于的其他范围溅射伤害，撼地巨石的溅射中心就在巨石中心，而其他的范围溅射伤害中心以弹药为中心。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 不同于的其他范围溅射伤害，撼地巨石的溅射中心就在巨石中心，而其他的范围溅射伤害中心以弹药为中心。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

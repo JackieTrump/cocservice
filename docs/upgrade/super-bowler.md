@@ -36,7 +36,7 @@ canonical: /upgrade/super-bowler
     <UnitProperty pKey="占据人口" pValue="30" />
     <UnitProperty pKey="移动速度" pValue="1.75格/秒" />
     <UnitProperty pKey="攻击速度" pValue="2.2秒/次" />
-    <UnitProperty pKey="攻击距离" pValue="3格<sup>*</sup>" />
+    <UnitProperty pKey="攻击距离" pValue="3格<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="最低巨石投手等级" pValue="4" />
     <UnitProperty pKey="最低大本等级" pValue="12" />
     <UnitProperty pKey="强化费用" pValue="2.5万黑油" />
@@ -45,7 +45,7 @@ canonical: /upgrade/super-bowler
     <UnitProperty pKey="捐赠费用" pValue="15,15,675,Dark_Elixir" :isDonationCost="true" />
 </UnitProperties>
 
-\* 超级巨石投手扔出去的石头落地后可以造成三次伤害。石头的第一个落地距离超级蓝胖3格，第二个落点距离蓝胖6格，第三个是9格。和普通蓝胖类似，超级蓝胖只能看到第一个目标，二次伤害和三次伤害都是顺带的，它并不知道石头会溅到哪儿。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 超级巨石投手扔出去的石头落地后可以造成三次伤害。石头的第一个落地距离超级蓝胖3格，第二个落点距离蓝胖6格，第三个是9格。和普通蓝胖类似，超级蓝胖只能看到第一个目标，二次伤害和三次伤害都是顺带的，它并不知道石头会溅到哪儿。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

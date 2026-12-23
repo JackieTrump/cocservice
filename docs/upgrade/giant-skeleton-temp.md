@@ -33,11 +33,11 @@ canonical: /upgrade/giant-skeleton-temp
     <UnitProperty pKey="死亡爆炸半径" pValue="2格" />
     <UnitProperty pKey="死亡爆炸延时" pValue="2秒" />
     <UnitProperty pKey="所需训练营等级" pValue="3" />
-    <UnitProperty pKey="所需大本等级" pValue="1<sup>*</sup>" />
+    <UnitProperty pKey="所需大本等级" pValue="1<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="训练时间" pValue="30" trainingSystem="2022" />
 </UnitProperties>
 
-\* 理论上来说，1级大本营可以解锁骷髅巨人，但因为新手教程会引导玩家升级至2本，所以实际上2本才能训练和使用骷髅巨人。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 理论上来说，1级大本营可以解锁骷髅巨人，但因为新手教程会引导玩家升级至2本，所以实际上2本才能训练和使用骷髅巨人。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

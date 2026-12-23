@@ -33,12 +33,12 @@ canonical: /upgrade/royal-ghost-temp
     <UnitProperty pKey="攻击距离" pValue="0.5格" />
     <UnitProperty pKey="所需训练营等级" pValue="7" />
     <UnitProperty pKey="所需大本等级" pValue="5" />
-    <UnitProperty pKey="特殊技能" pValue="匿迹隐形<sup>*</sup>" />
+    <UnitProperty pKey="特殊技能" pValue="匿迹隐形<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="减速比例" pValue="50% 攻速<br>50%移速" />
     <UnitProperty pKey="训练时间" pValue="37" trainingSystem="2022" />
 </UnitProperties>
 
-\* 皇家幽灵在部署后的12秒内不能被锁定为目标，也不能被城墙阻拦。此外，被皇家幽灵命中的目标还有减速效果。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 皇家幽灵在部署后的12秒内不能被锁定为目标，也不能被城墙阻拦。此外，被皇家幽灵命中的目标还有减速效果。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

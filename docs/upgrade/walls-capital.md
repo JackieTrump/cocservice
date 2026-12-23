@@ -80,9 +80,10 @@ const tableExtraInfo = [
 ];
 </script>
 
+<span id="ref-1" style="scroll-margin-top: 160px"></span>
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 | 生命值 |升级费用<sup>*</sup>|所需都城<br>大本等级|所需子城<br>大本等级|
+| 等级 | 生命值 |升级费用<sup><a href="#fn-1" title="查看脚注">①</a></sup>|所需都城<br>大本等级|所需子城<br>大本等级|
 | ---- |  ---  |        ---        |        ---        |        ---        |
 |   1  |  5000 |           0       |         1         |         1         |
 |   2  |  6500 |         500       |         3         |         3         |
@@ -91,7 +92,7 @@ const tableExtraInfo = [
 |   5  | 11000 |        6000       |         9         |         5         |
 </UnitTable>
 
-\* 这里列出的是每块城墙的成本。由于都城的城墙是整个子城一块升级的，因此实际的升级成本是整个子城的城墙总数乘以每个城墙的升级成本。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 这里列出的是每块城墙的成本。由于都城的城墙是整个子城一块升级的，因此实际的升级成本是整个子城的城墙总数乘以每个城墙的升级成本。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>所有子城升级城墙的成本</SmallTitle>
 

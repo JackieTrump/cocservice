@@ -137,10 +137,10 @@ const tableExtraInfo = [
     <UnitProperty pKey="移动速度" pValue="2格/秒" />
     <UnitProperty pKey="攻击速度" pValue="2.5秒/次" />
     <UnitProperty pKey="攻击距离" pValue="0格 （建筑头顶）" />
-    <UnitProperty pKey="特殊技能" pValue="爆炸分裂<sup>*</sup>" />
+    <UnitProperty pKey="特殊技能" pValue="爆炸分裂<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
 </UnitProperties>
 
-\* 熔岩气球在到达目标的途中会释放炸弹，每次炸弹爆炸时都会分裂出一只迷你熔岩气球犬。另外，熔岩气球死亡时会额外分裂一些迷你熔岩气球犬。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 熔岩气球在到达目标的途中会释放炸弹，每次炸弹爆炸时都会分裂出一只迷你熔岩气球犬。另外，熔岩气球死亡时会额外分裂一些迷你熔岩气球犬。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

@@ -45,7 +45,7 @@ canonical: /upgrade/battle-copter-bh
 
 <UnitProperties>
     <UnitProperty pKey="技能名称" pValue="爆弹冲锋" />
-    <UnitProperty pKey="技能描述" pValue="见说明<sup>*</sup>" />
+    <UnitProperty pKey="技能描述" pValue="见说明<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="能量条充能速度" pValue="14秒/格" />
     <UnitProperty pKey="技能期间的移动速度" pValue="56" />
     <UnitProperty pKey="1级能量条爆炸半径" pValue="0.5格" />
@@ -53,7 +53,7 @@ canonical: /upgrade/battle-copter-bh
     <UnitProperty pKey="3级能量条爆炸半径" pValue="4格" />
 </UnitProperties>
 
-\* 爆弹冲锋：向地面投掷一颗炸弹，并恢复部分生命值。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 爆弹冲锋：向地面投掷一颗炸弹，并恢复部分生命值。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>战斗直升机的升级数据</SmallTitle>
 

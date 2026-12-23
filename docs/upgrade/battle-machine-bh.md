@@ -47,7 +47,7 @@ canonical: /upgrade/battle-machine-bh
 
 <UnitProperties>
     <UnitProperty pKey="技能名称" pValue="电磁战锤" />
-    <UnitProperty pKey="技能描述" pValue="见说明<sup>*</sup>" />
+    <UnitProperty pKey="技能描述" pValue="见说明<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="能量条充能速度" pValue="13秒/格" />
     <UnitProperty pKey="技能生效时间" pValue="3次攻击" />
     <UnitProperty pKey="伤害类型" pValue="链式伤害" />
@@ -59,7 +59,7 @@ canonical: /upgrade/battle-machine-bh
     <UnitProperty pKey="3级能量条连锁衰减" pValue="30% （逐级递减）" />
 </UnitProperties>
 
-\* 电磁战锤：在接下来的几次攻击造成额外伤害，并恢复部分生命值。如果启用技能时能量条达到2级，则接下来的几次攻击含有连锁效果。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 电磁战锤：在接下来的几次攻击造成额外伤害，并恢复部分生命值。如果启用技能时能量条达到2级，则接下来的几次攻击含有连锁效果。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>战争机器的升级数据</SmallTitle>
 

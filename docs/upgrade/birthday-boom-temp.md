@@ -25,11 +25,11 @@ canonical: /upgrade/birthday-boom-temp
     <UnitProperty pKey="占据的法术空间" pValue="2" />
     <UnitProperty pKey="所需法术工厂等级" pValue="1" />
     <UnitProperty pKey="所需大本等级" pValue="5" />
-    <UnitProperty pKey="法术配置费用" pValue="未知<sup>*</sup>" />
+    <UnitProperty pKey="法术配置费用" pValue="未知<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="法术配置时间" pValue="360" trainingSystem="legacy" :noGoldPass="true" />
 </UnitProperties>
 
-\* 2022年6月更新后，训练部队、配置法术、建造攻城机器不需要资源了，而该兵种最后一次推出时训练费用尚未取消。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 2022年6月更新后，训练部队、配置法术、建造攻城机器不需要资源了，而该兵种最后一次推出时训练费用尚未取消。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

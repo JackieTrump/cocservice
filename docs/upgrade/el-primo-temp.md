@@ -52,9 +52,10 @@ const tableExtraInfo = [
 ];
 </script>
 
+<span id="ref-1" style="scroll-margin-top: 160px"></span>
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 | 每秒伤害 | 每次伤害 |对墙<br>每次伤害|训练费用<sup>*</sup>| 生命值  |对应的<br>大本等级|
+| 等级 | 每秒伤害 | 每次伤害 |对墙<br>每次伤害|训练费用<sup><a href="#fn-1" title="查看脚注">①</a></sup>| 生命值  |对应的<br>大本等级|
 | ---- |  ----   |  ----   |      ----     |         ---       |  ----  |       ---      |
 |   1  |    31   |    31   |       620     |         180       |   577  |        5       |
 |   2  |    43   |    43   |       860     |         320       |   762  |        6       |
@@ -66,7 +67,7 @@ const tableExtraInfo = [
 |   8  |   192   |   192   |      3840     |        1000       |  3550  |       12       |
 </UnitTable>
 
-\* 2022年6月更新后，训练部队、配置法术、建造攻城机器不需要资源了，而该兵种最后一次推出时训练费用尚未取消。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 2022年6月更新后，训练部队、配置法术、建造攻城机器不需要资源了，而该兵种最后一次推出时训练费用尚未取消。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

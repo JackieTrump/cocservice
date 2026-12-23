@@ -46,12 +46,12 @@ canonical: /upgrade/power-pekka-bh
 <UnitProperties>
     <UnitProperty pKey="技能名称" pValue="能量过载" />
     <UnitProperty pKey="技能类型" pValue="一次性技能" />
-    <UnitProperty pKey="技能描述" pValue="见说明<sup>*</sup>" />
+    <UnitProperty pKey="技能描述" pValue="见说明<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="爆炸半径" pValue="2.5格" />
     <UnitProperty pKey="击晕建筑的时间" pValue="0.1秒" /> 
 </UnitProperties> 
 
-\* 能量过载：激活时会造成大爆炸，造成一定伤害。这个技能可以由玩家手动触发，如果手动触发了，死亡时就不会再有爆炸效果。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 能量过载：激活时会造成大爆炸，造成一定伤害。这个技能可以由玩家手动触发，如果手动触发了，死亡时就不会再有爆炸效果。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

@@ -39,11 +39,11 @@ canonical: /upgrade/ram-rider-temp
     <UnitProperty pKey="攻击距离" pValue="3.5格" />
     <UnitProperty pKey="所需训练营等级" pValue="1" />
     <UnitProperty pKey="所需大本等级" pValue="6" />
-    <UnitProperty pKey="特殊技能" pValue="蛮羊冲锋！<sup>*</sup>" />
+    <UnitProperty pKey="特殊技能" pValue="蛮羊冲锋！<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="训练时间" pValue="无" trainingSystem="2025" />
 </UnitProperties>
 
-\* 冲向她看到的第一个防御建筑，并摧毁挡道的城墙！
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 冲向她看到的第一个防御建筑，并摧毁挡道的城墙！ <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

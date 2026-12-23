@@ -261,15 +261,16 @@ const tableExtraInfoStage3 = [
 
 <SmallTitle>升级数据</SmallTitle>
 
+<span id="ref-1" style="scroll-margin-top: 160px"></span>
 <UnitTable :tableExtraInfo="tableExtraInfoStage2">
 
-| 等级 | 每秒伤害 | 直接伤害 |弹射伤害<sup>*</sup>| 生命值 | 升级费用 |   升级时间  |升级后可<br>获得的经验| 所需<br>大本等级 |
+| 等级 | 每秒伤害 | 直接伤害 |弹射伤害<sup><a href="#fn-1" title="查看脚注">①</a></sup>| 生命值 | 升级费用 |   升级时间  |升级后可<br>获得的经验| 所需<br>大本等级 |
 | ---- |   ---   |   ---   |         ---        |  ---  |   ---   |     ---     |        ---         |       ---       |
 |   1  |   642   |   225   |      135 / 81      |  5800 |   430k  | 13, 0, 0, 5 |                    |        18       |
 |   2  |   714   |   250   |      150 / 90      |  6200 |   460k  | 14          |                    |        18       |
 </UnitTable>
 
-\* 弹射伤害一栏中，135 / 81代表弹丸弹射到第一个目标时的伤害为135，弹射到第二个目标时为81.
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 弹射伤害一栏中，135 / 81代表弹丸弹射到第一个目标时的伤害为135，弹射到第二个目标时为81. <a href="#ref-1" title="返回升级数据">↩</a>
 </SwitchTabGroup>
 
 <!-- ↓↓↓ 公共部分 ↓↓↓ -->

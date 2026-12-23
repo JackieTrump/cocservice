@@ -38,7 +38,7 @@ canonical: /upgrade/lava-hound
 
 <UnitProperties>
     <UnitProperty pKey="部队类型" pValue="空中单位" />
-    <UnitProperty pKey="攻击偏好" pValue="防空火箭<sup>*</sup>" />
+    <UnitProperty pKey="攻击偏好" pValue="防空火箭<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="伤害类型" pValue="单体伤害" />
     <UnitProperty pKey="攻击的目标" pValue="仅地面目标" />
     <UnitProperty pKey="占据人口" pValue="30" />
@@ -52,7 +52,7 @@ canonical: /upgrade/lava-hound
     <UnitProperty pKey="捐赠费用" pValue="15,15,675,Dark_Elixir" :isDonationCost="true" />
 </UnitProperties>
 
-\* 熔岩猎犬有三段攻击偏好。场上有防空火箭时攻击 [防空火箭](/upgrade/air-defense)，没有防空火箭时攻击其他防御建筑，没有防御建筑时攻击非防御建筑。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 熔岩猎犬有三段攻击偏好。场上有防空火箭时攻击 [防空火箭](/upgrade/air-defense)，没有防空火箭时攻击其他防御建筑，没有防御建筑时攻击非防御建筑。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>迷你熔岩猎犬的属性</SmallTitle>
 

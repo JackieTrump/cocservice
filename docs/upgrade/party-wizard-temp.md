@@ -46,7 +46,7 @@ canonical: /upgrade/party-wizard-temp
 
 | 等级 | 每秒伤害 | 每次伤害 | 生命值 | 对应的大本等级 |
 | ---- |  ----   |  ----   |  ----  |      ----    |
-|   1  |    75   |    75   |    60  | 1<sup>*</sup>|
+|   1  |    75   |    75   |    60  | 1<sup id="ref-1" style="scroll-margin-top: 160px"><a href="#fn-1" title="查看脚注">①</a></sup>|
 |   2  |   105   |   105   |    72  |       5      |
 |   3  |   135   |   135   |    86  |       6      |
 |   4  |   187   |   187   |   104  |       7      |
@@ -59,7 +59,7 @@ canonical: /upgrade/party-wizard-temp
 |  11  |   390   |   390   |   216  |      15      |
 </UnitTable>
 
-\* 游戏内部确实规定了1级派对法师的属性，但是派对法师5本才会解锁，这时候系统会自动把派对法师升到2级，所以1级派对法师实际上不会出现。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 游戏内部确实规定了1级派对法师的属性，但是派对法师5本才会解锁，这时候系统会自动把派对法师升到2级，所以1级派对法师实际上不会出现。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

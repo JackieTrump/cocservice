@@ -43,14 +43,14 @@ canonical: /upgrade/log-launcher
     <UnitProperty pKey="攻击距离" pValue="20格" />
     <UnitProperty pKey="攻击速度" pValue="3秒/次" />
     <UnitProperty pKey="移动速度" pValue="0.7格/秒" />
-    <UnitProperty pKey="掉血速度" pValue="每秒156血<sup>*</sup>" />
+    <UnitProperty pKey="掉血速度" pValue="每秒156血<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="所需攻城机器工坊等级" pValue="5" />
     <UnitProperty pKey="所需大本等级" pValue="13" />
     <UnitProperty pKey="建造时间" pValue="无" trainingSystem="2025" />
     <UnitProperty pKey="捐赠费用" pValue="15,15,45000,Elixir" :isDonationCost="true" />
 </UnitProperties>
 
-\* 这是滚木车不受到伤害时的掉血速度。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 这是滚木车不受到伤害时的掉血速度。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -70,10 +70,10 @@ const tableExtraInfo = [
 ];
 </script>
 
-<span id="ref-1" style="scroll-margin-top: 160px"></span>
+<span id="ref-2" style="scroll-margin-top: 160px"></span>
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 |  每秒伤害 | 每次伤害 |贴脸伤害<sup><a href="#fn-1" title="查看脚注">①</a></sup>| 生命值 | 升级花费 |  升级时间  |所需<br>实验室等级|所需<br>大本等级|
+| 等级 |  每秒伤害 | 每次伤害 |贴脸伤害<sup><a href="#fn-2" title="查看脚注">②</a></sup>| 生命值 | 升级花费 |  升级时间  |所需<br>实验室等级|所需<br>大本等级|
 | ---- |   ----   |   ----  |        ----       |  ----  |   ----  |    ----    |      ----      |      ----     |
 |   1  |    140   |   420   |        2900       |  4000  |      \  |     \      |        1       |       13      |
 |   2  |    160   |   480   |        3000       |  4400  |   3.2M  |     3      |       10       |       13      |
@@ -82,7 +82,7 @@ const tableExtraInfo = [
 |   5  |    220   |   660   |        3400       |  5500  |    18M  |    12      |       14       |       16      |
 </UnitTable>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 攻城滚木车会对近距离（具体几格不知道）的建筑造成额外伤害，我们将其称为“贴脸伤害”，而且“贴脸伤害”对 [城墙](/upgrade/walls) 仍然有4倍伤害。在近距离下，滚木车造成的伤害 = 每次伤害 + 贴脸伤害。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 攻城滚木车会对近距离（具体几格不知道）的建筑造成额外伤害，我们将其称为“贴脸伤害”，而且“贴脸伤害”对 [城墙](/upgrade/walls) 仍然有4倍伤害。在近距离下，滚木车造成的伤害 = 每次伤害 + 贴脸伤害。 <a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

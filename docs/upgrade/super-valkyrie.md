@@ -50,11 +50,11 @@ canonical: /upgrade/super-valkyrie
 
 <UnitProperties>
     <UnitProperty pKey="伤害提升" pValue="160%" />
-    <UnitProperty pKey="移动速度提升" pValue="26<sup>*</sup>" />
+    <UnitProperty pKey="移动速度提升" pValue="26<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="持续时间" pValue="10秒" />
 </UnitProperties>
 
-\* 这里的8点移动速度等于1格/秒，26点移动速度就是3.25格/秒。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 这里的8点移动速度等于1格/秒，26点移动速度就是3.25格/秒。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

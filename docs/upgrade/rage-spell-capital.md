@@ -31,9 +31,10 @@ canonical: /upgrade/rage-spell-capital
 
 <SmallTitle>升级数据</SmallTitle>
 
+<span id="ref-1" style="scroll-margin-top: 160px"></span>
 <UnitTable>
 
-| 等级 | 伤害提升 |移动速度提升<sup>*</sup>|
+| 等级 | 伤害提升 |移动速度提升<sup><a href="#fn-1" title="查看脚注">①</a></sup>|
 | ---- |  ----   |          ---          |
 |   1  |   70%   |           10          |
 |   2  |   80%   |           12          |
@@ -42,7 +43,7 @@ canonical: /upgrade/rage-spell-capital
 |   5  |  110%   |           18          |
 </UnitTable>
 
-\* 这里的8点移动速度代表1格/秒。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 这里的8点移动速度代表1格/秒。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

@@ -61,9 +61,10 @@ canonical: /upgrade/graveyard-spell-capital
 
 <SmallTitle>骷髅召唤法术的升级数据</SmallTitle>
 
+<span id="ref-1" style="scroll-margin-top: 160px"></span>
 <UnitTable>
 
-| 等级 |召唤的骷髅上限<sup>*</sup>|
+| 等级 |召唤的骷髅上限<sup><a href="#fn-1" title="查看脚注">①</a></sup>|
 |  --- |           ---          |
 |   1  |            21          |
 |   2  |            24          |
@@ -71,7 +72,7 @@ canonical: /upgrade/graveyard-spell-capital
 |   4  |            29          |
 </UnitTable>
 
-\* 骷髅召唤法术每次进攻都可以召唤这么多骷髅，因此两次进攻最多可召唤的数量就是上述数据乘以2.
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 骷髅召唤法术每次进攻都可以召唤这么多骷髅，因此两次进攻最多可召唤的数量就是上述数据乘以2. <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

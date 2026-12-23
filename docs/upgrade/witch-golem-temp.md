@@ -46,19 +46,19 @@ canonical: /upgrade/witch-golem-temp
     <UnitProperty pKey="攻击距离" pValue="1格" />
     <UnitProperty pKey="所需训练营等级" pValue="1" />
     <UnitProperty pKey="所需大本等级" pValue="6" />    
-    <UnitProperty pKey="特殊技能" pValue="骷髅灾难<sup>*</sup>" />
+    <UnitProperty pKey="特殊技能" pValue="骷髅灾难<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="召唤骷髅的冷却时间" pValue="7秒" />
     <UnitProperty pKey="训练时间" pValue="300" trainingSystem="2022" />
 </UnitProperties>
 
-\* 每隔几秒会召唤骷髅军团。被击倒时还会召唤多个大宝宝。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 每隔几秒会召唤骷髅军团。被击倒时还会召唤多个大宝宝。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
-<span id="ref-1" style="scroll-margin-top: 160px"></span>
+<span id="ref-2" style="scroll-margin-top: 160px"></span>
 <UnitTable>
 
-| 等级 | 每秒伤害 | 每次伤害 | 死亡伤害 | 生命值 |每次召唤的<br>骷髅数量<sup><a href="#fn-1" title="查看脚注">①</a></sup>|最大<br>召唤数量|死亡后生成的<br>大宝宝数量|对应的<br>大本等级|
+| 等级 | 每秒伤害 | 每次伤害 | 死亡伤害 | 生命值 |每次召唤的<br>骷髅数量<sup><a href="#fn-2" title="查看脚注">②</a></sup>|最大<br>召唤数量|死亡后生成的<br>大宝宝数量|对应的<br>大本等级|
 | ---- |  ----   |  ----   |   ---   |  ----  |              ---               |      ---      |           ---          |      ----       |
 |   1  |   130   |  312    |   150   |  3200  |                8               |       14      |            1           |        6        |
 |   2  |   143   |  343.2  |   200   |  4500  |                8               |       16      |            1           |        7        |
@@ -73,7 +73,7 @@ canonical: /upgrade/witch-golem-temp
 |  11  |   260   |  624    |   950   |  9200  |               13               |       34      |            4           |       16        |
 </UnitTable>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 女巫戈仑并不是每次召唤都可以召唤出这么多骷髅，当一只女巫戈仑召唤的骷髅达到上表的限制时，除非骷髅兵死亡，否则女巫戈仑不会继续召唤。这个上限指的是每只女巫戈仑召唤的骷髅，如果有两只女巫戈仑，那么场上的最大骷髅数量为2倍上限。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 女巫戈仑并不是每次召唤都可以召唤出这么多骷髅，当一只女巫戈仑召唤的骷髅达到上表的限制时，除非骷髅兵死亡，否则女巫戈仑不会继续召唤。这个上限指的是每只女巫戈仑召唤的骷髅，如果有两只女巫戈仑，那么场上的最大骷髅数量为2倍上限。 <a href="#ref-2" title="返回升级数据">↩</a>
 </SwitchTabGroup>
 
 <!-- ↓↓↓ 骷髅 ↓↓↓ -->
