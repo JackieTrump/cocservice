@@ -19,6 +19,7 @@ canonical: /upgrade/barbarian-king
 2. 近几年官方对英雄系统进行了多次改动，为了让回归玩家更好适应，我们准备了这篇文章：[目前 coc 的英雄系统是什么样的？](/p/6827)
 3. 下方的数据均为不含装备的数据。
 4. 英雄在防守时没有装备。
+5. 2026/05/26 起，野蛮人之王在4本即可解锁：1级英雄的生命值与伤害在4、5、6本分别按50%、75%、100%缩放；这几个大本等级期间仅可用于进攻（首次放置英雄旗帜后才能防守），从7本开始升级。表中1级数值为100%时的数据。
 
 <SmallTitle>野蛮人之王的属性</SmallTitle>
 
@@ -31,7 +32,7 @@ canonical: /upgrade/barbarian-king
     <UnitProperty pKey="移动速度" pValue="2格/秒" />
     <UnitProperty pKey="攻击速度" pValue="1.2秒/次" />
     <UnitProperty pKey="攻击距离" pValue="1格" />
-    <UnitProperty pKey="所需大本等级" pValue="7" />
+    <UnitProperty pKey="所需大本等级" pValue="4" />
     <UnitProperty pKey="搜索半径" pValue="10格<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="巡逻半径" pValue="3格<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
     <UnitProperty pKey="技能持续时间" pValue="10秒" />
@@ -67,7 +68,7 @@ const tableExtraInfo = [
 
 | 等级 |每秒伤害|每次伤害|生命值 |升级费用|升级时间|日均耗油|所需英雄<br>殿堂等级|所需<br>大本等级|
 | --- |   ---  |  ---  |  ---  |  ---  |  ---  |  ---   |       ---        |      ---      |
-|   1 |   102  | 122.4 |  1445 |     0 |  0    |        |         1        |       7       |
+|   1 |   102  | 122.4 |  1445 |     0 |  0    |        |         1        |       4       |
 |   2 |   104  | 124.8 |  1481 |    5k |  0, 2 |        |         1        |       7       |
 |   3 |   105  | 126   |  1518 |  5.5k |  0, 4 |        |         1        |       7       |
 |   4 |   108  | 129.6 |  1556 |    6k |  0, 8 |        |         1        |       7       |
@@ -172,6 +173,16 @@ const tableExtraInfo = [
 | 103 |   664  | 796.8 | 12475 |  420k |  8    |        |        12        |      18       |
 | 104 |   671  | 805.2 | 12600 |  430k |  8    |        |        12        |      18       |
 | 105 |   678  | 813.6 | 12725 |  450k |  8    |        |        12        |      18       |
+| 106 | 685 | 822 | 12850 | 445k | 8 | | 12 | 18 |
+| 107 | 692 | 830.4 | 12975 | 450k | 8 | | 12 | 18 |
+| 108 | 699 | 838.8 | 13100 | 455k | 8 | | 12 | 18 |
+| 109 | 706 | 847.2 | 13225 | 460k | 8 | | 12 | 18 |
+| 110 | 713 | 855.6 | 13350 | 465k | 8 | | 12 | 18 |
+| 111 | 720 | 864 | 13475 | 500k | 8 | | 13 | 19 |
+| 112 | 727 | 872.4 | 13600 | 505k | 8 | | 13 | 19 |
+| 113 | 734 | 880.8 | 13725 | 510k | 8 | | 13 | 19 |
+| 114 | 741 | 889.2 | 13850 | 515k | 8 | | 13 | 19 |
+| 115 | 748 | 897.6 | 13975 | 520k | 8 | | 13 | 19 |
 </UnitTable>
 
 <SmallTitle>技能相关的数据</SmallTitle>
@@ -203,12 +214,24 @@ const tableExtraInfo = [
 |    90-94    |        2650        |
 |    95-99    |        2800        |
 |   100-104   |        2950        |
-|      105      |        3100        |
+| 105-109 | 3100 |
+| 110-114 | 3250 |
+| 115 | 3400 |
 </Table>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增111~115级野蛮人之王。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/06/15">
+        <TimelineRow>新增106至110级野蛮人之王。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/05/26">
+        <TimelineRow>野蛮人之王的解锁门槛从7本提前到4本。</TimelineRow>
+        <TimelineRow>1级英雄的生命值与伤害在4、5、6本分别按50%、75%、100%缩放；这些大本等级期间仅可用于进攻，首次放置英雄旗帜后才能防守，从7本开始升级。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/02/23">
         <TimelineRow>71~95级野蛮人之王的升级时间减少。</TimelineRow>
         <TimelineRow>82~90级野蛮人之王的升级费用降低。</TimelineRow>

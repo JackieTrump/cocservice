@@ -26,13 +26,15 @@ canonical: /upgrade/hero-hall
         <UnitImg imgTitle="9级" imgSrc="Hero_Hall9.png" imgHd="Hero_Hall9_hd.png" />
         <UnitImg imgTitle="10级" imgSrc="Hero_Hall10.png" imgHd="Hero_Hall10_hd.png" />
         <UnitImg imgTitle="11级" imgSrc="Hero_Hall11.png" imgHd="Hero_Hall11_hd.png" />
+        <UnitImg imgTitle="12级" imgSrc="Hero_Hall12.png" imgHd="Hero_Hall12_hd.png" />
+        <UnitImg imgTitle="13级" imgSrc="hero-hall-13.webp" />
     </UnitImgGroup>
 </Panel>
 
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1-6, 7-17" />
+    <BuildingNumRow title="大本等级" num="1-3, 4-19" />
     <BuildingNumRow title="建筑数量" num="    0,      1" />
 </BuildingNum>
 
@@ -81,17 +83,19 @@ const tableExtraInfo = [
 
 | 等级 | 英雄栏位<br>数量 | 生命值 | 升级费用 | 升级时间 | 升级后可<br>获得的经验 | 所需<br>大本等级 |   解锁英雄   |
 |  --- |       ---       |  ---- |   ----   |    ---  |          ---         |       ---        |     ----     |
-|   1  |        1        |  2000 |   800k   |  1      |                      |        7         |<a href="/upgrade/barbarian-king">野蛮人之王</a>|
-|   2  |        1        |  2400 |   1.6M   |  2      |                      |        8         |<a href="/upgrade/archer-queen">弓箭女皇</a>|
-|   3  |        2        |  2800 |   2.3M   |  3      |                      |        9         |<a href="/upgrade/minion-prince">亡灵王子</a>|
+|   1  |        1        |   800 |    30k   |  0,1    |                      |        4         |<a href="/upgrade/barbarian-king">野蛮人之王</a>|
+|   2  |        1        |  1600 |   1.6M   |  2      |                      |        8         |<a href="/upgrade/archer-queen">弓箭女皇</a>|
+|   3  |        2        |  2400 |   2.3M   |  3      |                      |        9         |<a href="/upgrade/minion-prince">亡灵王子</a>|
 |   4  |        2        |  3200 |   2.5M   |  4      |                      |       10         | 无 |
 |   5  |        3        |  3600 |   4.5M   |  4,12   |                      |       11         |<a href="/upgrade/grand-warden">大守护者</a>|
 |   6  |        3        |  3800 |   5.5M   |  5      |                      |       12         | 无 |
 |   7  |        4        |  4200 |   8.5M   |  6      |                      |       13         |<a href="/upgrade/royal-champion">飞盾战神</a>|
 |   8  |        4        |  4600 |   9.5M   |  6,12   |                      |       14         | 无 |
-|   9  |        4        |  5000 |    11M   |  7      |                      |       15         | 无 |
+|   9  |        4        |  5000 |    11M   |  7      |                      |       15         |<a href="/upgrade/dragon-duke">飞龙公爵</a>|
 |  10  |        4        |  5400 |    13M   |  8      |                      |       16         | 无 |
-|  11  |        4        |  5800 |    21M   |  15,12  |                      |       17         | 无 |  
+|  11  |        4        |  5800 |  15.5M   |  9      |                      |       17         | 无 |
+|  12  |        4        |  6000 |  23.5M   |  12,12  |                      |       18         | 无 |
+|  13  |        4        |  6200 |  30.5M   |  15,12  |                      |       19         | 无 |
 
 </UnitTable>
 
@@ -205,6 +209,17 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增13级英雄殿堂。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/05/26">
+        <TimelineRow>英雄殿堂解锁门槛从7本提前到4本，建造费用从800,000圣水降至30,000圣水，建造时间从1天缩短为1小时。</TimelineRow>
+        <TimelineRow>生命值：1级2,000→800，2级2,400→1,600，3级2,800→2,400。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2025/11/17">
+        <TimelineRow>18本推出，并在18本新增12级英雄殿堂。</TimelineRow>
+        <TimelineRow>11级英雄殿堂的升级时间和升级费用减少。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/10/06">
         <TimelineRow>4~10级英雄殿堂的升级时间减少。</TimelineRow>
         <TimelineRow>4~10级英雄殿堂的升级费用降低。</TimelineRow>

@@ -37,6 +37,7 @@ canonical: /upgrade/dragon-duke
     <UnitProperty pKey="巡逻半径" pValue="3格<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
     <UnitProperty pKey="落单时伤害提升" pValue="100%" />
     <UnitProperty pKey="落单时攻击速度提升" pValue="50%" />
+    <UnitProperty pKey="落单时陷阱伤害减免" pValue="20%" />
 </UnitProperties>
 
 <span id="fn-1" style="scroll-margin-top: 160px">①</span> 如果敌军进入这个范围，英雄会奔向敌军，并进行反击。 <a href="#ref-1" title="返回升级数据">↩</a><br>
@@ -94,6 +95,11 @@ const tableExtraInfo = [
 |  23  |  392  | 470.4 | 10750 |  440k |  8     |        |        12        |       18      |
 |  24  |  396  | 475.2 | 10825 |  460k |  8     |        |        12        |       18      |
 |  25  |  400  | 480   | 10900 |  480k |  8     |        |        12        |       18      |
+| 26 | 404 | 484.8 | 10975 | 500k | 8 | | 13 | 19 |
+| 27 | 408 | 489.6 | 11050 | 505k | 8 | | 13 | 19 |
+| 28 | 412 | 494.4 | 11125 | 510k | 8 | | 13 | 19 |
+| 29 | 416 | 499.2 | 11200 | 515k | 8 | | 13 | 19 |
+| 30 | 420 | 504 | 11275 | 520k | 8 | | 13 | 19 |
 
 </UnitTable>
 
@@ -110,7 +116,8 @@ const tableExtraInfo = [
 |   10-14   |         4000       |
 |   15-19   |         4250       |
 |   20-24   |         4500       |
-|      25     |         4750       |
+| 25-29 | 4750 |
+| 30 | 5000 |
 
 </Table>
 
@@ -118,6 +125,18 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增26~30级飞龙公爵。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/08/31">
+        <TimelineRow>修复火箭背包冲刺缺少火焰效果或过早结束、助燃器朝向错误的问题；冲刺途中凤凰临时复活结束时，公爵仍会先完成冲刺再被击败。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/07/14">
+        <TimelineRow>陷阱伤害减免从40%降至20%。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/05/26">
+        <TimelineRow>陷阱伤害减免从50%降至40%。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/03/01">
         <TimelineRow>飞龙公爵正式推出，15本可解锁。</TimelineRow>
     </TimelineItem>

@@ -119,6 +119,11 @@ const tableExtraInfo = [
 |  53  |  569  | 682.8 |  4246 |  420k |  8    |        |        12        |       18      |
 |  54  |  572  | 686.4 |  4272 |  430k |  8    |        |        12        |       18      |
 |  55  |  575  | 690   |  4298 |  450k |  8    |        |        12        |       18      |
+| 56 | 578 | 693.6 | 4324 | 500k | 8 | | 13 | 19 |
+| 57 | 581 | 697.2 | 4350 | 505k | 8 | | 13 | 19 |
+| 58 | 584 | 700.8 | 4376 | 510k | 8 | | 13 | 19 |
+| 59 | 587 | 704.4 | 4402 | 515k | 8 | | 13 | 19 |
+| 60 | 590 | 708 | 4428 | 520k | 8 | | 13 | 19 |
 </UnitTable>
 
 <SmallTitle>技能回血数据</SmallTitle>
@@ -140,12 +145,16 @@ const tableExtraInfo = [
 |   40-44   |        1200        |
 |   45-49   |        1300        |
 |   50-54   |        1400        |
-|      55     |        1500        |
+| 55-59 | 1500 |
+| 60 | 1600 |
 </Table>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增56~60级飞盾战神。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增51~55级飞盾战神。</TimelineRow>
     </TimelineItem>
@@ -213,3 +222,4 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>
+
