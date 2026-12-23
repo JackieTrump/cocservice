@@ -270,7 +270,7 @@ div:not(.cp-table-container) {
 /* 链接通用样式 */
 a {
     text-decoration: none;
-    color: rgb(0, 107, 230);
+    color: #0069e3;
 }
 
 .cp-theme-dark a {
@@ -288,7 +288,7 @@ a.header-anchor {
 /* 失效的链接 */
 a s, s a {
     text-decoration: line-through;
-    color: rgb(0, 107, 230);
+    color: #0069e3;
 }
 
 .cp-theme-dark a s, .cp-theme-dark s a {
@@ -479,11 +479,11 @@ figcaption {
         }
     
         .cp-browser-download-name {
-            color: rgb(0, 107, 230);
+            color: #0069e3;
         }
     
         .cp-browser-download-description {
-            color: rgb(0, 107, 230);
+            color: #0069e3;
             font-size: 0.875rem;
         }
     }
@@ -642,12 +642,7 @@ table {
         }
     }
 
-    tr:hover {
-        td {
-            border-left: 0.1rem solid rgb(220, 220, 220);
-            border-right: 0.1rem solid rgb(220, 220, 220);
-        }
-    }
+
 }
 
 .cp-theme-dark .cp-table-with-all-borders table {
@@ -658,30 +653,9 @@ table {
         }
     }
 
-    tr:hover {
-        td {
-            border-left: 0.1rem solid rgb(64, 64, 64);
-            border-right: 0.1rem solid rgb(64, 64, 64);
-        }
-    }
+
 }
 
-/* hover 时不改变背景的表格 */
-.cp-table-without-hover-bg {
-    table tr:hover td {
-        border-left: var(--cp-border-light);
-        border-right: var(--cp-border-light);
-        background-color: var(--cp-page-bg-light);
-    }
-}
-
-.cp-theme-dark .cp-table-without-hover-bg {
-    table tr:hover td {
-        border-left: var(--cp-border-dark);
-        border-right: var(--cp-border-dark);
-        background-color: var(--cp-page-bg-dark);
-    }
-}
 
 /* 表格位置相关 */
 table {
@@ -722,9 +696,7 @@ table {
             background-color: var(--cp-page-bg-light);
         }
 
-        tr:hover td {
-            background-color: rgb(229, 231, 235);
-        }
+
     }
 }
 
@@ -738,9 +710,7 @@ table {
             background-color: var(--cp-page-bg-dark);
         }
 
-        tr:hover td {
-            background-color: rgb(40, 40, 40);
-        }
+
     }
 }
 
@@ -926,22 +896,19 @@ input[type=search] {
     color: var(--cp-legendary-color-dark);
 }
 
-/* 斑马纹表格：在外层加 <div class="cp-table-zebra"> 即可 */
-.cp-table-zebra table tbody tr:nth-child(even):not(:hover) td {
-    background-color: rgba(0, 0, 0, 0.03);
+/* 斑马纹：手动兜底 .cp-table-zebra；.cp-table-container 内「数据行≥5 或 首行列数≥5」；建筑数量对照表只按「数据行≥5」；行 hover 不再变色 */
+.cp-table-zebra table tbody tr:nth-child(even) td,
+.cp-table-container table:has(tbody tr:nth-child(5)) tbody tr:nth-child(even) td,
+.cp-table-container table:has(tr:first-child > :nth-child(5)) tbody tr:nth-child(even) td,
+.cp-upgrade-building-num table:has(tbody tr:nth-child(5)) tbody tr:nth-child(even) td {
+    background-color: #f3f4f6;
 }
 
-.cp-theme-dark .cp-table-zebra table tbody tr:nth-child(even):not(:hover) td {
-    background-color: rgba(255, 255, 255, 0.04);
-}
-
-/* 升级数据表斑马纹：UnitTable 的容器类为 .cp-upgrade-table，统一生效 */
-.cp-upgrade-table table tbody tr:nth-child(even):not(:hover) td {
-    background-color: rgba(0, 0, 0, 0.03);
-}
-
-.cp-theme-dark .cp-upgrade-table table tbody tr:nth-child(even):not(:hover) td {
-    background-color: rgba(255, 255, 255, 0.04);
+.cp-theme-dark .cp-table-zebra table tbody tr:nth-child(even) td,
+.cp-theme-dark .cp-table-container table:has(tbody tr:nth-child(5)) tbody tr:nth-child(even) td,
+.cp-theme-dark .cp-table-container table:has(tr:first-child > :nth-child(5)) tbody tr:nth-child(even) td,
+.cp-theme-dark .cp-upgrade-building-num table:has(tbody tr:nth-child(5)) tbody tr:nth-child(even) td {
+    background-color: #282828;
 }
 
 /* 表格内脚注标记不占位，让原数字与同列其他数字对齐（含重复标记、* 等） */
