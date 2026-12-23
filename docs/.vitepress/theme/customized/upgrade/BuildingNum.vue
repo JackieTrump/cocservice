@@ -20,9 +20,6 @@
         border-radius: 0.5rem;
 
         tbody {
-            tr:hover td {
-                background-color: var(--cp-page-bg-light);
-            }
 
             tr:first-child {
                 border-top: none;
@@ -44,9 +41,6 @@
     border: var(--cp-border-dark);
 
     table tbody {
-        tr:hover td {
-            background-color: var(--cp-page-bg-dark);
-        }
             
         td:first-child {
             color: var(--cp-grey-text-dark);

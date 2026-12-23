@@ -44,15 +44,6 @@ onMounted(() => {
     }
 }
 
-/* 当鼠标挨在表格上时，右边框采用对比度更高的颜色，看起来不违和 */
-.cp-table-district-level tbody tr:hover td:first-child  {
-    border-right: 0.1rem solid rgb(220, 220, 220);
-}
-
-.cp-theme-dark .cp-table-district-level tbody tr:hover td:first-child  {
-    border-right: 0.1rem solid rgb(64, 64, 64);
-}
-
 /* 左上角的第一个单元格 */
 .cp-table-district-level thead th:first-child {
     width: 6.5rem;
