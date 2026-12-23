@@ -57,13 +57,13 @@ canonical: /upgrade/giga-inferno
     <UnitProperty pKey="被摧毁后的自爆伤害" pValue="700" />
     <UnitProperty pKey="自爆延时" pValue="1.6秒" />
     <UnitProperty pKey="自爆半径" pValue="4格 （地面和空中目标）" />
-    <UnitProperty pKey="冰雾半径" pValue="5格<sup>*</sup> （地面和空中目标）" />
+    <UnitProperty pKey="冰雾半径" pValue="5格<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup> （地面和空中目标）" />
     <UnitProperty pKey="冰雾持续时间" pValue="8秒 （地面和空中目标）" />
     <UnitProperty pKey="移动速度降低" pValue="50%" />
     <UnitProperty pKey="攻击速度降低" pValue="50%" />
 </UnitProperties>
 
-\* 这个冰雾效果与 [冰冻法术](/upgrade/freeze-spell) 不一样，它不能把进攻方的部队完全冻住，只能减慢部队的移动速度和攻击速度。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 这个冰雾效果与 [冰冻法术](/upgrade/freeze-spell) 不一样，它不能把进攻方的部队完全冻住，只能减慢部队的移动速度和攻击速度。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 
@@ -140,14 +140,14 @@ canonical: /upgrade/giga-inferno
     <UnitProperty pKey="被摧毁后的自爆伤害" pValue="1 000" />
     <UnitProperty pKey="自爆延时" pValue="1.6秒" />
     <UnitProperty pKey="自爆半径" pValue="4格 （地面和空中目标）" />
-    <UnitProperty pKey="毒雾半径" pValue="4格<sup>*</sup> （地面和空中目标）" />
+    <UnitProperty pKey="毒雾半径" pValue="4格<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup> （地面和空中目标）" />
     <UnitProperty pKey="毒雾持续时间" pValue="12秒" />
     <UnitProperty pKey="毒雾的最大伤害" pValue="180" />
     <UnitProperty pKey="移动速度降低" pValue="50%" />
     <UnitProperty pKey="攻击速度降低" pValue="50%" />
 </UnitProperties>
 
-\* 这个毒雾效果与 [毒药法术](/upgrade/poison-spell) 类似，都能对部队减速效果，也有递增的伤害。
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 这个毒雾效果与 [毒药法术](/upgrade/poison-spell) 类似，都能对部队减速效果，也有递增的伤害。 <a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

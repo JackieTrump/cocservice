@@ -33,7 +33,7 @@ canonical: /upgrade/ice-hound
 
 <UnitProperties>
     <UnitProperty pKey="部队类型" pValue="空中单位" />
-    <UnitProperty pKey="攻击偏好" pValue="防空火箭<sup>*</sup>" />
+    <UnitProperty pKey="攻击偏好" pValue="防空火箭<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="伤害类型" pValue="单体伤害" />
     <UnitProperty pKey="攻击的目标" pValue="仅地面目标" />
     <UnitProperty pKey="占据人口" pValue="40" />
@@ -51,7 +51,7 @@ canonical: /upgrade/ice-hound
     <UnitProperty pKey="捐赠费用" pValue="20,20,900,Dark_Elixir" :isDonationCost="true" />
 </UnitProperties>
 
-\* 寒冰猎犬有三段攻击偏好。场上有防空火箭时攻击 [防空火箭](/upgrade/air-defense)，没有防空火箭时攻击其他防御建筑，没有防御建筑时攻击非防御建筑。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 寒冰猎犬有三段攻击偏好。场上有防空火箭时攻击 [防空火箭](/upgrade/air-defense)，没有防空火箭时攻击其他防御建筑，没有防御建筑时攻击非防御建筑。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>迷你寒冰猎犬的属性</SmallTitle>
 
@@ -75,17 +75,17 @@ canonical: /upgrade/ice-hound
 
 |     等级    | 每秒伤害 | 每次伤害 |死亡后<br>冰冻时间|死亡后分裂的迷你寒冰<br>猎犬数量 （进攻/防守）| 生命值 |所需<br>大本等级|
 |     ---     |   ----  |   ----  |       ----      |                   ----                  |  ---- |      ----     |
-|1<sup>*</sup>|     2   |     4   |      3.75秒    |                  6 / 6                  |  7500 |        7      |
-|2<sup>*</sup>|     4   |     8   |      3.75秒    |                  7 / 7                  |  8000 |        9      |
-|3<sup>*</sup>|     6   |    12   |      3.75秒    |                  8 / 8                  |  8500 |       10      |
-|4<sup>*</sup>|     8   |    16   |      3.75秒    |                  9 / 9                  |  9000 |       11      |
+|1<sup id="ref-2" style="scroll-margin-top: 160px"><a href="#fn-2" title="查看脚注">②</a></sup>|     2   |     4   |      3.75秒    |                  6 / 6                  |  7500 |        7      |
+|2<sup><a href="#fn-2" title="查看脚注">②</a></sup>|     4   |     8   |      3.75秒    |                  7 / 7                  |  8000 |        9      |
+|3<sup><a href="#fn-2" title="查看脚注">②</a></sup>|     6   |    12   |      3.75秒    |                  8 / 8                  |  8500 |       10      |
+|4<sup><a href="#fn-2" title="查看脚注">②</a></sup>|     8   |    16   |      3.75秒    |                  9 / 9                  |  9000 |       11      |
 |      5      |    10   |    20   |      3.75秒    |                 10 / 10                 |  9500 |       12      |
 |      6      |    15   |    30   |      4.25秒    |                 12 / 11                 | 10000 |       13      |
 |      7      |    20   |    40   |      4.75秒    |                 14 / 12                 | 10500 |       16      |
 |      8      |    25   |    50   |      5.25秒    |                 16 / 13                 | 11500 |       18      |
 </UnitTable>
 
-\* 1 - 4级寒冰猎犬只在 [奖章活动](/p/7015) 中出现，不能通过常规方式得到。
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 1 - 4级寒冰猎犬只在 [奖章活动](/p/7015) 中出现，不能通过常规方式得到。 <a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

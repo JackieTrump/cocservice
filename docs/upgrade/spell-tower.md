@@ -93,14 +93,14 @@ canonical: /upgrade/spell-tower
     <UnitProperty pKey="作用半径" pValue="5格" />
     <UnitProperty pKey="作用类型" pValue="对附近的敌人释放毒药法术" />
     <UnitProperty pKey="释放方式" pValue="扔到目标身上" />
-    <UnitProperty pKey="毒药最高秒伤" pValue="60<sup>*</sup>" />
+    <UnitProperty pKey="毒药最高秒伤" pValue="60<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="法术持续时间" pValue="12秒" />
     <UnitProperty pKey="移动速度降低" pValue="35%" />
     <UnitProperty pKey="攻击速度降低" pValue="25%" />
     <UnitProperty pKey="重新装填时间" pValue="70秒" />
 </UnitProperties>
 
-\* 毒药法术塔的毒药效果对英雄只有20%伤害，但减速效果是全额的。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 毒药法术塔的毒药效果对英雄只有20%伤害，但减速效果是全额的。 <a href="#ref-1" title="返回升级数据">↩</a>
 </SwitchTabGroup>
 
 <!-- ↓↓↓ 隐形法术塔 ↓↓↓ -->
@@ -132,13 +132,13 @@ canonical: /upgrade/spell-tower
     <UnitProperty pKey="法术作用目标" pValue="地面和空中目标" />
     <UnitProperty pKey="触发半径" pValue="4.5格" />
     <UnitProperty pKey="作用半径" pValue="4.5格" />
-    <UnitProperty pKey="作用类型" pValue="让附近的兵种和建筑暂时隐形<sup>*</sup>" />
+    <UnitProperty pKey="作用类型" pValue="让附近的兵种和建筑暂时隐形<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
     <UnitProperty pKey="释放方式" pValue="原地释放" />
     <UnitProperty pKey="隐形效果持续时间" pValue="4.5秒" />
     <UnitProperty pKey="重新装填时间" pValue="70秒" />
 </UnitProperties>
 
-\* 法术塔释放的隐形法术和普通的 [隐形法术](/upgrade/invisibility-spell) 一样不分敌我，也就是说这个隐形法术会把进攻方和防守方都隐形掉。
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 法术塔释放的隐形法术和普通的 [隐形法术](/upgrade/invisibility-spell) 一样不分敌我，也就是说这个隐形法术会把进攻方和防守方都隐形掉。 <a href="#ref-2" title="返回升级数据">↩</a>
 </SwitchTabGroup>
 
 

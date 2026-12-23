@@ -56,10 +56,10 @@ canonical: /upgrade/rapid-rockets-capital
     <UnitProperty pKey="伤害类型" pValue="单体伤害" />
     <UnitProperty pKey="攻击的目标" pValue="仅空中目标" />
     <UnitProperty pKey="射程" pValue="7格" />
-    <UnitProperty pKey="攻速" pValue="2.15秒/轮*" />
+    <UnitProperty pKey="攻速" pValue="2.15秒/轮<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
 </UnitProperties>
 
-* 疾速的攻击节奏是0.32秒一发，5发后休息0.55秒。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 疾速的攻击节奏是0.32秒一发，5发后休息0.55秒。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

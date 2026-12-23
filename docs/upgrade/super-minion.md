@@ -52,10 +52,10 @@ canonical: /upgrade/super-minion
 
 |     等级      |  每秒伤害  |  每次伤害  | 生命值 |所需大本等级|
 |      ---      |    ----   |    ----   |  ---- |    ----   |
-| 4<sup>*</sup> |    200    |    200    |  1100 |      7    |
-| 5<sup>*</sup> |    225    |    225    |  1200 |      9    |
-| 6<sup>*</sup> |    250    |    250    |  1300 |     10    |
-| 7<sup>*</sup> |    275    |    275    |  1400 |     11    |
+| 4<sup id="ref-1" style="scroll-margin-top: 160px"><a href="#fn-1" title="查看脚注">①</a></sup> |    200    |    200    |  1100 |      7    |
+| 5<sup><a href="#fn-1" title="查看脚注">①</a></sup> |    225    |    225    |  1200 |      9    |
+| 6<sup><a href="#fn-1" title="查看脚注">①</a></sup> |    250    |    250    |  1300 |     10    |
+| 7<sup><a href="#fn-1" title="查看脚注">①</a></sup> |    275    |    275    |  1400 |     11    |
 |       8       |    300    |    300    |  1500 |     12    |
 |       9       |    325    |    325    |  1600 |     13    |
 |      10       |    350    |    350    |  1700 |     14    |
@@ -65,7 +65,7 @@ canonical: /upgrade/super-minion
 |      14       |    400    |    400    |  2300 |     18    |
 </UnitTable>
 
-\* 4 - 7级超级亡灵只在 [奖章活动](/p/7015) 中出现，不能通过常规方式得到。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 4 - 7级超级亡灵只在 [奖章活动](/p/7015) 中出现，不能通过常规方式得到。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

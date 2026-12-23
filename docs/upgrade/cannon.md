@@ -108,7 +108,7 @@ const tableExtraInfoGearUpMode = tableExtraInfoStandardMode;
     <UnitProperty pKey="伤害类型" pValue="单体伤害" />
     <UnitProperty pKey="攻击的目标" pValue="仅地面目标" />
     <UnitProperty pKey="射程" pValue="9格" />
-    <UnitProperty pKey="攻速" pValue="0.8秒1发<sup>*</sup>" />
+    <UnitProperty pKey="攻速" pValue="0.8秒1发<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="改装所需加农炮等级" pValue="7" />
     <UnitProperty pKey="改装所需夜世界双管加农炮等级" pValue="4" />
     <UnitProperty pKey="改装数量" pValue="仅限一个" />
@@ -116,7 +116,7 @@ const tableExtraInfoGearUpMode = tableExtraInfoStandardMode;
     <UnitProperty pKey="改装费用" pValue="1M" :isUpgradeCost="true" resourceType="Gold" gpClass="building" />
 </UnitProperties>
 
-\* 加农炮改装前（标准模式）的攻速是0.8秒一次，改装后（连发模式）是2.3秒一轮。在连发模式下，4连发期间每发0.192秒，之后停顿1.76秒。如果目标在加农炮还没打完4连发之前死亡， 导致加农炮没有发射全部4发炮弹时，每发没有射出去的炮弹会减少0.2秒攻击间隔。这里的2.3是这么算的：0.192 * (4 - 1) + 1.76 = 2.336 （秒） ≈ 2.3 （秒）。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 加农炮改装前（标准模式）的攻速是0.8秒一次，改装后（连发模式）是2.3秒一轮。在连发模式下，4连发期间每发0.192秒，之后停顿1.76秒。如果目标在加农炮还没打完4连发之前死亡， 导致加农炮没有发射全部4发炮弹时，每发没有射出去的炮弹会减少0.2秒攻击间隔。这里的2.3是这么算的：0.192 * (4 - 1) + 1.76 = 2.336 （秒） ≈ 2.3 （秒）。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -192,7 +192,7 @@ const tableExtraInfoGearUpMode = tableExtraInfoStandardMode;
     <UnitProperty pKey="伤害类型" pValue="单体伤害" />
     <UnitProperty pKey="攻击的目标" pValue="仅地面目标" />
     <UnitProperty pKey="射程" pValue="7格 " />
-    <UnitProperty pKey="攻速" pValue="2.3秒4发<sup>*</sup>" />
+    <UnitProperty pKey="攻速" pValue="2.3秒4发<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
     <UnitProperty pKey="改装所需加农炮等级" pValue="7" />
     <UnitProperty pKey="改装所需夜世界双管加农炮等级" pValue="4" />
     <UnitProperty pKey="改装数量" pValue="仅限一个" />
@@ -200,7 +200,7 @@ const tableExtraInfoGearUpMode = tableExtraInfoStandardMode;
     <UnitProperty pKey="改装费用" pValue="1M" :isUpgradeCost="true" resourceType="Gold" gpClass="building" />
 </UnitProperties>
 
-\* 加农炮改装前（标准模式）的攻速是0.8秒一次，改装后（连发模式）是2.3秒一轮。在连发模式下，4连发期间每发0.192秒，之后停顿1.76秒。如果目标在加农炮还没打完4连发之前死亡， 导致加农炮没有发射全部4发炮弹时，每发没有射出去的炮弹会减少0.2秒攻击间隔。这里的2.3是这么算的：0.192 * (4 - 1) + 1.76 = 2.336 （秒） ≈ 2.3 （秒）。
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 加农炮改装前（标准模式）的攻速是0.8秒一次，改装后（连发模式）是2.3秒一轮。在连发模式下，4连发期间每发0.192秒，之后停顿1.76秒。如果目标在加农炮还没打完4连发之前死亡， 导致加农炮没有发射全部4发炮弹时，每发没有射出去的炮弹会减少0.2秒攻击间隔。这里的2.3是这么算的：0.192 * (4 - 1) + 1.76 = 2.336 （秒） ≈ 2.3 （秒）。 <a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

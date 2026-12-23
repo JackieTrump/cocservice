@@ -113,7 +113,7 @@ const tableExtraInfoMultiMode = [
 <UnitProperties>
     <UnitProperty pKey="占地面积" pValue="2×2" />
     <UnitProperty pKey="判定面积" pValue="1×1" :isJudgeSquare="true" />
-    <UnitProperty pKey="伤害类型" pValue="可调整<sup>*</sup>" />
+    <UnitProperty pKey="伤害类型" pValue="可调整<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
     <UnitProperty pKey="射程" pValue="9格" />
     <UnitProperty pKey="攻速" pValue="0.128秒/次" />
@@ -121,7 +121,7 @@ const tableExtraInfoMultiMode = [
     <UnitProperty pKey="弹药数量" pValue="1000" />
 </UnitProperties>
 
-\*  地狱之塔有两种模式：单一目标模式（单头）和多重目标模式（多头），两种模式由玩家选择。单头塔只能攻击一个目标，其伤害会随着时间推移越来越高；多头塔可以同时攻击多个目标，其伤害不会随时间增加。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span>  地狱之塔有两种模式：单一目标模式（单头）和多重目标模式（多头），两种模式由玩家选择。单头塔只能攻击一个目标，其伤害会随着时间推移越来越高；多头塔可以同时攻击多个目标，其伤害不会随时间增加。 <a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -201,7 +201,7 @@ const tableExtraInfoMultiMode = [
 <UnitProperties>
     <UnitProperty pKey="占地面积" pValue="2×2" />
     <UnitProperty pKey="判定面积" pValue="1×1" :isJudgeSquare="true" />
-    <UnitProperty pKey="伤害类型" pValue="可调整<sup>*</sup>" />
+    <UnitProperty pKey="伤害类型" pValue="可调整<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
     <UnitProperty pKey="射程" pValue="10格" />
     <UnitProperty pKey="攻速" pValue="0.128秒/次" />
@@ -209,7 +209,7 @@ const tableExtraInfoMultiMode = [
     <UnitProperty pKey="弹药数量" pValue="1000" />
 </UnitProperties>
 
-\*  地狱之塔有两种模式：单一目标模式（单头）和多重目标模式（多头），两种模式由玩家选择。单头塔只能攻击一个目标，其伤害会随着时间推移越来越高；多头塔可以同时攻击多个目标，其伤害不会随时间增加。
+<span id="fn-2" style="scroll-margin-top: 160px">②</span>  地狱之塔有两种模式：单一目标模式（单头）和多重目标模式（多头），两种模式由玩家选择。单头塔只能攻击一个目标，其伤害会随着时间推移越来越高；多头塔可以同时攻击多个目标，其伤害不会随时间增加。 <a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
