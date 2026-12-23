@@ -59,6 +59,7 @@ const tableExtraInfo = [
 |   5  |         52        |  30秒  |  4格  | 38.5K |    4    |         9       |       11      |
 |   6  |         56        |  30秒  |  4格  | 200K  |    9    |        15       |       17      |
 |   7  |         56        |  30秒  |  5格  | 320K  | 12,12   |        16       |       18      |
+| 8 | 60 | 30秒 | 5格 | 415K | 13 | 17 | 19 |
 </UnitTable>
 
 <span id="fn-2" style="scroll-margin-top: 160px">②</span> 表格中每8点速度值代表1格/秒。 <a href="#ref-2" title="返回升级数据">↩</a>
@@ -66,6 +67,9 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增8级急速法术。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增7级急速法术。</TimelineRow>
         <TimelineRow>6级急速法术的升级时间减少。</TimelineRow>

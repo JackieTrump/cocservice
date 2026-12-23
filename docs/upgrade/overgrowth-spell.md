@@ -66,11 +66,15 @@ const tableExtraInfo = [
 |   2  |     23秒     |  62.5K  |   5,12  |        10       |       12      |
 |   3  |     24秒     |   125K  |   8,12  |        12       |       14      |
 |   4  |     25秒     |   175K  |  10     |        14       |       16      |
+| 5 | 26秒 | 295K | 11,6 | 16 | 18 |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/04/27">
+        <TimelineRow>新增5级蔓生法术。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/10/06">
         <TimelineRow>3~4级蔓生法术的升级时间减少。</TimelineRow>
     </TimelineItem>

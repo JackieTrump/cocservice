@@ -79,6 +79,7 @@ const tableExtraInfo = [
 |  11  |   640  |  13.5M  |   7     |             14              |      16       |
 |  12  |   680  |  18.5M  |  10     |             15              |      17       |
 |  13  |   720  |    27M  |  14     |             16              |      18       |
+| 14 | 760 | 31M | 15 | 17 | 19 |
 </UnitTable>
 
 <span id="fn-1" style="scroll-margin-top: 160px">①</span> 如果玩家升级到5级大本营并且解锁了雷电法术，即使玩家没有立即升实验室也可以升级雷电法术。 <a href="#ref-1" title="返回升级数据">↩</a>
@@ -86,6 +87,9 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增14级雷电法术。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增13级雷电法术。</TimelineRow>
         <TimelineRow>12级雷电法术的升级时间减少。</TimelineRow>

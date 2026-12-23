@@ -67,11 +67,15 @@ const tableExtraInfo = [
 |   3  |     90%     |     7秒    |   200k  |    11   |      13       |      15     |
 |   4  |     92%     |     7秒    |   280k  |    14   |      14       |      16     |
 |   5  |     94%     |     7秒    |   320k  |    16   |      15       |      17     |
+| 6 | 96% | 7秒 | 290k | 11 | 16 | 18 |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/04/27">
+        <TimelineRow>新增6级冰障法术。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/06/19">
         <TimelineRow>新法术：冰障法术，14本可解锁，共推出5个等级。</TimelineRow>
     </TimelineItem>

@@ -72,6 +72,9 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/08/31">
+        <TimelineRow>复苏法术新增操作方式：选中法术后，可点击部署栏中阵亡英雄闪烁的图标，精确选择要复活的英雄。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/02/23">
         <TimelineRow>在18本新增5级复苏法术。</TimelineRow>
     </TimelineItem>

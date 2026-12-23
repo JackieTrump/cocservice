@@ -67,12 +67,22 @@ const tableExtraInfo = [
 |   2  |  11000  |   21M  |   12  |       14        |       16      |
 |   3  |  12000  |   22M  |   14  |       15        |       17      |
 |   4  |  13000  |   23M  |   16  |       16        |       18      |
+| 5 | 14000 | 31M | 15 | 17 | 19 |
 
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增5级图腾法术。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/08/31">
+        <TimelineRow>修复图腾被错误按20人口计算的问题，改为1人口，避免过快触发暗黑皇冠或消耗擎天箭矢的部署人口额度。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/04/27">
+        <TimelineRow>图腾不再受到英雄火炬的技能效果影响。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/02/23">
         <TimelineRow>图腾的有效半径由6格改为5格。</TimelineRow>
         <TimelineRow>图腾落地时不能对地方建筑和部队造成伤害了。</TimelineRow>

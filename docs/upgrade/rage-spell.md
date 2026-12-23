@@ -72,6 +72,7 @@ const tableExtraInfo = [
 |   4  |        160%       |          26       |      1M  |     1      |            5           |     7     |
 |   5  |        170%       |          28       |      2M  |     2      |            6           |     8     |
 |   6  |        180%       |          30       |      5M  |     4      |           10           |    12     |
+| 7 | 190% | 32 | 24M | 12,18 | 16 | 18 |
 </UnitTable>
 
 <span id="fn-2" style="scroll-margin-top: 160px">②</span> 伤害增加170%的意思是兵种的伤害是原来的1 + 170% = 2.7倍，其它同理。 <a href="#ref-2" title="返回升级数据">↩</a><br>
@@ -81,6 +82,9 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/04/27">
+        <TimelineRow>新增7级狂暴法术。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>法术的配置时间取消，但新增了捐赠费用。</TimelineRow>
     </TimelineItem>

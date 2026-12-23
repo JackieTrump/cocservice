@@ -75,6 +75,7 @@ const tableExtraInfo = [
 |  10  |              2460              |         1353        |    14M  |    7      |             14              |      16       |
 |  11  |              2747              |         1510.85     |    19M  |   10,12   |             15              |      17       |
 |  12  |              3075              |         1691.25     |    29M  |   15      |             16              |      18       |
+| 13 | 3485 | 1916.75 | 29.5M | 14,12 | 17 | 19 |
 </UnitTable>
 
 <span id="fn-2" style="scroll-margin-top: 160px">②</span> 表格中的总治疗量指的是每个兵都可以享受这么多治疗量。 <a href="#ref-2" title="返回升级数据">↩</a><br>
@@ -83,6 +84,9 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增13级疗伤法术。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增12级疗伤法术。</TimelineRow>
         <TimelineRow>11级疗伤法术的升级时间减少。</TimelineRow>

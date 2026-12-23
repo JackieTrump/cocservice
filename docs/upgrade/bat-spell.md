@@ -89,11 +89,15 @@ const tableExtraInfo = [
 |   6  |         22      |   140K  |   7     |        13       |       15      |
 |   7  |         23      |   220K  |   8,12  |        15       |       17      |
 |   8  |         25      |   300K  |   13    |        16       |       18      |
+| 9 | 29 | 415K | 13 | 17 | 19 |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增9级蝙蝠法术；9级起召唤的蝙蝠等级为2。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增8级蝙蝠法术。</TimelineRow>
         <TimelineRow>7级蝙蝠法术的升级时间和升级费用减少。</TimelineRow>

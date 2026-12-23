@@ -81,11 +81,19 @@ const tableExtraInfo = [
 |   4  |       101      |     9M   |    9,12   |        13       |       15     |
 |   5  |       107      |    13M   |   11,12   |        14       |       16     |
 |   6  |       113      |    19M   |   12,12   |        15       |       17     |
+| 7 | 120 | 19.5M | 11 | 16 | 18 |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/08/31">
+        <TimelineRow>修复召回单位重新部署后卡在城墙内或城墙附近的问题。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/04/27">
+        <TimelineRow>新增7级回溯法术。</TimelineRow>
+        <TimelineRow>回溯法术的目标改为优先选择英雄。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>6级回溯法术的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>

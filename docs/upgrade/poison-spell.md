@@ -71,11 +71,21 @@ const tableExtraInfo = [
 |  10  |    340    |        50%       |         72%       |   175K  |   8     |        14       |       16      |
 |  11  |    360    |        51%       |         73%       |   230K  |   9,16  |        15       |       17      |
 |  12  |    380    |        52%       |         74%       |   350K  |  14,12  |        16       |       18      |
+| 13 | 400 | 53% | 75% | 425K | 13,12 | 17 | 19 |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增13级毒药法术。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/04/27">
+        <TimelineRow>重新对大本营守卫生效，但只造成正常毒药伤害的30%。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/02/23">
+        <TimelineRow>毒药法术可对大本营守卫造成完整伤害；移速和攻速降低效果按通常值的70%生效。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增12级毒药法术。</TimelineRow>
         <TimelineRow>11级毒药法术的升级时间和升级费用减少。</TimelineRow>
