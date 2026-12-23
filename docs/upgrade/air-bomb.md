@@ -28,7 +28,9 @@ canonical: /upgrade/air-bomb
         <UnitImg imgTitle="13级" imgSrc="Air_Bomb13.png" />
         <UnitImg imgTitle="未重新布置" imgSrc="Air_Bomb_unarmed.png" />
     </UnitImgGroup>
+    <p>（14级图片待补充）</p>
 </Panel>
+
 
 <SmallTitle>建筑数量对照表</SmallTitle>
 
@@ -88,11 +90,19 @@ const tableExtraInfo = [
 |  11  |   375   |     5M  |    3      |                     |     16      |
 |  12  |   400   |   9.5M  |    5,12   |                     |     17      |
 |  13  |   425   |   15M   |    9      |                     |     18      |
+| 14 | 450 | 17.5M | 8,12 | | 19 |
+
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增14级空中炸弹。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/04/27">
+        <TimelineRow>18本增加1个空中炸弹的建造名额。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增13级空中炸弹。</TimelineRow>
         <TimelineRow>12级空中炸弹的升级时间和升级费用减少。</TimelineRow>

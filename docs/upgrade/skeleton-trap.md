@@ -39,7 +39,9 @@ canonical: /upgrade/skeleton-trap
         <UnitImg imgTitle="3-4级" imgSrc="Skeleton_Trap3_unarmed.png" />
         <UnitImg imgTitle="5级" imgSrc="Skeleton_Trap5_unarmed.png" />
     </UnitImgGroup>
+    <p>（6级图片待补充）</p>
 </Panel>
+
 
 <SmallTitle>建筑数量对照表</SmallTitle>
 
@@ -90,6 +92,7 @@ const tableExtraInfo = [
 |   3  |    4    |     1    |   400k   |   0, 8  |                    |        9      |
 |   4  |    5    |     1    |     1M   |   0,12  |                    |       10      |
 |   5  |    5    |     2    |    18M   |   7     |                    |       18      |
+| 6 | 6 | 2 | 18M | 9 | | 19 |
 
 </UnitTable>
 </SwitchTabGroup>
@@ -146,6 +149,9 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增6级骷髅陷阱。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增5级骷髅陷阱。</TimelineRow>
     </TimelineItem>
@@ -173,5 +179,8 @@ const tableExtraInfo = [
     <TimelineItem date="2019/04/02">
         <TimelineRow>玩家上线后，所有的陷阱将自动被重新布置，重新布置不再需要花费金币。然而，如果玩家不上线，陷阱就不会被重新布置，所以你仍然可以攻击到陷阱失效的村庄。</TimelineRow>
     </TimelineItem>
-    <TimelineItem :historyBottom="true" />
+        <TimelineItem date="2018/03/05">
+        <TimelineRow>新增4级骷髅陷阱。</TimelineRow>
+    </TimelineItem>
+<TimelineItem :historyBottom="true" />
 </Timeline>

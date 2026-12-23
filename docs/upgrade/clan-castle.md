@@ -31,7 +31,9 @@ canonical: /upgrade/clan-castle
         <UnitImg imgTitle="13级" imgSrc="Clan_Castle13.png" imgHd="Clan_Castle13_hd.png" />
         <UnitImg imgTitle="14级" imgSrc="Clan_Castle14.png" imgHd="Clan_Castle14_hd.png" />
     </UnitImgGroup>
+    <p>（15级图片待补充）</p>
 </Panel>
+
 
 <SmallTitle>建筑数量对照表</SmallTitle>
 
@@ -95,6 +97,8 @@ const tableExtraInfo = [
 |  12  |        50        |          3        |      2<sup id="ref-2" style="scroll-margin-top: 160px"><a href="#fn-2" title="查看脚注">②</a></sup>   | 5600 | 14.5M |   9     |                     |       16     |
 |  13  |        55        |          3        |           2          | 5800 |   19M |  11     |                     |       17     |
 |  14  |        55        |          4        |           2          | 6000 |   28M |  14     |                     |       18     |
+| 15 | 60 | 4 | 2 | 6200 | 31.5M | 16 | | 19 |
+
 </UnitTable>
 
 <span id="fn-1" style="scroll-margin-top: 160px">①</span> 理论上来说，玩家只有升级到3级大本营才能达到10 000的资源储量用来修复城堡，但是如果玩家在2级大本营时遇到夯木节（升级建筑的费用减半）活动，或者购买资源礼包，那么就可以提前解锁城堡。   <a href="#ref-1" title="返回升级数据">↩</a>
@@ -276,6 +280,9 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增15级部落城堡。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增14级部落城堡。</TimelineRow>
         <TimelineRow>13级部落城堡的升级时间和升级费用减少。</TimelineRow>

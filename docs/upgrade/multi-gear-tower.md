@@ -51,7 +51,9 @@ const tableExtraInfoFastAttackMode = tableExtraInfoLongRageMode;
         <UnitImg imgTitle="2级" imgSrc="Multi-Gear_Tower2_LongRange.png" imgHd="Multi-Gear_Tower2_LongRange_hd.png" />
         <UnitImg imgTitle="3级" imgSrc="Multi-Gear_Tower3_LongRange.png" imgHd="Multi-Gear_Tower3_LongRange_hd.png" />
     </UnitImgGroup>
+    <p>（4级图片待补充）</p>
 </Panel>
+
 
 <SmallTitle>各大本等级的复合机械塔数量</SmallTitle>
 
@@ -89,8 +91,8 @@ const tableExtraInfoFastAttackMode = tableExtraInfoLongRageMode;
 |   1  |   350   |   350   |  4000  |    17M  |  10     |                     |        17      |
 |   2  |   370   |   370   |  4200  |    18M  |  10,18  |                     |        17      |
 |   3  |   390   |   390   |  4350  |    28M  |  14     |                     |        18      |
-| ⚡1  |   400   |   400   |  4350  |   12M  |     6   |                     |        18      |
-| ⚡2  |   400   |   400   |  4500  |   10M  |     7   |                     |        18      |
+| 4 | 430 | 430 | 4700 | 30M | 14,12 | | 19 |
+
 </UnitTable>
 </SwitchTabGroup>
 
@@ -107,6 +109,7 @@ const tableExtraInfoFastAttackMode = tableExtraInfoLongRageMode;
         <UnitImg imgTitle="2级" imgSrc="Multi-Gear_Tower2_FastAttack.png" imgHd="Multi-Gear_Tower2_FastAttack_hd.png" />
         <UnitImg imgTitle="3级" imgSrc="Multi-Gear_Tower3_FastAttack.png" imgHd="Multi-Gear_Tower3_FastAttack_hd.png" />
     </UnitImgGroup>
+    <p>（4级图片待补充）</p>
 </Panel>
 
 <SmallTitle>各大本等级的复合机械塔数量</SmallTitle>
@@ -146,8 +149,8 @@ const tableExtraInfoFastAttackMode = tableExtraInfoLongRageMode;
 |   1  |     540     |   155   |  4000  |    17M  |  10     |                     |        17      |
 |   2  |     574     |   165   |  4200  |    18M  |  10,18  |                     |        17      |
 |   3  |     588     |   169   |  4350  |    28M  |  14      |                     |        18      |
-| ⚡1  |     600     |   172   |  4350  |   12M  |   6     |                     |        18      |
-| ⚡2  |     600     |   172   |  4500  |   10M  |   7     |                     |        18      |
+| 4 | 770 | 184 | 4700 | 30M | 14,12 | | 19 |
+
 </UnitTable>
 </SwitchTabGroup>
 
@@ -155,6 +158,12 @@ const tableExtraInfoFastAttackMode = tableExtraInfoLongRageMode;
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增4级复合机械塔。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/02/23">
+        <TimelineRow>复合防御塔快速攻击模式的每秒伤害显示调整。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/01/28">
         <TimelineRow>所有等级复合机械塔在远程攻击模式下的伤害提升，在快速攻击模式下的伤害降低。</TimelineRow>
     </TimelineItem>

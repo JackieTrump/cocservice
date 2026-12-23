@@ -30,7 +30,9 @@ canonical: /upgrade/spring-trap
         <UnitImg imgTitle="3-6级" imgSrc="Spring_Trap3_unarmed.png" />
         <UnitImg imgTitle="7-13级" imgSrc="Spring_Trap7_unarmed.png" />
     </UnitImgGroup>
+    <p>（14级图片待补充）</p>
 </Panel>
+
 
 <SmallTitle>建筑数量对照表</SmallTitle>
 
@@ -105,12 +107,16 @@ const tableExtraInfo = [
 |  11  |            18          |        1200        |     6M  |     4,12   |                    |      16     |
 |  12  |            18          |        1300        |    13M  |     9,12   |                    |      17     |
 |  13  |            18          |        1400        |    16M  |     11     |                    |      18     |
+| 14 | 18 | 1500 | 17M | 8 | | 19 |
 
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增14级隐形弹簧。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增13级隐形弹簧。</TimelineRow>
     </TimelineItem>

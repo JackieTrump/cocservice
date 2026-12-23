@@ -29,7 +29,9 @@ canonical: /upgrade/dark-elixir-storage
         <UnitImg imgTitle="12级" imgSrc="Dark_Elixir_Storage12.png" />
         <UnitImg imgTitle="13级" imgSrc="Dark_Elixir_Storage13.png" />
     </UnitImgGroup>
+    <p>（14级图片待补充）</p>
 </Panel>
+
 
 <SmallTitle>建筑数量对照表</SmallTitle>
 
@@ -96,11 +98,16 @@ const tableExtraInfo = [
 |  11  |  390k   |  4500 |     10M  |   5     |                      |        16       |
 |  12  |  420k   |  4700 |     16M  |   9     |                      |        17       |
 |  13  |  450k   |  4800 |     25M  |  13     |                      |        18       |
+| 14 | 480k | 4900 | 24M | 13 | | 19 |
+
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增14级暗黑重油罐。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增13级暗黑重油罐。</TimelineRow>
         <TimelineRow>12级暗黑重油罐的升级时间减少。</TimelineRow>

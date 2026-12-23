@@ -36,7 +36,9 @@ canonical: /upgrade/spell-factory
         <UnitImg imgTitle="7级" imgSrc="Spell_Factory7_Active.png" />
         <UnitImg imgTitle="8级" imgSrc="Spell_Factory8_Active.png" />
     </UnitImgGroup>
+    <p>（9~10级图片待补充）</p>
 </Panel>
+
 
 <SmallTitle>建筑数量对照表</SmallTitle>
 
@@ -87,11 +89,20 @@ const tableExtraInfo = [
 |   6  |        10        |   840  |  3.5M   |   5     |                     |      11       |<a href="/upgrade/invisibility-spell">隐形法术</a>|
 |   7  |        10        |   960  |    9M   |   7     |                     |      13       |<a href="/upgrade/recall-spell">回溯法术</a>|
 |   8  |        10        |  1080  |   14M   |   8     |                     |      15       |<a href="/upgrade/revive-spell">复苏法术</a>|
+| 9 | 10 | 1150 | 16M | 9 | | 16 |<a href="/upgrade/totem-spell">图腾法术</a>|
+| 10 | 10 | 1220 | 18.5M | 10,12 | | 17 |<a href="/upgrade/heroic-spell">英勇法术</a>|
+
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增10级法术工厂。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2025/11/17">
+        <TimelineRow>16本新增9级法术工厂。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/03/24">
         <TimelineRow>1~5、7~8级法术工厂的升级时间减少。</TimelineRow>
         <TimelineRow>8级法术工厂的升级费用降低。</TimelineRow>

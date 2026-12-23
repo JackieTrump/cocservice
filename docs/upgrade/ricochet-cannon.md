@@ -23,7 +23,9 @@ canonical: /upgrade/ricochet-cannon
         <UnitImg imgTitle="3级" imgSrc="Ricochet_Cannon3.png" />
         <UnitImg imgTitle="4级" imgSrc="Ricochet_Cannon4.png" />
     </UnitImgGroup>
+    <p>（5级图片待补充）</p>
 </Panel>
+
 
 <SmallTitle>建筑数量对照表</SmallTitle>
 
@@ -85,13 +87,16 @@ const tableExtraInfo = [
 |   2  |   390   |  312    |         218.4          |  5700  |    13M  |   8     |                     |       16       |
 |   3  |   405   |  324    |         226.8          |  6000  |  17.5M  |  10,18  |                     |       17       |
 |   4  |   412   |  329.6  |         230.72         |  6100  |  26.5M  |  13,12  |                     |       18       |
-| ⚡1  |   420  |   336   |         235.2          |  6100  |  12M   |     6    |                     |       18       |
-| ⚡2  |   420  |   336   |         235.2          |  6250  |   10M  |     7    |                     |       18       |
+| 5 | 440 | 352 | 246.4 | 6500 | 28M | 14 | | 19 |
+
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增5级跳弹加农炮。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/01/28">
         <TimelineRow>跳弹加农炮第二个目标受到的伤害由100%降低到70%.</TimelineRow>
         <TimelineRow>跳弹加农炮的最远弹射距离由4.5格减少到3.5格。</TimelineRow>

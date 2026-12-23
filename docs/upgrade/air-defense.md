@@ -35,7 +35,9 @@ canonical: /upgrade/air-defense
         <UnitImg imgTitle="15级" imgSrc="Air_Defense15.png" />
         <UnitImg imgTitle="16级" imgSrc="Air_Defense16.png" />
     </UnitImgGroup>
+    <p>（17级图片待补充）</p>
 </Panel>
+
 
 <SmallTitle>建筑数量对照表</SmallTitle>
 
@@ -98,13 +100,16 @@ const tableExtraInfo = [
 |  14  |   600   |   600   |  1850  |    9M   |   6,12    |                     |       16       |
 |  15  |   650   |   650   |  1950  |   15M   |   9,12    |                     |       17       |
 |  16  |   700   |   700   |  2000  |   26M   |   13,6    |                     |       18       |
-| ⚡1  |   720   |   720   |  2000  |    6M   |  2,18    |                     |       18       |
-| ⚡2  |   740   |   740   |  2000  |    3M   |   4,6    |                     |       18       |
+| 17 | 790 | 790 | 2150 | 28.5M | 14 | | 19 |
+
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增17级防空火箭。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增16级防空火箭。</TimelineRow>
         <TimelineRow>15级防空火箭的升级时间和升级费用减少。</TimelineRow>

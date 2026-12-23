@@ -36,7 +36,9 @@ canonical: /upgrade/hidden-tesla
         <UnitImg imgTitle="16级" imgSrc="Hidden_Tesla16.png" />
         <UnitImg imgTitle="17级" imgSrc="Hidden_Tesla17.png" />
     </UnitImgGroup>
+    <p>（18级图片待补充）</p>
 </Panel>
+
 
 <SmallTitle>建筑数量对照表</SmallTitle>
 
@@ -101,12 +103,19 @@ const tableExtraInfo = [
 |  15  |   170   |  102    |  1550  |  8.2M   |   5       |                     |       16       |
 |  16  |   180   |  108    |  1650  |   15M   |   9       |                     |       17       |
 |  17  |   190   |  114    |  1750  |   25M   |  13       |                     |       18       |
+| 18 | 210 | 126 | 1950 | 27.5M | 14 | | 19 |
 
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增18级特斯拉电磁塔。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/04/27">
+        <TimelineRow>为17级特斯拉电磁塔新增两级超级充能。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/02/23">
         <TimelineRow>在18本添加了17级特斯拉电磁塔。</TimelineRow>
         <TimelineRow>移除了特斯拉电磁塔的充能等级。</TimelineRow>

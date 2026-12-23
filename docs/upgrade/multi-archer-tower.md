@@ -23,7 +23,9 @@ canonical: /upgrade/multi-archer-tower
         <UnitImg imgTitle="3级" imgSrc="Multi-Archer_Tower3.png" />
         <UnitImg imgTitle="4级" imgSrc="Multi-Archer_Tower4.png" />
     </UnitImgGroup>
+    <p>（5级图片待补充）</p>
 </Panel>
+
 
 <SmallTitle>建筑数量对照表</SmallTitle>
 
@@ -83,13 +85,16 @@ const tableExtraInfo = [
 |   2  |          130         |          78          |  5200  |    13M  |   8     |                    |       16       |
 |   3  |          140         |          84          |  5400  |  17.5M  |  10,18  |                    |       17       |
 |   4  |          146         |          87.6        |  5500  |    27M  |  14    |                    |       18       |
-| ⚡1  |          151         |         90.3         |  5500  |   12M  |      6   |                    |       18       |
-| ⚡2  |          151         |         90.3         |  5600  |   10M  |      7   |                    |       18       |
+| 5 | 136 | 82 | 5900 | 29M | 14,12 | | 19 |
+
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增5级多人箭塔。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/01/28">
         <TimelineRow>多人箭塔的攻速由0.5秒/次 降低到0.6秒/次。</TimelineRow>
     </TimelineItem>
@@ -117,3 +122,5 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>
+
+

@@ -37,7 +37,9 @@ canonical: /upgrade/elixir-storage
         <UnitImg imgTitle="18级" imgSrc="Elixir_Storage18.png" />
         <UnitImg imgTitle="19级" imgSrc="Elixir_Storage19.png" />
     </UnitImgGroup>
+    <p>（20级图片待补充）</p>
 </Panel>
+
 
 <SmallTitle>建筑数量对照表</SmallTitle>
 
@@ -110,11 +112,16 @@ const tableExtraInfo = [
 |  17  |   5.5M  |  4050 |   5.5M   |  5          |                      |        16       |
 |  18  |     6M  |  4200 |    10M   |  7          |                      |        17       |
 |  19  |   6.5M  |  4300 |    18M   |  12,12      |                      |        18       |
+| 20 | 7M | 4400 | 18M | 11 | | 19 |
+
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增20级圣水瓶。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增19级圣水瓶。</TimelineRow>
         <TimelineRow>18级圣水瓶的升级时间减少。</TimelineRow>

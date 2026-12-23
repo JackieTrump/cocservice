@@ -38,7 +38,9 @@ canonical: /upgrade/walls
         <UnitImg imgTitle="18级" imgSrc="Wall18.png" />
         <UnitImg imgTitle="19级" imgSrc="Wall19.png" />
     </UnitImgGroup>
+    <p>（20级图片待补充）</p>
 </Panel>
+
 
 <SmallTitle>建筑数量对照表</SmallTitle>
 
@@ -103,6 +105,8 @@ const tableExtraInfo = [
 |  17  | 12000 |    5M   |     5M   |          5         |       16        |
 |  18  | 13000 |    7M   |     7M   |          7         |       17        |
 |  19  | 14000 |   10M   |    10M   |         10         |       18        |
+| 20 | 15000 | 10M | 10M | 10 | 19 |
+
 </UnitTable>
 
 注：升级城墙时，金币、圣水、戒指任选其一即可。
@@ -110,6 +114,15 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增20级城墙。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/06/16">
+        <TimelineRow>开放十八本剩余城墙升至19级。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/04/27">
+        <TimelineRow>再开放75块城墙升至19级，总数达到275块。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/02/23">
         <TimelineRow>18本新解锁75块19级城墙（共200块）。</TimelineRow>
     </TimelineItem>
@@ -196,3 +209,4 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>
+

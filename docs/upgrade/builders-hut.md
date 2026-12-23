@@ -34,7 +34,9 @@ canonical: /upgrade/builders-hut
         <UnitImg imgTitle="6级" imgSrc="Builders_Hut6_Active.png" />
         <UnitImg imgTitle="7级" imgSrc="Builders_Hut7_Active.png" />
     </UnitImgGroup>
+    <p>（8~9级图片待补充）</p>
 </Panel>
+
 
 <SmallTitle>建筑数量对照表</SmallTitle>
 
@@ -105,8 +107,9 @@ const tableExtraInfo = [
 |   5  |   135   |    54   |      80     |        60           |  1800 |     7M  |   5     |                    |      15       |
 |   6  |   150   |    60   |      85     |        63.75        |  1900 |     8M  |   5,12  |                    |      16       |
 |   7  |   165   |    66   |      90     |        67.5         |  2000 |  15.5M  |   9,12  |                    |      17       |
-| ⚡1  |   172   |   68.8  |      90     |        67.5         |  2000 |    10M  |   4     |                    |      17       |
-| ⚡2  |   172   |   68.8  |      90     |        67.5         |  2050 |     5M  |   6     |                    |      17       |
+| 8 | 180 | 72 | 95 | 71.25 | 2100 | 20M | 11 | | 18 |
+| 9 | 195 | 78 | 100 | 75 | 2200 | 26M | 14 | | 19 |
+
 </UnitTable>
 
 <SmallTitle>新建费用</SmallTitle>
@@ -125,6 +128,15 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增9级建筑工人小屋。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/08/31">
+        <TimelineRow>建筑工人小屋新增2个蓄能等级。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/06/16">
+        <TimelineRow>新增8级建筑工人小屋，移除7级蓄能。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/01/28">
         <TimelineRow>建筑工人的移动速度由3.5格/秒 降低到2.5格/秒。</TimelineRow>
     </TimelineItem>

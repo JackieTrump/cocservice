@@ -72,7 +72,9 @@ canonical: /upgrade/x-bow
         <UnitImg imgTitle="11级" imgSrc="X-Bow11_Air_Depleted.png" />
         <UnitImg imgTitle="12级" imgSrc="X-Bow12_Air_Depleted.png" />
     </UnitImgGroup>
+    <p>（13~14级图片待补充）</p>
 </Panel>
+
 
 <SmallTitle>建筑数量对照表</SmallTitle>
 
@@ -140,13 +142,26 @@ const tableExtraInfo = [
 |  10  |   205   |  26.24  |  4400  |  9.5M   |    5,12   |                     |       15       |
 |  11  |   225   |  28.8   |  4600  |   10M   |    6      |                     |       16       |
 |  12  |   235   |  30.08  |  4800  |   16M   |   10,12   |                     |       17       |
-| ⚡1  |   245   |  31.36  |  4800  |   10M   |    4,12   |                     |       17       |
-| ⚡2  |   245   |  31.36  |  4900  | 6.25M   |    6,12   |                     |       17       |
+| 13 | 245 | 31.36 | 5000 | 18.5M | 10 | | 18 |
+| 14 | 270 | 34.56 | 5450 | 28M | 14 | | 19 |
+
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增14级十字连弩。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/06/16">
+        <TimelineRow>十字连弩新增2个蓄能等级。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/04/27">
+        <TimelineRow>新增13级十字连弩，移除12级蓄能；4级、5级、6级、7级、12级十字连弩的升级时间减少。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/02/23">
+        <TimelineRow>调整全部蓄能等级的升级时间和升级费用。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>12级 X 连弩的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>

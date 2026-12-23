@@ -23,7 +23,9 @@ canonical: /upgrade/flame-flinger
         <UnitImg imgTitle="4级" imgSrc="Flame_Flinger4.png" />
         <UnitImg imgTitle="5级" imgSrc="Flame_Flinger5.png" />
     </UnitImgGroup>
+    <p>（6级图片待补充）</p>
 </Panel>
+
 
 <SmallTitle>重要说明</SmallTitle>
 
@@ -89,6 +91,8 @@ const tableExtraInfo = [
 |   3  |   151   |   825   |             105             |          111.76秒        |  1900  |    8M  |     4     |        10       |       14      |
 |   4  |   165   |   900   |             120             |          117.64秒        |  2000  |   10M  |     7     |        11       |       14      |
 |   5  |   179   |   975   |             130             |          123.52秒        |  2100  |   18M  |    12     |        14       |       16      |
+| 6 | 210 | 375 | 145 | 129.41秒 | 2200 | 31M | 15 | 17 | 19 |
+
 </UnitTable>
 
 <span id="fn-4" style="scroll-margin-top: 160px">④</span> 攻城烈焰车发射出的熔岩伤害类似于 [毒药法术](/upgrade/poison-spell)，也就是前期伤害低，兵种或建筑待在熔岩里的时间越长瞬时伤害越高。 <a href="#ref-4" title="返回升级数据">↩</a><br>
@@ -97,6 +101,12 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19本版本新增6级攻城烈焰车。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/04/27">
+        <TimelineRow>攻城机器开始受到小火灵留下的火焰伤害；不再受到14~16本大本营毒药、生命宝石效果及守护者学徒光环的影响。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>攻城机器的建造时间被取消。</TimelineRow>
     </TimelineItem>
