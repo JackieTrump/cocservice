@@ -25,6 +25,7 @@ canonical: /upgrade/goblin
         <UnitImg imgTitle="8级" imgSrc="Goblin8.png" />
         <UnitImg imgTitle="9级" imgSrc="Goblin9.png" />
     </UnitImgGroup>
+    <p>（10~11级图片待补充）</p>
 </Panel>
 
 <SmallTitle>重要说明</SmallTitle>
@@ -81,11 +82,20 @@ const tableExtraInfo = [
 |   7  |    52   |    52   |        104         |  105   |   2.2M  |    1,12   |        8        |    10    |
 |   8  |    62   |    62   |        124         |  126   |   3.7M  |    2, 6   |       10        |    12    |
 |   9  |    72   |    72   |        144         |  146   |     8M  |    5      |       13        |    15    |
+| 10 | 82 | 82 | 164 | 166 | 15M | 8,12 | 16 | 18 |
+| 11 | 92 | 92 | 184 | 186 | 22M | 10,12 | 17 | 19 |
+
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+<TimelineItem date="2026/11/16">
+    <TimelineRow>19本版本新增11级哥布林。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2026/04/27">
+    <TimelineRow>新增10级哥布林。</TimelineRow>
+</TimelineItem>
     <TimelineItem date="2025/10/06">
         <TimelineRow>8~9级哥布林的升级时间减少。</TimelineRow>
     </TimelineItem>

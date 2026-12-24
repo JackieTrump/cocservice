@@ -75,14 +75,16 @@ canonical: /upgrade/ice-hound
 
 |     等级    | 每秒伤害 | 每次伤害 |死亡后<br>冰冻时间|死亡后分裂的迷你寒冰<br>猎犬数量 （进攻/防守）| 生命值 |所需<br>大本等级|
 |     ---     |   ----  |   ----  |       ----      |                   ----                  |  ---- |      ----     |
-|1<sup id="ref-2" style="scroll-margin-top: 160px"><a href="#fn-2" title="查看脚注">②</a></sup>|     2   |     4   |      3.75秒    |                  6 / 6                  |  7500 |        7      |
-|2<sup><a href="#fn-2" title="查看脚注">②</a></sup>|     4   |     8   |      3.75秒    |                  7 / 7                  |  8000 |        9      |
-|3<sup><a href="#fn-2" title="查看脚注">②</a></sup>|     6   |    12   |      3.75秒    |                  8 / 8                  |  8500 |       10      |
-|4<sup><a href="#fn-2" title="查看脚注">②</a></sup>|     8   |    16   |      3.75秒    |                  9 / 9                  |  9000 |       11      |
-|      5      |    10   |    20   |      3.75秒    |                 10 / 10                 |  9500 |       12      |
-|      6      |    15   |    30   |      4.25秒    |                 12 / 11                 | 10000 |       13      |
-|      7      |    20   |    40   |      4.75秒    |                 14 / 12                 | 10500 |       16      |
-|      8      |    25   |    50   |      5.25秒    |                 16 / 13                 | 11500 |       18      |
+| 1<sup id="ref-2" style="scroll-margin-top: 160px"><a href="#fn-2" title="查看脚注">②</a></sup> | 2 | 4 | 3.75秒 | 6 / 6 | 7500 | 7 |
+| 2<sup><a href="#fn-2" title="查看脚注">②</a></sup> | 4 | 8 | 3.75秒 | 7 / 7 | 8000 | 9 |
+| 3<sup><a href="#fn-2" title="查看脚注">②</a></sup> | 6 | 12 | 3.75秒 | 8 / 8 | 8500 | 10 |
+| 4<sup><a href="#fn-2" title="查看脚注">②</a></sup> | 8 | 16 | 3.75秒 | 9 / 9 | 9000 | 11 |
+| 5 | 10 | 20 | 3.75秒 | 10 / 10 | 9500 | 12 |
+| 6 | 15 | 30 | 4.25秒 | 12 / 11 | 10000 | 13 |
+| 7 | 20 | 40 | 4.75秒 | 14 / 12 | 10500 | 16 |
+| 8 | 25 | 50 | 5.25秒 | 16 / 13 | 11500 | 18 |
+| 9 | 30 | 60 | 5.75秒 | 18 / 14 | 12500 | 19 |
+
 </UnitTable>
 
 <span id="fn-2" style="scroll-margin-top: 160px">②</span> 1 - 4级寒冰猎犬只在 [奖章活动](/p/7015) 中出现，不能通过常规方式得到。 <a href="#ref-2" title="返回升级数据">↩</a>
@@ -90,6 +92,9 @@ canonical: /upgrade/ice-hound
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+<TimelineItem date="2026/11/16">
+    <TimelineRow>19本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
+</TimelineItem>
     <TimelineItem date="2026/02/23">
         <TimelineRow>在18本新增8级熔岩猎犬，超级部队的等级也相应更新。</TimelineRow>
     </TimelineItem>

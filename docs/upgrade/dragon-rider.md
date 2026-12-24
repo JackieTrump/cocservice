@@ -22,6 +22,7 @@ canonical: /upgrade/dragon-rider
         <UnitImg imgTitle="5级" imgSrc="Dragon_Rider5.png" />
         <UnitImg imgTitle="6级" imgSrc="Dragon_Rider6.png" imgHd="Dragon_Rider6_hd.png" />
     </UnitImgGroup>
+    <p>（7级图片待补充）</p>
 </Panel>
 
 <SmallTitle>属性</SmallTitle>
@@ -65,18 +66,29 @@ const tableExtraInfo = [
 
 | 等级 |  每秒伤害 | 每次伤害 | 死亡伤害 | 生命值 | 升级花费| 升级时间 |所需实验室<br>等级|所需<br>大本等级|
 | ---- |   ----   |   ----  |   ----   |  ---- |   ----  |   ----  |       ----      |     ----      |
-|   1  |    340   |    408  |    700   |  4100 |      \  |   \     |         1       |      13       |
-|   2  |    370   |    444  |    800   |  4400 |   7.5M  |   6     |        11       |      13       |
-|   3  |    400   |    480  |    900   |  4700 |    12M  |   8     |        12       |      14       |
-|   4  |    430   |    516  |   1000   |  5100 |  14.5M  |   9     |        14       |      16       |
-|   5  |    470   |    564  |   1100   |  5600 |   19M  |  10,6   |        15       |      17       |
-|   6  |    520   |    624  |   1200   |  6200 |  29.5M  |  15,12  |        16       |      18       |
+| 1 | 340 | 408 | 700 | 4100 | \ | \ | 1 | 13 |
+| 2 | 370 | 444 | 800 | 4400 | 7M | 5,12 | 11 | 13 |
+| 3 | 400 | 480 | 900 | 4700 | 11M | 7,12 | 12 | 14 |
+| 4 | 430 | 516 | 1000 | 5100 | 13.5M | 8,12 | 14 | 16 |
+| 5 | 470 | 564 | 1100 | 5600 | 17.5M | 9,12 | 15 | 17 |
+| 6 | 490 | 588 | 1200 | 5900 | 21M | 11,12 | 16 | 18 |
+| 7 | 510 | 612 | 1300 | 6200 | 28.5M | 12,12 | 17 | 19 |
+
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
-    <TimelineItem date="2025/11/17">
+<TimelineItem date="2026/11/16">
+    <TimelineRow>19本版本新增7级龙骑士。</TimelineRow>
+</TimelineItem>
+    <TimelineItem date="2026/07/14">
+    <TimelineRow>6 级龙骑士生命值由 6000 降至 5900，每秒伤害由 510 降至 490。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2026/05/26">
+    <TimelineRow>6 级龙骑士生命值由 6200 降至 6000，每秒伤害由 520 降至 510。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增6级龙骑士。</TimelineRow>
         <TimelineRow>5级龙骑士的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>

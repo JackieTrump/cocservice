@@ -27,6 +27,7 @@ canonical: /upgrade/druid
         <UnitImg imgTitle="3-4级" imgSrc="Druid3.png" />
         <UnitImg imgTitle="5级" imgSrc="Druid5.png" imgHd="Druid5_hd.png" />
     </UnitImgGroup>
+    <p>（6~7级图片待补充）</p>
 </Panel>
 
 <SmallTitle>重要说明</SmallTitle>
@@ -84,11 +85,14 @@ const tableExtraInfo = [
 
 | 等级 | 每秒治疗量 | 每次治疗量 | 生命值 | 升级花费| 升级时间 |所需<br>实验室等级|所需<br>大本等级|
 |  --- |    ---    |    ---    |  ---- |  ----   |  ---    |       ----      |      ----     |
-|   1  |     80    |     80    |  1300 |    \    |   \     |         1       |       14      |
-|   2  |     85    |     85    |  1400 |   125K  |   9     |        12       |       14      |
-|   3  |     90    |     90    |  1500 |   175K  |   9,12  |        13       |       15      |
-|   4  |     95    |     95    |  1600 | 187.5K  |  11     |        14       |       16      |
-|   5  |    100    |    100    |  1700 |   300K  |  12     |        15       |       17      |
+| 1 | 80 | 80 | 1300 | \ | \ | 1 | 14 |
+| 2 | 85 | 85 | 1400 | 110K | 7 | 12 | 14 |
+| 3 | 90 | 90 | 1500 | 130K | 7,12 | 13 | 15 |
+| 4 | 95 | 95 | 1600 | 150K | 8 | 14 | 16 |
+| 5 | 105 | 105 | 1700 | 215K | 8,12 | 15 | 17 |
+| 6 | 115 | 115 | 1850 | 340K | 12,12 | 16 | 18 |
+| 7 | 125 | 125 | 2000 | 415K | 13 | 17 | 19 |
+
 </UnitTable>
 </SwitchTabGroup>
 
@@ -105,6 +109,7 @@ const tableExtraInfo = [
         <UnitImg imgTitle="3-4级" imgSrc="Bear3.png" />
         <UnitImg imgTitle="5级" imgSrc="Bear5.png" imgHd="Bear5_hd.png" />
     </UnitImgGroup>
+    <p>（6~7级图片待补充）</p>
 </Panel>
 
 <SmallTitle>重要说明</SmallTitle>
@@ -142,11 +147,13 @@ const tableExtraInfo = [
 
 | 等级 | 每秒伤害 | 每次伤害 | 生命值 |
 |  --- |   ---   |   ---   |  ----  |
-|   1  |   150   |   150   |  1900  |
-|   2  |   160   |   160   |  2000  |
-|   3  |   170   |   170   |  2100  |
-|   4  |   185   |   185   |  2300  |
-|   5  |   205   |   205   |  2500  |
+| 1 | 150 | 150 | 1900 |
+| 2 | 160 | 160 | 2000 |
+| 3 | 170 | 170 | 2100 |
+| 4 | 185 | 185 | 2300 |
+| 5 | 205 | 205 | 2500 |
+| 6 | 225 | 225 | 2750 |
+| 7 | 245 | 245 | 3000 |
 </UnitTable>
 </SwitchTabGroup>
 
@@ -154,6 +161,15 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+<TimelineItem date="2026/11/16">
+    <TimelineRow>19本版本新增7级德鲁伊。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2026/07/14">
+    <TimelineRow>调整5至6级的每秒治疗量： 5级： 100 → 105 6级： 105 → 115</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2026/04/27">
+    <TimelineRow>新增6级德鲁伊。</TimelineRow>
+</TimelineItem>
     <TimelineItem date="2026/01/12">
         <TimelineRow>德鲁伊在人类形态下最多可存活的时间由25秒增加至30秒。</TimelineRow>
         <TimelineRow>所有等级德鲁伊在人类形态下的治疗量增加。</TimelineRow>

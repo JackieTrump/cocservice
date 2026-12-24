@@ -30,6 +30,7 @@ canonical: /upgrade/meteor-golem
         <UnitImg imgTitle="2级" imgSrc="Meteor_Golem2.png" />
         <UnitImg imgTitle="3级" imgSrc="Meteor_Golem3.png" />
     </UnitImgGroup>
+    <p>（4级图片待补充）</p>
 </Panel>
 
 <SmallTitle>重要说明</SmallTitle>
@@ -84,9 +85,11 @@ const tableExtraInfo = [
 
 | 等级 | 投掷伤害 | 生命值 | 升级花费 | 升级时间 | 所需实验室等级 | 所需大本等级 |
 | ---- | -------- | ------ | -------- | -------- | -------------- | ------------ |
-| 1    | 450      | 13000  | \        | \        | 1              | 17           |
-| 2    | 500      | 14500  | 28M      | 14       | 15             | 17           |
-| 3    | 550      | 16000  | 30M      | 16       | 16             | 18           |
+| 1 | 480 | 15300 | \ | \ | 1 | 17 |
+| 2 | 530 | 16900 | 20M | 10 | 15 | 17 |
+| 3 | 580 | 18500 | 22M | 11,12 | 16 | 18 |
+| 4 | 630 | 20000 | 28M | 12,12 | 17 | 19 |
+
 </UnitTable>
 </SwitchTabGroup>
 
@@ -103,6 +106,7 @@ const tableExtraInfo = [
         <UnitImg imgTitle="2级" imgSrc="Meteormite2.png" />
         <UnitImg imgTitle="3级" imgSrc="Meteormite3.png" />
     </UnitImgGroup>
+    <p>（4级图片待补充）</p>
 </Panel>
 
 <SmallTitle>属性</SmallTitle>
@@ -125,16 +129,32 @@ const tableExtraInfo = [
 
 | 等级 | 每秒伤害 | 每次伤害 | 生命值 |
 | ---- | -------- | -------- | ------ |
-| 1    | 180      | 270      | 6500   |
-| 2    | 200      | 300      | 7250   |
-| 3    | 220      | 330      | 8000   |
+| 1 | 190 | 285 | 7650 |
+| 2 | 210 | 315 | 8450 |
+| 3 | 230 | 345 | 9250 |
+| 4 | 250 | 375 | 10000 |
 </UnitTable>
 </SwitchTabGroup>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
-    <TimelineItem date="2026/01/28">
+<TimelineItem date="2026/11/16">
+    <TimelineRow>19本版本新增4级陨石戈仑。</TimelineRow>
+</TimelineItem>
+    <TimelineItem date="2026/10/17">
+    <TimelineRow>官方预告：陨石戈仑及其召唤物的生命值提高。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2026/08/31">
+    <TimelineRow>修复陨石戈仑在分裂、被投掷或合体时丢失愤怒法术效果及目标的问题。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2026/07/14">
+    <TimelineRow>生命值调整：1级13,000→14,500，2级14,500→16,000，3级16,000→17,500；伤害调整：1级450→480，2级500→530，3级550→580；小陨石戈仑 1–3 级每秒伤害分别由 180、200、220 提高至 190、210、230。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2026/07/13">
+    <TimelineRow>7 月 13—14 日的部队狂欢活动中，多人对战和复仇战加入 60 个临时版本的陨石戈仑及小陨石戈仑。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2026/01/28">
         <TimelineRow>所有等级陨石戈仑和小陨石戈仑的生命值和伤害降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/01/12">

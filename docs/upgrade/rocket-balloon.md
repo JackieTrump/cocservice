@@ -55,14 +55,17 @@ canonical: /upgrade/rocket-balloon
 
 |      等级     |  每秒伤害  | 每次伤害 | 死亡伤害 | 生命值 |所需大本等级|
 |      ---      |    ----   |  ----   |    ----  |  ----  |    ----   |
-| 5<sup id="ref-1" style="scroll-margin-top: 160px"><a href="#fn-1" title="查看脚注">①</a></sup> |    170    |   510   |    300   |   390  |      8    |
-| 6<sup><a href="#fn-1" title="查看脚注">①</a></sup> |    220    |   660   |    400   |   545  |      9    |
-| 7<sup><a href="#fn-1" title="查看脚注">①</a></sup> |    260    |   780   |    500   |   690  |     11    |
-|       8       |    270    |   810   |    580   |   840  |     12    |
-|       9       |    280    |   840   |    620   |   940  |     13    |
-|      10       |    285    |   855   |    650   |  1040  |     14    |
-|      11       |    290    |   870   |    700   |  1140  |     16    |
-|      12       |    304    |   912   |    730   |  1240  |     17    |
+| 5<sup id="ref-1" style="scroll-margin-top: 160px"><a href="#fn-1" title="查看脚注">①</a></sup> | 170 | 510 | 300 | 390 | 8 |
+| 6<sup><a href="#fn-1" title="查看脚注">①</a></sup> | 220 | 660 | 400 | 545 | 9 |
+| 7<sup><a href="#fn-1" title="查看脚注">①</a></sup> | 260 | 780 | 500 | 690 | 11 |
+| 8 | 270 | 810 | 580 | 840 | 12 |
+| 9 | 280 | 840 | 620 | 940 | 13 |
+| 10 | 285 | 855 | 650 | 1040 | 14 |
+| 11 | 290 | 870 | 700 | 1140 | 16 |
+| 12 | 304 | 912 | 730 | 1240 | 17 |
+| 13 | 326 | 978 | 760 | 1360 | 18 |
+| 14 | 350 | 1050 | 790 | 1500 | 19 |
+
 </UnitTable>
 
 <span id="fn-1" style="scroll-margin-top: 160px">①</span> 5 - 7级火箭气球兵只在 [奖章活动](/p/7015) 中出现，不能通过常规方式得到。 <a href="#ref-1" title="返回升级数据">↩</a>
@@ -70,6 +73,12 @@ canonical: /upgrade/rocket-balloon
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+<TimelineItem date="2026/11/16">
+    <TimelineRow>19本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2026/04/27">
+    <TimelineRow>气球兵新增13级，对应的火箭气球兵开放13级。</TimelineRow>
+</TimelineItem>
     <TimelineItem date="2025/06/16">
         <TimelineRow>在17本新增12级气球兵，超级部队的等级也相应更新。</TimelineRow>
     </TimelineItem>

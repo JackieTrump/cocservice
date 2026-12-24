@@ -21,6 +21,7 @@ canonical: /upgrade/electro-titan
         <UnitImg imgTitle="4级" imgSrc="Electro_Titan4.png" />
         <UnitImg imgTitle="5级" imgSrc="Electro_Titan5.png" imgHd="Electro_Titan5.png" />
     </UnitImgGroup>
+    <p>（6级图片待补充）</p>
 </Panel>
 
 <SmallTitle>重要说明</SmallTitle>
@@ -80,16 +81,21 @@ const tableExtraInfo = [
 
 | 等级 |普攻伤害<br>（每秒/每次）|光环伤害<br>（每秒/每次）| 生命值 | 升级花费 |  升级时间 |所需实验室<br>等级|所需<br>大本等级|
 | ---- |          ---        |           ---        |  ---- |   ----  |    ----   |      ----      |     ----      |
-|   1  |      180 / 270      |        75 / 30       |  7200 |      \  |     \     |        1       |      14       |
-|   2  |      200 / 300      |       100 / 40       |  7700 |    14M  |    9      |       12       |      14       |
-|   3  |      220 / 330      |       125 / 50       |  8200 |    16M  |    9,12   |       13       |      15       |
-|   4  |      240 / 360      |     137.5 / 55       |  8700 |  18.5M  |   11      |       14       |      16       |
-|   5  |      270 / 405      |       150 / 60       |  9200 |    30M  |   16      |       16       |      18       |
+| 1 | 180 / 270 | 75 / 30 | 7200 | \ | \ | 1 | 14 |
+| 2 | 200 / 300 | 100 / 40 | 7700 | 11.5M | 7,12 | 12 | 14 |
+| 3 | 220 / 330 | 125 / 50 | 8200 | 13.5M | 8,12 | 13 | 15 |
+| 4 | 240 / 360 | 137.5 / 55 | 8700 | 15.5M | 9 | 14 | 16 |
+| 5 | 270 / 405 | 150 / 60 | 9200 | 18M | 11,12 | 16 | 18 |
+| 6 | 300 / 450 | 162.5 / 65 | 10000 | 28M | 12 | 17 | 19 |
+
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+<TimelineItem date="2026/11/16">
+    <TimelineRow>19本版本新增6级雷霆泰坦。</TimelineRow>
+</TimelineItem>
     <TimelineItem date="2026/02/23">
         <TimelineRow>在18本新增了5级雷霆泰坦。</TimelineRow>
     </TimelineItem>

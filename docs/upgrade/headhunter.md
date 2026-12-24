@@ -19,6 +19,7 @@ canonical: /upgrade/headhunter
         <UnitImg imgTitle="2级" imgSrc="Headhunter2.png" />
         <UnitImg imgTitle="3级" imgSrc="Headhunter3.png" />
     </UnitImgGroup>
+    <p>（4~5级图片待补充）</p>
 </Panel>
 
 <SmallTitle>重要说明</SmallTitle>
@@ -68,9 +69,12 @@ const tableExtraInfo = [
 
 | 等级 |  每秒伤害 | 每次伤害 |每秒伤害<br>（对英雄）|每次伤害<br>（对英雄）|毒药法术<br>效果<sup><a href="#fn-1" title="查看脚注">①</a></sup>| 生命值 | 升级花费| 升级时间 |所需<br>实验室等级|所需<br>大本等级|
 | ---- |   ----   |   ----  |        ---        |        ---        |            ----           |  ---- |  ----  |   ----   |       ----     |      ----     |
-|   1  |    105   |    63   |        420        |        252        |           40%/55%         |   360 |    \   |     \    |         1      |       12      |
-|   2  |    115   |    69   |        460        |        276        |           42%/60%         |   400 |  57.5K |   5      |        10      |       12      |
-|   3  |    125   |    75   |        500        |        300        |           44%/65%         |   440 |    90K |   7      |        11      |       13      |
+| 1 | 105 | 63 | 420 | 252 | 40%/55% | 360 | \ | \ | 1 | 12 |
+| 2 | 115 | 69 | 460 | 276 | 42%/60% | 400 | 45K | 4 | 10 | 12 |
+| 3 | 125 | 75 | 500 | 300 | 44%/65% | 440 | 90K | 7 | 11 | 13 |
+| 4 | 135 | 81 | 540 | 324 | 46%/68% | 500 | 275K | 10 | 16 | 18 |
+| 5 | 145 | 87 | 580 | 348 | 48%/70% | 560 | 425K | 12,12 | 17 | 19 |
+
 </UnitTable>
 
 <span id="fn-1" style="scroll-margin-top: 160px">①</span> 毒药法术效果：移动速度降低 / 攻击速度降低。 <a href="#ref-1" title="返回升级数据">↩</a>
@@ -78,6 +82,12 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+<TimelineItem date="2026/11/16">
+    <TimelineRow>19本版本新增5级英雄猎手。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2026/04/27">
+    <TimelineRow>新增4级英雄猎手。</TimelineRow>
+</TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
