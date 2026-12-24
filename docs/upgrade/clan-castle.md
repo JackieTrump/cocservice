@@ -101,7 +101,7 @@ const tableExtraInfo = [
 
 </UnitTable>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 理论上来说，玩家只有升级到3级大本营才能达到10 000的资源储量用来修复城堡，但是如果玩家在2级大本营时遇到夯木节（升级建筑的费用减半）活动，或者购买资源礼包，那么就可以提前解锁城堡。   <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 理论上来说，玩家只有升级到3级大本营才能达到10 000的资源储量用来修复城堡，但是如果玩家在2级大本营时遇到夯木节（升级建筑的费用减半）活动，或者购买资源礼包，那么就可以提前解锁城堡。   <a href="#ref-1" title="返回升级数据">↩</a><br>
 <span id="fn-2" style="scroll-margin-top: 160px">②</span> 将部落城堡升到12级并不意味着你能在战斗中同时使用两种攻城机器，只是可以装两种不同的攻城机器，供你在战斗时切换。 <a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>宝库可容纳的资源量</SmallTitle>
