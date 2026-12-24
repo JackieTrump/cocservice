@@ -32,8 +32,8 @@ canonical: /upgrade/hog-rider
         <UnitImg imgTitle="13级" imgSrc="Hog_Rider13.png" />
         <UnitImg imgTitle="14级" imgSrc="Hog_Rider14.png" />
         <UnitImg imgTitle="15级" imgSrc="Hog_Rider15.png" />
+        <UnitImg imgTitle="16级" imgSrc="hog-rider-16.webp" />
     </UnitImgGroup>
-    <p>（16级图片待补充）</p>
 </Panel>
 
 <SmallTitle>属性</SmallTitle>

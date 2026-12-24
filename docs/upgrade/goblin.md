@@ -24,8 +24,9 @@ canonical: /upgrade/goblin
         <UnitImg imgTitle="7级" imgSrc="Goblin7.png" />
         <UnitImg imgTitle="8级" imgSrc="Goblin8.png" />
         <UnitImg imgTitle="9级" imgSrc="Goblin9.png" />
+        <UnitImg imgTitle="10级" imgSrc="goblin-10.webp" />
+        <UnitImg imgTitle="11级" imgSrc="goblin-11.webp" />
     </UnitImgGroup>
-    <p>（10~11级图片待补充）</p>
 </Panel>
 
 <SmallTitle>重要说明</SmallTitle>

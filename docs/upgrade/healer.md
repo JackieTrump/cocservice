@@ -24,8 +24,8 @@ canonical: /upgrade/healer
         <UnitImg imgTitle="9级" imgSrc="Healer9.png" />
         <UnitImg imgTitle="10级" imgSrc="Healer10.png" />
         <UnitImg imgTitle="11级" imgSrc="Healer11.png" />
+        <UnitImg imgTitle="12级" imgSrc="healer-12.webp" />
     </UnitImgGroup>
-    <p>（12级图片待补充）</p>
 </Panel>
 
 <SmallTitle>重要说明</SmallTitle>

@@ -31,8 +31,8 @@ canonical: /upgrade/minion
         <UnitImg imgTitle="12级" imgSrc="Minion12.png" />
         <UnitImg imgTitle="13级" imgSrc="Minion13.png" imgHd="Minion13_hd.png" />
         <UnitImg imgTitle="14级" imgSrc="Minion14.png" />
+        <UnitImg imgTitle="15级" imgSrc="minion-15.webp" />
     </UnitImgGroup>
-    <p>（15级图片待补充）</p>
 </Panel>
 
 <SmallTitle>重要说明</SmallTitle>

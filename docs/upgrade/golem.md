@@ -39,8 +39,9 @@ canonical: /upgrade/golem
         <UnitImg imgTitle="12级" imgSrc="Golem12.png" />
         <UnitImg imgTitle="13级" imgSrc="Golem13.png" />
         <UnitImg imgTitle="14级" imgSrc="Golem14.png" />
+        <UnitImg imgTitle="15级" imgSrc="golem-15.webp" />
+        <UnitImg imgTitle="16级" imgSrc="golem-16.webp" />
     </UnitImgGroup>
-    <p>（15~16级图片待补充）</p>
 </Panel>
 
 <SmallTitle>重要说明</SmallTitle>
@@ -131,8 +132,9 @@ const tableExtraInfo = [
         <UnitImg imgTitle="12级" imgSrc="Golem12.png" />
         <UnitImg imgTitle="13级" imgSrc="Golem13.png" />
         <UnitImg imgTitle="14级" imgSrc="Golem14.png" />
+        <UnitImg imgTitle="15级" imgSrc="golem-15.webp" />
+        <UnitImg imgTitle="16级" imgSrc="golem-16.webp" />
     </UnitImgGroup>
-    <p>（15~16级图片待补充）</p>
 </Panel>
 
 <SmallTitle>重要说明</SmallTitle>

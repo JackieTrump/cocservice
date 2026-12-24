@@ -22,8 +22,8 @@ canonical: /upgrade/electro-dragon
         <UnitImg imgTitle="7级" imgSrc="Electro_Dragon7.png" />
         <UnitImg imgTitle="8级" imgSrc="Electro_Dragon8.png" />
         <UnitImg imgTitle="9级" imgSrc="Electro_Dragon9.png" imgHd="Electro_Dragon9.png" />
+        <UnitImg imgTitle="10级" imgSrc="electro-dragon-10.webp" />
     </UnitImgGroup>
-    <p>（10级图片待补充）</p>
 </Panel>
 
 <SmallTitle>重要说明</SmallTitle>

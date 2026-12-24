@@ -21,8 +21,8 @@ canonical: /upgrade/dragon-rider
         <UnitImg imgTitle="4级" imgSrc="Dragon_Rider4.png" />
         <UnitImg imgTitle="5级" imgSrc="Dragon_Rider5.png" />
         <UnitImg imgTitle="6级" imgSrc="Dragon_Rider6.png" imgHd="Dragon_Rider6_hd.png" />
+        <UnitImg imgTitle="7级" imgSrc="dragon-rider-7.webp" />
     </UnitImgGroup>
-    <p>（7级图片待补充）</p>
 </Panel>
 
 <SmallTitle>属性</SmallTitle>

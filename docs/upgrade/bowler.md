@@ -26,8 +26,8 @@ canonical: /upgrade/bowler
         <UnitImg imgTitle="8级" imgSrc="Bowler8.png" />
         <UnitImg imgTitle="9级" imgSrc="Bowler9.png" imgHd="Bowler9_hd.png" />
         <UnitImg imgTitle="10级" imgSrc="Bowler10.png" imgHd="Bowler10_hd.png" />
+        <UnitImg imgTitle="11级" imgSrc="bowler-11.webp" />
     </UnitImgGroup>
-    <p>（11级图片待补充）</p>
 </Panel>
 
 <SmallTitle>属性</SmallTitle>

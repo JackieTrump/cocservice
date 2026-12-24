@@ -26,8 +26,8 @@ canonical: /upgrade/miner
         <UnitImg imgTitle="10级" imgSrc="Miner10.png" />
         <UnitImg imgTitle="11级" imgSrc="Miner11.png" imgHd="Miner11_hd.png" />
         <UnitImg imgTitle="12级" imgSrc="Miner12.png" imgHd="Miner12_hd.png" />
+        <UnitImg imgTitle="13级" imgSrc="miner-13.webp" />
     </UnitImgGroup>
-    <p>（13级图片待补充）</p>
 </Panel>
 
 <SmallTitle>重要说明</SmallTitle>

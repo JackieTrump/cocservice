@@ -29,8 +29,8 @@ canonical: /upgrade/meteor-golem
         <UnitImg imgTitle="1级" imgSrc="Meteor_Golem1.png" />
         <UnitImg imgTitle="2级" imgSrc="Meteor_Golem2.png" />
         <UnitImg imgTitle="3级" imgSrc="Meteor_Golem3.png" />
+        <UnitImg imgTitle="4级" imgSrc="meteor-golem-4.webp" />
     </UnitImgGroup>
-    <p>（4级图片待补充）</p>
 </Panel>
 
 <SmallTitle>重要说明</SmallTitle>
@@ -105,8 +105,8 @@ const tableExtraInfo = [
         <UnitImg imgTitle="1级" imgSrc="Meteormite1.png" />
         <UnitImg imgTitle="2级" imgSrc="Meteormite2.png" />
         <UnitImg imgTitle="3级" imgSrc="Meteormite3.png" />
+        <UnitImg imgTitle="4级" imgSrc="meteormite-4.webp" />
     </UnitImgGroup>
-    <p>（4级图片待补充）</p>
 </Panel>
 
 <SmallTitle>属性</SmallTitle>

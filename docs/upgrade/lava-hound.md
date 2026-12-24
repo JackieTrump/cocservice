@@ -26,8 +26,8 @@ canonical: /upgrade/lava-hound
         <UnitImg imgTitle="7级" imgSrc="Lava_Hound7.png" imgHd="Lava_Hound7_hd.png" />
         <UnitImg imgTitle="8级" imgSrc="Lava_Hound8.png" imgHd="Lava_Hound8_hd.png" />
         <UnitImg imgTitle="迷你熔岩猎犬" imgSrc="Lava_Pup.png" />
+        <UnitImg imgTitle="9级" imgSrc="lava-hound-9.webp" />
     </UnitImgGroup>
-    <p>（9级图片待补充）</p>
 </Panel>
 
 <SmallTitle>重要说明</SmallTitle>

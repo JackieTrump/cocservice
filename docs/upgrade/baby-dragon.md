@@ -29,8 +29,8 @@ canonical: /upgrade/baby-dragon
         <UnitImg imgTitle="10级" imgSrc="Baby_Dragon10.png" />
         <UnitImg imgTitle="11级" imgSrc="Baby_Dragon11.png" />
         <UnitImg imgTitle="12级" imgSrc="Baby_Dragon12.png" />
+        <UnitImg imgTitle="13级" imgSrc="baby-dragon-13.webp" />
     </UnitImgGroup>
-    <p>（13级图片待补充）</p>
 </Panel>
 
 <SmallTitle>重要说明</SmallTitle>

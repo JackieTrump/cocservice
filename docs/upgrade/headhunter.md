@@ -18,8 +18,9 @@ canonical: /upgrade/headhunter
         <UnitImg imgTitle="1级" imgSrc="Headhunter1.png" />
         <UnitImg imgTitle="2级" imgSrc="Headhunter2.png" />
         <UnitImg imgTitle="3级" imgSrc="Headhunter3.png" />
+        <UnitImg imgTitle="4级" imgSrc="headhunter-4.webp" />
+        <UnitImg imgTitle="5级" imgSrc="headhunter-5.webp" />
     </UnitImgGroup>
-    <p>（4~5级图片待补充）</p>
 </Panel>
 
 <SmallTitle>重要说明</SmallTitle>

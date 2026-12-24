@@ -26,8 +26,9 @@ canonical: /upgrade/druid
         <UnitImg imgTitle="1-2级" imgSrc="Druid1.png" />
         <UnitImg imgTitle="3-4级" imgSrc="Druid3.png" />
         <UnitImg imgTitle="5级" imgSrc="Druid5.png" imgHd="Druid5_hd.png" />
+        <UnitImg imgTitle="6级" imgSrc="druid-6.webp" />
+        <UnitImg imgTitle="7级" imgSrc="druid-7.webp" />
     </UnitImgGroup>
-    <p>（6~7级图片待补充）</p>
 </Panel>
 
 <SmallTitle>重要说明</SmallTitle>
@@ -108,8 +109,9 @@ const tableExtraInfo = [
         <UnitImg imgTitle="1-2级" imgSrc="Bear1.png" />
         <UnitImg imgTitle="3-4级" imgSrc="Bear3.png" />
         <UnitImg imgTitle="5级" imgSrc="Bear5.png" imgHd="Bear5_hd.png" />
+        <UnitImg imgTitle="6级" imgSrc="druid-bear-6.webp" />
+        <UnitImg imgTitle="7级" imgSrc="druid-bear-7.webp" />
     </UnitImgGroup>
-    <p>（6~7级图片待补充）</p>
 </Panel>
 
 <SmallTitle>重要说明</SmallTitle>

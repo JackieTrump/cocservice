@@ -29,8 +29,9 @@ canonical: /upgrade/dragon
         <UnitImg imgTitle="10级" imgSrc="Dragon10.png" />
         <UnitImg imgTitle="11级" imgSrc="Dragon11.png" />
         <UnitImg imgTitle="12级" imgSrc="Dragon12.png" imgHd="Dragon12_hd.png" />
+        <UnitImg imgTitle="13级" imgSrc="dragon-13.webp" />
+        <UnitImg imgTitle="14级" imgSrc="dragon-14.webp" />
     </UnitImgGroup>
-    <p>（13~14级图片待补充）</p>
 </Panel>
 
 <SmallTitle>属性</SmallTitle>

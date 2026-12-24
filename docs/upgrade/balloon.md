@@ -27,8 +27,9 @@ canonical: /upgrade/balloon
         <UnitImg imgTitle="10级" imgSrc="Balloon10.png" />
         <UnitImg imgTitle="11级" imgSrc="Balloon11.png" />
         <UnitImg imgTitle="12级" imgSrc="Balloon12.png" imgHd="Balloon12_hd.png" />
+        <UnitImg imgTitle="13级" imgSrc="balloon-13.webp" />
+        <UnitImg imgTitle="14级" imgSrc="balloon-14.webp" />
     </UnitImgGroup>
-    <p>（13~14级图片待补充）</p>
 </Panel>
 
 <SmallTitle>属性</SmallTitle>

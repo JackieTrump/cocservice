@@ -20,8 +20,8 @@ canonical: /upgrade/electro-titan
         <UnitImg imgTitle="3级" imgSrc="Electro_Titan3.png" />
         <UnitImg imgTitle="4级" imgSrc="Electro_Titan4.png" />
         <UnitImg imgTitle="5级" imgSrc="Electro_Titan5.png" imgHd="Electro_Titan5.png" />
+        <UnitImg imgTitle="6级" imgSrc="electro-titan-6.webp" />
     </UnitImgGroup>
-    <p>（6级图片待补充）</p>
 </Panel>
 
 <SmallTitle>重要说明</SmallTitle>
