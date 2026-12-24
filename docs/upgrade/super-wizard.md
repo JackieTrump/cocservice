@@ -57,18 +57,22 @@ canonical: /upgrade/super-wizard
 
 | 等级 |  每秒伤害  | 直接伤害 | 连锁伤害 | 生命值 |所需大本等级|
 | ---- |    ----   |  ----   |   ---   |  ----  |    ----   |
-|   9  |    220    |   440   |   176   |   545  |     12    |
-|  10  |    240    |   480   |   192   |   705  |     13    |
-|  11  |    265    |   530   |   212   |   760  |     15    |
-|  12  |    285    |   570   |   228   |   815  |     16    |
-|  13  |    305    |   610   |   244   |   870  |     17    |
-|  14  |    335    |   670   |   268   |   925  |     18    |
+| 9 | 220 | 440 | 176 | 545 | 12 |
+| 10 | 240 | 480 | 192 | 705 | 13 |
+| 11 | 265 | 530 | 212 | 760 | 15 |
+| 12 | 285 | 570 | 228 | 815 | 16 |
+| 13 | 305 | 610 | 244 | 870 | 17 |
+| 14 | 335 | 670 | 268 | 925 | 18 |
+| 15 | 365 | 730 | 292 | 980 | 19 |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
-    <TimelineItem date="2026/01/28">
+    <TimelineItem date="2026/11/16">
+    <TimelineRow>19 本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2026/01/28">
         <TimelineRow>所有等级超级法师的生命值提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/11/17">
@@ -90,7 +94,7 @@ canonical: /upgrade/super-wizard
         <TimelineRow>15本推出，并在15本新增11级法师，超级部队的等级也相应更新。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/01/20">
-    <TimelineRow>超级法师连锁后的伤害由60%降低到40%.</TimelineRow>
+    <TimelineRow>超级法师连锁后的伤害由60%降低到40%。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/12/07">
     <TimelineRow>新超级兵：超级法师。</TimelineRow>

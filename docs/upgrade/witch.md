@@ -32,6 +32,7 @@ canonical: /upgrade/witch
         <UnitImg imgTitle="6级" imgSrc="Witch6.png" />
         <UnitImg imgTitle="7级" imgSrc="Witch7.png" />
         <UnitImg imgTitle="8级" imgSrc="Witch8.png" imgHd="Witch8_hd.png" />
+        <UnitImg imgTitle="9级" imgSrc="witch-9.webp" />
     </UnitImgGroup>
 </Panel>
 
@@ -75,19 +76,20 @@ const tableExtraInfo = [
 <span id="ref-1" style="scroll-margin-top: 160px"></span>
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 |每秒伤害| 每次伤害 |每次召唤<br>数量<sup><a href="#fn-1" title="查看脚注">①</a></sup>|召唤的<br>骷髅等级|最大召唤<br>数量| 生命值 |升级花费|  升级时间  |所需<br>实验室等级|所需<br>大本等级|
+| 等级 |每秒伤害| 每次伤害 | <span class="cp-th-wrap-footnote"></span>每次召唤<sup><a href="#fn-1" title="查看脚注">①</a></sup><br>数量|召唤的<br>骷髅等级|最大召唤<br>数量| 生命值 |升级花费|  升级时间  |所需<br>实验室等级|所需<br>大本等级|
 | --- |   ---  |   ----  |            ---            |        ---      |      ---     |  ---- |  ----  |    ---    |       ----      |      ----     |
-|  1  |   100  |   70    |             4             |         1       |       6      |  300  |    \   |     \     |        1        |       9       |
-|  2  |   110  |   77    |             4             |         1       |       8      |  320  |    20K |    2      |        7        |       9       |
-|  3  |   140  |   98    |             4             |         1       |      10      |  400  |    29K |    3      |        8        |      10       |
-|  4  |   165  |  115.5  |             4             |         1       |      12      |  470  |    45K |    3,12   |        9        |      11       |
-|  5  |   185  |  129.5  |             4             |         1       |      14      |  520  |  62.5K |    4      |       10        |      12       |
-|  6  |   200  |  140    |             4             |         1       |      15      |  540  |   150K |    5,12   |       13        |      15       |
-|  7  |   220  |  154    |             5             |         1       |      16      |  560  |   180K |    7, 6   |       14        |      16       |
-|  8  |   260  |  182    |             5             |         2       |      16      |  650  |   355K |    15, 12 |       16        |      18       |
+| 1 | 100 | 70 | 4 | 1 | 6 | 300 | \ | \ | 1 | 9 |
+| 2 | 110 | 77 | 4 | 1 | 8 | 320 | 20K | 2 | 7 | 9 |
+| 3 | 140 | 98 | 4 | 1 | 10 | 400 | 29K | 3 | 8 | 10 |
+| 4 | 165 | 115.5 | 4 | 1 | 12 | 470 | 45K | 3,12 | 9 | 11 |
+| 5 | 185 | 129.5 | 4 | 1 | 14 | 520 | 62.5K | 4 | 10 | 12 |
+| 6 | 200 | 140 | 4 | 1 | 15 | 540 | 125K | 4,12 | 13 | 15 |
+| 7 | 220 | 154 | 5 | 1 | 16 | 560 | 175K | 7 | 14 | 16 |
+| 8 | 260 | 182 | 5 | 2 | 16 | 650 | 300K | 10 | 16 | 18 |
+| 9 | 300 | 210 | 5 | 2 | 16 | 750 | 460K | 14,12 | 17 | 19 |
 </UnitTable>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 女巫并不是每次召唤都可以召唤出这么多骷髅，当一只女巫召唤的骷髅达到上表的限制时，除非骷髅兵死亡，否则女巫不会继续召唤。这个上限指的是每只女巫召唤的骷髅，如果有两只女巫，那么场上的最大骷髅数量为2倍上限。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 女巫并不是每次召唤都可以召唤出这么多骷髅，当一只女巫召唤的骷髅达到女巫的升级数据表中的限制时，除非骷髅兵死亡，否则女巫不会继续召唤。这个上限指的是每只女巫召唤的骷髅，如果有两只女巫，那么场上的最大骷髅数量为2倍上限。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 </SwitchTabGroup>
 
 <!-- ↓↓↓ 骷髅 ↓↓↓ -->
@@ -122,8 +124,8 @@ const tableExtraInfo = [
 
 | 等级 | 每秒伤害 | 每次伤害 | 生命值 |
 | --- |    ---   |   ----  |  ---  |
-|  1  |     25   |   25    |   30  |
-|  2  |     30   |   30    |   45  |
+| 1 | 25 | 25 | 30 |
+| 2 | 30 | 30 | 45 |
 </UnitTable>
 </SwitchTabGroup>
 
@@ -131,7 +133,10 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
-    <TimelineItem date="2026/02/23">
+    <TimelineItem date="2026/11/16">
+    <TimelineRow>19 本版本新增 9 级。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2026/02/23">
         <TimelineRow>在18本添加了8级女巫。</TimelineRow>
         <TimelineRow>添加了2级骷髅。</TimelineRow>
     </TimelineItem>

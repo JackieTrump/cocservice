@@ -20,6 +20,7 @@ canonical: /upgrade/battle-blimp
         <UnitImg imgTitle="3级" imgSrc="Battle_Blimp3.png" />
         <UnitImg imgTitle="4级" imgSrc="Battle_Blimp4.png" />
         <UnitImg imgTitle="5级" imgSrc="Battle_Blimp5.png" />
+        <UnitImg imgTitle="6级" imgSrc="battle-blimp-6.webp" />
     </UnitImgGroup>
 </Panel>
 
@@ -68,17 +69,22 @@ const tableExtraInfo = [
 
 | 等级 |炸弹的<br>平均每秒伤害|炸弹的<br>爆炸伤害|死亡后<br>坠落伤害| 生命值 | 升级花费| 升级时间 |所需<br>实验室等级|所需<br>大本等级|
 | ---- |        ----        |       ----      |       ----     |  ----  |  ----  |   ----  |      ----       |     ----      |
-|   1  |         100        |       150       |        700     |  3000  |     \  |    \    |        1        |      12       |
-|   2  |         140        |       210       |        800     |  3500  |  2.5M  |    2    |       10        |      12       |
-|   3  |         180        |       270       |        900     |  4000  |  3.5M  |    3    |       10        |      12       |
-|   4  |         220        |       330       |       1000     |  4500  |  6.5M  |    7    |       11        |      13       |
-|   5  |         260        |       390       |       1100     |  5000  |   10M  |    9    |       13        |      15       |
+| 1 | 100 | 150 | 700 | 3000 | \ | \ | 1 | 12 |
+| 2 | 140 | 210 | 800 | 3500 | 2.5M | 2 | 10 | 12 |
+| 3 | 180 | 270 | 900 | 4000 | 3.5M | 3 | 10 | 12 |
+| 4 | 220 | 330 | 1000 | 4500 | 6.5M | 7 | 11 | 13 |
+| 5 | 260 | 390 | 1100 | 5000 | 10M | 9 | 13 | 15 |
+| 6 | 300 | 450 | 1200 | 5500 | 18.5M | 10,12 | 16 | 18 |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
-    <TimelineItem date="2025/06/16">
+    <TimelineItem date="2026/04/27">
+    <TimelineRow>新增 6 级攻城飞艇。</TimelineRow>
+    <TimelineRow>攻城机器开始受到小火灵留下的火焰伤害；不再受到 14—16 本大本营毒药、生命宝石效果及守护者学徒光环的影响。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2025/06/16">
         <TimelineRow>在15本新增5级攻城飞艇。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">

@@ -49,7 +49,7 @@ canonical: /upgrade/super-dragon
     <UnitProperty pKey="捐赠费用" pValue="20,20,60000,Elixir" :isDonationCost="true" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 超级飞龙在攻击时没有首选目标，但如果自己被敌方援军、英雄或骷髅攻击，或附近的友军被这些单位攻击，超级飞龙都会转移目标去攻击这些单位。当这些单位都消灭干净之后才会继续攻击附近建筑。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 超级飞龙在攻击时没有首选目标，但如果自己被敌方援军、英雄或骷髅攻击，或附近的友军被这些单位攻击，超级飞龙都会转移目标去攻击这些单位。当这些单位都消灭干净之后才会继续攻击附近建筑。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -57,24 +57,32 @@ canonical: /upgrade/super-dragon
 
 |      等级     |  平均每秒伤害  | 每次伤害 | 生命值 |所需大本等级|
 |      ---      |      ----     |  ----   |  ---- |    ----   |
-| 3<sup id="ref-2" style="scroll-margin-top: 160px"><a href="#fn-2" title="查看脚注">②</a></sup> |      286      |  108    |  3900 |      8    |
-| 4<sup><a href="#fn-2" title="查看脚注">②</a></sup> |      309      |  117    |  4500 |      9    |
-| 5<sup><a href="#fn-2" title="查看脚注">②</a></sup> |      333      |  126    |  5100 |     10    |
-| 6<sup><a href="#fn-2" title="查看脚注">②</a></sup> |      357      |  135    |  5600 |     11    |
-|       7       |      381      |  144    |  6100 |     12    |
-|       8       |      405      |  153    |  6400 |     13    |
-|       9       |      429      |  162    |  6700 |     14    |
-|      10       |      452      |  171    |  7200 |     15    |
-|      11       |      471      |  178.2  |  7600 |     16    |
-|      12       |      490      |  185.4  |  8000 |     17    |
+| 3<sup id="ref-2" style="scroll-margin-top: 160px"><a href="#fn-2" title="查看脚注">②</a></sup> | 286 | 108 | 3900 | 8 |
+| 4<sup><a href="#fn-2" title="查看脚注">②</a></sup> | 309 | 117 | 4500 | 9 |
+| 5<sup><a href="#fn-2" title="查看脚注">②</a></sup> | 333 | 126 | 5100 | 10 |
+| 6<sup><a href="#fn-2" title="查看脚注">②</a></sup> | 357 | 135 | 5600 | 11 |
+| 7 | 401 | 144.07 | 6100 | 12 |
+| 8 | 426 | 153.03 | 6400 | 13 |
+| 9 | 451 | 161.99 | 6700 | 14 |
+| 10 | 476 | 170.95 | 7200 | 15 |
+| 11 | 496 | 178.12 | 7600 | 16 |
+| 12 | 516 | 185.29 | 8000 | 17 |
+| 13 | 536 | 192.46 | 8400 | 18 |
+| 14 | 556 | 199.63 | 8800 | 19 |
 </UnitTable>
 
-<span id="fn-2" style="scroll-margin-top: 160px">②</span> 3 - 6级超级飞龙只在 [奖章活动](/p/7015) 中出现，不能通过常规方式得到。 <a href="#ref-2" title="返回升级数据">↩</a>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 3 - 6级超级飞龙只在 [奖章活动](/p/7015) 中出现，不能通过常规方式得到。&#8288;<a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
-    <TimelineItem date="2025/03/27">
+    <TimelineItem date="2026/11/16">
+    <TimelineRow>19 本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2026/04/27">
+    <TimelineRow>飞龙新增 13 级，对应的超级飞龙开放 13 级。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">

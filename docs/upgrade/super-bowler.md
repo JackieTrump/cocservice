@@ -45,7 +45,7 @@ canonical: /upgrade/super-bowler
     <UnitProperty pKey="捐赠费用" pValue="15,15,675,Dark_Elixir" :isDonationCost="true" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 超级巨石投手扔出去的石头落地后可以造成三次伤害。石头的第一个落地距离超级蓝胖3格，第二个落点距离蓝胖6格，第三个是9格。和普通蓝胖类似，超级蓝胖只能看到第一个目标，二次伤害和三次伤害都是顺带的，它并不知道石头会溅到哪儿。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 超级巨石投手扔出去的石头落地后可以造成三次伤害。石头的第一个落地距离超级蓝胖3格，第二个落点距离蓝胖6格，第三个是9格。和普通蓝胖类似，超级蓝胖只能看到第一个目标，二次伤害和三次伤害都是顺带的，它并不知道石头会溅到哪儿。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -53,20 +53,24 @@ canonical: /upgrade/super-bowler
 
 | 等级 |  每秒伤害  |  每次伤害  | 生命值 |所需大本等级|
 | ---- |    ----   |    ----   |  ---- |    ----   |
-|   4  |    170    |    374    |  1600 |     12    |
-|   5  |    185    |    407    |  1800 |     13    |
-|   6  |    200    |    440    |  2000 |     14    |
-|   7  |    220    |    484    |  2300 |     15    |
-|   8  |    240    |    528    |  2600 |     16    |
-|   9  |    270    |    594    |  3000 |     17    |
-|  10  |    300    |    660    |  3600 |     18    |
+| 4 | 170 | 374 | 1600 | 12 |
+| 5 | 185 | 407 | 1800 | 13 |
+| 6 | 200 | 440 | 2000 | 14 |
+| 7 | 220 | 484 | 2300 | 15 |
+| 8 | 240 | 528 | 2600 | 16 |
+| 9 | 270 | 594 | 3000 | 17 |
+| 10 | 310 | 682 | 3700 | 18 |
+| 11 | 330 | 726 | 4000 | 19 |
 
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
-    <TimelineItem date="2025/11/17">
+    <TimelineItem date="2026/11/16">
+    <TimelineRow>19 本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增10级巨石投手，超级部队的等级也相应更新。</TimelineRow>
         <TimelineRow>9级超级巨石投手的每秒伤害和生命值增加。</TimelineRow>
     </TimelineItem>

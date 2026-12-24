@@ -52,15 +52,23 @@ canonical: /upgrade/sneaky-goblin
 
 | 等级 |  每秒伤害 | 每次伤害 |对资源建筑的<br>每次伤害| 生命值 |所需大本等级|
 | ---- |   ----   |   ----  |          ----        |  ---- |    ----   |
-|   7  |    155   |   155   |          310         |   270 |     11    |
-|   8  |    170   |   170   |          340         |   320 |     12    |
-|   9  |    180   |   180   |          360         |   350 |     15    |
+| 7 | 155 | 155 | 310 | 270 | 11 |
+| 8 | 170 | 170 | 340 | 320 | 12 |
+| 9 | 180 | 180 | 360 | 350 | 15 |
+| 10 | 190 | 190 | 380 | 380 | 18 |
+| 11 | 200 | 200 | 400 | 410 | 19 |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
-    <TimelineItem date="2025/03/27">
+    <TimelineItem date="2026/11/16">
+    <TimelineRow>19 本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2026/04/27">
+    <TimelineRow>新增10级隐秘哥布林。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">

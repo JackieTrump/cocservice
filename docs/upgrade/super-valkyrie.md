@@ -54,7 +54,7 @@ canonical: /upgrade/super-valkyrie
     <UnitProperty pKey="持续时间" pValue="10秒" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 这里的8点移动速度等于1格/秒，26点移动速度就是3.25格/秒。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 这里的8点移动速度等于1格/秒，26点移动速度就是3.25格/秒。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -62,17 +62,25 @@ canonical: /upgrade/super-valkyrie
 
 | 等级 |  每秒伤害  |  每次伤害  | 生命值 |所需大本等级|
 | ---- |    ----   |    ----   |  ---- |    ----   |
-|   7  |    250    |    275    |  2400 |     12    |
-|   8  |    300    |    330    |  2700 |     13    |
-|   9  |    325    |    357.5  |  2900 |     14    |
-|  10  |    350    |    385    |  3400 |     15    |
-|  11  |    375    |    412.5  |  3900 |     16    |
+| 7 | 250 | 275 | 2400 | 12 |
+| 8 | 300 | 330 | 2700 | 13 |
+| 9 | 325 | 357.5 | 2900 | 14 |
+| 10 | 350 | 385 | 3400 | 15 |
+| 11 | 375 | 412.5 | 3900 | 16 |
+| 12 | 405 | 445.5 | 4500 | 17 |
+| 13 | 435 | 478.5 | 5100 | 19 |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
-    <TimelineItem date="2025/03/27">
+    <TimelineItem date="2026/11/16">
+    <TimelineRow>19 本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2026/04/27">
+    <TimelineRow>新增12级超级瓦基丽武神。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">

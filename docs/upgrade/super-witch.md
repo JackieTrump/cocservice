@@ -47,7 +47,7 @@ canonical: /upgrade/super-witch
     <UnitProperty pKey="捐赠费用" pValue="20,20,900,Dark_Elixir" :isDonationCost="true" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 第一个大骷髅在部署后5秒召唤，之后每30秒召唤一个。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 第一个大骷髅在部署后5秒召唤，之后每30秒召唤一个。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>大宝宝的属性</SmallTitle>
 
@@ -71,21 +71,25 @@ canonical: /upgrade/super-witch
 
 | 等级 |  每秒伤害  |  每次伤害  | 生命值 |所需大本等级|
 | ---- |    ----   |    ----   |  ---- |    ----   |
-|   5  |    360    |    252    |  3200 |     12    |
-|   6  |    390    |    273    |  3400 |     15    |
-|   7  |    430    |    301    |  3750 |     16    |
-|   8  |    470    |    329    |  4100 |     18    |
+| 5 | 360 | 252 | 3200 | 12 |
+| 6 | 390 | 273 | 3400 | 15 |
+| 7 | 430 | 301 | 3750 | 16 |
+| 8 | 470 | 329 | 4100 | 18 |
+| 9 | 510 | 357 | 4450 | 19 |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
-    <TimelineItem date="2026/02/23">
+    <TimelineItem date="2026/11/16">
+    <TimelineRow>19 本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2026/02/23">
         <TimelineRow>在18本新增8级女巫，超级部队的等级也相应更新。</TimelineRow>
     </TimelineItem>  
     <TimelineItem date="2026/01/12">
         <TimelineRow>7级超级女巫的每秒伤害和生命值增加。</TimelineRow>
-        <TimelineRow>大宝宝占用的人口数由10调整为20.</TimelineRow>
+        <TimelineRow>大宝宝占用的人口数由10调整为20。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>

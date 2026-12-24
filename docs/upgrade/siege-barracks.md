@@ -20,6 +20,7 @@ canonical: /upgrade/siege-barracks
         <UnitImg imgTitle="3级" imgSrc="Siege_Barracks3.png" />
         <UnitImg imgTitle="4级" imgSrc="Siege_Barracks4.png" />
         <UnitImg imgTitle="5级" imgSrc="Siege_Barracks5.png" />
+        <UnitImg imgTitle="6级" imgSrc="siege-barracks-6.webp" />
     </UnitImgGroup>
     <UnitImgGroup title="正在降落的攻城训练营" :folder="$frontmatter.imgFolder">
         <UnitImg imgTitle="1级" imgSrc="Parachute_Barracks1.png" />
@@ -27,6 +28,7 @@ canonical: /upgrade/siege-barracks
         <UnitImg imgTitle="3级" imgSrc="Parachute_Barracks3.png" />
         <UnitImg imgTitle="4级" imgSrc="Parachute_Barracks4.png" />
         <UnitImg imgTitle="5级" imgSrc="Parachute_Barracks5.png" />
+        <UnitImg imgTitle="6级" imgSrc="parachute-barracks-6.webp" />
     </UnitImgGroup>
 </Panel>
 
@@ -74,17 +76,22 @@ const tableExtraInfo = [
 
 | 等级 |  皮卡数量 | 法师数量 | 生命值 | 升级花费|  升级时间  |所需实验室等级|所需大本等级|
 | ---- |   ----   |   ----  |  ----  |  ----  |    ----   |    ----     |   ----    |
-|   1  |     1    |     6   |  3300  |     \  |     \     |      1      |    13     |
-|   2  |     1    |     8   |  3700  |  3.5M  |     3     |     10      |    13     |
-|   3  |     1    |    10   |  4100  |    5M  |     4     |     10      |    13     |
-|   4  |     1    |    11   |  4500  |    8M  |     7     |     11      |    13     |
-|   5  |     2    |    11   |  4800  |   18M  |    12     |     14      |    16     |
+| 1 | 1 | 6 | 3300 | \ | \ | 1 | 13 |
+| 2 | 1 | 8 | 3700 | 3.5M | 3 | 10 | 13 |
+| 3 | 1 | 10 | 4100 | 5M | 4 | 10 | 13 |
+| 4 | 1 | 11 | 4500 | 8M | 7 | 11 | 13 |
+| 5 | 2 | 11 | 4800 | 14.5M | 8,12 | 14 | 16 |
+| 6 | 2 | 12 | 5100 | 20.5M | 11,12 | 16 | 18 |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
-    <TimelineItem date="2025/03/27">
+    <TimelineItem date="2026/04/27">
+    <TimelineRow>新增 6 级攻城训练营。</TimelineRow>
+    <TimelineRow>攻城机器开始受到小火灵留下的火焰伤害；不再受到 14—16 本大本营毒药、生命宝石效果及守护者学徒光环的影响。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2025/03/27">
         <TimelineRow>攻城机器的建造时间被取消。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">

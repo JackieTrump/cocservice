@@ -31,6 +31,8 @@ canonical: /upgrade/yeti
         <UnitImg imgTitle="5级" imgSrc="Yeti5.png" />
         <UnitImg imgTitle="6级" imgSrc="Yeti6.png" />
         <UnitImg imgTitle="7级" imgSrc="Yeti7.png" imgHd="Yeti7_hd.png" />
+        <UnitImg imgTitle="8级" imgSrc="yeti-8.webp" />
+        <UnitImg imgTitle="9级" imgSrc="yeti-9.webp" />
     </UnitImgGroup>
 </Panel>
 
@@ -77,13 +79,15 @@ const tableExtraInfo = [
 
 | 等级 |  每秒伤害 | 每次伤害 |拥有的<br>小雪怪数量| 生命值 | 升级花费|  升级时间  |所需实验室<br>等级|所需<br>大本等级|
 | ---- |   ----   |   ----  |        ----       |  ---- |   ----  |    ----   |      ----      |     ----      |
-|   1  |    230   |    230  |          8        |  2900 |      \  |     \     |        1       |      12       |
-|   2  |    250   |    250  |          9        |  3200 |     5M  |     3     |       10       |      12       |
-|   3  |    270   |    270  |         10        |  3500 |   6.5M  |     4,12  |       11       |      13       |
-|   4  |    290   |    290  |         11        |  3700 |    10M  |     7     |       12       |      14       |
-|   5  |    310   |    310  |         12        |  3900 |    12M  |     7,12  |       13       |      15       |
-|   6  |    330   |    330  |         13        |  4100 |  14.5M  |     8, 6  |       14       |      16       |
-|   7  |    350   |    350  |         13        |  4300 |    17M  |    10     |       15       |      17       |
+| 1 | 230 | 230 | 8 | 2900 | \ | \ | 1 | 12 |
+| 2 | 250 | 250 | 9 | 3200 | 5M | 3 | 10 | 12 |
+| 3 | 270 | 270 | 10 | 3500 | 6M | 4 | 11 | 13 |
+| 4 | 290 | 290 | 11 | 3700 | 10M | 7 | 12 | 14 |
+| 5 | 310 | 310 | 12 | 3900 | 12M | 7,12 | 13 | 15 |
+| 6 | 330 | 330 | 13 | 4100 | 14M | 8 | 14 | 16 |
+| 7 | 350 | 350 | 13 | 4300 | 15.5M | 8,12 | 15 | 17 |
+| 8 | 380 | 380 | 14 | 4650 | 19M | 11 | 16 | 18 |
+| 9 | 410 | 410 | 15 | 5300 | 25M | 11,12 | 17 | 19 |
 </UnitTable>
 </SwitchTabGroup>
 
@@ -101,6 +105,8 @@ const tableExtraInfo = [
         <UnitImg imgTitle="3-5级" imgSrc="Yetimite3.png" />
         <UnitImg imgTitle="6级" imgSrc="Yetimite6.png" />
         <UnitImg imgTitle="7级" imgSrc="Yetimite7.png" imgHd="Yetimite7_hd.png" />
+        <UnitImg imgTitle="8级" imgSrc="yetimite-8.webp" />
+        <UnitImg imgTitle="9级" imgSrc="yetimite-9.webp" />
     </UnitImgGroup>
 </Panel>
 
@@ -129,8 +135,8 @@ const tableExtraInfo = [
     <UnitProperty pKey="攻击距离" pValue="2.5格" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 在考虑小雪怪与 [隐形弹簧](/upgrade/spring-trap)、[镜像法术](/upgrade/clone-spell) 或 [回溯法术](/upgrade/recall-spell) 的相互作用时，小雪怪应被视为2人口。 <a href="#ref-1" title="返回升级数据">↩</a><br>
-<span id="fn-2" style="scroll-margin-top: 160px">②</span> 根据解析安装包的结果，小雪怪的攻击速度是一秒一次，但实际上小雪怪的首次攻击时机为到达目标后0.5秒，且攻击一次后就会死亡，因此其攻速值无意义。 <a href="#ref-2" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 在考虑小雪怪与 [隐形弹簧](/upgrade/spring-trap)、[镜像法术](/upgrade/clone-spell) 或 [回溯法术](/upgrade/recall-spell) 的相互作用时，小雪怪应被视为2人口。&#8288;<a href="#ref-1" title="返回升级数据">↩</a><br>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 根据解析安装包的结果，小雪怪的攻击速度是一秒一次，但实际上小雪怪的首次攻击时机为到达目标后0.5秒，且攻击一次后就会死亡，因此其攻速值无意义。&#8288;<a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -138,13 +144,15 @@ const tableExtraInfo = [
 
 |大雪怪等级| 每次伤害|对防御建筑的<br>每次伤害|对已激活大本<br>的每次伤害|对资源建筑的<br>每次伤害| 生命值 |
 |   ---   |  ----  |          ---         |           ----          |         ----         |  ----  |
-|    1    |   56   |          224         |            112          |          28          |   300  |
-|    2    |   64   |          256         |            128          |          32          |   350  |
-|    3    |   72   |          288         |            144          |          36          |   400  |
-|    4    |   78   |          312         |            156          |          39          |   450  |
-|    5    |   84   |          336         |            168          |          42          |   500  |
-|    6    |   88   |          352         |            176          |          44          |   550  |
-|    7    |   90   |          360         |            180          |          45          |   575  |
+| 1 | 56 | 224 | 112 | 28 | 300 |
+| 2 | 64 | 256 | 128 | 32 | 350 |
+| 3 | 72 | 288 | 144 | 36 | 400 |
+| 4 | 78 | 312 | 156 | 39 | 450 |
+| 5 | 84 | 336 | 168 | 42 | 500 |
+| 6 | 88 | 352 | 176 | 44 | 550 |
+| 7 | 90 | 360 | 180 | 45 | 575 |
+| 8 | 92 | 368 | 184 | 46 | 590 |
+| 9 | 94 | 376 | 188 | 47 | 600 |
 
 </UnitTable>
 </SwitchTabGroup>
@@ -153,14 +161,20 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
-    <TimelineItem date="2025/11/17">
+    <TimelineItem date="2026/11/16">
+    <TimelineRow>19 本版本新增 9 级。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2026/04/27">
+    <TimelineRow>新增 8 级大雪怪。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2025/11/17">
         <TimelineRow>7级大雪怪的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
         <TimelineRow>2~6级大雪怪的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/04/14">
-        <TimelineRow>小雪怪占据的人口数由1调整为2.</TimelineRow>
+        <TimelineRow>小雪怪占据的人口数由1调整为2。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
@@ -169,7 +183,7 @@ const tableExtraInfo = [
         <TimelineRow>在17本新增7级大雪怪。</TimelineRow>
         <TimelineRow>2~6级大雪怪的升级时间减少。</TimelineRow>
         <TimelineRow>2~3、5~6级大雪怪的升级费用降低。</TimelineRow>
-        <TimelineRow>小雪怪和小冰怪占据的人口数由3调整为1.</TimelineRow>
+        <TimelineRow>小雪怪和小冰怪占据的人口数由3调整为1。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>大雪怪的训练时间由 3:00改为 2:30</TimelineRow>

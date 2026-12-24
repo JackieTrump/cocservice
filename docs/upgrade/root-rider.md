@@ -18,6 +18,8 @@ canonical: /upgrade/root-rider
         <UnitImg imgTitle="1级" imgSrc="Root_Rider1.png" />
         <UnitImg imgTitle="2级" imgSrc="Root_Rider2.png" />
         <UnitImg imgTitle="3级" imgSrc="Root_Rider3.png" />
+        <UnitImg imgTitle="4级" imgSrc="root-rider-4.webp" />
+        <UnitImg imgTitle="5级" imgSrc="root-rider-5.webp" />
     </UnitImgGroup>
 </Panel>
 
@@ -65,15 +67,23 @@ const tableExtraInfo = [
 
 | 等级 |普攻伤害<br>（每秒/每次）|对墙伤害<br>（每秒/每次）| 生命值 | 升级花费 | 升级时间 |所需实验室<br>等级|所需<br>大本等级|
 | ---- |          ---        |           ---        |  ---- |   ----  |   ----   |      ----      |     ----      |
-|   1  |       95 / 209      |    10 000 / 4 000    |  6200 |      \  |     \    |        1       |      15       |
-|   2  |      105 / 231      |    10 000 / 4 000    |  6350 |    15M  |     8    |       13       |      15       |
-|   3  |      115 / 253      |    10 000 / 4 000    |  6500 |  17.6M  |    10    |       14       |      16       |
+| 1 | 95 / 209 | 10000 / 4000 | 6200 | \ | \ | 1 | 15 |
+| 2 | 105 / 231 | 10000 / 4000 | 6350 | 14M | 7,12 | 13 | 15 |
+| 3 | 115 / 253 | 10000 / 4000 | 6500 | 16M | 9 | 14 | 16 |
+| 4 | 125 / 275 | 10000 / 4000 | 6700 | 23M | 12,12 | 16 | 18 |
+| 5 | 135 / 297 | 10000 / 4000 | 6900 | 29M | 13 | 17 | 19 |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
-    <TimelineItem date="2025/10/06">
+    <TimelineItem date="2026/11/16">
+    <TimelineRow>19 本版本新增 5 级。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2026/04/27">
+    <TimelineRow>新增 4 级根蔓骑士。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2025/10/06">
         <TimelineRow>2~3级根蔓骑士的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">

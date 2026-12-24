@@ -19,6 +19,7 @@ canonical: /upgrade/thrower
         <UnitImg imgTitle="2级" imgSrc="Thrower2.png" />
         <UnitImg imgTitle="3级" imgSrc="Thrower3.png" />
         <UnitImg imgTitle="4级" imgSrc="Thrower4.png" />
+        <UnitImg imgTitle="5级" imgSrc="thrower-5.webp" />
     </UnitImgGroup>
 </Panel>
 
@@ -61,16 +62,23 @@ const tableExtraInfo = [
 
 | 等级 |  每秒伤害 | 每次伤害 | 生命值 | 升级花费|  升级时间  |所需实验室等级|所需大本等级|
 | ---- |   ----   |   ---   |  ---- |    ---  |     ---   |     ---     |   ----    |
-|   1  |    190   |   475   |  2200 |      \  |      \    |       1     |     16    |
-|   2  |    210   |   525   |  2350 |    16M  |    9,12   |      14     |     16    |
-|   3  |    230   |   575   |  2600 |    18M  |   10,12   |      15     |     17    |
-|   4  |    240   |   600   |  2800 |    27M  |   15      |      16     |     18    |
+| 1 | 190 | 475 | 2200 | \ | \ | 1 | 16 |
+| 2 | 210 | 525 | 2350 | 15.5M | 9 | 14 | 16 |
+| 3 | 220 | 550 | 2500 | 16M | 9,12 | 15 | 17 |
+| 4 | 230 | 575 | 2650 | 20.5M | 11,12 | 16 | 18 |
+| 5 | 240 | 600 | 2800 | 29.5M | 13 | 17 | 19 |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
-    <TimelineItem date="2026/02/23">
+    <TimelineItem date="2026/11/16">
+    <TimelineRow>19 本版本新增 5 级。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2026/09/22">
+    <TimelineRow>移动速度从18降至16；3、4级生命值分别从2,600、2,800降至2,500、2,650，伤害分别从230、240降至220、230。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2026/02/23">
         <TimelineRow>4级巨矛投手的每秒伤害和生命值减少（回滚到2026/01平衡性调整的数据）。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/01/28">

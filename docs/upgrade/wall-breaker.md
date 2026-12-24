@@ -28,6 +28,7 @@ canonical: /upgrade/wall-breaker
         <UnitImg imgTitle="12级" imgSrc="Wall_Breaker12.png" />
         <UnitImg imgTitle="13级" imgSrc="Wall_Breaker13.png" imgHd="Wall_Breaker13.png" />
         <UnitImg imgTitle="14级" imgSrc="Wall_Breaker14.png" imgHd="Wall_Breaker14.png" />
+        <UnitImg imgTitle="15级" imgSrc="wall-breaker-15.webp" />
     </UnitImgGroup>
 </Panel>
 
@@ -82,33 +83,41 @@ const tableExtraInfo = [
 ];
 </script>
 
+<span id="ref-1" style="scroll-margin-top: 160px"></span>
+<span id="ref-2" style="scroll-margin-top: 160px"></span>
+<span id="ref-3" style="scroll-margin-top: 160px"></span>
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 |  面板伤害 | 中途死亡<br>（对城墙）|成功爆破<br>（对城墙） | 生命值 | 升级花费 | 升级时间 |所需实验室<br>等级|所需<br>大本等级|
+| 等级 |  面板伤害<sup><a href="#fn-1" title="查看脚注">①</a></sup> | <span class="cp-th-wrap-footnote"></span>中途死亡<sup><a href="#fn-2" title="查看脚注">②</a></sup><br>（对城墙）| <span class="cp-th-wrap-footnote"></span>成功爆破<sup><a href="#fn-3" title="查看脚注">③</a></sup><br>（对城墙） | 生命值 | 升级花费 | 升级时间 |所需实验室<br>等级|所需<br>大本等级|
 |  --- | -------- |         ---        |        ---        |   ---  |    ---  |    ---   |       ---      |      ---      |
-|   1  |  10 / 6  |          400       |         640       |    20  |   \     |     \    |        1       |       3       |
-|   2  |  20 / 9  |          800       |        1160       |    24  |    80k  |   0, 3   |        2       |       4       |
-|   3  |  25 / 13 |         1000       |        1520       |    29  |   200k  |   0, 4   |        4       |       6       |
-|   4  |  30 / 16 |         1200       |        1840       |    35  |   450k  |   0,12   |        5       |       7       |
-|   5  |  43 / 23 |         1720       |        2640       |    53  |     1M  |   0,16   |        6       |       8       |
-|   6  |  55 / 30 |         2200       |        3400       |    72  |   2.4M  |   1, 6   |        8       |      10       |
-|   7  |  66 / 36 |         2640       |        4080       |    82  |   2.8M  |   1,12   |        9       |      11       |
-|   8  |  75 / 42 |         3000       |        4680       |    92  |   3.8M  |   2,12   |       10       |      12       |
-|   9  |  86 / 48 |         3440       |        5360       |   112  |   5.2M  |   3      |       11       |      13       |
-|  10  |  94 / 54 |         3760       |        5920       |   130  |   6.5M  |   5      |       12       |      14       |
-|  11  | 102 / 60 |         4080       |        6480       |   140  |   9.5M  |   5,12   |       13       |      15       |
-|  12  | 110 / 66 |         4400       |        7040       |   150  |    11M  |   6      |       14       |      16       |
-|  13  | 118 / 72 |         4720       |        7600       |   160  |  15.5M  |  10      |       15       |      17       |
-|  14  | 126 / 78 |         5040       |        8160       |   170  |  26M    |  14      |       16       |      18       |
+| 1 | 10 | 240 | 640 | 20 | \ | \ | 1 | 3 |
+| 2 | 20 | 360 | 1160 | 24 | 80k | 0,3 | 2 | 4 |
+| 3 | 25 | 520 | 1520 | 29 | 200k | 0,4 | 4 | 6 |
+| 4 | 30 | 640 | 1840 | 35 | 450k | 0,12 | 5 | 7 |
+| 5 | 43 | 920 | 2640 | 53 | 1M | 0,16 | 6 | 8 |
+| 6 | 55 | 1200 | 3400 | 72 | 2.4M | 1 | 8 | 10 |
+| 7 | 66 | 1440 | 4080 | 82 | 2.8M | 1,12 | 9 | 11 |
+| 8 | 75 | 1680 | 4680 | 92 | 3.2M | 2 | 10 | 12 |
+| 9 | 86 | 1920 | 5360 | 112 | 4.3M | 2,12 | 11 | 13 |
+| 10 | 94 | 2160 | 5920 | 130 | 5M | 4 | 12 | 14 |
+| 11 | 102 | 2400 | 6480 | 140 | 8M | 4,12 | 13 | 15 |
+| 12 | 110 | 2640 | 7040 | 150 | 9M | 5 | 14 | 16 |
+| 13 | 118 | 2880 | 7600 | 160 | 10M | 6,12 | 15 | 17 |
+| 14 | 126 | 3120 | 8160 | 170 | 19M | 9 | 16 | 18 |
+| 15 | 134 | 3360 | 8720 | 180 | 29M | 12,12 | 17 | 19 |
 </UnitTable>
 
-1. 上方的“面板伤害”解释："10/9" 表示主动伤害为10，死亡伤害为9.
-2. 上方的“中途死亡”指的是炸弹人中途死亡的爆炸伤害，“成功爆破”指的是炸弹人成功自爆的伤害。成功爆破的伤害是两个面板伤害加起来，再算上对城墙的40倍伤害。
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> **面板伤害**：指主动伤害。升级数据表中“中途死亡（对城墙）”已按对城墙 40 倍计算，除以 40 即死亡伤害。&#8288;<a href="#ref-1" title="返回升级数据">↩</a><br>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> **中途死亡**：指炸弹人中途死亡的爆炸伤害。&#8288;<a href="#ref-2" title="返回升级数据">↩</a><br>
+<span id="fn-3" style="scroll-margin-top: 160px">③</span> **成功爆破**：指炸弹人成功自爆的伤害，等于主动伤害加死亡伤害；对城墙再乘 40 倍（升级数据表中“对城墙”两列已乘）。&#8288;<a href="#ref-3" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
-    <TimelineItem date="2025/11/17">
+    <TimelineItem date="2026/11/16">
+    <TimelineRow>19 本版本新增 15 级。</TimelineRow>
+</TimelineItem>
+<TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增14级炸弹人。</TimelineRow>
         <TimelineRow>13级炸弹人的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
