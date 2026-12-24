@@ -48,7 +48,7 @@ canonical: /upgrade/battle-ram-temp
     <UnitProperty pKey="训练时间" pValue="无" trainingSystem="2025" :noGoldPass="true" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 野蛮人攻城锤攻击后会分裂为4个野蛮人。因为它攻击一次之后就会分裂，所以该兵种没有攻速和每秒伤害的概念。 <a href="#ref-1" title="返回升级数据">↩</a><br>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 野蛮人攻城锤攻击后会分裂为4个野蛮人。因为它攻击一次之后就会分裂，所以该兵种没有攻速和每秒伤害的概念。&#8288;<a href="#ref-1" title="返回升级数据">↩</a><br>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -111,16 +111,16 @@ canonical: /upgrade/battle-ram-temp
 
 <Timeline>
     <TimelineItem date="2025/08/11">
-        <TimelineRow>该兵种第3次推出，有效期至2025/08/19.</TimelineRow>
+        <TimelineRow>该兵种第3次推出，有效期至2025/08/19。</TimelineRow>
         <TimelineRow>与2017版相比，野蛮人攻城锤对城墙的伤害由4倍改为40倍。</TimelineRow>
         <TimelineRow>与2017版相比，野蛮人攻城锤及其分裂出的野蛮人的面板伤害降低，但生命值得到提升。</TimelineRow>
         <TimelineRow>与2017版相比，这次推出新增了12-17本的数据（毕竟当年最高也就11本）。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2017/08/31">
-        <TimelineRow>该兵种第2次推出，有效期至2017/09/07.</TimelineRow>
+        <TimelineRow>该兵种第2次推出，有效期至2017/09/07。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2017/08/04">
-        <TimelineRow>该兵种第1次推出，有效期至2017/08/11.</TimelineRow>
+        <TimelineRow>该兵种第1次推出，有效期至2017/08/11。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

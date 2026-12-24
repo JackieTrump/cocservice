@@ -25,7 +25,7 @@ canonical: /upgrade/skeleton-spell
 <SmallTitle>重要说明</SmallTitle>
 
 1. 骷髅法术召唤出的骷髅兵会带有盔甲。也就是说，兵种至少需要攻击两次才能击杀骷髅兵（第一次打掉盔甲，第二次打死没有盔甲的骷髅兵）。
-2. 骷髅对 [大本营](/upgrade/town-hall) 和资源罐的伤害为对其他建筑的15%.
+2. 骷髅对 [大本营](/upgrade/town-hall) 和资源罐的伤害为对其他建筑的15%。
 3. 骷髅无法触发城堡内的援兵。
 4. 虽然骷髅本身无法触发陷阱，但是被其他地面单位触发的陷阱还是有可能攻击骷髅。
 
@@ -42,7 +42,7 @@ canonical: /upgrade/skeleton-spell
     <UnitProperty pKey="捐赠费用" pValue="3,3,135,Dark_Elixir" :isDonationCost="true" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 第一次生成4个骷髅，之后每秒生成一个。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 第一次生成4个骷髅，之后每秒生成一个。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>骷髅的属性</SmallTitle>
 

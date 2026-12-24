@@ -100,7 +100,7 @@ canonical: /upgrade/spell-tower
     <UnitProperty pKey="重新装填时间" pValue="70秒" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 毒药法术塔的毒药效果对英雄只有20%伤害，但减速效果是全额的。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 毒药法术塔的毒药效果对英雄只有20%伤害，但减速效果是全额的。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 </SwitchTabGroup>
 
 <!-- ↓↓↓ 隐形法术塔 ↓↓↓ -->
@@ -138,7 +138,7 @@ canonical: /upgrade/spell-tower
     <UnitProperty pKey="重新装填时间" pValue="70秒" />
 </UnitProperties>
 
-<span id="fn-2" style="scroll-margin-top: 160px">②</span> 法术塔释放的隐形法术和普通的 [隐形法术](/upgrade/invisibility-spell) 一样不分敌我，也就是说这个隐形法术会把进攻方和防守方都隐形掉。 <a href="#ref-2" title="返回升级数据">↩</a>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 法术塔释放的隐形法术和普通的 [隐形法术](/upgrade/invisibility-spell) 一样不分敌我，也就是说这个隐形法术会把进攻方和防守方都隐形掉。&#8288;<a href="#ref-2" title="返回升级数据">↩</a>
 </SwitchTabGroup>
 
 
@@ -234,15 +234,15 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>狂暴法术塔的法术范围从6格减少至5格。</TimelineRow>
-        <TimelineRow>狂暴法术塔的提高伤害从 +90%减少至 +60%.</TimelineRow>
+        <TimelineRow>狂暴法术塔的提高伤害从 +90%减少至 +60%。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
         <TimelineRow>狂暴法术塔的重新填充时间增加20秒。</TimelineRow>
         <TimelineRow>毒药法术塔和隐形法术塔的重新填充时间增加10秒。</TimelineRow>
-        <TimelineRow>狂暴法术塔的狂暴效果由 +100%调整为 +90%.</TimelineRow>
+        <TimelineRow>狂暴法术塔的狂暴效果由 +100%调整为 +90%。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/12/12">
-        <TimelineRow>毒药法术塔 “降低攻击速度” 的效果由 -35%调整为 -25%.</TimelineRow>
+        <TimelineRow>毒药法术塔 “降低攻击速度” 的效果由 -35%调整为 -25%。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增建筑：法术塔。</TimelineRow>

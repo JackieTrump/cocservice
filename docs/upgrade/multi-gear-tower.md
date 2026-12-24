@@ -138,7 +138,7 @@ const tableExtraInfoFastAttackMode = tableExtraInfoLongRageMode;
     <UnitProperty pKey="攻速" pValue="约0.96秒/轮<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 在快速攻击模式下，4连发期间每发0.192秒，之后停顿0.383秒。如果目标在复合机械塔还没打完4连发之前死亡，导致复合机械塔没有发射全部4发炮弹时，每发没有射出去的炮弹会减少0.192秒攻击间隔。这里的0.96是这么算的：0.192 * (4 - 1) + 0.383 = 0.959 （秒） ≈ 0.96 （秒）。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 在快速攻击模式下，4连发期间每发0.192秒，之后停顿0.383秒。如果目标在复合机械塔还没打完4连发之前死亡，导致复合机械塔没有发射全部4发炮弹时，每发没有射出去的炮弹会减少0.192秒攻击间隔。这里的0.96是这么算的：0.192 * (4 - 1) + 0.383 = 0.959 （秒） ≈ 0.96 （秒）。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

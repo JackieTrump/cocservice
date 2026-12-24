@@ -64,7 +64,7 @@ const tableExtraInfo = [
 <span id="ref-1" style="scroll-margin-top: 160px"></span>
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 |  总伤害 | 升级花费 | 升级时间 |所需实验室<br>等级<sup><a href="#fn-1" title="查看脚注">①</a></sup>|所需<br>大本等级|
+| 等级 |  总伤害 | 升级花费 | 升级时间 | <span class="cp-th-wrap-footnote"></span>所需实验室<sup><a href="#fn-1" title="查看脚注">①</a></sup><br>等级|所需<br>大本等级|
 | ---- |  ----  |  ----   |  ----   |            ----             |     ----      |
 |   1  |   150  |     \   |   \     |              1              |       5       |
 |   2  |   180  |    50K  |   0, 2  |              1              |       5       |
@@ -82,7 +82,7 @@ const tableExtraInfo = [
 | 14 | 760 | 31M | 15 | 17 | 19 |
 </UnitTable>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 如果玩家升级到5级大本营并且解锁了雷电法术，即使玩家没有立即升实验室也可以升级雷电法术。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 如果玩家升级到5级大本营并且解锁了雷电法术，即使玩家没有立即升实验室也可以升级雷电法术。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

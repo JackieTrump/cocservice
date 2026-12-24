@@ -49,7 +49,7 @@ canonical: /upgrade/bowler
     <UnitProperty pKey="捐赠费用" pValue="3,3,135,Dark_Elixir" :isDonationCost="true" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 巨石投手扔出去的石头落地后还能再次弹起来，对建筑造成二次伤害。石头的第一个落地距离蓝胖3格，第二个落点距离蓝胖7格。巨石投手只能看到第一个目标，二次范围伤害是顺带的，巨石投手并不知道石头会溅到哪儿。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 巨石投手扔出去的石头落地后还能再次弹起来，对建筑造成二次伤害。石头的第一个落地距离蓝胖3格，第二个落点距离蓝胖7格。巨石投手只能看到第一个目标，二次范围伤害是顺带的，巨石投手并不知道石头会溅到哪儿。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

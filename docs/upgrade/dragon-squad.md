@@ -44,7 +44,7 @@ const tableExtraInfo = [
 
 </UnitTable>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> **护盾开场**：小队成员部署后的一段时间内无敌；表中为无敌时长。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> **护盾开场**：小队成员部署后的一段时间内无敌；升级数据表中为无敌时长。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

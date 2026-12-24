@@ -66,7 +66,7 @@ const tableExtraInfo = [
 <span id="ref-1" style="scroll-margin-top: 160px"></span>
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 |平均<br>每秒伤害<sup><a href="#fn-1" title="查看脚注">①</a></sup>|每次伤害<sup><a href="#fn-1" title="查看脚注">①</a></sup>| 生命值 | 木桶数量 | 升级花费 | 升级时间 |所需<br>实验室等级|所需<br>大本等级|
+| 等级 | <span class="cp-th-wrap-footnote"></span>平均<sup><a href="#fn-1" title="查看脚注">①</a></sup><br>每秒伤害|每次伤害<sup><a href="#fn-1" title="查看脚注">①</a></sup>| 生命值 | 木桶数量 | 升级花费 | 升级时间 |所需<br>实验室等级|所需<br>大本等级|
 |  --- |            ---            |         ---       |  ---  |   ---    |    ---  |   ---   |       ---       |      ---      |
 |   1  |             1             |          8        |  3600 |    5     |      \  |   \     |         1       |       17      |
 |   2  |             2             |         16        |  3800 |    5     |    22M  |  10     |        15       |       17      |
@@ -74,7 +74,7 @@ const tableExtraInfo = [
 |   4  |             4             |         32        |  4200 |    6     |    29M  |  16     |        16       |       17      |
 </UnitTable>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 空中战车的面板里不会直接显示平均每秒伤害，这个伤害值实际上使用与等级相同的值。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 空中战车的面板里不会直接显示平均每秒伤害，这个伤害值实际上使用与等级相同的值。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>木桶中的部队</SmallTitle>
 

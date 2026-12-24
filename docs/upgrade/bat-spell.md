@@ -24,7 +24,7 @@ canonical: /upgrade/bat-spell
 <SmallTitle>重要说明</SmallTitle>
 
 1. 蝙蝠的第一次出手在到达防御建筑之后的1.5秒，而 [法师塔](/upgrade/wizard-tower) 的攻速为1.3秒/次，故蝙蝠怕法师塔。
-2. 蝙蝠对 [大本营](/upgrade/town-hall) 和资源罐的伤害为对其他建筑的15%.
+2. 蝙蝠对 [大本营](/upgrade/town-hall) 和资源罐的伤害为对其他建筑的15%。
 3. 蝙蝠无法触发城堡内的援兵。
 4. 虽然蝙蝠本身无法触发陷阱，但是被其他空军触发的陷阱还是有可能攻击蝙蝠。
 
@@ -41,7 +41,7 @@ canonical: /upgrade/bat-spell
     <UnitProperty pKey="捐赠费用" pValue="3,3,135,Dark_Elixir" :isDonationCost="true" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 第一次生成2个蝙蝠，之后每0.6秒生成一个。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 第一次生成2个蝙蝠，之后每0.6秒生成一个。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>蝙蝠的属性</SmallTitle>
 

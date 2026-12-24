@@ -61,7 +61,7 @@ canonical: /upgrade/frosty
     <UnitProperty pKey="减速比例" pValue="50% 攻速<br>50%移速" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 根据解析安装包的结果，小冰怪的攻击速度是一秒一次，但实际上小冰怪的首次攻击时机为到达目标后0.5秒，且攻击一次后就会死亡，因此其攻速值无意义。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 根据解析安装包的结果，小冰怪的攻击速度是一秒一次，但实际上小冰怪的首次攻击时机为到达目标后0.5秒，且攻击一次后就会死亡，因此其攻速值无意义。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -118,7 +118,7 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2025/03/24">
         <TimelineRow>2~9级冰牙的升级费用降低。</TimelineRow>
-        <TimelineRow>小雪怪和小冰怪占据的人口数由3调整为1.</TimelineRow>
+        <TimelineRow>小雪怪和小冰怪占据的人口数由3调整为1。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>2~10级冰牙的升级费用和升级时间减少。</TimelineRow>

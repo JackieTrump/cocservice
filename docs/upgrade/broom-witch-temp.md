@@ -104,8 +104,8 @@ canonical: /upgrade/broom-witch-temp
     <UnitProperty pKey="攻击距离" pValue="2格" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 在考虑女巫精灵与 [隐形弹簧](/upgrade/spring-trap)、[镜像法术](/upgrade/clone-spell) 或 [回溯法术](/upgrade/recall-spell) 的相互作用时，女巫精灵应被视为1人口。 <a href="#ref-1" title="返回升级数据">↩</a><br>
-<span id="fn-2" style="scroll-margin-top: 160px">②</span> 根据解析安装包的结果，女巫精灵的攻击速度是一秒一次，但实际上女巫精灵的首次攻击时机为到达目标后0.5秒，且攻击一次后就会死亡，因此其攻速值无意义。 <a href="#ref-2" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 在考虑女巫精灵与 [隐形弹簧](/upgrade/spring-trap)、[镜像法术](/upgrade/clone-spell) 或 [回溯法术](/upgrade/recall-spell) 的相互作用时，女巫精灵应被视为1人口。&#8288;<a href="#ref-1" title="返回升级数据">↩</a><br>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 根据解析安装包的结果，女巫精灵的攻击速度是一秒一次，但实际上女巫精灵的首次攻击时机为到达目标后0.5秒，且攻击一次后就会死亡，因此其攻速值无意义。&#8288;<a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -132,12 +132,12 @@ canonical: /upgrade/broom-witch-temp
 
 <Timeline>
     <TimelineItem date="2025/08/11">
-        <TimelineRow>该兵种第2次推出，有效期至2025/08/19.</TimelineRow>
+        <TimelineRow>该兵种第2次推出，有效期至2025/08/19。</TimelineRow>
         <TimelineRow>与上次推出时相比，6-7本的扫帚女巫略微加强。</TimelineRow>
         <TimelineRow>与上次推出时相比，6本的女巫精灵略微加强。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/08/08">
-        <TimelineRow>该兵种第1次推出，有效期至2024/08/31.</TimelineRow>
+        <TimelineRow>该兵种第1次推出，有效期至2024/08/31。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

@@ -58,9 +58,9 @@ canonical: /upgrade/flame-flinger
     <UnitProperty pKey="捐赠费用" pValue="15,15,45000,Elixir" :isDonationCost="true" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 目前的公开资料显示攻城烈焰车的攻速是5秒每次，但根据我们的测试，攻城烈焰车的实际攻速约为5.4秒每次。 <a href="#ref-1" title="返回升级数据">↩</a><br>
-<span id="fn-2" style="scroll-margin-top: 160px">②</span> 这是我们团队内部的测试值，仅供参考。 <a href="#ref-2" title="返回升级数据">↩</a><br>
-<span id="fn-3" style="scroll-margin-top: 160px">③</span> 这是烈焰车不受到伤害时的掉血速度。 <a href="#ref-3" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 目前的公开资料显示攻城烈焰车的攻速是5秒每次，但根据我们的测试，攻城烈焰车的实际攻速约为5.4秒每次。&#8288;<a href="#ref-1" title="返回升级数据">↩</a><br>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 这是我们团队内部的测试值，仅供参考。&#8288;<a href="#ref-2" title="返回升级数据">↩</a><br>
+<span id="fn-3" style="scroll-margin-top: 160px">③</span> 这是烈焰车不受到伤害时的掉血速度。&#8288;<a href="#ref-3" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -84,7 +84,7 @@ const tableExtraInfo = [
 <span id="ref-5" style="scroll-margin-top: 160px"></span>
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 | 每秒伤害 | 每次伤害 |熔岩的<br>最大伤害<sup><a href="#fn-4" title="查看脚注">④</a></sup>|最大<br>存活时间<sup><a href="#fn-5" title="查看脚注">⑤</a></sup>| 生命值 | 升级花费|  升级时间  |所需<br>实验室等级|所需<br>大本等级|
+| 等级 | 每秒伤害 | 每次伤害 | <span class="cp-th-wrap-footnote"></span>熔岩的<sup><a href="#fn-4" title="查看脚注">④</a></sup><br>最大伤害| <span class="cp-th-wrap-footnote"></span>最大<sup><a href="#fn-5" title="查看脚注">⑤</a></sup><br>存活时间| 生命值 | 升级花费|  升级时间  |所需<br>实验室等级|所需<br>大本等级|
 | ---- |   ----  |   ----  |             ----            |            ----           |  ----  |   ---  |    ---    |       ----      |      ----     |
 |   1  |   124   |   675   |              80             |          100.00秒        |  1700  |    \   |     \     |         1       |       14      |
 |   2  |   137   |   750   |              95             |          105.88秒        |  1800  |  5.5M  |     3     |        10       |       14      |
@@ -95,8 +95,8 @@ const tableExtraInfo = [
 
 </UnitTable>
 
-<span id="fn-4" style="scroll-margin-top: 160px">④</span> 攻城烈焰车发射出的熔岩伤害类似于 [毒药法术](/upgrade/poison-spell)，也就是前期伤害低，兵种或建筑待在熔岩里的时间越长瞬时伤害越高。 <a href="#ref-4" title="返回升级数据">↩</a><br>
-<span id="fn-5" style="scroll-margin-top: 160px">⑤</span> 攻城烈焰车和 [攻城训练营](/upgrade/siege-barracks) 及 [滚木车](/upgrade/log-launcher) 一样会自己掉血，这个最大存活时间指的是未受到伤害时的存活时间。同样，[大守护者](/upgrade/grand-warden) 的 [永恒书卷](/upgrade/eternal-tome) 装备无法阻止烈焰车自身掉血。 <a href="#ref-5" title="返回升级数据">↩</a>
+<span id="fn-4" style="scroll-margin-top: 160px">④</span> 攻城烈焰车发射出的熔岩伤害类似于 [毒药法术](/upgrade/poison-spell)，也就是前期伤害低，兵种或建筑待在熔岩里的时间越长瞬时伤害越高。&#8288;<a href="#ref-4" title="返回升级数据">↩</a><br>
+<span id="fn-5" style="scroll-margin-top: 160px">⑤</span> 攻城烈焰车和 [攻城训练营](/upgrade/siege-barracks) 及 [滚木车](/upgrade/log-launcher) 一样会自己掉血，这个最大存活时间指的是未受到伤害时的存活时间。同样，[大守护者](/upgrade/grand-warden) 的 [永恒书卷](/upgrade/eternal-tome) 装备无法阻止烈焰车自身掉血。&#8288;<a href="#ref-5" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

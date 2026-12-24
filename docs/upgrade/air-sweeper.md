@@ -46,9 +46,9 @@ canonical: /upgrade/air-sweeper
     <UnitProperty pKey="气波角度" pValue="45°<sup id='ref-3' style='scroll-margin-top: 160px'><a href='#fn-3' title='查看脚注'>③</a></sup>" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 旋转时的调整角度是指玩家每次点击旋转按钮时调整的空气炮吹气口角度。 <a href="#ref-1" title="返回升级数据">↩</a><br>
-<span id="fn-2" style="scroll-margin-top: 160px">②</span> 设定好方向后，空气炮可发现在1~15格范围内，且在空气炮的吹气口正前方正负52.5° 的目标。 <a href="#ref-2" title="返回升级数据">↩</a><br>
-<span id="fn-3" style="scroll-margin-top: 160px">③</span> 空气炮攻击时，可以发出45° 大小的扇形气流。 <a href="#ref-3" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 旋转时的调整角度是指玩家每次点击旋转按钮时调整的空气炮吹气口角度。&#8288;<a href="#ref-1" title="返回升级数据">↩</a><br>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 设定好方向后，空气炮可发现在1~15格范围内，且在空气炮的吹气口正前方正负52.5° 的目标。&#8288;<a href="#ref-2" title="返回升级数据">↩</a><br>
+<span id="fn-3" style="scroll-margin-top: 160px">③</span> 空气炮攻击时，可以发出45° 大小的扇形气流。&#8288;<a href="#ref-3" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

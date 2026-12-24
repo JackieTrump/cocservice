@@ -191,7 +191,7 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2025/03/24">
         <TimelineRow>2~4级德鲁伊的升级时间减少。</TimelineRow>
-        <TimelineRow>德鲁伊在巨熊形态下占用的人口数由16调整为10.</TimelineRow>
+        <TimelineRow>德鲁伊在巨熊形态下占用的人口数由16调整为10。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>德鲁伊的训练时间由 2:30改为 2:20</TimelineRow>
@@ -201,9 +201,9 @@ const tableExtraInfo = [
         <TimelineRow>2~4级德鲁伊的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/10/02">
-        <TimelineRow>德鲁伊在人类形态下的每秒治疗量减少约42%.</TimelineRow>
+        <TimelineRow>德鲁伊在人类形态下的每秒治疗量减少约42%。</TimelineRow>
         <TimelineRow>德鲁伊在人类形态下最多可存活的时间减少（30秒 → 25秒）。</TimelineRow>
-        <TimelineRow>德鲁伊在巨熊形态下的伤害降低50%.</TimelineRow>
+        <TimelineRow>德鲁伊在巨熊形态下的伤害降低50%。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/09/09">
         <TimelineRow>德鲁伊最多可治疗的目标数量由4个减少到3个。</TimelineRow>

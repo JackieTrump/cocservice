@@ -73,21 +73,21 @@ canonical: /upgrade/giant-giant-temp
 | 15<sup><a href="#fn-2" title="查看脚注">②</a></sup> |   980   |  1960   |  25000  |       17       |
 </UnitTable>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 1 - 3级的霸天巨人不能直接训练，需要在活动期间摧毁对手的兵营或者使用弓箭女皇的动作人偶装备才能获得。 <a href="#ref-1" title="返回升级数据">↩</a><br>
-<span id="fn-2" style="scroll-margin-top: 160px">②</span> 11-15级霸天巨人只能在活动期间训练。 <a href="#ref-2" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 1 - 3级的霸天巨人不能直接训练，需要在活动期间摧毁对手的兵营或者使用弓箭女皇的动作人偶装备才能获得。&#8288;<a href="#ref-1" title="返回升级数据">↩</a><br>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 11-15级霸天巨人只能在活动期间训练。&#8288;<a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
     <TimelineItem date="2026/01/28">
-        <TimelineRow>该兵种第2次推出，有效期至2026/02/02.</TimelineRow>
+        <TimelineRow>该兵种第2次推出，有效期至2026/02/02。</TimelineRow>
         <TimelineRow>与上次推出时相比，大守护者对霸天巨人的跟随权重降低，天鹰火炮对霸天巨人的攻击权重降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/04/14">
         <TimelineRow>14~15级霸天巨人的每秒伤害和生命值降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/04/08">
-        <TimelineRow>该兵种第1次推出，有效期至2025/04/29.</TimelineRow>
+        <TimelineRow>该兵种第1次推出，有效期至2025/04/29。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

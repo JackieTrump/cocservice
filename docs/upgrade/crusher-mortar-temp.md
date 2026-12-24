@@ -35,7 +35,7 @@ canonical: /upgrade/crusher-mortar-temp
     <UnitProperty pKey="推出时的最高大本等级" pValue="17" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 碎岩迫击炮扔出去的石头落地后还能再次弹起来，石头最多落地3次。上方所说的2.5 - 9格指的是石头的第一个落点与碎岩迫击炮的距离，每次弹跳距离上一个落点3格。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 碎岩迫击炮扔出去的石头落地后还能再次弹起来，石头最多落地3次。上方所说的2.5 - 9格指的是石头的第一个落点与碎岩迫击炮的距离，每次弹跳距离上一个落点3格。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>可升级模组1：提升建筑的生命值</SmallTitle>
 

@@ -40,7 +40,7 @@ canonical: /upgrade/skeleton-barrel-temp
     <UnitProperty pKey="训练时间" pValue="30" trainingSystem="legacy" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 部署骷髅飞桶后，它会走向最近的建筑并释放骷髅。如果在死亡前未成功释放骷髅，则在死亡时释放。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 部署骷髅飞桶后，它会走向最近的建筑并释放骷髅。如果在死亡前未成功释放骷髅，则在死亡时释放。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -70,8 +70,8 @@ const tableExtraInfo = [
 |        8       |  768 |        15        |        6000       |  940  |       12       |
 </UnitTable>
 
-<span id="fn-2" style="scroll-margin-top: 160px">②</span> 表格中的“等级”对应游戏内显示的等级，骷髅飞桶没有1级。 <a href="#ref-2" title="返回升级数据">↩</a><br>
-<span id="fn-3" style="scroll-margin-top: 160px">③</span> 2022年6月更新后，训练部队、配置法术、建造攻城机器不需要资源了，而该兵种最后一次推出时训练费用尚未取消。 <a href="#ref-3" title="返回升级数据">↩</a><br>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 升级数据表中的“等级”对应游戏内显示的等级，骷髅飞桶没有1级。&#8288;<a href="#ref-2" title="返回升级数据">↩</a><br>
+<span id="fn-3" style="scroll-margin-top: 160px">③</span> 2022年6月更新后，训练部队、配置法术、建造攻城机器不需要资源了，而该兵种最后一次推出时训练费用尚未取消。&#8288;<a href="#ref-3" title="返回升级数据">↩</a><br>
 
 <SmallTitle>更新历史</SmallTitle>
 

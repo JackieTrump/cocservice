@@ -53,7 +53,7 @@ canonical: /upgrade/lava-hound
     <UnitProperty pKey="捐赠费用" pValue="15,15,675,Dark_Elixir" :isDonationCost="true" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 熔岩猎犬有三段攻击偏好。场上有防空火箭时攻击 [防空火箭](/upgrade/air-defense)，没有防空火箭时攻击其他防御建筑，没有防御建筑时攻击非防御建筑。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 熔岩猎犬有三段攻击偏好。场上有防空火箭时攻击 [防空火箭](/upgrade/air-defense)，没有防空火箭时攻击其他防御建筑，没有防御建筑时攻击非防御建筑。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>迷你熔岩猎犬的属性</SmallTitle>
 
@@ -123,7 +123,7 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2025/03/24">
         <TimelineRow>3~6级熔岩猎犬的升级时间减少。</TimelineRow>
-        <TimelineRow>迷你熔岩猎犬、迷你寒冰猎犬和迷你熔岩气球犬占用的人口数由2调整为1.</TimelineRow>
+        <TimelineRow>迷你熔岩猎犬、迷你寒冰猎犬和迷你熔岩气球犬占用的人口数由2调整为1。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>熔岩猎犬的训练时间由 5:00改为 4:20</TimelineRow>

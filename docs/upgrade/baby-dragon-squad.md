@@ -44,7 +44,7 @@ const tableExtraInfo = [
 
 </UnitTable>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> **火冒三丈**：飞龙宝宝周围没有小队以外的空中部队时，伤害提高100%。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> **火冒三丈**：飞龙宝宝周围没有小队以外的空中部队时，伤害提高100%。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

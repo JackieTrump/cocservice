@@ -51,7 +51,7 @@ canonical: /upgrade/double-cannon-bh
     <UnitProperty pKey="攻速" pValue="约2.4秒/轮<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 双管加农炮的攻击节奏是0.192秒一发，4发后冷却1.6秒。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 双管加农炮的攻击节奏是0.192秒一发，4发后冷却1.6秒。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -94,7 +94,7 @@ const tableExtraInfo = [
 
 </UnitTable>
 
-<span id="fn-2" style="scroll-margin-top: 160px">②</span> 这里的每秒伤害数据是游戏中显示的近似值，如果双管加农炮在攻击期间被打断，则实际的每秒伤害就会降低。 <a href="#ref-2" title="返回升级数据">↩</a>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 这里的每秒伤害数据是游戏中显示的近似值，如果双管加农炮在攻击期间被打断，则实际的每秒伤害就会降低。&#8288;<a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

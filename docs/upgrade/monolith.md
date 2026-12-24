@@ -101,12 +101,12 @@ const tableExtraInfo = [
         <TimelineRow>16本新增3级巨石碑。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>所有等级巨石碑的额外伤害减少1%.</TimelineRow>
+        <TimelineRow>所有等级巨石碑的额外伤害减少1%。</TimelineRow>
         <TimelineRow>2级巨石碑的每秒基础伤害降低25。</TimelineRow>
         <TimelineRow>所有等级巨石碑的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/12/12">
-        <TimelineRow>所有等级巨石碑的额外伤害减少2%.</TimelineRow>
+        <TimelineRow>所有等级巨石碑的额外伤害减少2%。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增建筑：巨石碑。</TimelineRow>

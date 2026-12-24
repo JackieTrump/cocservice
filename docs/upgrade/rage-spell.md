@@ -39,7 +39,7 @@ canonical: /upgrade/rage-spell
     <UnitProperty pKey="捐赠费用" pValue="6,6,18000,Elixir" :isDonationCost="true" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 脉冲次数指狂暴法术给兵提供效果的次数，不可叠加。增益时间指受到脉冲效果后的持续时间。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 脉冲次数指狂暴法术给兵提供效果的次数，不可叠加。增益时间指受到脉冲效果后的持续时间。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -75,9 +75,9 @@ const tableExtraInfo = [
 | 7 | 190% | 32 | 24M | 12,18 | 16 | 18 |
 </UnitTable>
 
-<span id="fn-2" style="scroll-margin-top: 160px">②</span> 伤害增加170%的意思是兵种的伤害是原来的1 + 170% = 2.7倍，其它同理。 <a href="#ref-2" title="返回升级数据">↩</a><br>
-<span id="fn-3" style="scroll-margin-top: 160px">③</span> 这里的速度增加值和游戏内兵种移动速度的显示是一个意思，移动速度8等于实际的1格/秒。 <a href="#ref-3" title="返回升级数据">↩</a><br>
-<span id="fn-4" style="scroll-margin-top: 160px">④</span> 如果玩家升级到7级大本营并且解锁了狂暴法术，即使玩家没有立即升实验室也可以升级狂暴法术。  <a href="#ref-4" title="返回升级数据">↩</a>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 伤害增加170%的意思是兵种的伤害是原来的1 + 170% = 2.7倍，其它同理。&#8288;<a href="#ref-2" title="返回升级数据">↩</a><br>
+<span id="fn-3" style="scroll-margin-top: 160px">③</span> 这里的速度增加值和游戏内兵种移动速度的显示是一个意思，移动速度8等于实际的1格/秒。&#8288;<a href="#ref-3" title="返回升级数据">↩</a><br>
+<span id="fn-4" style="scroll-margin-top: 160px">④</span> 如果玩家升级到7级大本营并且解锁了狂暴法术，即使玩家没有立即升实验室也可以升级狂暴法术。 &#8288;<a href="#ref-4" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

@@ -101,7 +101,7 @@ canonical: /upgrade/x-bow
     <UnitProperty pKey="弹药数量" pValue="1 500" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> X连弩有两种模式：地面模式和地空模式，两种模式由玩家选择。在地面模式下，X连弩只能攻击地面目标，而地空模式下既可以攻击地面目标，又可以攻击空中目标。但是地空模式下的射程要比地面模式小。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> X连弩有两种模式：地面模式和地空模式，两种模式由玩家选择。在地面模式下，X连弩只能攻击地面目标，而地空模式下既可以攻击地面目标，又可以攻击空中目标。但是地空模式下的射程要比地面模式小。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

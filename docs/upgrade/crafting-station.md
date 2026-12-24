@@ -44,4 +44,4 @@ canonical: /upgrade/crafting-station
     <UnitProperty pKey="升级时间" pValue="无" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 只有当玩家没有选择精工防御时，精制台的生命值才是1 000. 如果玩家已选择精工防御，则精制台的生命值等于精工防御的生命值。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 只有当玩家没有选择精工防御时，精制台的生命值才是1 000. 如果玩家已选择精工防御，则精制台的生命值等于精工防御的生命值。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>

@@ -48,7 +48,7 @@ canonical: /upgrade/barcher-temp
     <UnitProperty pKey="移速提升" pValue="2.5格/秒" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 部署后的5秒内对防御建筑隐身，并提升攻击速度！ <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 部署后的5秒内对防御建筑隐身，并提升攻击速度！&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -73,8 +73,8 @@ canonical: /upgrade/barcher-temp
 
 <Timeline>
     <TimelineItem date="2025/10/10">
-        <TimelineRow>该兵种第3次推出，有效期至2025/11/01.</TimelineRow>
-        <TimelineRow>野蛮箭手的狂暴伤害提升比例由70%调整为100%.</TimelineRow>
+        <TimelineRow>该兵种第3次推出，有效期至2025/11/01。</TimelineRow>
+        <TimelineRow>野蛮箭手的狂暴伤害提升比例由70%调整为100%。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/10/11">
         <TimelineRow>该兵种第2次推出，是2024年合体狂热活动中的五个临时兵种之一。</TimelineRow>

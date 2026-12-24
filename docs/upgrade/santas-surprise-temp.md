@@ -55,18 +55,18 @@ canonical: /upgrade/santas-surprise-temp
 
 <Timeline>
     <TimelineItem date="2025/12/08">
-        <TimelineRow>该法术第9次推出，有效期至2026/01/01.</TimelineRow>
+        <TimelineRow>该法术第9次推出，有效期至2026/01/01。</TimelineRow>
         <TimelineRow>与上次推出时相比，该法术的总伤害略有提升。</TimelineRow>
         <TimelineRow>这次推出后，圣诞奇袭改为6本解锁，而不是5本。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/12">
-        <TimelineRow>该法术第8次推出，最大伤害由1400增加到1500.</TimelineRow>
+        <TimelineRow>该法术第8次推出，最大伤害由1400增加到1500。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12">
         <TimelineRow>该法术第7次推出，数据没有变化。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/12">
-        <TimelineRow>该法术第6次推出，最大伤害由900增加到1400.</TimelineRow>
+        <TimelineRow>该法术第6次推出，最大伤害由900增加到1400。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/12/23">
         <TimelineRow>该法术第5次推出，有效期至2019/12/31，前4次推出分别在2012、2016、2017、2018年。</TimelineRow>

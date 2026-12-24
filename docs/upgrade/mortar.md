@@ -181,7 +181,7 @@ const tableExtraInfoFastMode = tableExtraInfoStandardMode;
     <UnitProperty pKey="改装费用" pValue="6M" :isUpgradeCost="true" resourceType="Gold" gpClass="building" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 多管迫击炮的攻击间隔是：3连发期间每发0.5秒，之后停顿4秒。如果目标在多管还没打完3连发之前死亡，导致多管没有发射全部3发炮弹时，每发没有射出去的炮弹会减少0.5秒攻击间隔。上述的5秒指的是一整个周期的时间，0.5 * (3 - 1) + 4 = 5 （秒） <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 多管迫击炮的攻击间隔是：3连发期间每发0.5秒，之后停顿4秒。如果目标在多管还没打完3连发之前死亡，导致多管没有发射全部3发炮弹时，每发没有射出去的炮弹会减少0.5秒攻击间隔。上述的5秒指的是一整个周期的时间，0.5 * (3 - 1) + 4 = 5 （秒）&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -273,7 +273,7 @@ const tableExtraInfoFastMode = tableExtraInfoStandardMode;
         <TimelineRow>13本新增13级迫击炮。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/12/09">
-        <TimelineRow>所有等级多管迫击炮的伤害提高10%.</TimelineRow>
+        <TimelineRow>所有等级多管迫击炮的伤害提高10%。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/09/11">
         <TimelineRow>12级迫击炮的生命值由950提升至980。</TimelineRow>

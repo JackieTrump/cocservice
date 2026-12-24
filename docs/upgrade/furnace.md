@@ -52,7 +52,7 @@ canonical: /upgrade/furnace
     <UnitProperty pKey="捐赠费用" pValue="9,9,405,Dark_Elixir" :isDonationCost="true" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 这是烈焰熔炉未受到伤害时的存活时间。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 这是烈焰熔炉未受到伤害时的存活时间。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -117,8 +117,8 @@ const tableExtraInfo = [
     <UnitProperty pKey="火坑灼烧半径" pValue="0.8格" />
 </UnitProperties>
 
-<span id="fn-2" style="scroll-margin-top: 160px">②</span> 在考虑小火怪与 [隐形弹簧](/upgrade/spring-trap)、[镜像法术](/upgrade/clone-spell) 或 [回溯法术](/upgrade/recall-spell) 的相互作用时，小火怪应被视为1人口。 <a href="#ref-2" title="返回升级数据">↩</a><br>
-<span id="fn-3" style="scroll-margin-top: 160px">③</span> 根据解析安装包的结果，小火怪的攻击速度是一秒一次，但实际上小火怪的首次攻击时机为到达目标后0.5秒，且攻击一次后就会死亡，因此其攻速值无意义。 <a href="#ref-3" title="返回升级数据">↩</a>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 在考虑小火怪与 [隐形弹簧](/upgrade/spring-trap)、[镜像法术](/upgrade/clone-spell) 或 [回溯法术](/upgrade/recall-spell) 的相互作用时，小火怪应被视为1人口。&#8288;<a href="#ref-2" title="返回升级数据">↩</a><br>
+<span id="fn-3" style="scroll-margin-top: 160px">③</span> 根据解析安装包的结果，小火怪的攻击速度是一秒一次，但实际上小火怪的首次攻击时机为到达目标后0.5秒，且攻击一次后就会死亡，因此其攻速值无意义。&#8288;<a href="#ref-3" title="返回升级数据">↩</a>
 
 <UnitTable>
 

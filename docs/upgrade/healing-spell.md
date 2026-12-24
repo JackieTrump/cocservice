@@ -37,7 +37,7 @@ canonical: /upgrade/healing-spell
     <UnitProperty pKey="捐赠费用" pValue="6,6,18000,Elixir" :isDonationCost="true" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 疗伤法术的治疗方式是每隔0.3秒给法术作用范围内兵种增加部分生命值。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 疗伤法术的治疗方式是每隔0.3秒给法术作用范围内兵种增加部分生命值。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -61,7 +61,7 @@ const tableExtraInfo = [
 <span id="ref-3" style="scroll-margin-top: 160px"></span>
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 |最大总治疗量<br>（部队）<sup><a href="#fn-2" title="查看脚注">②</a></sup>|最大总治疗量<br>（英雄）| 升级花费 |  升级时间  |所需实验室<br>等级<sup><a href="#fn-3" title="查看脚注">③</a></sup>|所需<br>大本等级|
+| 等级 | <span class="cp-th-wrap-footnote"></span>最大总治疗量<sup><a href="#fn-2" title="查看脚注">②</a></sup><br>（部队）|最大总治疗量<br>（英雄）| 升级花费 |  升级时间  | <span class="cp-th-wrap-footnote"></span>所需实验室<sup><a href="#fn-3" title="查看脚注">③</a></sup><br>等级|所需<br>大本等级|
 | ---- |              ----              |         ----        |   ----  |    ----   |             ----            |      ----     |
 |   1  |               615              |          338.25     |     \   |     \     |              2              |       6       |
 |   2  |               820              |          451        |    75K  |    0, 3   |              2              |       6       |
@@ -78,8 +78,8 @@ const tableExtraInfo = [
 | 13 | 3485 | 1916.75 | 29.5M | 14,12 | 17 | 19 |
 </UnitTable>
 
-<span id="fn-2" style="scroll-margin-top: 160px">②</span> 表格中的总治疗量指的是每个兵都可以享受这么多治疗量。 <a href="#ref-2" title="返回升级数据">↩</a><br>
-<span id="fn-3" style="scroll-margin-top: 160px">③</span> 如果玩家升级到6级大本营并且解锁了疗伤法术，即使玩家没有立即升实验室也可以升级疗伤法术。 <a href="#ref-3" title="返回升级数据">↩</a>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 升级数据表中的总治疗量指的是每个兵都可以享受这么多治疗量。&#8288;<a href="#ref-2" title="返回升级数据">↩</a><br>
+<span id="fn-3" style="scroll-margin-top: 160px">③</span> 如果玩家升级到6级大本营并且解锁了疗伤法术，即使玩家没有立即升实验室也可以升级疗伤法术。&#8288;<a href="#ref-3" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

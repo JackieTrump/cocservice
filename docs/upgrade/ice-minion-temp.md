@@ -69,11 +69,11 @@ canonical: /upgrade/ice-minion-temp
 
 <Timeline>
     <TimelineItem date="2025/12/08">
-        <TimelineRow>该兵种第3次推出，有效期至2026/01/01.</TimelineRow>
+        <TimelineRow>该兵种第3次推出，有效期至2026/01/01。</TimelineRow>
         <TimelineRow>与上次推出时相比，寒冰亡灵的每秒伤害和生命值略有提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/10">
-        <TimelineRow>该兵种第2次推出，有效期至2025/11/01.</TimelineRow>
+        <TimelineRow>该兵种第2次推出，有效期至2025/11/01。</TimelineRow>
         <TimelineRow>11~17级大本营寒冰亡灵死亡后的冰冻时间由2.5秒调整为2.7秒。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/10/11">

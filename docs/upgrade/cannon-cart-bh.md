@@ -71,7 +71,7 @@ const tableExtraInfoMortarMode = tableExtraInfoStandardMode;
     <UnitProperty pKey="技能描述" pValue="见说明<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 加农炮战车可以在2种模式间快速切换，能移动的短程攻击模式（默认的加农炮模式）平均每秒伤害较高，不能移动的远程攻击模式（迫击炮模式）平均每秒伤害较低。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 加农炮战车可以在2种模式间快速切换，能移动的短程攻击模式（默认的加农炮模式）平均每秒伤害较高，不能移动的远程攻击模式（迫击炮模式）平均每秒伤害较低。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -134,7 +134,7 @@ const tableExtraInfoMortarMode = tableExtraInfoStandardMode;
     <UnitProperty pKey="技能描述" pValue="见说明<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
 </UnitProperties>
 
-<span id="fn-2" style="scroll-margin-top: 160px">②</span> 加农炮战车可以在2种模式间快速切换，能移动的短程攻击模式（默认的加农炮模式）平均每秒伤害较高，不能移动的远程攻击模式（迫击炮模式）平均每秒伤害较低。 <a href="#ref-2" title="返回升级数据">↩</a>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 加农炮战车可以在2种模式间快速切换，能移动的短程攻击模式（默认的加农炮模式）平均每秒伤害较高，不能移动的远程攻击模式（迫击炮模式）平均每秒伤害较低。&#8288;<a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

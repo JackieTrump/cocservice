@@ -52,7 +52,7 @@ canonical: /upgrade/lavaloon-temp
     <UnitProperty pKey="训练时间" pValue="无" trainingSystem="2025" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 熔岩气球在到达目标的途中会释放炸弹，每次炸弹爆炸时都会分裂出一只迷你熔岩气球犬。另外，熔岩气球死亡时会额外分裂一些迷你熔岩气球犬。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 熔岩气球在到达目标的途中会释放炸弹，每次炸弹爆炸时都会分裂出一只迷你熔岩气球犬。另外，熔岩气球死亡时会额外分裂一些迷你熔岩气球犬。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -125,18 +125,18 @@ canonical: /upgrade/lavaloon-temp
 
 <Timeline>
     <TimelineItem date="2025/10/10">
-        <TimelineRow>该兵种第3次推出，有效期至2025/11/01.</TimelineRow>
-        <TimelineRow>熔岩气球占用的人口数由23调整为35.</TimelineRow>
+        <TimelineRow>该兵种第3次推出，有效期至2025/11/01。</TimelineRow>
+        <TimelineRow>熔岩气球占用的人口数由23调整为35。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>迷你熔岩猎犬、迷你寒冰猎犬和迷你熔岩气球犬占用的人口数由2调整为1.</TimelineRow>
+        <TimelineRow>迷你熔岩猎犬、迷你寒冰猎犬和迷你熔岩气球犬占用的人口数由2调整为1。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/10/11">
         <TimelineRow>该兵种第2次推出，是2024年合体狂热活动中的五个临时兵种之一。</TimelineRow>
         <TimelineRow>与2023版相比，该兵种新增了第11个等级，但10级的伤害和生命值降低了。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/10/20">
-        <TimelineRow>所有等级的熔岩气球的生命值减少10%.</TimelineRow>
+        <TimelineRow>所有等级的熔岩气球的生命值减少10%。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/10/13">
         <TimelineRow>该兵种第1次推出。</TimelineRow>

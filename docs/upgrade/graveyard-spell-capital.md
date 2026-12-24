@@ -72,20 +72,20 @@ canonical: /upgrade/graveyard-spell-capital
 |   4  |            29          |
 </UnitTable>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 骷髅召唤法术每次进攻都可以召唤这么多骷髅，因此两次进攻最多可召唤的数量就是上述数据乘以2. <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 骷髅召唤法术每次进攻都可以召唤这么多骷髅，因此两次进攻最多可召唤的数量就是上述数据乘以2。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
     <TimelineItem date="2023/09/14">
-        <TimelineRow>2~4级骷髅召唤法术召唤的骷髅兵数量从25/29/32减少至24/27/29.</TimelineRow>
-        <TimelineRow>将触发陷阱所需的骷髅数量从1个增加到2.</TimelineRow>
+        <TimelineRow>2~4级骷髅召唤法术召唤的骷髅兵数量从25/29/32减少至24/27/29。</TimelineRow>
+        <TimelineRow>将触发陷阱所需的骷髅数量从1个增加到2。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/01/23">
-        <TimelineRow>骷髅召唤法术召唤的骷髅兵数量从23/27/31/35减少至21/25/29/32.</TimelineRow>
+        <TimelineRow>骷髅召唤法术召唤的骷髅兵数量从23/27/31/35减少至21/25/29/32。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/12/21">
-        <TimelineRow>骷髅召唤法术生成的骷髅数量从30/33/36/39降低至23/27/31/35.</TimelineRow>
+        <TimelineRow>骷髅召唤法术生成的骷髅数量从30/33/36/39降低至23/27/31/35。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/12/12">
         <TimelineRow>新法术：骷髅召唤法术。</TimelineRow>

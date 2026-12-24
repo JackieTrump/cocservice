@@ -64,11 +64,11 @@ canonical: /upgrade/cookie-temp
 
 <Timeline>
     <TimelineItem date="2024/12/11">
-        <TimelineRow>该兵种第2次推出，有效期至2025/01/01.</TimelineRow>
+        <TimelineRow>该兵种第2次推出，有效期至2025/01/01。</TimelineRow>
         <TimelineRow>这次推出时，现在饼干皮卡只需6本即可解锁（之前是8本）。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
-        <TimelineRow>该兵种第1次推出，有效期至2023/12/29.</TimelineRow>
+        <TimelineRow>该兵种第1次推出，有效期至2023/12/29。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

@@ -70,7 +70,7 @@ canonical: /upgrade/firecracker-temp
 
 <Timeline>
     <TimelineItem date="2026/02/09">
-        <TimelineRow>该兵种第3次推出，有效期至2026/02/26.</TimelineRow>
+        <TimelineRow>该兵种第3次推出，有效期至2026/02/26。</TimelineRow>
         <TimelineRow>与上次推出时相比，烟花炮手的伤害和生命值提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/07">
@@ -80,7 +80,7 @@ canonical: /upgrade/firecracker-temp
         <TimelineRow>11级烟花炮手的生命值、每次伤害增加。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/02/08">
-        <TimelineRow>该兵种第1次推出，有效期至2024/02/22.</TimelineRow>
+        <TimelineRow>该兵种第1次推出，有效期至2024/02/22。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

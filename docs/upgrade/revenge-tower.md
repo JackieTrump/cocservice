@@ -270,7 +270,7 @@ const tableExtraInfoStage3 = [
 |   2  |   714   |   250   |      150 / 90      |  6200 |   460k  | 14          |                    |        18       |
 </UnitTable>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 弹射伤害一栏中，135 / 81代表弹丸弹射到第一个目标时的伤害为135，弹射到第二个目标时为81. <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 弹射伤害一栏中，135 / 81代表弹丸弹射到第一个目标时的伤害为135，弹射到第二个目标时为81。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 </SwitchTabGroup>
 
 <!-- ↓↓↓ 公共部分 ↓↓↓ -->

@@ -51,7 +51,7 @@ canonical: /upgrade/ice-hound
     <UnitProperty pKey="捐赠费用" pValue="20,20,900,Dark_Elixir" :isDonationCost="true" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 寒冰猎犬有三段攻击偏好。场上有防空火箭时攻击 [防空火箭](/upgrade/air-defense)，没有防空火箭时攻击其他防御建筑，没有防御建筑时攻击非防御建筑。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 寒冰猎犬有三段攻击偏好。场上有防空火箭时攻击 [防空火箭](/upgrade/air-defense)，没有防空火箭时攻击其他防御建筑，没有防御建筑时攻击非防御建筑。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>迷你寒冰猎犬的属性</SmallTitle>
 
@@ -87,7 +87,7 @@ canonical: /upgrade/ice-hound
 
 </UnitTable>
 
-<span id="fn-2" style="scroll-margin-top: 160px">②</span> 1 - 4级寒冰猎犬只在 [奖章活动](/p/7015) 中出现，不能通过常规方式得到。 <a href="#ref-2" title="返回升级数据">↩</a>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 1 - 4级寒冰猎犬只在 [奖章活动](/p/7015) 中出现，不能通过常规方式得到。&#8288;<a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 
@@ -106,7 +106,7 @@ canonical: /upgrade/ice-hound
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/24">
-        <TimelineRow>迷你熔岩猎犬、迷你寒冰猎犬和迷你熔岩气球犬占用的人口数由2调整为1.</TimelineRow>
+        <TimelineRow>迷你熔岩猎犬、迷你寒冰猎犬和迷你熔岩气球犬占用的人口数由2调整为1。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>寒冰猎犬的训练时间由 6:40改为 5:47</TimelineRow>

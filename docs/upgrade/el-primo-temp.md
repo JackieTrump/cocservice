@@ -67,7 +67,7 @@ const tableExtraInfo = [
 |   8  |   192   |   192   |      3840     |        1000       |  3550  |       12       |
 </UnitTable>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 2022年6月更新后，训练部队、配置法术、建造攻城机器不需要资源了，而该兵种最后一次推出时训练费用尚未取消。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 2022年6月更新后，训练部队、配置法术、建造攻城机器不需要资源了，而该兵种最后一次推出时训练费用尚未取消。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

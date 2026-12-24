@@ -65,7 +65,7 @@ canonical: /upgrade/giant-thrower-temp
 
 <Timeline>
     <TimelineItem date="2024/05/07">
-        <TimelineRow>该兵种第1次推出，有效期至2024/05/24.</TimelineRow>
+        <TimelineRow>该兵种第1次推出，有效期至2024/05/24。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

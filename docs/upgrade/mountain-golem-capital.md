@@ -59,7 +59,7 @@ canonical: /upgrade/mountain-golem-capital
 
 <Timeline>
     <TimelineItem date="2023/09/14">
-        <TimelineRow>高山戈仑的移动速度从每秒0.6格增加到每秒0.8格，游戏内显示是从4到6.</TimelineRow>
+        <TimelineRow>高山戈仑的移动速度从每秒0.6格增加到每秒0.8格，游戏内显示是从4到6。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">
         <TimelineRow>移除高山戈仑选择目标时的随机性。</TimelineRow>

@@ -37,7 +37,7 @@ canonical: /upgrade/giant-skeleton-temp
     <UnitProperty pKey="训练时间" pValue="30" trainingSystem="2022" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 理论上来说，1级大本营可以解锁骷髅巨人，但因为新手教程会引导玩家升级至2本，所以实际上2本才能训练和使用骷髅巨人。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 理论上来说，1级大本营可以解锁骷髅巨人，但因为新手教程会引导玩家升级至2本，所以实际上2本才能训练和使用骷髅巨人。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -68,7 +68,7 @@ canonical: /upgrade/giant-skeleton-temp
         <TimelineRow>该兵种第3次推出。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2017/12/28">
-        <TimelineRow>该兵种第2次推出，有效期至2018/01/03.</TimelineRow>
+        <TimelineRow>该兵种第2次推出，有效期至2018/01/03。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2017/10">
         <TimelineRow>该兵种第1次推出。</TimelineRow>

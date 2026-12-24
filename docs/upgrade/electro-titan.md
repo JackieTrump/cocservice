@@ -29,7 +29,7 @@ canonical: /upgrade/electro-titan
 1. 雷霆泰坦光环范围内的敌方兵种、英雄和建筑会持续掉血。
 2. 只要光环覆盖到建筑的判定面积就可以对建筑造成持续伤害。
 3. 雷霆泰坦的光环无法对 [城墙](/upgrade/walls) 造成伤害。
-4. 雷霆泰坦的光环对英雄的伤害只有普通兵种的25%.
+4. 雷霆泰坦的光环对英雄的伤害只有普通兵种的25%。
 5. 雷霆泰坦的光环可以对隐形状态下的部队和建筑造成伤害。
 6. [狂暴法术](/upgrade/rage-spell) 只能提升雷霆泰坦的普通攻击，不能提升雷霆泰坦的光环伤害。
 
@@ -100,7 +100,7 @@ const tableExtraInfo = [
         <TimelineRow>在18本新增了5级雷霆泰坦。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/01/28">
-        <TimelineRow>4级雷霆泰坦的生命值由8400提升到8700.</TimelineRow>
+        <TimelineRow>4级雷霆泰坦的生命值由8400提升到8700。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
         <TimelineRow>3~4级雷霆泰坦的升级时间减少。</TimelineRow>

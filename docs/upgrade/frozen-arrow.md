@@ -83,7 +83,7 @@ const tableExtraInfo = [
 |  27  |        65%        |       3秒    |      168     |  3600  |   600  |  150  |        9        |      16       |
 </UnitTable>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 攻击速度和移动速度的减速比例相同。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 攻击速度和移动速度的减速比例相同。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 注意：如果升级费用中有多种资源，则同时需要多种资源才能升级。
 

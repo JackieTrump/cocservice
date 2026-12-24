@@ -59,7 +59,7 @@ $$
 \end{align}
 $$
 
-合计：$78.17\%$.
+合计：$78.17\%$。
 
 在上述公式中，$\displaystyle \frac{(n - 1)^2}{20}$ 其实就是 $[5 \times (n - 1)^2] \, \%$（$n$ 为正整数）。
 
@@ -85,7 +85,7 @@ $$
 
 要计算前 $n$ 瓶地震法术对部队、建筑或城墙的总伤害，需要对调和级数求和。这个和式不能化成简单的初等函数形式，但可以用调和数或对数近似来表示。然而，即使把最终结果用优雅的公式写出来，求和的式子也并不会更好算。因此，当 $n$ 比较小时，我们建议直接按计算器；当 $n$ 较大时，可使用后文给出的近似公式。
 
-在下方的公式中，$\displaystyle h(n) = \sum_{i = 1}^{n} \frac{1}{i}$，$\gamma \approx 0.5772$.
+在下方的公式中，$\displaystyle h(n) = \sum_{i = 1}^{n} \frac{1}{i}$，$\gamma \approx 0.5772$。
 
 - 对部队和建筑来说，前 $n$ 瓶地震法术的总伤害为：
 
@@ -164,8 +164,8 @@ const tableExtraInfo = [
 |   8  |        29%       | 14.5%<sup id="ref-2" style="scroll-margin-top: 160px"><a href="#fn-2" title="查看脚注">②</a></sup> | 4.7格 |   330K  |   13,12  |        16      |       18      |
 </UnitTable>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 1级地震对建筑的基准伤害是14.5%，但游戏内显示14%. <a href="#ref-1" title="返回升级数据">↩</a><br>
-<span id="fn-2" style="scroll-margin-top: 160px">②</span> 8级地震对部队的基准伤害是14.5%，但游戏内显示14%. <a href="#ref-2" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 1级地震对建筑的基准伤害是14.5%，但游戏内显示14%。&#8288;<a href="#ref-1" title="返回升级数据">↩</a><br>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 8级地震对部队的基准伤害是14.5%，但游戏内显示14%。&#8288;<a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

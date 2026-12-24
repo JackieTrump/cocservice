@@ -40,8 +40,8 @@ canonical: /upgrade/dragon-duke
     <UnitProperty pKey="落单时陷阱伤害减免" pValue="20%" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 如果敌军进入这个范围，英雄会奔向敌军，并进行反击。 <a href="#ref-1" title="返回升级数据">↩</a><br>
-<span id="fn-2" style="scroll-margin-top: 160px">②</span> 在没有敌人的情况下，英雄也会走动，而这个走动的范围叫巡逻半径。 <a href="#ref-2" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 如果敌军进入这个范围，英雄会奔向敌军，并进行反击。&#8288;<a href="#ref-1" title="返回升级数据">↩</a><br>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 在没有敌人的情况下，英雄也会走动，而这个走动的范围叫巡逻半径。&#8288;<a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

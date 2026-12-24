@@ -103,7 +103,7 @@ const tableExtraInfo = [
 |   19 |  1520  |    26M  | 14         |                    |        17       |<a href="/upgrade/meteor-golem">陨石戈仑</a>|
 </UnitTable>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 根据安装包解析的结果，玩家可以在1本把训练营升到3级，但这仅仅是理论上的，实际上新手教程会直接引导玩家升到2本，根本没有在1本升级训练营的机会。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 根据安装包解析的结果，玩家可以在1本把训练营升到3级，但这仅仅是理论上的，实际上新手教程会直接引导玩家升到2本，根本没有在1本升级训练营的机会。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

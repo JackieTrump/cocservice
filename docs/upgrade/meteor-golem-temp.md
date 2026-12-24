@@ -128,7 +128,7 @@ canonical: /upgrade/meteor-golem-temp
         <TimelineRow>18本推出，陨石戈仑成为永久兵种，共推出3个等级。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/10">
-        <TimelineRow>推出临时兵种：陨石戈仑，有效期至2025/11/01.</TimelineRow>
+        <TimelineRow>推出临时兵种：陨石戈仑，有效期至2025/11/01。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

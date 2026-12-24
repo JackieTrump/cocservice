@@ -68,7 +68,7 @@ const tableExtraInfo = [
 <span id="ref-1" style="scroll-margin-top: 160px"></span>
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 |  每秒伤害 | 每次伤害 |每秒伤害<br>（对英雄）|每次伤害<br>（对英雄）|毒药法术<br>效果<sup><a href="#fn-1" title="查看脚注">①</a></sup>| 生命值 | 升级花费| 升级时间 |所需<br>实验室等级|所需<br>大本等级|
+| 等级 |  每秒伤害 | 每次伤害 |每秒伤害<br>（对英雄）|每次伤害<br>（对英雄）| <span class="cp-th-wrap-footnote"></span>毒药法术<sup><a href="#fn-1" title="查看脚注">①</a></sup><br>效果| 生命值 | 升级花费| 升级时间 |所需<br>实验室等级|所需<br>大本等级|
 | ---- |   ----   |   ----  |        ---        |        ---        |            ----           |  ---- |  ----  |   ----   |       ----     |      ----     |
 | 1 | 105 | 63 | 420 | 252 | 40%/55% | 360 | \ | \ | 1 | 12 |
 | 2 | 115 | 69 | 460 | 276 | 42%/60% | 400 | 45K | 4 | 10 | 12 |
@@ -78,7 +78,7 @@ const tableExtraInfo = [
 
 </UnitTable>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 毒药法术效果：移动速度降低 / 攻击速度降低。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 毒药法术效果：移动速度降低 / 攻击速度降低。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

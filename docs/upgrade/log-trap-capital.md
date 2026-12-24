@@ -57,7 +57,7 @@ canonical: /upgrade/log-trap-capital
     <UnitProperty pKey="穿透区域宽度" pValue="1格" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 只有当兵种站在陷阱前方时才能触发。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 只有当兵种站在陷阱前方时才能触发。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

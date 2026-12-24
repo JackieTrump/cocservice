@@ -41,7 +41,7 @@ canonical: /upgrade/ricochet-cannon
     - 合并建筑的操作是永久性的，一旦合并就无法拆开。
     - 升本前必须合并完所有可以合并的建筑。
 2. 如果在距离第一个目标3.5格范围内存在其他敌方单位，则炮弹将会弹射到第二个目标并造成伤害。
-3. 第二个目标受到的伤害是第一个目标的70%.
+3. 第二个目标受到的伤害是第一个目标的70%。
 
 <SmallTitle>属性</SmallTitle>
 
@@ -98,7 +98,7 @@ const tableExtraInfo = [
         <TimelineRow>19本版本新增5级跳弹加农炮。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/01/28">
-        <TimelineRow>跳弹加农炮第二个目标受到的伤害由100%降低到70%.</TimelineRow>
+        <TimelineRow>跳弹加农炮第二个目标受到的伤害由100%降低到70%。</TimelineRow>
         <TimelineRow>跳弹加农炮的最远弹射距离由4.5格减少到3.5格。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/11/17">

@@ -63,7 +63,7 @@ canonical: /upgrade/scattershot
     <UnitProperty pKey="弹药数量" pValue="90" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 按照官方说法，投石炮的攻速为3.228秒/次，但经实测，这个零头并不存在，其实际攻速就是3.2秒/次。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 按照官方说法，投石炮的攻速为3.228秒/次，但经实测，这个零头并不存在，其实际攻速就是3.2秒/次。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

@@ -55,7 +55,7 @@ canonical: /upgrade/bomber-bh
     <UnitProperty pKey="连锁半径" pValue="4格" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 弹跳炸弹：使用技能时，炸弹兵的下一次攻击会弹跳2次，产生巨大爆炸并对城墙造成高额伤害。该技能在冷却时间结束后可以重复使用。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 弹跳炸弹：使用技能时，炸弹兵的下一次攻击会弹跳2次，产生巨大爆炸并对城墙造成高额伤害。该技能在冷却时间结束后可以重复使用。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

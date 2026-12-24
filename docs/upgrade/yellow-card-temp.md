@@ -19,7 +19,7 @@ canonical: /upgrade/yellow-card-temp
    - 被禁赛的单位被摧毁后，其死亡效果会正常触发，比如说被禁赛的 [炸弹塔](/upgrade/bomb-tower) 被摧毁后仍然会爆炸。
    - [大本营](/upgrade/town-hall) 和 [建筑工人小屋](/upgrade/builders-hut) 需要有武器才能被禁赛（武器没有被触发也行），[特斯拉电磁塔](/upgrade/hidden-tesla) 如果没有跳出来则不能被禁赛。
 2. 根据部落驿站团队的测试，黄牌法术锁定目标的距离上限约为2.3格<sup id="ref-1" style="scroll-margin-top: 160px"><a href="#fn-1" title="查看脚注">①</a></sup>，如果法术落点2.3格内没有防御建筑或英雄，那么法术就放空了。
-   - <span id="fn-1" style="scroll-margin-top: 160px">①</span> 指的是法术落点到目标边缘的距离。 <a href="#ref-1" title="返回升级数据">↩</a>
+   - <span id="fn-1" style="scroll-margin-top: 160px">①</span> 指的是法术落点到目标边缘的距离。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 3. 对同一单位重复使用黄牌法术后，该单位的禁赛时间不会叠加，只会被重置为15秒。
 4. 对同一单位重复使用两次黄牌法术后，游戏会播放一个红牌效果，这个红牌效果只是一个动画，并不能把目标驱逐离场。
 5. 黄牌法术只有一个等级。

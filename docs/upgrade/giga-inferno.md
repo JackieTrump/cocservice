@@ -63,7 +63,7 @@ canonical: /upgrade/giga-inferno
     <UnitProperty pKey="攻击速度降低" pValue="50%" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 这个冰雾效果与 [冰冻法术](/upgrade/freeze-spell) 不一样，它不能把进攻方的部队完全冻住，只能减慢部队的移动速度和攻击速度。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 这个冰雾效果与 [冰冻法术](/upgrade/freeze-spell) 不一样，它不能把进攻方的部队完全冻住，只能减慢部队的移动速度和攻击速度。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 
@@ -147,7 +147,7 @@ canonical: /upgrade/giga-inferno
     <UnitProperty pKey="攻击速度降低" pValue="50%" />
 </UnitProperties>
 
-<span id="fn-2" style="scroll-margin-top: 160px">②</span> 这个毒雾效果与 [毒药法术](/upgrade/poison-spell) 类似，都能对部队减速效果，也有递增的伤害。 <a href="#ref-2" title="返回升级数据">↩</a>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 这个毒雾效果与 [毒药法术](/upgrade/poison-spell) 类似，都能对部队减速效果，也有递增的伤害。&#8288;<a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

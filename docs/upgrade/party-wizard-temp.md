@@ -59,7 +59,7 @@ canonical: /upgrade/party-wizard-temp
 |  11  |   390   |   390   |   216  |      15      |
 </UnitTable>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 游戏内部确实规定了1级派对法师的属性，但是派对法师5本才会解锁，这时候系统会自动把派对法师升到2级，所以1级派对法师实际上不会出现。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 游戏内部确实规定了1级派对法师的属性，但是派对法师5本才会解锁，这时候系统会自动把派对法师升到2级，所以1级派对法师实际上不会出现。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

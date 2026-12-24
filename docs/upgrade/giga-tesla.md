@@ -64,7 +64,7 @@ canonical: /upgrade/giga-tesla
     </TimelineItem>
     <TimelineItem date="2024/06/03">
         <TimelineRow>所有等级巨型特斯拉电磁塔的每秒伤害降低。</TimelineRow>
-        <TimelineRow>5级巨型特斯拉电磁塔的爆炸伤害由1000降低到500.</TimelineRow>
+        <TimelineRow>5级巨型特斯拉电磁塔的爆炸伤害由1000降低到500。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/09/28">
         <TimelineRow>所有等级巨型特斯拉电磁塔的每秒伤害降低。</TimelineRow>

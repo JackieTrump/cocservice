@@ -43,7 +43,7 @@ canonical: /upgrade/ram-rider-temp
     <UnitProperty pKey="训练时间" pValue="无" trainingSystem="2025" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 冲向她看到的第一个防御建筑，并摧毁挡道的城墙！ <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 冲向她看到的第一个防御建筑，并摧毁挡道的城墙！&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -70,18 +70,18 @@ canonical: /upgrade/ram-rider-temp
 
 <Timeline>
     <TimelineItem date="2026/02/09">
-        <TimelineRow>该兵种第4次推出，有效期至2026/02/26.</TimelineRow>
+        <TimelineRow>该兵种第4次推出，有效期至2026/02/26。</TimelineRow>
         <TimelineRow>与上次推出时相比，7级及以上蛮羊骑士的每秒伤害和生命值提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/12/11">
-        <TimelineRow>该兵种第3次推出，采用饼干大作战活动的形象，有效期至2025/01/01.</TimelineRow>
+        <TimelineRow>该兵种第3次推出，采用饼干大作战活动的形象，有效期至2025/01/01。</TimelineRow>
         <TimelineRow>这次推出时，蛮羊骑士只需6本即可解锁（之前是8本）。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12">
         <TimelineRow>该兵种在饼干大作战活动中以不同的形象回归。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/12/12">
-        <TimelineRow>该兵种第1次推出，有效期至2022/12/29.</TimelineRow>
+        <TimelineRow>该兵种第1次推出，有效期至2022/12/29。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

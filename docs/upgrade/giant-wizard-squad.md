@@ -44,7 +44,7 @@ const tableExtraInfo = [
 
 </UnitTable>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> **溅射抗性**：受到**敌方**范围伤害（如：[法师塔](/upgrade/wizard-tower)、[炸弹塔](/upgrade/bomb-tower)等）时，一次爆炸最多只能命中小队内一定数量的单位；升级数据表中所对应的数值就是该上限，数值越小抗性越强。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> **溅射抗性**：受到**敌方**范围伤害（如：[法师塔](/upgrade/wizard-tower)、[炸弹塔](/upgrade/bomb-tower)等）时，一次爆炸最多只能命中小队内一定数量的单位；升级数据表中所对应的数值就是该上限，数值越小抗性越强。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

@@ -45,7 +45,7 @@ canonical: /upgrade/bag-of-frostmites-temp
     <UnitProperty pKey="减速比例" pValue="30% 攻速<br>30%移速" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 根据解析安装包的结果，小冰怪的攻击速度是一秒一次，但实际上小冰怪的首次攻击时机为到达目标后0.5秒，且攻击一次后就会死亡，因此其攻速值无意义。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 根据解析安装包的结果，小冰怪的攻击速度是一秒一次，但实际上小冰怪的首次攻击时机为到达目标后0.5秒，且攻击一次后就会死亡，因此其攻速值无意义。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -72,13 +72,13 @@ canonical: /upgrade/bag-of-frostmites-temp
 
 <Timeline>
     <TimelineItem date="2025/12/08">
-        <TimelineRow>该兵种第2次推出，有效期至2026/01/01.</TimelineRow>
+        <TimelineRow>该兵种第2次推出，有效期至2026/01/01。</TimelineRow>
         <TimelineRow>这次推出后，该法术改为6本解锁，而不是8本。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/21">
-        <TimelineRow>10~11级袋装小冰怪可生成的小冰怪数量由17/18减少到16/16.</TimelineRow>
+        <TimelineRow>10~11级袋装小冰怪可生成的小冰怪数量由17/18减少到16/16。</TimelineRow>
         <TimelineRow>袋装小冰怪生成小冰怪的间隔时间缩短。</TimelineRow>
-        <TimelineRow>袋装小冰怪的持续时间整体缩短1秒，减速比例由50%降低至30%.</TimelineRow>
+        <TimelineRow>袋装小冰怪的持续时间整体缩短1秒，减速比例由50%降低至30%。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/18">
         <TimelineRow>该法术在饼干大作战活动中首次推出，在活动中获取5 500香甜圣水（任务点数）即可解锁。</TimelineRow>

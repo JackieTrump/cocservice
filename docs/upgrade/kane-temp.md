@@ -92,7 +92,7 @@ canonical: /upgrade/kane-temp
 
 1. 皮卡凯恩被击败后大约三秒就会复活，复活后会多出一个带灼烧效果的光环。
     - 和 [巨石碑](/upgrade/monolith) 类似，皮卡凯恩的光环拥有一个基础伤害和一个百分比额外伤害，这意味着皮卡凯恩的光环可以快速摧毁高生命值建筑。百分比额外伤害仅对建筑有效，对防守方的部队和英雄无效。
-    - 和 [雷霆泰坦](/upgrade/electro-titan) 类似，皮卡凯恩的光环伤害对英雄有衰减。皮卡凯恩的光环对英雄的伤害只有对建筑的10%.
+    - 和 [雷霆泰坦](/upgrade/electro-titan) 类似，皮卡凯恩的光环伤害对英雄有衰减。皮卡凯恩的光环对英雄的伤害只有对建筑的10%。
 2. 皮卡凯恩复活后不再优先攻击大本营。
 
 <SmallTitle>重生形态的属性</SmallTitle>
@@ -139,7 +139,7 @@ canonical: /upgrade/kane-temp
         <TimelineRow>15级初始形态皮卡凯恩的每秒伤害降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/04/08">
-        <TimelineRow>该兵种第1次推出，有效期至2025/04/29.</TimelineRow>
+        <TimelineRow>该兵种第1次推出，有效期至2025/04/29。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

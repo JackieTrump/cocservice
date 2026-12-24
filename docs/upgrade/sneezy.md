@@ -49,7 +49,7 @@ canonical: /upgrade/sneezy
     <UnitProperty pKey="所需大本等级" pValue="17" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 当阿啾跟随英雄未被击败时，它的攻击距离为5.5格，反之则为1.5格。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 当阿啾跟随英雄未被击败时，它的攻击距离为5.5格，反之则为1.5格。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

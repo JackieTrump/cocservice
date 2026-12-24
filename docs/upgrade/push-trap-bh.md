@@ -96,7 +96,7 @@ const tableExtraInfo = [
         <TimelineRow>弹射陷阱现在可以弹射弹跳单位，如野猪骑士。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/06/22">
-        <TimelineRow>1级和2级弹射陷阱的弹射能力从5/7提升至6/8.</TimelineRow>
+        <TimelineRow>1级和2级弹射陷阱的弹射能力从5/7提升至6/8。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/06/18">
         <TimelineRow>夜世界9本推出，弹射陷阱可升至9级。</TimelineRow>

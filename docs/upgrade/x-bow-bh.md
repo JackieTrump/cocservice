@@ -50,7 +50,7 @@ canonical: /upgrade/x-bow-bh
     <UnitProperty pKey="攻速" pValue="0.192秒/次" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 夜世界的X连弩要么只对空，要么只对地，没有家乡那种空地两用的模式。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 夜世界的X连弩要么只对空，要么只对地，没有家乡那种空地两用的模式。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

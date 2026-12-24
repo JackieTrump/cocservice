@@ -44,7 +44,7 @@ const tableExtraInfo = [
 
 </UnitTable>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> **陷阱感知**：小队成员受到的陷阱伤害降低；表中为降低比例。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> **陷阱感知**：小队成员受到的陷阱伤害降低；升级数据表中为降低比例。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

@@ -140,7 +140,7 @@ const tableExtraInfo = [
     <UnitProperty pKey="特殊技能" pValue="爆炸分裂<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 熔岩气球在到达目标的途中会释放炸弹，每次炸弹爆炸时都会分裂出一只迷你熔岩气球犬。另外，熔岩气球死亡时会额外分裂一些迷你熔岩气球犬。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 熔岩气球在到达目标的途中会释放炸弹，每次炸弹爆炸时都会分裂出一只迷你熔岩气球犬。另外，熔岩气球死亡时会额外分裂一些迷你熔岩气球犬。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -211,8 +211,8 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2026/01/12">
-        <TimelineRow>21~27级熔岩气球玩偶召唤的熔岩气球数量由2增加到3.</TimelineRow>
-        <TimelineRow>熔岩气球占据的人口数由23减少到21.</TimelineRow>
+        <TimelineRow>21~27级熔岩气球玩偶召唤的熔岩气球数量由2增加到3。</TimelineRow>
+        <TimelineRow>熔岩气球占据的人口数由23减少到21。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/10/11">
         <TimelineRow>新装备：熔岩气球玩偶。</TimelineRow>

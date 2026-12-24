@@ -49,14 +49,14 @@ canonical: /upgrade/shrink-trap-temp
     <UnitProperty pKey="所需大本等级" pValue="4" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 触发玲珑陷阱后，20秒内兵种的生命值和移动速度降低50%. <a href="#ref-1" title="返回升级数据">↩</a><br>
-<span id="fn-2" style="scroll-margin-top: 160px">②</span> 在2019年2月更新之前，陷阱被触发后， 需要玩家花费金币手动布置。这次更新后，玩家上线后即可自动重新布置陷阱，并且是免费的。 <a href="#ref-2" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 触发玲珑陷阱后，20秒内兵种的生命值和移动速度降低50%。&#8288;<a href="#ref-1" title="返回升级数据">↩</a><br>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 在2019年2月更新之前，陷阱被触发后， 需要玩家花费金币手动布置。这次更新后，玩家上线后即可自动重新布置陷阱，并且是免费的。&#8288;<a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
     <TimelineItem date="2017/08/18">
-        <TimelineRow>该陷阱第1次推出，有效期至2017/08/25.</TimelineRow>
+        <TimelineRow>该陷阱第1次推出，有效期至2017/08/25。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

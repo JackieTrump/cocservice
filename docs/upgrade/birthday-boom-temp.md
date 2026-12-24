@@ -15,7 +15,7 @@ canonical: /upgrade/birthday-boom-temp
 
 1. 该法术最后一次推出时部落冲突还没有黄金令牌功能，为了让大家用起来不那么违和，我们决定让黄金令牌减免设置在本页无效。
 2. 使用该法术时，每个法术会附带5个“礼物”， 礼物中含有一个“爆炸礼包”，落地后炸弹爆炸，对建筑造成伤害。爆炸之后，礼物会变成一个已经用过的炸弹模型， 防守方点击之后可以获得5000圣水。
-3. 生日大爆炸法术对大本营的伤害只有对其他建筑的70%.
+3. 生日大爆炸法术对大本营的伤害只有对其他建筑的70%。
 
 <SmallTitle>属性</SmallTitle>
 
@@ -29,7 +29,7 @@ canonical: /upgrade/birthday-boom-temp
     <UnitProperty pKey="法术配置时间" pValue="360" trainingSystem="legacy" :noGoldPass="true" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 2022年6月更新后，训练部队、配置法术、建造攻城机器不需要资源了，而该兵种最后一次推出时训练费用尚未取消。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 2022年6月更新后，训练部队、配置法术、建造攻城机器不需要资源了，而该兵种最后一次推出时训练费用尚未取消。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -49,7 +49,7 @@ canonical: /upgrade/birthday-boom-temp
 
 <Timeline>
     <TimelineItem date="2017/08/25">
-        <TimelineRow>该法术第1次推出，有效期至2017/09/07.</TimelineRow>
+        <TimelineRow>该法术第1次推出，有效期至2017/09/07。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

@@ -123,7 +123,7 @@ const tableExtraInfo2 = [
 <span id="ref-1" style="scroll-margin-top: 160px"></span>
 <UnitTable :tableExtraInfo="tableExtraInfo1">
 
-| 等级 | 生命值 | 升级费用 |   升级时间  |升级后可<br>获得的经验|建筑<br>数量<sup><a href="#fn-1" title="查看脚注">①</a></sup>|陷阱<br>数量<sup><a href="#fn-1" title="查看脚注">①</a></sup>|
+| 等级 | 生命值 | 升级费用 |   升级时间  |升级后可<br>获得的经验| <span class="cp-th-wrap-footnote"></span>建筑<sup><a href="#fn-1" title="查看脚注">①</a></sup><br>数量| <span class="cp-th-wrap-footnote"></span>陷阱<sup><a href="#fn-1" title="查看脚注">①</a></sup><br>数量|
 | ---- |   ---  |   ---   |     ---    |         ---        |    ---     |     --    |
 |   1  |    400 |      \  |      \     |                    |     13     |      0    |
 |   2  |    800 |     1k  |  0, 0, 0,10|                    |     17     |      0    |
@@ -146,7 +146,7 @@ const tableExtraInfo2 = [
 |  19  |  11200 |    27M  | 13         |                    |     97     |     49    |
 </UnitTable>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> **关于建筑数量和陷阱数量的说明：** <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> **关于建筑数量和陷阱数量的说明：**&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 1. 这里的建筑数量包含大本营本身以及5个 [建筑工人小屋](/upgrade/builders-hut)，在10级及以上大本营还包含 [小博木屋](/upgrade/bobs-hut)。
 2. 理论上来说，[部落城堡](/upgrade/clan-castle) 在2级大本营也有可能解锁，但这种情况过于刁钻，为了让数据更具普遍性，这里将城堡视为3级大本营解锁。

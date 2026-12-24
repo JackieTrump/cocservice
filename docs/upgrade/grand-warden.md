@@ -41,10 +41,10 @@ canonical: /upgrade/grand-warden
     <UnitProperty pKey="光环半径" pValue="9格<sup id='ref-4' style='scroll-margin-top: 160px'><a href='#fn-4' title='查看脚注'>④</a></sup>" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 地面模式为7格，空中模式进攻时约6.6格。注意：6.6这个数据是玩家自行测试得到的，并非官方数据。 <a href="#ref-1" title="返回升级数据">↩</a><br>
-<span id="fn-2" style="scroll-margin-top: 160px">②</span> 如果敌军进入这个范围，英雄会奔向敌军，并进行反击。 <a href="#ref-2" title="返回升级数据">↩</a><br>
-<span id="fn-3" style="scroll-margin-top: 160px">③</span> 在没有敌人的情况下，英雄也会走动，而这个走动的范围叫巡逻半径。 <a href="#ref-3" title="返回升级数据">↩</a><br>
-<span id="fn-4" style="scroll-margin-top: 160px">④</span> 这个光环半径是诸多装备的有效范围。 <a href="#ref-4" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 地面模式为7格，空中模式进攻时约6.6格。注意：6.6这个数据是玩家自行测试得到的，并非官方数据。&#8288;<a href="#ref-1" title="返回升级数据">↩</a><br>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 如果敌军进入这个范围，英雄会奔向敌军，并进行反击。&#8288;<a href="#ref-2" title="返回升级数据">↩</a><br>
+<span id="fn-3" style="scroll-margin-top: 160px">③</span> 在没有敌人的情况下，英雄也会走动，而这个走动的范围叫巡逻半径。&#8288;<a href="#ref-3" title="返回升级数据">↩</a><br>
+<span id="fn-4" style="scroll-margin-top: 160px">④</span> 这个光环半径是诸多装备的有效范围。&#8288;<a href="#ref-4" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

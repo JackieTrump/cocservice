@@ -47,7 +47,7 @@ canonical: /upgrade/jump-spell-capital
 
 <Timeline>
     <TimelineItem date="2023/10/09">
-        <TimelineRow>占用的法术空间从2减少到1.</TimelineRow>
+        <TimelineRow>占用的法术空间从2减少到1。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/05/02">
         <TimelineRow>弹跳法术随着部落都城玩法一同推出。</TimelineRow>

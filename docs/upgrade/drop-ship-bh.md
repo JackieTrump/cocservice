@@ -44,7 +44,7 @@ canonical: /upgrade/drop-ship-bh
     <UnitProperty pKey="所需夜世界大本等级" pValue="7" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 每个骷髅气球召唤的骷髅最多能有9个在场上存在。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 每个骷髅气球召唤的骷髅最多能有9个在场上存在。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>特殊技能的属性</SmallTitle>
 
@@ -55,7 +55,7 @@ canonical: /upgrade/drop-ship-bh
     <UnitProperty pKey="技能爆炸半径" pValue="2.25格" />
 </UnitProperties>
 
-<span id="fn-2" style="scroll-margin-top: 160px">②</span> 骷髅轰炸：使用技能时，骷髅气球会朝正下方丢下炸弹，造成范围伤害并对城墙造成额外伤害。此外，爆炸效果还会召唤出骷髅兵进行后续的地面攻击。 <a href="#ref-2" title="返回升级数据">↩</a>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 骷髅轰炸：使用技能时，骷髅气球会朝正下方丢下炸弹，造成范围伤害并对城墙造成额外伤害。此外，爆炸效果还会召唤出骷髅兵进行后续的地面攻击。&#8288;<a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>骷髅的属性</SmallTitle>
 
@@ -116,7 +116,7 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2023/10/09">
         <TimelineRow>现在骷髅气球优先攻击防御建筑而不是攻击距离最近的建筑。</TimelineRow>
-        <TimelineRow>骷髅气球的生命值增加21%.</TimelineRow>
+        <TimelineRow>骷髅气球的生命值增加21%。</TimelineRow>
         <TimelineRow>骷髅气球的技能半径增加0.5格（原文就是这个意思，实际上好像没改任何半径/距离相关的属性）。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/05/15">

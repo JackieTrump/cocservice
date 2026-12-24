@@ -49,7 +49,7 @@ canonical: /upgrade/beta-minion-bh
     <UnitProperty pKey="技能描述" pValue="见说明<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 超强狙击：异变亡灵的前几次攻击速度更快，攻击距离更远，并造成额外伤害。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 超强狙击：异变亡灵的前几次攻击速度更快，攻击距离更远，并造成额外伤害。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 

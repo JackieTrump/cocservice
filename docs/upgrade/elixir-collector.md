@@ -90,7 +90,7 @@ const tableExtraInfo = [
 <span id="ref-1" style="scroll-margin-top: 160px"></span>
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 |每小时产量|采集器<br>容量<sup><a href="#fn-1" title="查看脚注">①</a></sup>|填满容量<br>所需时间|出现收集标志<br>时的储量|每个采集器<br>提速所需宝石|  生命值  | 升级费用 |   升级时间   |升级后可<br>获得的经验| 所需<br>大本等级 |
+| 等级 |每小时产量| <span class="cp-th-wrap-footnote"></span>采集器<sup><a href="#fn-1" title="查看脚注">①</a></sup><br>容量|填满容量<br>所需时间|出现收集标志<br>时的储量|每个采集器<br>提速所需宝石|  生命值  | 升级费用 |   升级时间   |升级后可<br>获得的经验| 所需<br>大本等级 |
 | ---- |  ----   |           ---           |        ---       |          ---          |          ---           |    ---  |   ---   |     ---     |        ---         |        ---      |
 |   1  |   200   |            1k           |    0, 5          |            6          |            \           |     75  |    150  |  0, 0, 0, 5 |                    |         1       |
 |   2  |   400   |            2k           |    0, 5          |           15          |            \           |    150  |    300  |  0, 0, 0,15 |                    |         1       |
@@ -114,7 +114,7 @@ const tableExtraInfo = [
 | ⚡3  |  8154   |          453k           |    2, 7,33,20   |          1000         |           11           |   1450  |   1.3M  |  4          |                    |        18       |
 </UnitTable> 
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 采集器容量满后将停止工作，直到玩家收集采集器内的资源。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 采集器容量满后将停止工作，直到玩家收集采集器内的资源。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

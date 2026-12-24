@@ -27,7 +27,7 @@ canonical: /upgrade/haste-spell
     <UnitProperty pKey="捐赠费用" pValue="3,3,135,Dark_Elixir" :isDonationCost="true" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 脉冲有效时间比脉冲间隔时间要长，这意味着部队离开法术范围后，仍然会保持效果0.7到1秒。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 脉冲有效时间比脉冲间隔时间要长，这意味着部队离开法术范围后，仍然会保持效果0.7到1秒。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -62,7 +62,7 @@ const tableExtraInfo = [
 | 8 | 60 | 30秒 | 5格 | 415K | 13 | 17 | 19 |
 </UnitTable>
 
-<span id="fn-2" style="scroll-margin-top: 160px">②</span> 表格中每8点速度值代表1格/秒。 <a href="#ref-2" title="返回升级数据">↩</a>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 升级数据表中每8点速度值代表1格/秒。&#8288;<a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

@@ -96,14 +96,14 @@ const tableExtraInfo = [
     <TimelineItem date="2023/05/15">
         <TimelineRow>新增19-20级隐秘弓箭手。</TimelineRow>
         <TimelineRow>由于夜世界重做，部队的伤害、生命值等数据都有变化。</TimelineRow>
-        <TimelineRow>隐秘弓箭手的兵种重量从2提升至3.</TimelineRow>
+        <TimelineRow>隐秘弓箭手的兵种重量从2提升至3。</TimelineRow>
         <TimelineRow>隐秘弓箭手的移动速度由24（3格/秒）提升至28.8（3.6格/秒）。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>修复了狂暴野蛮人、超级野蛮人和隐秘弓箭手的技能持续时间计时不太准确的问题。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/06/22">
-        <TimelineRow>隐秘弓箭手的兵种重量从1提升至2.</TimelineRow>
+        <TimelineRow>隐秘弓箭手的兵种重量从1提升至2。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/06/18">
         <TimelineRow>夜世界9本开放，所有兵种可升至18级。</TimelineRow>

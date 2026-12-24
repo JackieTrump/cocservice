@@ -57,8 +57,8 @@ canonical: /upgrade/baby-dragon-bh
     <UnitProperty pKey="技能描述" pValue="见说明<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 火冒三丈：周围没有其他空中部队时，飞龙宝宝的伤害会提升。 <a href="#ref-1" title="返回升级数据">↩</a><br>
-<span id="fn-2" style="scroll-margin-top: 160px">②</span> 烈焰喷嚏：飞龙宝宝喷出锥形范围的火焰，对前方的敌人造成伤害。 <a href="#ref-2" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 火冒三丈：周围没有其他空中部队时，飞龙宝宝的伤害会提升。&#8288;<a href="#ref-1" title="返回升级数据">↩</a><br>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 烈焰喷嚏：飞龙宝宝喷出锥形范围的火焰，对前方的敌人造成伤害。&#8288;<a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -81,7 +81,7 @@ const tableExtraInfo = [
 <span id="ref-3" style="scroll-margin-top: 160px"></span>
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 | 每秒伤害 | 每次伤害|落单时的<br>额外伤害|烈焰喷嚏的<br>额外伤害<sup><a href="#fn-3" title="查看脚注">③</a></sup>|  生命值  | 升级花费 | 升级时间 |所需实验室和<br>大本营等级|
+| 等级 | 每秒伤害 | 每次伤害|落单时的<br>额外伤害| <span class="cp-th-wrap-footnote"></span>烈焰喷嚏的<sup><a href="#fn-3" title="查看脚注">③</a></sup><br>额外伤害|  生命值  | 升级花费 | 升级时间 |所需实验室和<br>大本营等级|
 | ---- |   ---   |   ---  |         ---       |               ---              |    ---   |   ---   |    ---   |           ---         |
 |   5  |    62   |    62  |        +60%       |             80-100           |   1331   |     \   |     \    |            4          |
 |   6  |    62   |    62  |        +70%       |             80-100           |   1331   |   360k  |  0,16    |            4          |
@@ -101,13 +101,13 @@ const tableExtraInfo = [
 |  20  |   120   |   120  |       +100%       |            440-550           |   2358   |   5.5M  |  6,12    |           10          |
 </UnitTable>
 
-<span id="fn-3" style="scroll-margin-top: 160px">③</span> 2023年10月更新后，烈焰喷嚏造成的额外伤害不再固定。根据与敌人距离的不同，伤害最大可衰减20%. <a href="#ref-3" title="返回升级数据">↩</a>
+<span id="fn-3" style="scroll-margin-top: 160px">③</span> 2023年10月更新后，烈焰喷嚏造成的额外伤害不再固定。根据与敌人距离的不同，伤害最大可衰减20%。&#8288;<a href="#ref-3" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
     <TimelineItem date="2023/10/09">
-        <TimelineRow>飞龙宝宝的烈焰喷嚏伤害不再固定，根据到目标的距离缩减0~20%.</TimelineRow>
+        <TimelineRow>飞龙宝宝的烈焰喷嚏伤害不再固定，根据到目标的距离缩减0~20%。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/05/15">
         <TimelineRow>新增19-20级飞龙宝宝。</TimelineRow>

@@ -88,7 +88,7 @@ const tableExtraInfo = [
 <span id="ref-2" style="scroll-margin-top: 160px"></span>
 <UnitTable :tableExtraInfo="tableExtraInfo">
 
-| 等级 | 每秒伤害 | 每次伤害|蝙蝠召唤的<br>冷却时间|每次召唤数量<sup><a href="#fn-1" title="查看脚注">①</a></sup>|开启技能后的<br>召唤数量<sup><a href="#fn-2" title="查看脚注">②</a></sup>|  生命值  | 升级花费 | 升级时间 |所需实验室和<br>大本营等级|
+| 等级 | 每秒伤害 | 每次伤害|蝙蝠召唤的<br>冷却时间|每次召唤数量<sup><a href="#fn-1" title="查看脚注">①</a></sup>| <span class="cp-th-wrap-footnote"></span>开启技能后的<sup><a href="#fn-2" title="查看脚注">②</a></sup><br>召唤数量|  生命值  | 升级花费 | 升级时间 |所需实验室和<br>大本营等级|
 | ---- |   ---   |   ---  |         ---        |           ---         |                ---                |   ---   |   ---   |    ---   |           ---          |
 |   9  |   176   |  123.2 |        6.0秒      |        3 （上限4）      |                 7                |    750   |    \    |     \    |            6          |
 |  10  |   176   |  123.2 |        4.8秒      |        3 （上限4）      |                 7                |    750   |   1.4M  |  2       |            6          |
@@ -104,8 +104,8 @@ const tableExtraInfo = [
 |  20  |   278   |  194.6 |        4.8秒      |        4 （上限5）      |                11                |   1220   |   5.6M  |  6,12    |           10          |
 </UnitTable>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 暗夜女巫并不是每次都会召唤3到4个蝙蝠，当一只暗夜女巫召唤的蝙蝠达到上表的限制时，除非蝙蝠死亡，否则不会继续召唤。这个上限指的是每只暗夜女巫召唤的蝙蝠，如果有两只暗夜女巫，那么场上的最大蝙蝠数量为2倍上限。 <a href="#ref-1" title="返回升级数据">↩</a><br>
-<span id="fn-2" style="scroll-margin-top: 160px">②</span> 开启技能后暗夜女巫会额外召唤一批蝙蝠，注意是额外召唤的，不受上限影响。 <a href="#ref-2" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 暗夜女巫并不是每次都会召唤3到4个蝙蝠，当一只暗夜女巫召唤的蝙蝠达到升级数据表中的限制时，除非蝙蝠死亡，否则不会继续召唤。这个上限指的是每只暗夜女巫召唤的蝙蝠，如果有两只暗夜女巫，那么场上的最大蝙蝠数量为2倍上限。&#8288;<a href="#ref-1" title="返回升级数据">↩</a><br>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 开启技能后暗夜女巫会额外召唤一批蝙蝠，注意是额外召唤的，不受上限影响。&#8288;<a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 
@@ -115,10 +115,10 @@ const tableExtraInfo = [
         <TimelineRow>所有等级暗夜女巫开启技能后召唤出的蝙蝠数量增加。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/10/20">
-        <TimelineRow>暗夜女巫的生命值增加6%.</TimelineRow>
+        <TimelineRow>暗夜女巫的生命值增加6%。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/10/09">
-        <TimelineRow>暗夜女巫的生命值增加11%.</TimelineRow>
+        <TimelineRow>暗夜女巫的生命值增加11%。</TimelineRow>
         <TimelineRow>暗夜女巫召唤蝙蝠的冷却时间减少0.8秒。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/05/15">

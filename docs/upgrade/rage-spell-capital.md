@@ -43,13 +43,13 @@ canonical: /upgrade/rage-spell-capital
 |   5  |  110%   |           18          |
 </UnitTable>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 这里的8点移动速度代表1格/秒。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 这里的8点移动速度代表1格/秒。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
     <TimelineItem date="2022/06/30">
-        <TimelineRow>将狂暴法术的“伤害提升”属性降低20%.</TimelineRow>
+        <TimelineRow>将狂暴法术的“伤害提升”属性降低20%。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/05/02">
         <TimelineRow>狂暴法术随着部落都城玩法一同推出。</TimelineRow>

@@ -43,7 +43,7 @@ canonical: /upgrade/pumpkin-barbarian-temp
     <UnitProperty pKey="训练时间" pValue="5" trainingSystem="legacy" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 理论上来说，1级大本营可以同时解锁野蛮人和南瓜野蛮人，但因为新手教程会引导玩家升级至2本，所以实际上2本才能训练和使用南瓜野蛮人。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 理论上来说，1级大本营可以同时解锁野蛮人和南瓜野蛮人，但因为新手教程会引导玩家升级至2本，所以实际上2本才能训练和使用南瓜野蛮人。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -71,7 +71,7 @@ const tableExtraInfo = [
 |   7  |   30    |   30    |   125  |         42       |        250         |        8       |
 </UnitTable>
 
-<span id="fn-2" style="scroll-margin-top: 160px">②</span> 2022年6月更新后，训练部队、配置法术、建造攻城机器不需要资源了，而该兵种最后一次推出时训练费用尚未取消。 <a href="#ref-2" title="返回升级数据">↩</a>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 2022年6月更新后，训练部队、配置法术、建造攻城机器不需要资源了，而该兵种最后一次推出时训练费用尚未取消。&#8288;<a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

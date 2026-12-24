@@ -92,7 +92,7 @@ const tableExtraInfo = [
 |   5  | 11000 |        6000       |         9         |         5         |
 </UnitTable>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 这里列出的是每块城墙的成本。由于都城的城墙是整个子城一块升级的，因此实际的升级成本是整个子城的城墙总数乘以每个城墙的升级成本。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 这里列出的是每块城墙的成本。由于都城的城墙是整个子城一块升级的，因此实际的升级成本是整个子城的城墙总数乘以每个城墙的升级成本。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>所有子城升级城墙的成本</SmallTitle>
 

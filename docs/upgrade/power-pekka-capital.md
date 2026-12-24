@@ -58,10 +58,10 @@ canonical: /upgrade/power-pekka-capital
 
 <Timeline>
     <TimelineItem date="2023/09/14">
-        <TimelineRow>3~5级雷霆皮卡的生命值由8400/9200/10000增加到8500/9300/10300.</TimelineRow>
+        <TimelineRow>3~5级雷霆皮卡的生命值由8400/9200/10000增加到8500/9300/10300。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/05/15">
-        <TimelineRow>“超级皮卡”更名为“雷霆皮卡”.</TimelineRow>
+        <TimelineRow>“超级皮卡”更名为“雷霆皮卡”。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/05/02">
         <TimelineRow>超级皮卡随着部落都城玩法一同推出。</TimelineRow>

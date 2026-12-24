@@ -73,15 +73,15 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2025/12/08">
-        <TimelineRow>该兵种第8次推出，有效期至2026/01/01.</TimelineRow>
+        <TimelineRow>该兵种第8次推出，有效期至2026/01/01。</TimelineRow>
         <TimelineRow>与上次推出时相比，寒冰法师的每秒伤害和生命值略有提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/08/11">
-        <TimelineRow>该兵种第7次推出，有效期至2025/08/19.</TimelineRow>
+        <TimelineRow>该兵种第7次推出，有效期至2025/08/19。</TimelineRow>
         <TimelineRow>与上次推出时相比，除训练时间取消外，无其他数据上的区别。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/12/11">
-        <TimelineRow>该兵种第6次推出，有效期至2025/01/01.</TimelineRow>
+        <TimelineRow>该兵种第6次推出，有效期至2025/01/01。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/12">
         <TimelineRow>该兵种第5次推出。</TimelineRow>
@@ -90,7 +90,7 @@ const tableExtraInfo = [
         <TimelineRow>该兵种第4次推出。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2019/12">
-        <TimelineRow>该兵种第3次推出，前两次分别在2016/12/30 - 2017/01/06以及2017/12/?? - 2018/01/03.</TimelineRow>
+        <TimelineRow>该兵种第3次推出，前两次分别在2016/12/30 - 2017/01/06以及2017/12/?? - 2018/01/03。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

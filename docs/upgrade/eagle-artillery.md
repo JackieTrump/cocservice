@@ -82,8 +82,8 @@ canonical: /upgrade/eagle-artillery
     <UnitProperty pKey="击退距离" pValue="0.5格" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 天鹰火炮会在炮弹中心0.75格之内造成高伤害，0.75 ~ 3格造成低伤害。在下方升级数据的表格中，0.75格之内的区域称为“中心区域”，0.75 ~ 3格的区域称为“外围区域”。 <a href="#ref-1" title="返回升级数据">↩</a><br>
-<span id="fn-2" style="scroll-margin-top: 160px">②</span> 天鹰火炮的实际攻速约为11.53秒3发炮弹，比游戏面板显示的10秒3发要慢。 <a href="#ref-2" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 天鹰火炮会在炮弹中心0.75格之内造成高伤害，0.75 ~ 3格造成低伤害。在下方升级数据表中，0.75格之内的区域称为“中心区域”，0.75 ~ 3格的区域称为“外围区域”。&#8288;<a href="#ref-1" title="返回升级数据">↩</a><br>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span> 天鹰火炮的实际攻速约为11.53秒3发炮弹，比游戏面板显示的10秒3发要慢。&#8288;<a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -122,7 +122,7 @@ const tableExtraInfo = [
 |   7  |       525        |         50        |       157.5       |  6200  |   14M   |   9,12  |                     |       16       |
 </UnitTable>
 
-<span id="fn-3" style="scroll-margin-top: 160px">③</span> 这里的平均秒伤是以10秒一轮为攻速计算出的，由于天鹰火炮的实际攻速比游戏面板慢，因此实际秒伤会低于这个值。 <a href="#ref-3" title="返回升级数据">↩</a>
+<span id="fn-3" style="scroll-margin-top: 160px">③</span> 这里的平均秒伤是以10秒一轮为攻速计算出的，由于天鹰火炮的实际攻速比游戏面板慢，因此实际秒伤会低于这个值。&#8288;<a href="#ref-3" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

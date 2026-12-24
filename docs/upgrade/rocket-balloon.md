@@ -68,7 +68,7 @@ canonical: /upgrade/rocket-balloon
 
 </UnitTable>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 5 - 7级火箭气球兵只在 [奖章活动](/p/7015) 中出现，不能通过常规方式得到。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 5 - 7级火箭气球兵只在 [奖章活动](/p/7015) 中出现，不能通过常规方式得到。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>更新历史</SmallTitle>
 

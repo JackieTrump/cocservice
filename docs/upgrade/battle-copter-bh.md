@@ -53,7 +53,7 @@ canonical: /upgrade/battle-copter-bh
     <UnitProperty pKey="3级能量条爆炸半径" pValue="4格" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span> 爆弹冲锋：向地面投掷一颗炸弹，并恢复部分生命值。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span> 爆弹冲锋：向地面投掷一颗炸弹，并恢复部分生命值。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>战斗直升机的升级数据</SmallTitle>
 

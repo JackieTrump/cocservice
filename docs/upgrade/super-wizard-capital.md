@@ -62,7 +62,7 @@ canonical: /upgrade/super-wizard-capital
 
 <Timeline>
     <TimelineItem date="2022/06/30">
-        <TimelineRow>所有等级超级法师的生命值增加200点.</TimelineRow>
+        <TimelineRow>所有等级超级法师的生命值增加200点。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2022/05/02">
         <TimelineRow>超级法师随着部落都城玩法一同推出。</TimelineRow>

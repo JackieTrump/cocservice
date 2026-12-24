@@ -121,7 +121,7 @@ const tableExtraInfoMultiMode = [
     <UnitProperty pKey="弹药数量" pValue="1000" />
 </UnitProperties>
 
-<span id="fn-1" style="scroll-margin-top: 160px">①</span>  地狱之塔有两种模式：单一目标模式（单头）和多重目标模式（多头），两种模式由玩家选择。单头塔只能攻击一个目标，其伤害会随着时间推移越来越高；多头塔可以同时攻击多个目标，其伤害不会随时间增加。 <a href="#ref-1" title="返回升级数据">↩</a>
+<span id="fn-1" style="scroll-margin-top: 160px">①</span>  地狱之塔有两种模式：单一目标模式（单头）和多重目标模式（多头），两种模式由玩家选择。单头塔只能攻击一个目标，其伤害会随着时间推移越来越高；多头塔可以同时攻击多个目标，其伤害不会随时间增加。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
@@ -209,7 +209,7 @@ const tableExtraInfoMultiMode = [
     <UnitProperty pKey="弹药数量" pValue="1000" />
 </UnitProperties>
 
-<span id="fn-2" style="scroll-margin-top: 160px">②</span>  地狱之塔有两种模式：单一目标模式（单头）和多重目标模式（多头），两种模式由玩家选择。单头塔只能攻击一个目标，其伤害会随着时间推移越来越高；多头塔可以同时攻击多个目标，其伤害不会随时间增加。 <a href="#ref-2" title="返回升级数据">↩</a>
+<span id="fn-2" style="scroll-margin-top: 160px">②</span>  地狱之塔有两种模式：单一目标模式（单头）和多重目标模式（多头），两种模式由玩家选择。单头塔只能攻击一个目标，其伤害会随着时间推移越来越高；多头塔可以同时攻击多个目标，其伤害不会随时间增加。&#8288;<a href="#ref-2" title="返回升级数据">↩</a>
 
 <SmallTitle>升级数据</SmallTitle>
 
