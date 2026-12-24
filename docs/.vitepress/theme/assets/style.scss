@@ -915,6 +915,7 @@ input[type=search] {
 table td sup {
     width: 0;
     overflow: visible;
+    transform: translateY(-0.25rem) translateX(0.375rem);
 }
 
 /* 表头脚注标记：给 ① 预留空间，并让它不影响标题的水平和垂直居中 */
@@ -944,4 +945,64 @@ table th:has(.cp-img-container) sup:has(> a[href^="#fn-"]) {
 .cp-unit-property-value sup:has(> a[href^="#fn-"]) {
     margin-left: 0.375rem;
     transform: translateY(-0.5rem);
+}
+
+/* 文章页右对齐数字列表头脚注（cp-table-col-footnote，仅 p/6515、p/7029）：文章页 a 行高 1.75，标记会比升级页高 4px，这里用类名局部约束为与升级页一致 */
+table th.cp-table-col-footnote sup > a {
+    line-height: 2.25;
+}
+
+/* 联赛表（cp-table-col-footnote 所在表，p/6515、p/7029）：数据不换行、表头与内容左右间距打开（奖杯数区间不再换行） */
+table:has(th.cp-table-col-footnote) tbody td {
+    white-space: nowrap;
+}
+
+table:has(th.cp-table-col-footnote) thead th:not(.cp-table-col-footnote) {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+}
+
+/* 联赛表（cp-table-col-footnote 所在表，p/6515、p/7029）：从第 4 列（降级杯数）起，表头与数据统一水平居中（左右 padding 对称，内容中心=列中心） */
+table:has(th.cp-table-col-footnote) thead th:nth-child(n+4),
+table:has(th.cp-table-col-footnote) tbody td:nth-child(n+4) {
+    text-align: center;
+}
+
+/* 联赛表（cp-table-league 仅加在 p/6491、p/6515、p/7029 的 table 上）：左右外缘与容器留出外边距，避免内容贴住盒子 */
+table.cp-table-league th:first-child,
+table.cp-table-league td:first-child {
+    padding-left: 0.75rem;
+}
+
+table.cp-table-league th:last-child,
+table.cp-table-league td:last-child {
+    padding-right: 0.75rem;
+}
+
+@media (min-width: $cp-col-tablat) {
+    table.cp-table-league th:first-child,
+    table.cp-table-league td:first-child {
+        padding-left: 1rem;
+    }
+    table.cp-table-league th:last-child,
+    table.cp-table-league td:last-child {
+        padding-right: 1rem;
+    }
+}
+
+/* 联赛表（cp-table-league：p/6491、p/6515、p/7029 的 table）：单元格左右 padding 对称（含外缘 .75rem，≥768px 1rem），文字水平+垂直居中 */
+table.cp-table-league th,
+table.cp-table-league td {
+    text-align: center;
+    vertical-align: middle;
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+}
+
+@media (min-width: $cp-col-tablat) {
+    table.cp-table-league th,
+    table.cp-table-league td {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
 }
