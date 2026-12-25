@@ -117,7 +117,7 @@ const tableExtraInfo = [
         <TimelineRow>2~4、6~12级亡灵的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>亡灵的训练时间由 0:18改为 0:16</TimelineRow>
+        <TimelineRow>亡灵的训练时间由0:18改为0:16</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增13级亡灵。</TimelineRow>

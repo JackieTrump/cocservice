@@ -81,8 +81,8 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2026/04/27">
-    <TimelineRow>新增 6 级攻城飞艇。</TimelineRow>
-    <TimelineRow>攻城机器开始受到小火灵留下的火焰伤害；不再受到 14—16 本大本营毒药、生命宝石效果及守护者学徒光环的影响。</TimelineRow>
+    <TimelineRow>新增6级攻城飞艇。</TimelineRow>
+    <TimelineRow>攻城机器开始受到小火灵留下的火焰伤害；不再受到14—16本大本营毒药、生命宝石效果及守护者学徒光环的影响。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2025/06/16">
         <TimelineRow>在15本新增5级攻城飞艇。</TimelineRow>

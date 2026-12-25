@@ -91,10 +91,10 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2026/11/16">
-    <TimelineRow>19 本版本新增 13 级。</TimelineRow>
+    <TimelineRow>19本版本新增13级。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/04/27">
-    <TimelineRow>新增 12 级瓦基丽武神。</TimelineRow>
+    <TimelineRow>新增12级瓦基丽武神。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2025/10/06">
         <TimelineRow>5~11级瓦基丽武神的升级时间减少。</TimelineRow>
@@ -107,7 +107,7 @@ const tableExtraInfo = [
         <TimelineRow>9级瓦基丽武神的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>瓦基丽武神的训练时间由 1:30改为 1:10</TimelineRow>
+        <TimelineRow>瓦基丽武神的训练时间由1:30改为1:10</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>2~11级瓦基丽武神的升级费用和升级时间减少。</TimelineRow>

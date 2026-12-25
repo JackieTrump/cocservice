@@ -86,10 +86,10 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2026/08/31">
-        <TimelineRow>新增 11—15 级地兽。 <a href="https://clashofclans.fandom.com/wiki/Diggy#History" target="_blank" rel="noopener noreferrer">来源</a></TimelineRow>
+        <TimelineRow>新增11—15级地兽。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/02/23">
-        <TimelineRow>调整地下单位的战斗逻辑，使其面对多个骷髅兵时的行为更稳定。 <a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-february-update-has-escaped/" target="_blank" rel="noopener noreferrer">官方公告</a></TimelineRow>
+        <TimelineRow>调整地下单位的战斗逻辑，使其面对多个骷髅兵时的行为更稳定。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
         <TimelineRow>8级地兽的升级费用降低。</TimelineRow>
@@ -107,6 +107,5 @@ const tableExtraInfo = [
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，可解锁四个新宠物，地兽是其中之一。</TimelineRow>
     </TimelineItem>
-
     <TimelineItem :historyBottom="true" />
 </Timeline>

@@ -90,7 +90,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2026/04/27">
-        <TimelineRow>为 3 级火焰喷射器新增两级超级充能。<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-sound-of-clash-update/" target="_blank" rel="noopener noreferrer">来源：Supercell 官方更新公告</a>。</TimelineRow>
+        <TimelineRow>为3级火焰喷射器新增两级超级充能。。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/02/23">
         <TimelineRow>在18本添加了3级火焰喷射器</TimelineRow>
@@ -104,6 +104,5 @@ const tableExtraInfo = [
         <TimelineRow>17本推出，并在17本新增火焰喷射器。</TimelineRow>
         <TimelineRow>火焰喷射器在刚推出的时候就支持充能，属于第二批可以充能的建筑。</TimelineRow>
     </TimelineItem>
-
     <TimelineItem :historyBottom="true" />
 </Timeline>

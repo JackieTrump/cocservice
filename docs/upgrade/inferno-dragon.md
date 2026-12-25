@@ -80,7 +80,7 @@ canonical: /upgrade/inferno-dragon
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>地狱飞龙的训练时间由 2:15改为 2:08</TimelineRow>
+        <TimelineRow>地狱飞龙的训练时间由2:15改为2:08</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增11级飞龙宝宝，超级部队的等级也相应更新。</TimelineRow>

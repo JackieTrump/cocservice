@@ -121,7 +121,7 @@ const tableExtraInfo = [
         <TimelineRow>10级野猪骑士的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>野猪骑士的训练时间由 0:45改为 0:42</TimelineRow>
+        <TimelineRow>野猪骑士的训练时间由0:45改为0:42</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>3、4、6、10~13级野猪骑士的升级时间减少。</TimelineRow>

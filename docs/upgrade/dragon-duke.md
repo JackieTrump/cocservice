@@ -141,17 +141,16 @@ const tableExtraInfo = [
         <TimelineRow>飞龙公爵正式推出，15本可解锁。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/02/27">
-        <TimelineRow>公布飞龙公爵的技能机制。 <a href="https://clashofclans.fandom.com/wiki/Dragon_Duke#History" target="_blank" rel="noopener noreferrer">来源</a></TimelineRow>
+        <TimelineRow>公布飞龙公爵的技能机制。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/02/23">
         <TimelineRow>飞龙公爵已经添加到游戏中，但需要通过活动获取。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/02/22">
-        <TimelineRow>正式公布飞龙公爵。 <a href="https://clashofclans.fandom.com/wiki/Dragon_Duke#History" target="_blank" rel="noopener noreferrer">来源</a></TimelineRow>
+        <TimelineRow>正式公布飞龙公爵。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/02/19">
-        <TimelineRow>2 月 19—21 日，官方通过社交媒体和视频预告飞龙公爵。 <a href="https://clashofclans.fandom.com/wiki/Dragon_Duke#History" target="_blank" rel="noopener noreferrer">来源</a></TimelineRow>
+        <TimelineRow>2月19—21日，官方通过社交媒体和视频预告飞龙公爵。</TimelineRow>
     </TimelineItem>
-
     <TimelineItem :historyBottom="true" />
 </Timeline>

@@ -113,7 +113,7 @@ const tableExtraInfo = [
         <TimelineRow>3级雷霆泰坦的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>雷霆泰坦的训练时间由 6:00改为 4:30</TimelineRow>
+        <TimelineRow>雷霆泰坦的训练时间由6:00改为4:30</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>2~4级雷霆泰坦的升级费用和升级时间减少。</TimelineRow>

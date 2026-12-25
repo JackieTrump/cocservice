@@ -68,7 +68,7 @@ canonical: /upgrade/super-bowler
 
 <Timeline>
     <TimelineItem date="2026/11/16">
-    <TimelineRow>19 本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
+    <TimelineRow>19本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增10级巨石投手，超级部队的等级也相应更新。</TimelineRow>
@@ -82,7 +82,7 @@ canonical: /upgrade/super-bowler
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>超级巨石投手的训练时间由 5:00改为 4:10</TimelineRow>
+        <TimelineRow>超级巨石投手的训练时间由5:00改为4:10</TimelineRow>
         <TimelineRow>17本新增9级巨石投手，超级部队的等级也相应更新。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/02/27">

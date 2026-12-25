@@ -67,7 +67,7 @@ canonical: /upgrade/super-miner
 
 <Timeline>
     <TimelineItem date="2026/11/16">
-    <TimelineRow>19 本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
+    <TimelineRow>19本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/10/17">
     <TimelineRow>官方预告：高等级超级矿工生命值提高。</TimelineRow>

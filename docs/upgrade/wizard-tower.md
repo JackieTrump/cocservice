@@ -108,7 +108,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2025/11/17">
-        <TimelineRow>17 级法师塔的升级时间和升级费用减少。</TimelineRow>
+        <TimelineRow>17级法师塔的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
         <TimelineRow>16级法师塔的升级时间减少。</TimelineRow>
@@ -170,6 +170,5 @@ const tableExtraInfo = [
         <TimelineRow>所有等级法师塔的升级时间减少。</TimelineRow>
         <TimelineRow>7~9级法师塔的升级费用降低。</TimelineRow>
     </TimelineItem>
-
     <TimelineItem :historyBottom="true" />
 </Timeline>

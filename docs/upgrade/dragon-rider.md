@@ -83,10 +83,10 @@ const tableExtraInfo = [
     <TimelineRow>19本版本新增7级龙骑士。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/07/14">
-    <TimelineRow>6 级龙骑士生命值由 6000 降至 5900，每秒伤害由 510 降至 490。</TimelineRow>
+    <TimelineRow>6级龙骑士生命值由6000降至5900，每秒伤害由510降至490。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/05/26">
-    <TimelineRow>6 级龙骑士生命值由 6200 降至 6000，每秒伤害由 520 降至 510。</TimelineRow>
+    <TimelineRow>6级龙骑士生命值由6200降至6000，每秒伤害由520降至510。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增6级龙骑士。</TimelineRow>
@@ -106,7 +106,7 @@ const tableExtraInfo = [
         <TimelineRow>4级龙骑士的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>龙骑士的训练时间由 4:10改为 3:30</TimelineRow>
+        <TimelineRow>龙骑士的训练时间由4:10改为3:30</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增5级龙骑士。</TimelineRow>

@@ -149,10 +149,10 @@ const tableExtraInfo = [
     <TimelineRow>修复陨石戈仑在分裂、被投掷或合体时丢失愤怒法术效果及目标的问题。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/07/14">
-    <TimelineRow>生命值调整：1级13,000→14,500，2级14,500→16,000，3级16,000→17,500；伤害调整：1级450→480，2级500→530，3级550→580；小陨石戈仑 1–3 级每秒伤害分别由 180、200、220 提高至 190、210、230。</TimelineRow>
+    <TimelineRow>生命值调整：1级13,000→14,500，2级14,500→16,000，3级16,000→17,500；伤害调整：1级450→480，2级500→530，3级550→580；小陨石戈仑1–3级每秒伤害分别由180、200、220提高至190、210、230。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/07/13">
-    <TimelineRow>7 月 13—14 日的部队狂欢活动中，多人对战和复仇战加入 60 个临时版本的陨石戈仑及小陨石戈仑。</TimelineRow>
+    <TimelineRow>7月13—14日的部队狂欢活动中，多人对战和复仇战加入60个临时版本的陨石戈仑及小陨石戈仑。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/01/28">
         <TimelineRow>所有等级陨石戈仑和小陨石戈仑的生命值和伤害降低。</TimelineRow>

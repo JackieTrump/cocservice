@@ -106,7 +106,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2026/11/16">
-        <TimelineRow>19 本版本新增 12 级。<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/" target="_blank" rel="noopener noreferrer">官方公告</a></TimelineRow>
+        <TimelineRow>19本版本新增12级。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>新增11级暗黑重油钻井，16本可解锁。</TimelineRow>
@@ -141,6 +141,5 @@ const tableExtraInfo = [
         <TimelineRow>2~7级暗黑重油钻井的升级费用降低。</TimelineRow>
         <TimelineRow>所有等级暗黑重油钻井的升级时间减少。</TimelineRow>       
     </TimelineItem>
-
     <TimelineItem :historyBottom="true" />
 </Timeline>

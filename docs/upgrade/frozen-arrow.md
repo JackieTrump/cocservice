@@ -102,7 +102,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2026/10/17">
-        <TimelineRow>官方预告：所有等级减速效果增加 5 个百分点；21–27 级伤害提高，满级提高至 175。 <a href="https://supercell.com/en/games/clashofclans/blog/news/balance-changes-incoming-october-2026/" target="_blank" rel="noopener noreferrer">官方公告</a></TimelineRow>
+        <TimelineRow>官方预告：所有等级减速效果增加5个百分点；21–27级伤害提高，满级提高至175。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>现在8本就可以解锁弓箭女皇了，该页面的部分信息需要同步更改。</TimelineRow>
@@ -113,6 +113,5 @@ const tableExtraInfo = [
     <TimelineItem date="2024/02/08">
         <TimelineRow>新装备：冰封箭矢。</TimelineRow>
     </TimelineItem>
-
     <TimelineItem :historyBottom="true" />
 </Timeline>

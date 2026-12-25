@@ -106,13 +106,13 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2026/12/08">
-        <TimelineRow>新增 11 级铁匠铺，18 本可升，传奇装备等级上限提高至 33 级。 <a href="https://clashofclans.fandom.com/wiki/Blacksmith?oldid=627045" target="_blank" rel="noopener noreferrer">维基记录</a></TimelineRow>
+        <TimelineRow>新增11级铁匠铺，18本可升，传奇装备等级上限提高至33级。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/11/16">
         <TimelineRow>铁匠铺可被伤害法术击中。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/04/27">
-        <TimelineRow>新增 10 级铁匠铺。 <a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-sound-of-clash-update/" target="_blank" rel="noopener noreferrer">官方公告</a></TimelineRow>
+        <TimelineRow>新增10级铁匠铺。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
         <TimelineRow>6~9级铁匠铺的升级时间减少。</TimelineRow>
@@ -135,6 +135,5 @@ const tableExtraInfo = [
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，新建筑：铁匠铺，共设9个等级。其中前6个等级可解锁新装备，后3个等级不解锁任何装备。</TimelineRow>
     </TimelineItem>
-
     <TimelineItem :historyBottom="true" />
 </Timeline>

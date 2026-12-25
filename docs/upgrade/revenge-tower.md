@@ -278,7 +278,7 @@ const tableExtraInfoStage3 = [
 
 <Timeline>
     <TimelineItem date="2026/04/27">
-        <TimelineRow>为 2 级复仇之塔新增两级超级充能。<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-sound-of-clash-update/" target="_blank" rel="noopener noreferrer">来源：Supercell 官方更新公告</a>。</TimelineRow>
+        <TimelineRow>为2级复仇之塔新增两级超级充能。。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/01/28">
         <TimelineRow>复仇之塔最后一个阶段的攻速由0.3秒/次 降低到0.35秒/次。</TimelineRow>
@@ -289,6 +289,5 @@ const tableExtraInfoStage3 = [
     <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增建筑：复仇之塔，共设两个等级。</TimelineRow>
     </TimelineItem>
-
     <TimelineItem :historyBottom="true" />
 </Timeline>

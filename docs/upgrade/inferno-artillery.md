@@ -97,7 +97,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2026/11/16">
-        <TimelineRow>取消地狱火炮的等级，更新后的数据等于更新前的满级数据。<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/" target="_blank" rel="noopener noreferrer">官方公告</a></TimelineRow>
+        <TimelineRow>取消地狱火炮的等级，更新后的数据等于更新前的满级数据。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>2~5级地狱火炮的升级时间减少。</TimelineRow>
@@ -106,6 +106,5 @@ const tableExtraInfo = [
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，大本营自带地狱火炮。</TimelineRow>
     </TimelineItem>
-
     <TimelineItem :historyBottom="true" />
 </Timeline>

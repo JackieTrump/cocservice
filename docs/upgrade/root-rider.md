@@ -78,10 +78,10 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2026/11/16">
-    <TimelineRow>19 本版本新增 5 级。</TimelineRow>
+    <TimelineRow>19本版本新增5级。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/04/27">
-    <TimelineRow>新增 4 级根蔓骑士。</TimelineRow>
+    <TimelineRow>新增4级根蔓骑士。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2025/10/06">
         <TimelineRow>2~3级根蔓骑士的升级时间减少。</TimelineRow>
@@ -94,7 +94,7 @@ const tableExtraInfo = [
         <TimelineRow>2级根蔓骑士的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>根蔓骑士的训练时间由 3:40改为 2:50</TimelineRow>
+        <TimelineRow>根蔓骑士的训练时间由3:40改为2:50</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>3级根蔓骑士的升级时间减少。</TimelineRow>

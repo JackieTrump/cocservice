@@ -162,10 +162,10 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2026/11/16">
-    <TimelineRow>19 本版本新增 9 级。</TimelineRow>
+    <TimelineRow>19本版本新增9级。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/04/27">
-    <TimelineRow>新增 8 级大雪怪。</TimelineRow>
+    <TimelineRow>新增8级大雪怪。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>7级大雪怪的升级时间和升级费用减少。</TimelineRow>
@@ -186,7 +186,7 @@ const tableExtraInfo = [
         <TimelineRow>小雪怪和小冰怪占据的人口数由3调整为1。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>大雪怪的训练时间由 3:00改为 2:30</TimelineRow>
+        <TimelineRow>大雪怪的训练时间由3:00改为2:30</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>2~6级大雪怪的升级费用和升级时间减少。</TimelineRow>

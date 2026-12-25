@@ -86,6 +86,5 @@ const tableExtraInfo = [
     <TimelineItem date="2023/12/12">
         <TimelineRow>游戏新增装备系统，巨型箭矢是第一批推出的装备。</TimelineRow>
     </TimelineItem>
-
     <TimelineItem :historyBottom="true" />
 </Timeline>

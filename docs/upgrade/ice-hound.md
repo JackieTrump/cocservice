@@ -109,7 +109,7 @@ canonical: /upgrade/ice-hound
         <TimelineRow>迷你熔岩猎犬、迷你寒冰猎犬和迷你熔岩气球犬占用的人口数由2调整为1。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>寒冰猎犬的训练时间由 6:40改为 5:47</TimelineRow>
+        <TimelineRow>寒冰猎犬的训练时间由6:40改为5:47</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>6级寒冰猎犬防守时分裂出的迷你寒冰猎犬的数量减少。</TimelineRow>

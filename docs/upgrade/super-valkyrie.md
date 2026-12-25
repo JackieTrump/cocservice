@@ -75,7 +75,7 @@ canonical: /upgrade/super-valkyrie
 
 <Timeline>
     <TimelineItem date="2026/11/16">
-    <TimelineRow>19 本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
+    <TimelineRow>19本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/04/27">
     <TimelineRow>新增12级超级瓦基丽武神。</TimelineRow>
@@ -84,7 +84,7 @@ canonical: /upgrade/super-valkyrie
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>超级瓦基丽武神的训练时间由 3:45改为 2:55</TimelineRow>
+        <TimelineRow>超级瓦基丽武神的训练时间由3:45改为2:55</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，并在16本新增11级瓦基丽武神，超级部队的等级也相应更新。</TimelineRow>

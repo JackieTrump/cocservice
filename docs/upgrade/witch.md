@@ -134,7 +134,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2026/11/16">
-    <TimelineRow>19 本版本新增 9 级。</TimelineRow>
+    <TimelineRow>19本版本新增9级。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/02/23">
         <TimelineRow>在18本添加了8级女巫。</TimelineRow>
@@ -150,7 +150,7 @@ const tableExtraInfo = [
         <TimelineRow>2~7级女巫的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>女巫的训练时间由 2:00改为 1:40</TimelineRow>
+        <TimelineRow>女巫的训练时间由2:00改为1:40</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>2~7级女巫的升级费用和升级时间减少。</TimelineRow>

@@ -100,7 +100,7 @@ const tableExtraInfo = [
     <TimelineRow>19本版本新增10级雷电飞龙。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/07/14">
-    <TimelineRow>8 级雷电飞龙生命值由 6200 增至 6400，每秒伤害由 460 增至 475；9 级生命值由 6700 增至 6900，每秒伤害由 500 增至 510。</TimelineRow>
+    <TimelineRow>8级雷电飞龙生命值由6200增至6400，每秒伤害由460增至475；9级生命值由6700增至6900，每秒伤害由500增至510。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/01/12">
         <TimelineRow>1~9级雷电飞龙的每秒伤害和生命值增加。</TimelineRow>
@@ -120,7 +120,7 @@ const tableExtraInfo = [
         <TimelineRow>2、6~7级雷电飞龙的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>雷电飞龙的训练时间由 6:00改为 4:20</TimelineRow>
+        <TimelineRow>雷电飞龙的训练时间由6:00改为4:20</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增8级雷电飞龙。</TimelineRow>

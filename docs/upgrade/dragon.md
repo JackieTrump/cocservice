@@ -114,7 +114,7 @@ const tableExtraInfo = [
         <TimelineRow>10~11级飞龙的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>飞龙的训练时间由 3:00改为 2:50</TimelineRow>
+        <TimelineRow>飞龙的训练时间由3:00改为2:50</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增12级飞龙。</TimelineRow>

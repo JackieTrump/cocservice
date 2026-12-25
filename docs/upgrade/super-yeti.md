@@ -140,10 +140,10 @@ canonical: /upgrade/super-yeti
 
 <Timeline>
     <TimelineItem date="2026/11/16">
-    <TimelineRow>19 本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
+    <TimelineRow>19本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/04/27">
-    <TimelineRow>大雪怪新增 8 级，对应的超级雪怪开放 8 级。</TimelineRow>
+    <TimelineRow>大雪怪新增8级，对应的超级雪怪开放8级。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2025/05/12">
         <TimelineRow>超级大雪怪于2025年5月的“迷你大舞台”活动中正式推出，并作为永久兵种加入游戏。</TimelineRow>

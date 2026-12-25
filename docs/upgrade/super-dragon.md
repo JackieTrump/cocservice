@@ -77,16 +77,16 @@ canonical: /upgrade/super-dragon
 
 <Timeline>
     <TimelineItem date="2026/11/16">
-    <TimelineRow>19 本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
+    <TimelineRow>19本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/04/27">
-    <TimelineRow>飞龙新增 13 级，对应的超级飞龙开放 13 级。</TimelineRow>
+    <TimelineRow>飞龙新增13级，对应的超级飞龙开放13级。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>超级飞龙的训练时间由 6:00改为 5:40</TimelineRow>
+        <TimelineRow>超级飞龙的训练时间由6:00改为5:40</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增12级飞龙，超级部队的等级也相应更新。</TimelineRow>

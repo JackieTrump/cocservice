@@ -72,7 +72,7 @@ canonical: /upgrade/super-minion
 
 <Timeline>
     <TimelineItem date="2026/11/16">
-    <TimelineRow>19 本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
+    <TimelineRow>19本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/01/28">
         <TimelineRow>超级亡灵的“远程狙杀”技能在进攻时的远距离攻击次数由7次改为8次，防守时保持3次不变。</TimelineRow>
@@ -89,7 +89,7 @@ canonical: /upgrade/super-minion
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>超级亡灵的训练时间由 1:48改为 1:36</TimelineRow>
+        <TimelineRow>超级亡灵的训练时间由1:48改为1:36</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在17本新增13级亡灵，超级部队的等级也相应更新。</TimelineRow>

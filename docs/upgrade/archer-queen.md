@@ -231,7 +231,7 @@ const tableExtraInfo = [
         <TimelineRow>暗黑重油费用：82~85级分别由19万、20万、21万、22万降至18.5万、19万、19.5万、20万；86~90级分别由23万、24万、25万、26万、27万降至21.5万、22.5万、23.5万、24.5万、25.5万。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/02/23">
-        <TimelineRow>降低部分等级的升级费用和时间；本条来源未列出具体等级及新旧值。 <a href="https://clashofclans.fandom.com/wiki/Archer_Queen#History" target="_blank" rel="noopener noreferrer">来源</a></TimelineRow>
+        <TimelineRow>降低部分等级的升级费用和时间；本条来源未列出具体等级及新旧值。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增101~105级弓箭女皇。</TimelineRow>
@@ -304,6 +304,5 @@ const tableExtraInfo = [
     <TimelineItem date="2019/04/02">
         <TimelineRow>为了让英雄能穿上皮肤，英雄的模型被更改。</TimelineRow>
     </TimelineItem>
-
     <TimelineItem :historyBottom="true" />
 </Timeline>

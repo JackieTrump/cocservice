@@ -93,10 +93,10 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2026/11/16">
-        <TimelineRow>19 本版本新增 14 级。<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/" target="_blank" rel="noopener noreferrer">官方公告</a></TimelineRow>
+        <TimelineRow>19本版本新增14级。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/10/17">
-        <TimelineRow>官方预告：皮卡超人伤害提高。 <a href="https://supercell.com/en/games/clashofclans/blog/news/balance-changes-incoming-october-2026/" target="_blank" rel="noopener noreferrer">官方公告</a></TimelineRow>
+        <TimelineRow>官方预告：皮卡超人伤害提高。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增13级皮卡超人。</TimelineRow>
@@ -160,6 +160,5 @@ const tableExtraInfo = [
         <TimelineRow>2~3、5~7级皮卡超人的升级时间减少。</TimelineRow>
         <TimelineRow>所有等级皮卡超人的训练费用降低。</TimelineRow>
     </TimelineItem>
-
     <TimelineItem :historyBottom="true" />
 </Timeline>

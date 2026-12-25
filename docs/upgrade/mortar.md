@@ -210,8 +210,8 @@ const tableExtraInfoFastMode = tableExtraInfoStandardMode;
 
 <Timeline>
     <TimelineItem date="2026/04/27">
-        <TimelineRow>为 18 级迫击炮新增两级超级充能。<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-sound-of-clash-update/" target="_blank" rel="noopener noreferrer">来源：Supercell 官方更新公告</a>。</TimelineRow>
-        <TimelineRow>改装后的多管迫击炮首次连发增加 0.5 秒延迟，修复原先立即开火的时序。 <a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-sound-of-clash-update/" target="_blank" rel="noopener noreferrer">官方公告</a></TimelineRow>
+        <TimelineRow>为18级迫击炮新增两级超级充能。。</TimelineRow>
+        <TimelineRow>改装后的多管迫击炮首次连发增加0.5秒延迟，修复原先立即开火的时序。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/02/23">
         <TimelineRow>添加了18级迫击炮。</TimelineRow>
@@ -291,6 +291,5 @@ const tableExtraInfoFastMode = tableExtraInfoStandardMode;
     <TimelineItem date="2019/02/22">
         <TimelineRow>5~12级迫击炮的伤害提高。</TimelineRow>
     </TimelineItem>
-
     <TimelineItem :historyBottom="true" />
 </Timeline>

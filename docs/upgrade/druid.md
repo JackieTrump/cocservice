@@ -194,7 +194,7 @@ const tableExtraInfo = [
         <TimelineRow>德鲁伊在巨熊形态下占用的人口数由16调整为10。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>德鲁伊的训练时间由 2:30改为 2:20</TimelineRow>
+        <TimelineRow>德鲁伊的训练时间由2:30改为2:20</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>4级德鲁伊的升级时间减少。</TimelineRow>

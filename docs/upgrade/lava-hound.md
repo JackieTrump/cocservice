@@ -126,7 +126,7 @@ const tableExtraInfo = [
         <TimelineRow>迷你熔岩猎犬、迷你寒冰猎犬和迷你熔岩气球犬占用的人口数由2调整为1。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>熔岩猎犬的训练时间由 5:00改为 4:20</TimelineRow>
+        <TimelineRow>熔岩猎犬的训练时间由5:00改为4:20</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>2~5级熔岩猎犬的升级时间减少。</TimelineRow>

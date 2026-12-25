@@ -99,8 +99,7 @@ const tableExtraInfo = [
         <TimelineRow>新增攻城机器：空中战车。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/04/26">
-        <TimelineRow>公布空中战车，共4级。 <a href="https://clashofclans.fandom.com/wiki/Sky_Wagon#History" target="_blank" rel="noopener noreferrer">来源</a></TimelineRow>
+        <TimelineRow>公布空中战车，共4级。</TimelineRow>
     </TimelineItem>
-
     <TimelineItem :historyBottom="true" />
 </Timeline>

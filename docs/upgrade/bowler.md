@@ -94,7 +94,7 @@ const tableExtraInfo = [
     <TimelineRow>19本版本新增11级巨石投手。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/04/27">
-    <TimelineRow>10 级巨石投手每秒伤害由 156 增至 160，生命值由 850 增至 860。</TimelineRow>
+    <TimelineRow>10级巨石投手每秒伤害由156增至160，生命值由850增至860。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增10级巨石投手。</TimelineRow>
@@ -114,7 +114,7 @@ const tableExtraInfo = [
         <TimelineRow>17本新增9级巨石投手。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>巨石投手的训练时间由 1:00改为 0:50</TimelineRow>
+        <TimelineRow>巨石投手的训练时间由1:00改为0:50</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>2~8级巨石投手的升级费用和升级时间减少。</TimelineRow>

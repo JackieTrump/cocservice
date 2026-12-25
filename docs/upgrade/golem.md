@@ -207,7 +207,7 @@ const tableExtraInfo = [
         <TimelineRow>2、7~13级戈仑石人的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>戈仑石人的训练时间由 5:00改为 4:20</TimelineRow>
+        <TimelineRow>戈仑石人的训练时间由5:00改为4:20</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>2~13级戈仑石人的升级费用和升级时间减少。</TimelineRow>

@@ -120,7 +120,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2026/11/16">
-        <TimelineRow>19 本版本新增 18 级。<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/" target="_blank" rel="noopener noreferrer">官方公告</a></TimelineRow>
+        <TimelineRow>19本版本新增18级。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>新增17级金矿，16本可解锁。</TimelineRow>
@@ -164,6 +164,5 @@ const tableExtraInfo = [
     <TimelineItem date="2019/04/02">
         <TimelineRow>包含大量降低发展成本和提高发展速度的调整，其中7~13级金矿的升级时间减少。</TimelineRow>
     </TimelineItem>
-
     <TimelineItem :historyBottom="true" />
 </Timeline>

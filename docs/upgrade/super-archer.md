@@ -65,7 +65,7 @@ canonical: /upgrade/super-archer
 
 <Timeline>
     <TimelineItem date="2026/11/16">
-    <TimelineRow>19 本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
+    <TimelineRow>19本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/02/23">
         <TimelineRow>18本新增14级弓箭手，超级部队的等级也相应更新。</TimelineRow>

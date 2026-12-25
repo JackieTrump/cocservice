@@ -82,7 +82,7 @@ canonical: /upgrade/super-witch
 
 <Timeline>
     <TimelineItem date="2026/11/16">
-    <TimelineRow>19 本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
+    <TimelineRow>19本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/02/23">
         <TimelineRow>在18本新增8级女巫，超级部队的等级也相应更新。</TimelineRow>
@@ -98,7 +98,7 @@ canonical: /upgrade/super-witch
         <TimelineRow>大宝宝（超级女巫的骷髅巨人）占用的人口数由20调整为10，这意味着它现在可以被隐形弹簧弹飞了。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>超级女巫的训练时间由 6:40改为 5:33。</TimelineRow>
+        <TimelineRow>超级女巫的训练时间由6:40改为5:33。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>16本推出，并在16本新增7级女巫，超级部队的等级也相应更新。</TimelineRow>

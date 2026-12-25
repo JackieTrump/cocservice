@@ -63,7 +63,7 @@ canonical: /upgrade/sneaky-goblin
 
 <Timeline>
     <TimelineItem date="2026/11/16">
-    <TimelineRow>19 本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
+    <TimelineRow>19本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/04/27">
     <TimelineRow>新增10级隐秘哥布林。</TimelineRow>

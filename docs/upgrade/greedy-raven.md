@@ -83,8 +83,7 @@ const tableExtraInfo = [
         <TimelineRow>新战宠：贪婪渡鸦。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/02/20">
-        <TimelineRow>公布贪婪渡鸦，共10级。 <a href="https://clashofclans.fandom.com/wiki/Greedy_Raven#History" target="_blank" rel="noopener noreferrer">来源</a></TimelineRow>
+        <TimelineRow>公布贪婪渡鸦，共10级。</TimelineRow>
     </TimelineItem>
-
     <TimelineItem :historyBottom="true" />
 </Timeline>

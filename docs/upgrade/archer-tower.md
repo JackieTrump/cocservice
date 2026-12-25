@@ -292,6 +292,5 @@ const tableExtraInfoFastAttackMode = tableExtraInfoStandardMode;
     <TimelineItem date="2019/02/22">
         <TimelineRow>10~16级箭塔的伤害降低。</TimelineRow>
     </TimelineItem>
-
     <TimelineItem :historyBottom="true" />
 </Timeline>

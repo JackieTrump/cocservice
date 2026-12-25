@@ -238,7 +238,7 @@ const tableExtraInfoMultiMode = [
 
 <Timeline>
     <TimelineItem date="2026/04/27">
-        <TimelineRow>为 18 本的 12 级地狱之塔新增两级超级充能，单一目标和多重目标模式均适用。<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-sound-of-clash-update/" target="_blank" rel="noopener noreferrer">来源：Supercell 官方更新公告</a>。</TimelineRow>
+        <TimelineRow>为18本的12级地狱之塔新增两级超级充能，单一目标和多重目标模式均适用。。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/02/23">
         <TimelineRow>在18本添加了12级地狱之塔。</TimelineRow>
@@ -317,6 +317,5 @@ const tableExtraInfoMultiMode = [
         <TimelineRow>4级地狱之塔的升级费用降低。</TimelineRow>
         <TimelineRow>玩家上线后，地狱之塔的弹药将自动被填充，填充不再需要花费暗黑重油。然而，如果玩家不上线， 地狱之塔的弹药就不会被填充，所以你仍然可以攻击到地狱之塔的弹药用完的村庄。</TimelineRow>
     </TimelineItem>
-
     <TimelineItem :historyBottom="true" />
 </Timeline>

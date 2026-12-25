@@ -73,7 +73,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2026/11/16">
-    <TimelineRow>19 本版本新增 5 级。</TimelineRow>
+    <TimelineRow>19本版本新增5级。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/09/22">
     <TimelineRow>移动速度从18降至16；3、4级生命值分别从2,600、2,800降至2,500、2,650，伤害分别从230、240降至220、230。</TimelineRow>
@@ -99,7 +99,7 @@ const tableExtraInfo = [
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">
-        <TimelineRow>巨矛投手的训练时间由 3:10改为 2:20</TimelineRow>
+        <TimelineRow>巨矛投手的训练时间由3:10改为2:20</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">
         <TimelineRow>17本推出，并在16本新增巨矛投手，共推出3个等级。</TimelineRow>

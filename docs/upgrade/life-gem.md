@@ -104,10 +104,10 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2026/11/16">
-        <TimelineRow>19 本更新：生命宝石的光环最多影响合计 260 人口的部队。<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/" target="_blank" rel="noopener noreferrer">官方公告</a></TimelineRow>
+        <TimelineRow>19本更新：生命宝石的光环最多影响合计260人口的部队。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/04/27">
-        <TimelineRow>生命宝石效果不再影响攻城机器。 <a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-sound-of-clash-update/" target="_blank" rel="noopener noreferrer">官方公告</a></TimelineRow>
+        <TimelineRow>生命宝石效果不再影响攻城机器。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/01/12">
         <TimelineRow>1~18级生命宝石装备的光环加血百分比、光环加血上限、英雄生命值增加值提升。</TimelineRow>
@@ -122,6 +122,5 @@ const tableExtraInfo = [
     <TimelineItem date="2023/12/12">
         <TimelineRow>游戏新增装备系统，生命宝石是第一批推出的装备。</TimelineRow>
     </TimelineItem>
-
     <TimelineItem :historyBottom="true" />
 </Timeline>
