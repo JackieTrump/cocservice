@@ -31,7 +31,7 @@ const tableExtraInfo0 = [
 ];
 </script>
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="angry-spell-info.webp" :imgAlt="$frontmatter.navTitle" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="angry-spell-info.webp" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>重要说明</SmallTitle>
 
