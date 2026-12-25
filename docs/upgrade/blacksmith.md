@@ -20,6 +20,8 @@ canonical: /upgrade/blacksmith
         <UnitImg imgTitle="5-6级" imgSrc="Blacksmith5.png" />
         <UnitImg imgTitle="7-8级" imgSrc="Blacksmith7.png" />
         <UnitImg imgTitle="9级" imgSrc="Blacksmith9.png" />
+        <UnitImg imgTitle="10级" imgSrc="blacksmith-10.webp" />
+        <UnitImg imgTitle="11级" imgSrc="blacksmith-11.webp" />
     </UnitImgGroup>
 </Panel>
 
@@ -99,7 +101,30 @@ const tableExtraInfo = [
 |   6  |  1200  |        35k      |       3500      |       700      |   6.2M   |   4,12  |                     |       13      |<a href="/upgrade/healing-tome">治疗书卷</a>|
 |   7  |  1300  |        40k      |       4000      |       800      |   9.2M   |   5     |                     |       14      |<a href="/upgrade/hog-rider-puppet">野猪骑士木偶</a>|
 |   8  |  1400  |        45k      |       4500      |       900      |    10M   |   6     |                     |       15      |<a href="/upgrade/haste-vial">急速药水瓶</a>|
-|   9  |  1500  |        50k      |       5000      |      1000      |    11M   |   7     |                     |       16      |     无    |
+| 9 | 1500 | 50k | 5000 | 1000 | 11M | 7 |  | 16 | <a href="/upgrade/stun-blaster">爆震器</a> |
+| 10 | 1600 | 50k | 5000 | 1000 | 17M | 10 |  | 17 | <a href="/upgrade/electro-fangs">雷电獠牙</a> |
+| 11 | 1700 | 50k | 5000 | 1000 | 31M | 15,12 |  | 18 | \ |
+</UnitTable>
+
+<SmallTitle>英雄装备等级上限</SmallTitle>
+
+18 本可将铁匠铺升到 11 级，把已获得的传奇装备从 30 级继续升到 33 级。首件传奇装备[暴雪战斧](/upgrade/0708-Blizzard-Axe)通过铸造活动获取。[官方装备说明](https://supercell.com/en/games/clashofclans/zh-hans/blog/news/an-all-new-equipment-rarity-is-coming-to-clash-of-clans/)
+
+<UnitTable>
+
+| 铁匠铺等级 | 普通装备上限 | 史诗装备上限 | 传奇装备上限 |
+| --- | --- | --- | --- |
+| 1 | 9 | 12 | 15 |
+| 2 | 9 | 12 | 15 |
+| 3 | 12 | 15 | 18 |
+| 4 | 12 | 15 | 18 |
+| 5 | 15 | 18 | 21 |
+| 6 | 15 | 18 | 21 |
+| 7 | 18 | 21 | 24 |
+| 8 | 18 | 24 | 27 |
+| 9 | 18 | 27 | 30 |
+| 10 | 18 | 27 | 30 |
+| 11 | 18 | 27 | 33 |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
