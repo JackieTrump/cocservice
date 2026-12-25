@@ -205,6 +205,7 @@ if (activeTabCookieValue === "home-techniques") {
         <ListItem name="蝙蝠法术" imgSrc="0184/Bat_Spell.png" link="bat-spell" />
         <ListItem name="蔓生法术" imgSrc="0185/Overgrowth_Spell.png" link="overgrowth-spell" />
         <ListItem name="冰障法术" imgSrc="0186/Ice_Block_Spell_thumb.png" link="ice-block-spell" />
+        <ListItem name="愤怒法术" imgSrc="0187/angry-spell-info.webp" link="angry-spell" />
     </ListItems>
     <ListItems title="攻城机器" imgFolder="home_tech">
         <ListItem name="攻城战车" imgSrc="0240/Wall_Wrecker_thumb.png" link="wall-wrecker" />
