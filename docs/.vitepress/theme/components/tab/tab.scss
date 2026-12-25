@@ -41,7 +41,7 @@ body.cp-theme-dark.cp-dialog-show .cp-tabs-container.cp-sticky-tabs {
 
 @media (min-width: $cp-col-phone-large) {
     .cp-tabs-container.cp-average-tabs .cp-tab {
-        flex: 0;
+        flex: 0 0 auto;
     }
 }
 
