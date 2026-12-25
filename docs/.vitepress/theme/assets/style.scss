@@ -1031,7 +1031,13 @@ table th:has(> .cp-th-wrap-footnote) sup:has(> a[href^="#fn-"]) {
     transform: none;
 }
 
-/* property rows containing a pValue footnote: reclaim right padding so text + 6px gap + marker fits on one line at PC width 1366+ */
-.cp-unit-property:has(> .cp-unit-property-value > .cp-property-fn) .cp-unit-property-value {
-    padding-right: 0.25rem;
+
+/* PC wide (1366+): shift every property row value column left together (key 42% / value 58%) so the pValue footnote marker keeps 6px to text and ~10px to the cell edge, while all rows stay aligned */
+@media (min-width: 1366px) {
+    .cp-unit-property .cp-unit-property-key {
+        width: 42%;
+    }
+    .cp-unit-property .cp-unit-property-value {
+        width: 58%;
+    }
 }
