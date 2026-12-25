@@ -35,9 +35,9 @@ canonical: /upgrade/hidden-tesla
         <UnitImg imgTitle="15级" imgSrc="Hidden_Tesla15.png" />
         <UnitImg imgTitle="16级" imgSrc="Hidden_Tesla16.png" />
         <UnitImg imgTitle="17级" imgSrc="Hidden_Tesla17.png" />
+        <UnitImg imgTitle="18级" imgSrc="hidden-tesla-18.webp" />
     </UnitImgGroup>
-    <p>（18级图片待补充）</p>
-</Panel>
+    </Panel>
 
 
 <SmallTitle>建筑数量对照表</SmallTitle>

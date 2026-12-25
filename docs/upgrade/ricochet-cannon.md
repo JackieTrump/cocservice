@@ -22,9 +22,9 @@ canonical: /upgrade/ricochet-cannon
         <UnitImg imgTitle="2级" imgSrc="Ricochet_Cannon2.png" />
         <UnitImg imgTitle="3级" imgSrc="Ricochet_Cannon3.png" />
         <UnitImg imgTitle="4级" imgSrc="Ricochet_Cannon4.png" />
+        <UnitImg imgTitle="5级" imgSrc="ricochet-cannon-5.webp" />
     </UnitImgGroup>
-    <p>（5级图片待补充）</p>
-</Panel>
+    </Panel>
 
 
 <SmallTitle>建筑数量对照表</SmallTitle>

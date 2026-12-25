@@ -28,9 +28,9 @@ canonical: /upgrade/dark-elixir-storage
         <UnitImg imgTitle="11级" imgSrc="Dark_Elixir_Storage11.png" imgHd="Dark_Elixir_Storage11_hd.png" />
         <UnitImg imgTitle="12级" imgSrc="Dark_Elixir_Storage12.png" />
         <UnitImg imgTitle="13级" imgSrc="Dark_Elixir_Storage13.png" />
+        <UnitImg imgTitle="14级" imgSrc="dark-elixir-storage-14.webp" />
     </UnitImgGroup>
-    <p>（14级图片待补充）</p>
-</Panel>
+    </Panel>
 
 
 <SmallTitle>建筑数量对照表</SmallTitle>

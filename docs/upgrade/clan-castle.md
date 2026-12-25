@@ -30,9 +30,9 @@ canonical: /upgrade/clan-castle
         <UnitImg imgTitle="12级" imgSrc="Clan_Castle12.png" imgHd="Clan_Castle12_hd.png" />
         <UnitImg imgTitle="13级" imgSrc="Clan_Castle13.png" imgHd="Clan_Castle13_hd.png" />
         <UnitImg imgTitle="14级" imgSrc="Clan_Castle14.png" imgHd="Clan_Castle14_hd.png" />
+        <UnitImg imgTitle="15级" imgSrc="clan-castle-15.webp" />
     </UnitImgGroup>
-    <p>（15级图片待补充）</p>
-</Panel>
+    </Panel>
 
 
 <SmallTitle>建筑数量对照表</SmallTitle>

@@ -34,9 +34,9 @@ canonical: /upgrade/air-defense
         <UnitImg imgTitle="14级" imgSrc="Air_Defense14.png" />
         <UnitImg imgTitle="15级" imgSrc="Air_Defense15.png" />
         <UnitImg imgTitle="16级" imgSrc="Air_Defense16.png" />
+        <UnitImg imgTitle="17级" imgSrc="air-defense-17.webp" />
     </UnitImgGroup>
-    <p>（17级图片待补充）</p>
-</Panel>
+    </Panel>
 
 
 <SmallTitle>建筑数量对照表</SmallTitle>

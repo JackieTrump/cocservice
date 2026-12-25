@@ -36,9 +36,9 @@ canonical: /upgrade/elixir-storage
         <UnitImg imgTitle="17级" imgSrc="Elixir_Storage17.png" />
         <UnitImg imgTitle="18级" imgSrc="Elixir_Storage18.png" />
         <UnitImg imgTitle="19级" imgSrc="Elixir_Storage19.png" />
+        <UnitImg imgTitle="20级" imgSrc="elixir-storage-20.webp" />
     </UnitImgGroup>
-    <p>（20级图片待补充）</p>
-</Panel>
+    </Panel>
 
 
 <SmallTitle>建筑数量对照表</SmallTitle>

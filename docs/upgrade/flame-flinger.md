@@ -22,9 +22,9 @@ canonical: /upgrade/flame-flinger
         <UnitImg imgTitle="3级" imgSrc="Flame_Flinger3.png" />
         <UnitImg imgTitle="4级" imgSrc="Flame_Flinger4.png" />
         <UnitImg imgTitle="5级" imgSrc="Flame_Flinger5.png" />
+        <UnitImg imgTitle="6级" imgSrc="flame-flinger-6.webp" />
     </UnitImgGroup>
-    <p>（6级图片待补充）</p>
-</Panel>
+    </Panel>
 
 
 <SmallTitle>重要说明</SmallTitle>

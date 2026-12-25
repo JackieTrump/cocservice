@@ -36,9 +36,9 @@ canonical: /upgrade/gold-storage
         <UnitImg imgTitle="17级" imgSrc="Gold_Storage17.png" />
         <UnitImg imgTitle="18级" imgSrc="Gold_Storage18.png" />
         <UnitImg imgTitle="19级" imgSrc="Gold_Storage19.png" />
+        <UnitImg imgTitle="20级" imgSrc="gold-storage-20.webp" />
     </UnitImgGroup>
-    <p>（20级图片待补充）</p>
-</Panel>
+    </Panel>
 
 
 <SmallTitle>建筑数量对照表</SmallTitle>

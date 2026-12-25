@@ -37,9 +37,9 @@ canonical: /upgrade/walls
         <UnitImg imgTitle="17级" imgSrc="Wall17_thumb.png" imgHd="Wall17.png"/>
         <UnitImg imgTitle="18级" imgSrc="Wall18.png" />
         <UnitImg imgTitle="19级" imgSrc="Wall19.png" />
+        <UnitImg imgTitle="20级" imgSrc="walls-20.webp" />
     </UnitImgGroup>
-    <p>（20级图片待补充）</p>
-</Panel>
+    </Panel>
 
 
 <SmallTitle>建筑数量对照表</SmallTitle>
