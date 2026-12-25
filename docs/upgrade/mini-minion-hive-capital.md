@@ -42,7 +42,7 @@ canonical: /upgrade/mini-minion-hive-capital
     <UnitProperty pKey="伤害类型" pValue="单体伤害" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
     <UnitProperty pKey="射程" pValue="14格" />
-    <UnitProperty pKey="攻速" pValue="4.26秒/轮<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="攻速" pValue="<span class='cp-property-fn'>4.26秒/轮&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
 </UnitProperties>
 
 <span id="fn-1" style="scroll-margin-top: 160px">①</span> 迷你亡灵巢的攻击节奏是0.23秒一发，12发后休息1.5秒。注意：**连发期间迷你亡灵巢不会切换目标，可使用骷髅这种小单位反制。**&#8288;<a href="#ref-1" title="返回升级数据">↩</a>

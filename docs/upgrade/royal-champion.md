@@ -30,8 +30,8 @@ canonical: /upgrade/royal-champion
     <UnitProperty pKey="攻击速度" pValue="1.2秒/次" />
     <UnitProperty pKey="攻击距离" pValue="3格" />
     <UnitProperty pKey="所需大本等级" pValue="13" />
-    <UnitProperty pKey="搜索半径" pValue="10格<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
-    <UnitProperty pKey="巡逻半径" pValue="3格<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
+    <UnitProperty pKey="搜索半径" pValue="<span class='cp-property-fn'>10格&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
+    <UnitProperty pKey="巡逻半径" pValue="<span class='cp-property-fn'>3格&#8288;<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup></span>" />
 </UnitProperties>
 
 <span id="fn-1" style="scroll-margin-top: 160px">①</span> 如果敌军进入这个范围，英雄会奔向敌军，并进行反击。&#8288;<a href="#ref-1" title="返回升级数据">↩</a><br>

@@ -54,7 +54,7 @@ canonical: /upgrade/boxer-giant-bh
 <UnitProperties>
     <UnitProperty pKey="技能名称" pValue="拳手格挡" />
     <UnitProperty pKey="技能类型" pValue="一次性技能" />
-    <UnitProperty pKey="技能描述" pValue="使用后保持几秒的无敌状态<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="技能描述" pValue="<span class='cp-property-fn'>使用后保持几秒的无敌状态&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
 </UnitProperties>
 
 <span id="fn-1" style="scroll-margin-top: 160px">①</span> 如果玩家没有手动触发这个技能，那么即将死亡时会强制触发一次，提前触发的话即将死亡时就没有无敌效果了。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>

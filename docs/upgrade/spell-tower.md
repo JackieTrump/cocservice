@@ -93,7 +93,7 @@ canonical: /upgrade/spell-tower
     <UnitProperty pKey="作用半径" pValue="5格" />
     <UnitProperty pKey="作用类型" pValue="对附近的敌人释放毒药法术" />
     <UnitProperty pKey="释放方式" pValue="扔到目标身上" />
-    <UnitProperty pKey="毒药最高秒伤" pValue="60<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="毒药最高秒伤" pValue="<span class='cp-property-fn'>60&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="法术持续时间" pValue="12秒" />
     <UnitProperty pKey="移动速度降低" pValue="35%" />
     <UnitProperty pKey="攻击速度降低" pValue="25%" />
@@ -132,7 +132,7 @@ canonical: /upgrade/spell-tower
     <UnitProperty pKey="法术作用目标" pValue="地面和空中目标" />
     <UnitProperty pKey="触发半径" pValue="4.5格" />
     <UnitProperty pKey="作用半径" pValue="4.5格" />
-    <UnitProperty pKey="作用类型" pValue="让附近的兵种和建筑暂时隐形<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
+    <UnitProperty pKey="作用类型" pValue="<span class='cp-property-fn'>让附近的兵种和建筑暂时隐形&#8288;<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup></span>" />
     <UnitProperty pKey="释放方式" pValue="原地释放" />
     <UnitProperty pKey="隐形效果持续时间" pValue="4.5秒" />
     <UnitProperty pKey="重新装填时间" pValue="70秒" />

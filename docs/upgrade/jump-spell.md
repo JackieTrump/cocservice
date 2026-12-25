@@ -20,8 +20,8 @@ canonical: /upgrade/jump-spell
 <UnitProperties>
     <UnitProperty pKey="作用半径" pValue="3.5格" />
     <UnitProperty pKey="作用类型" pValue="范围内脉冲赋能" />
-    <UnitProperty pKey="作用目标" pValue="我方地面部队<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
-    <UnitProperty pKey="两次脉冲的间隔时间" pValue="0.3秒<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
+    <UnitProperty pKey="作用目标" pValue="<span class='cp-property-fn'>我方地面部队&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
+    <UnitProperty pKey="两次脉冲的间隔时间" pValue="<span class='cp-property-fn'>0.3秒&#8288;<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup></span>" />
     <UnitProperty pKey="每次脉冲持续时间" pValue="0.4秒" />
     <UnitProperty pKey="占用的法术空间" pValue="2" />
     <UnitProperty pKey="所需法术工厂等级" pValue="4" />

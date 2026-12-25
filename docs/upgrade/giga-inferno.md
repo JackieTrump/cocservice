@@ -57,7 +57,7 @@ canonical: /upgrade/giga-inferno
     <UnitProperty pKey="被摧毁后的自爆伤害" pValue="700" />
     <UnitProperty pKey="自爆延时" pValue="1.6秒" />
     <UnitProperty pKey="自爆半径" pValue="4格 （地面和空中目标）" />
-    <UnitProperty pKey="冰雾半径" pValue="5格<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup> （地面和空中目标）" />
+    <UnitProperty pKey="冰雾半径" pValue="<span class='cp-property-fn'>5格&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup> （地面和空中目标）</span>" />
     <UnitProperty pKey="冰雾持续时间" pValue="8秒 （地面和空中目标）" />
     <UnitProperty pKey="移动速度降低" pValue="50%" />
     <UnitProperty pKey="攻击速度降低" pValue="50%" />
@@ -140,7 +140,7 @@ canonical: /upgrade/giga-inferno
     <UnitProperty pKey="被摧毁后的自爆伤害" pValue="1 000" />
     <UnitProperty pKey="自爆延时" pValue="1.6秒" />
     <UnitProperty pKey="自爆半径" pValue="4格 （地面和空中目标）" />
-    <UnitProperty pKey="毒雾半径" pValue="4格<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup> （地面和空中目标）" />
+    <UnitProperty pKey="毒雾半径" pValue="<span class='cp-property-fn'>4格&#8288;<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup> （地面和空中目标）</span>" />
     <UnitProperty pKey="毒雾持续时间" pValue="12秒" />
     <UnitProperty pKey="毒雾的最大伤害" pValue="180" />
     <UnitProperty pKey="移动速度降低" pValue="50%" />

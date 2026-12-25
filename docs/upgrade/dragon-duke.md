@@ -33,8 +33,8 @@ canonical: /upgrade/dragon-duke
     <UnitProperty pKey="攻击距离" pValue="1.25格" />
     <UnitProperty pKey="所需英雄殿堂等级" pValue="9" />
     <UnitProperty pKey="所需大本等级" pValue="15" />
-    <UnitProperty pKey="搜索半径" pValue="10格<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
-    <UnitProperty pKey="巡逻半径" pValue="3格<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
+    <UnitProperty pKey="搜索半径" pValue="<span class='cp-property-fn'>10格&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
+    <UnitProperty pKey="巡逻半径" pValue="<span class='cp-property-fn'>3格&#8288;<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup></span>" />
     <UnitProperty pKey="落单时伤害提升" pValue="100%" />
     <UnitProperty pKey="落单时攻击速度提升" pValue="50%" />
     <UnitProperty pKey="落单时陷阱伤害减免" pValue="20%" />
@@ -140,8 +140,18 @@ const tableExtraInfo = [
     <TimelineItem date="2026/03/01">
         <TimelineRow>飞龙公爵正式推出，15本可解锁。</TimelineRow>
     </TimelineItem>
+    <TimelineItem date="2026/02/27">
+        <TimelineRow>公布飞龙公爵的技能机制。 <a href="https://clashofclans.fandom.com/wiki/Dragon_Duke#History" target="_blank" rel="noopener noreferrer">来源</a></TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/02/23">
         <TimelineRow>飞龙公爵已经添加到游戏中，但需要通过活动获取。</TimelineRow>
     </TimelineItem>
+    <TimelineItem date="2026/02/22">
+        <TimelineRow>正式公布飞龙公爵。 <a href="https://clashofclans.fandom.com/wiki/Dragon_Duke#History" target="_blank" rel="noopener noreferrer">来源</a></TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/02/19">
+        <TimelineRow>2 月 19—21 日，官方通过社交媒体和视频预告飞龙公爵。 <a href="https://clashofclans.fandom.com/wiki/Dragon_Duke#History" target="_blank" rel="noopener noreferrer">来源</a></TimelineRow>
+    </TimelineItem>
+
     <TimelineItem :historyBottom="true" />
 </Timeline>

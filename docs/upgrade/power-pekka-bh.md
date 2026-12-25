@@ -46,7 +46,7 @@ canonical: /upgrade/power-pekka-bh
 <UnitProperties>
     <UnitProperty pKey="技能名称" pValue="能量过载" />
     <UnitProperty pKey="技能类型" pValue="一次性技能" />
-    <UnitProperty pKey="技能描述" pValue="见说明<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="技能描述" pValue="<span class='cp-property-fn'>见说明&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="爆炸半径" pValue="2.5格" />
     <UnitProperty pKey="击晕建筑的时间" pValue="0.1秒" /> 
 </UnitProperties> 

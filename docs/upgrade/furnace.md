@@ -45,7 +45,7 @@ canonical: /upgrade/furnace
     <UnitProperty pKey="部队类型" pValue="地面辅助单位" />
     <UnitProperty pKey="占据人口" pValue="18" />
     <UnitProperty pKey="移动速度" pValue="0 （无法移动）" />
-    <UnitProperty pKey="最长存活时间" pValue="60秒<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="最长存活时间" pValue="<span class='cp-property-fn'>60秒&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="所需暗黑训练营等级" pValue="12" />
     <UnitProperty pKey="所需大本等级" pValue="15" />
     <UnitProperty pKey="训练时间" pValue="无" trainingSystem="2025" />
@@ -109,8 +109,8 @@ const tableExtraInfo = [
     <UnitProperty pKey="攻击偏好" pValue="无" />
     <UnitProperty pKey="伤害类型" pValue="范围伤害" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
-    <UnitProperty pKey="占据人口" pValue="1<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
-    <UnitProperty pKey="攻击时机" pValue="到达目标后0.5秒<sup id='ref-3' style='scroll-margin-top: 160px'><a href='#fn-3' title='查看脚注'>③</a></sup>" />
+    <UnitProperty pKey="占据人口" pValue="<span class='cp-property-fn'>1&#8288;<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup></span>" />
+    <UnitProperty pKey="攻击时机" pValue="<span class='cp-property-fn'>到达目标后0.5秒&#8288;<sup id='ref-3' style='scroll-margin-top: 160px'><a href='#fn-3' title='查看脚注'>③</a></sup></span>" />
     <UnitProperty pKey="移动速度" pValue="4格/秒" />
     <UnitProperty pKey="火坑持续时间" pValue="10秒" />
     <UnitProperty pKey="普攻伤害半径" pValue="0.1格" />
@@ -135,6 +135,9 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/04/27">
+        <TimelineRow>小火灵留下的火焰现在可以伤害攻城机器。 <a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-sound-of-clash-update/" target="_blank" rel="noopener noreferrer">官方公告</a></TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>

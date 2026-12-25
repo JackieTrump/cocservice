@@ -48,7 +48,7 @@ canonical: /upgrade/lavaloon-temp
     <UnitProperty pKey="攻击距离" pValue="0格 （建筑头顶）" />
     <UnitProperty pKey="所需训练营等级" pValue="1" />
     <UnitProperty pKey="所需大本等级" pValue="6" />
-    <UnitProperty pKey="特殊技能" pValue="爆炸分裂<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="特殊技能" pValue="<span class='cp-property-fn'>爆炸分裂&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="训练时间" pValue="无" trainingSystem="2025" />
 </UnitProperties>
 

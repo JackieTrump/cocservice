@@ -58,7 +58,7 @@ canonical: /upgrade/scattershot
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
     <UnitProperty pKey="伤害半径" pValue="1格" />
     <UnitProperty pKey="射程" pValue="3~10格" />
-    <UnitProperty pKey="攻速" pValue="3.2秒/次<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="攻速" pValue="<span class='cp-property-fn'>3.2秒/次&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="目标切换速度" pValue="2.2秒" />
     <UnitProperty pKey="弹药数量" pValue="90" />
 </UnitProperties>
@@ -105,6 +105,21 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/12/08">
+        <TimelineRow>投石炮永久移除超级充能，普通等级上限仍为 7 级。 <a href="https://clashofclans.fandom.com/wiki/Scattershot?oldid=627042" target="_blank" rel="noopener noreferrer">维基记录</a></TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>7 级升级时间从 15 天缩短至 10 天 12 小时；6 级和 7 级升级费用分别降至 1,550 万和 1,950 万金币。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/06/16">
+        <TimelineRow>投石炮新增2个蓄能等级。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/04/27">
+        <TimelineRow>新增7级投石炮，移除6级蓄能；1级升级时间6天→5天，6级10天12小时→9天，同时调整单位描述。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/02/23">
+        <TimelineRow>调整全部蓄能等级的时间： 蓄能1级： 5天 → 2天 12小时 蓄能2级： 7天 → 4天 调整全部蓄能等级的费用： 蓄能1级： 11,000,000 → 6,000,000 金币 蓄能2级： 7,000,000 → 3,500,000 金币</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>6级投石炮的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
@@ -157,13 +172,14 @@ const tableExtraInfo = [
         <TimelineRow>投石炮的攻击速度从3.036秒/次减慢至3.228秒/次。</TimelineRow>
         <TimelineRow>投石炮的每秒伤害值降低10。</TimelineRow>
         <TimelineRow>提升投石炮的生命值。（1级：3000 → 3600，2级：3500 → 4200）</TimelineRow>
-    </TimelineItem>    
+    </TimelineItem>
     <TimelineItem date="2020/06/22">
         <TimelineRow>投石炮的攻击速度从3秒/次减慢到3.036秒/次。</TimelineRow>
         <TimelineRow>投石炮现在可能会出现弹药用尽的情况，和X连弩、地狱之塔类似。</TimelineRow>
-    </TimelineItem>       
+    </TimelineItem>
     <TimelineItem date="2019/12/09">
         <TimelineRow>13本推出，并在13本新增建筑：投石炮。</TimelineRow>
     </TimelineItem>
+
     <TimelineItem :historyBottom="true" />
 </Timeline>

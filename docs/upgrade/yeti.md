@@ -129,9 +129,9 @@ const tableExtraInfo = [
     <UnitProperty pKey="伤害类型" pValue="范围伤害" />
     <UnitProperty pKey="伤害半径" pValue="0.8格" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
-    <UnitProperty pKey="占据人口" pValue="2<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="占据人口" pValue="<span class='cp-property-fn'>2&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="移动速度" pValue="3格/秒" />
-    <UnitProperty pKey="攻击时机" pValue="到达目标后0.5秒<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
+    <UnitProperty pKey="攻击时机" pValue="<span class='cp-property-fn'>到达目标后0.5秒&#8288;<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup></span>" />
     <UnitProperty pKey="攻击距离" pValue="2.5格" />
 </UnitProperties>
 
@@ -164,10 +164,10 @@ const tableExtraInfo = [
     <TimelineItem date="2026/11/16">
     <TimelineRow>19 本版本新增 9 级。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2026/04/27">
+    <TimelineItem date="2026/04/27">
     <TimelineRow>新增 8 级大雪怪。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2025/11/17">
+    <TimelineItem date="2025/11/17">
         <TimelineRow>7级大雪怪的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">

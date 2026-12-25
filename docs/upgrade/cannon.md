@@ -108,7 +108,7 @@ const tableExtraInfoGearUpMode = tableExtraInfoStandardMode;
     <UnitProperty pKey="伤害类型" pValue="单体伤害" />
     <UnitProperty pKey="攻击的目标" pValue="仅地面目标" />
     <UnitProperty pKey="射程" pValue="9格" />
-    <UnitProperty pKey="攻速" pValue="0.8秒1发<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="攻速" pValue="<span class='cp-property-fn'>0.8秒1发&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="改装所需加农炮等级" pValue="7" />
     <UnitProperty pKey="改装所需夜世界双管加农炮等级" pValue="4" />
     <UnitProperty pKey="改装数量" pValue="仅限一个" />
@@ -192,7 +192,7 @@ const tableExtraInfoGearUpMode = tableExtraInfoStandardMode;
     <UnitProperty pKey="伤害类型" pValue="单体伤害" />
     <UnitProperty pKey="攻击的目标" pValue="仅地面目标" />
     <UnitProperty pKey="射程" pValue="7格 " />
-    <UnitProperty pKey="攻速" pValue="2.3秒4发<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
+    <UnitProperty pKey="攻速" pValue="<span class='cp-property-fn'>2.3秒4发&#8288;<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup></span>" />
     <UnitProperty pKey="改装所需加农炮等级" pValue="7" />
     <UnitProperty pKey="改装所需夜世界双管加农炮等级" pValue="4" />
     <UnitProperty pKey="改装数量" pValue="仅限一个" />
@@ -230,6 +230,9 @@ const tableExtraInfoGearUpMode = tableExtraInfoStandardMode;
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/02/23">
+        <TimelineRow>改装加农炮每秒伤害显示调整： 7级： 54 → 80 8级： 64 → 95 9级： 75 → 111 10级： 86 → 127 11级： 100 → 147 12级： 116 → 170 13级： 129 → 190 14级： 143 → 200 15级： 156 → 210 16级： 162 → 220 17级： 170 → 230 18级： 175 → 250 19级： 189 → 270 20级： 202 → 300 21级： 216 → 320 改装加农炮每次伤害提高36%： 7级： 32 → 43.52 8级： 38.4 → 52.22 9级： 44.8 → 60.92 10级： 51.2 → 69.63 11级： 59.2 → 80.51 12级： 68 → 92.48 13级： 76 → 103.36 14级： 80 → 108.8 15级： 84 → 114.24 16级： 88 → 119.68 17级： 92 → 125.12 18级： 100 → 136 19级： 108 → 146.88 20级： 120 → 163.2 21级： 128 → 174.08</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/10/06">
         <TimelineRow>18~21级加农炮的升级时间减少。</TimelineRow>
     </TimelineItem>
@@ -297,5 +300,6 @@ const tableExtraInfoGearUpMode = tableExtraInfoStandardMode;
     <TimelineItem date="2019/02/22">
         <TimelineRow>10~16级加农炮的伤害降低。</TimelineRow>
     </TimelineItem>
+
     <TimelineItem :historyBottom="true" />
 </Timeline>

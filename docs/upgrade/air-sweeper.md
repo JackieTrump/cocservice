@@ -41,9 +41,9 @@ canonical: /upgrade/air-sweeper
     <UnitProperty pKey="作用目标" pValue="仅空中目标" />
     <UnitProperty pKey="射程" pValue="1~15格" />
     <UnitProperty pKey="攻速" pValue="5秒/次" />
-    <UnitProperty pKey="旋转时的调整角度" pValue="顺时针45°<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
-    <UnitProperty pKey="可攻击的范围角" pValue="105°<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
-    <UnitProperty pKey="气波角度" pValue="45°<sup id='ref-3' style='scroll-margin-top: 160px'><a href='#fn-3' title='查看脚注'>③</a></sup>" />
+    <UnitProperty pKey="旋转时的调整角度" pValue="<span class='cp-property-fn'>顺时针45°&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
+    <UnitProperty pKey="可攻击的范围角" pValue="<span class='cp-property-fn'>105°&#8288;<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup></span>" />
+    <UnitProperty pKey="气波角度" pValue="<span class='cp-property-fn'>45°&#8288;<sup id='ref-3' style='scroll-margin-top: 160px'><a href='#fn-3' title='查看脚注'>③</a></sup></span>" />
 </UnitProperties>
 
 <span id="fn-1" style="scroll-margin-top: 160px">①</span> 旋转时的调整角度是指玩家每次点击旋转按钮时调整的空气炮吹气口角度。&#8288;<a href="#ref-1" title="返回升级数据">↩</a><br>

@@ -46,7 +46,7 @@ canonical: /upgrade/witch-golem-temp
     <UnitProperty pKey="攻击距离" pValue="1格" />
     <UnitProperty pKey="所需训练营等级" pValue="1" />
     <UnitProperty pKey="所需大本等级" pValue="6" />    
-    <UnitProperty pKey="特殊技能" pValue="骷髅灾难<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="特殊技能" pValue="<span class='cp-property-fn'>骷髅灾难&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="召唤骷髅的冷却时间" pValue="7秒" />
     <UnitProperty pKey="训练时间" pValue="300" trainingSystem="2022" />
 </UnitProperties>

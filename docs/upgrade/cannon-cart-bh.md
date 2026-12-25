@@ -68,7 +68,7 @@ const tableExtraInfoMortarMode = tableExtraInfoStandardMode;
 <UnitProperties>
     <UnitProperty pKey="技能名称" pValue="迫击炮模式" />
     <UnitProperty pKey="技能类型" pValue="模式切换技能" />
-    <UnitProperty pKey="技能描述" pValue="见说明<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="技能描述" pValue="<span class='cp-property-fn'>见说明&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
 </UnitProperties>
 
 <span id="fn-1" style="scroll-margin-top: 160px">①</span> 加农炮战车可以在2种模式间快速切换，能移动的短程攻击模式（默认的加农炮模式）平均每秒伤害较高，不能移动的远程攻击模式（迫击炮模式）平均每秒伤害较低。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
@@ -131,7 +131,7 @@ const tableExtraInfoMortarMode = tableExtraInfoStandardMode;
 <UnitProperties>
     <UnitProperty pKey="技能名称" pValue="迫击炮模式" />
     <UnitProperty pKey="技能类型" pValue="模式切换技能" />
-    <UnitProperty pKey="技能描述" pValue="见说明<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
+    <UnitProperty pKey="技能描述" pValue="<span class='cp-property-fn'>见说明&#8288;<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup></span>" />
 </UnitProperties>
 
 <span id="fn-2" style="scroll-margin-top: 160px">②</span> 加农炮战车可以在2种模式间快速切换，能移动的短程攻击模式（默认的加农炮模式）平均每秒伤害较高，不能移动的远程攻击模式（迫击炮模式）平均每秒伤害较低。&#8288;<a href="#ref-2" title="返回升级数据">↩</a>

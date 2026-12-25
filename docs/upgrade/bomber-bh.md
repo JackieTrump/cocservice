@@ -49,7 +49,7 @@ canonical: /upgrade/bomber-bh
 <UnitProperties>
     <UnitProperty pKey="技能名称" pValue="弹跳炸弹" />
     <UnitProperty pKey="技能类型" pValue="冷却型技能" />
-    <UnitProperty pKey="技能描述" pValue="见说明<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="技能描述" pValue="<span class='cp-property-fn'>见说明&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="技能下的攻速" pValue="2.5秒/次" />
     <UnitProperty pKey="伤害类型" pValue="连锁伤害" />
     <UnitProperty pKey="连锁半径" pValue="4格" />

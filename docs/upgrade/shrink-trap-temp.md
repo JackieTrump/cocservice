@@ -37,13 +37,13 @@ canonical: /upgrade/shrink-trap-temp
 
 <UnitProperties>
     <UnitProperty pKey="占地面积" pValue="2×2" />
-    <UnitProperty pKey="作用类型" pValue="详见说明<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="作用类型" pValue="<span class='cp-property-fn'>详见说明&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="作用目标" pValue="地面和空中目标" />
     <UnitProperty pKey="触发半径" pValue="2格" />
     <UnitProperty pKey="作用半径" pValue="3格" />
     <UnitProperty pKey="作用时间" pValue="20秒" />
     <UnitProperty pKey="建造费用" pValue="12 500" :isUpgradeCost="true" resourceType="Gold" :noGoldPass="true" />
-    <UnitProperty pKey="重新布置费用" pValue="2 500<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" :isUpgradeCost="true" resourceType="Gold" :noGoldPass="true" />
+    <UnitProperty pKey="重新布置费用" pValue="<span class='cp-property-fn'>2 500&#8288;<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup></span>" :isUpgradeCost="true" resourceType="Gold" :noGoldPass="true" />
     <UnitProperty pKey="建造时间" pValue="无 （立即完成）" />
     <UnitProperty pKey="新建获得的经验值" pValue="0" />
     <UnitProperty pKey="所需大本等级" pValue="4" />

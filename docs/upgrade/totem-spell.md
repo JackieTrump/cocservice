@@ -32,7 +32,7 @@ canonical: /upgrade/totem-spell
     <UnitProperty pKey="作用类型" pValue="重置敌方攻击并吸引火力" />
     <UnitProperty pKey="作用目标" pValue="敌方建筑和部队" />
     <UnitProperty pKey="占用的法术空间" pValue="1" />
-    <UnitProperty pKey="图腾的掉血速度" pValue="每秒334血<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="图腾的掉血速度" pValue="<span class='cp-property-fn'>每秒334血&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="所需法术工厂等级" pValue="9" />
     <UnitProperty pKey="所需大本等级" pValue="16" />
     <UnitProperty pKey="法术配置时间" pValue="无" trainingSystem="2025" />

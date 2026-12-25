@@ -173,7 +173,7 @@ const tableExtraInfoFastMode = tableExtraInfoStandardMode;
     <UnitProperty pKey="伤害半径" pValue="1.5格" />
     <UnitProperty pKey="攻击的目标" pValue="仅地面目标" />
     <UnitProperty pKey="射程" pValue="4~11格" />
-    <UnitProperty pKey="攻速" pValue="5秒3发 （改装）<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="攻速" pValue="<span class='cp-property-fn'>5秒3发 （改装）&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="改装所需迫击炮等级" pValue="8" />
     <UnitProperty pKey="改装所需夜世界迫击炮等级" pValue="8" />
     <UnitProperty pKey="改装数量" pValue="仅限一个" />
@@ -209,6 +209,10 @@ const tableExtraInfoFastMode = tableExtraInfoStandardMode;
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/04/27">
+        <TimelineRow>为 18 级迫击炮新增两级超级充能。<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-sound-of-clash-update/" target="_blank" rel="noopener noreferrer">来源：Supercell 官方更新公告</a>。</TimelineRow>
+        <TimelineRow>改装后的多管迫击炮首次连发增加 0.5 秒延迟，修复原先立即开火的时序。 <a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-sound-of-clash-update/" target="_blank" rel="noopener noreferrer">官方公告</a></TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/02/23">
         <TimelineRow>添加了18级迫击炮。</TimelineRow>
         <TimelineRow>移除了17级迫击炮的超级充能。</TimelineRow>
@@ -262,7 +266,7 @@ const tableExtraInfoFastMode = tableExtraInfoStandardMode;
     <TimelineItem date="2021/12/09">
         <TimelineRow>4~13级迫击炮的升级费用降低。</TimelineRow>
     </TimelineItem>
-        <TimelineItem date="2021/09/27">
+    <TimelineItem date="2021/09/27">
         <TimelineRow>14本新增14级迫击炮。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
@@ -281,11 +285,12 @@ const tableExtraInfoFastMode = tableExtraInfoStandardMode;
     <TimelineItem date="2019/06/18">
         <TimelineRow>12本新增12级迫击炮。</TimelineRow>
     </TimelineItem>
-        <TimelineItem date="2019/04/02">
+    <TimelineItem date="2019/04/02">
         <TimelineRow>1级迫击炮的新建时间减少。</TimelineRow>
     </TimelineItem>
-        <TimelineItem date="2019/02/22">
+    <TimelineItem date="2019/02/22">
         <TimelineRow>5~12级迫击炮的伤害提高。</TimelineRow>
     </TimelineItem>
+
     <TimelineItem :historyBottom="true" />
 </Timeline>

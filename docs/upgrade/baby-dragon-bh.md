@@ -46,7 +46,7 @@ canonical: /upgrade/baby-dragon-bh
 <UnitProperties>
     <UnitProperty pKey="技能名称" pValue="火冒三丈" />
     <UnitProperty pKey="技能类型" pValue="被动技能" />
-    <UnitProperty pKey="技能描述" pValue="见说明<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="技能描述" pValue="<span class='cp-property-fn'>见说明&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
 </UnitProperties>
 
 <SmallTitle>特殊技能2的属性</SmallTitle>
@@ -54,7 +54,7 @@ canonical: /upgrade/baby-dragon-bh
 <UnitProperties>
     <UnitProperty pKey="技能名称" pValue="烈焰喷嚏" />
     <UnitProperty pKey="技能类型" pValue="一次性技能" />
-    <UnitProperty pKey="技能描述" pValue="见说明<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
+    <UnitProperty pKey="技能描述" pValue="<span class='cp-property-fn'>见说明&#8288;<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup></span>" />
 </UnitProperties>
 
 <span id="fn-1" style="scroll-margin-top: 160px">①</span> 火冒三丈：周围没有其他空中部队时，飞龙宝宝的伤害会提升。&#8288;<a href="#ref-1" title="返回升级数据">↩</a><br>

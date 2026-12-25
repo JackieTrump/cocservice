@@ -28,7 +28,7 @@ canonical: /upgrade/healing-spell
     <UnitProperty pKey="作用类型" pValue="范围内脉冲赋能" />
     <UnitProperty pKey="作用目标" pValue="我方部队和英雄" />
     <UnitProperty pKey="治疗次数" pValue="41" />
-    <UnitProperty pKey="两次治疗的间隔时间" pValue="0.3秒<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="两次治疗的间隔时间" pValue="<span class='cp-property-fn'>0.3秒&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="法术持续时间" pValue="12秒" />
     <UnitProperty pKey="占用的法术空间" pValue="2" />
     <UnitProperty pKey="所需法术工厂等级" pValue="2" />

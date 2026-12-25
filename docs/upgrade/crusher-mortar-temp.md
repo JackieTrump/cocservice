@@ -30,7 +30,7 @@ canonical: /upgrade/crusher-mortar-temp
     <UnitProperty pKey="伤害类型" pValue="范围伤害" />
     <UnitProperty pKey="伤害半径" pValue="随升级提升" />
     <UnitProperty pKey="攻击的目标" pValue="仅地面目标" />
-    <UnitProperty pKey="攻击距离" pValue="2.5 - 9格<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="攻击距离" pValue="<span class='cp-property-fn'>2.5 - 9格&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="攻击速度" pValue="1.8秒/次" />
     <UnitProperty pKey="推出时的最高大本等级" pValue="17" />
 </UnitProperties>

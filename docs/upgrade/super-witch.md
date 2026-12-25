@@ -42,7 +42,7 @@ canonical: /upgrade/super-witch
     <UnitProperty pKey="最低大本等级" pValue="12" />
     <UnitProperty pKey="强化费用" pValue="2.5万黑油" />
     <UnitProperty pKey="强化有效期" pValue="3天" />
-    <UnitProperty pKey="骷髅召唤频率" pValue="详见说明<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="骷髅召唤频率" pValue="<span class='cp-property-fn'>详见说明&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="训练时间" pValue="无" trainingSystem="2025" />
     <UnitProperty pKey="捐赠费用" pValue="20,20,900,Dark_Elixir" :isDonationCost="true" />
 </UnitProperties>
@@ -84,7 +84,7 @@ canonical: /upgrade/super-witch
     <TimelineItem date="2026/11/16">
     <TimelineRow>19 本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2026/02/23">
+    <TimelineItem date="2026/02/23">
         <TimelineRow>在18本新增8级女巫，超级部队的等级也相应更新。</TimelineRow>
     </TimelineItem>  
     <TimelineItem date="2026/01/12">

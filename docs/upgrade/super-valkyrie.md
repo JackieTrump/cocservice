@@ -50,7 +50,7 @@ canonical: /upgrade/super-valkyrie
 
 <UnitProperties>
     <UnitProperty pKey="伤害提升" pValue="160%" />
-    <UnitProperty pKey="移动速度提升" pValue="26<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="移动速度提升" pValue="<span class='cp-property-fn'>26&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="持续时间" pValue="10秒" />
 </UnitProperties>
 
@@ -77,10 +77,10 @@ canonical: /upgrade/super-valkyrie
     <TimelineItem date="2026/11/16">
     <TimelineRow>19 本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2026/04/27">
+    <TimelineItem date="2026/04/27">
     <TimelineRow>新增12级超级瓦基丽武神。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2025/03/27">
+    <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">

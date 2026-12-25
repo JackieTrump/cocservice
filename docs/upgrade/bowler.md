@@ -42,7 +42,7 @@ canonical: /upgrade/bowler
     <UnitProperty pKey="移动速度" pValue="1.75格/秒" />
     <UnitProperty pKey="攻击速度" pValue="2.2秒/次" />
     <UnitProperty pKey="首次进攻时机" pValue="到达目标后1.2秒" />
-    <UnitProperty pKey="攻击距离" pValue="3格<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="攻击距离" pValue="<span class='cp-property-fn'>3格&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="所需暗黑训练营等级" pValue="7" />
     <UnitProperty pKey="所需大本等级" pValue="10" />
     <UnitProperty pKey="训练时间" pValue="无" trainingSystem="2025" />
@@ -90,13 +90,13 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
-<TimelineItem date="2026/11/16">
+    <TimelineItem date="2026/11/16">
     <TimelineRow>19本版本新增11级巨石投手。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/04/27">
     <TimelineRow>10 级巨石投手每秒伤害由 156 增至 160，生命值由 850 增至 860。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2025/11/17">
+    <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增10级巨石投手。</TimelineRow>
         <TimelineRow>9级巨石投手的升级时间和升级费用减少。</TimelineRow>
         <TimelineRow>9级巨石投手的每秒伤害和生命值增加。</TimelineRow>

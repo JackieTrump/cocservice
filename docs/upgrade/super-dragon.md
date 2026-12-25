@@ -31,7 +31,7 @@ canonical: /upgrade/super-dragon
 
 <UnitProperties>
     <UnitProperty pKey="部队类型" pValue="空中单位" />
-    <UnitProperty pKey="攻击偏好" pValue="无<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="攻击偏好" pValue="<span class='cp-property-fn'>无&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="伤害类型" pValue="溅射伤害" />
     <UnitProperty pKey="溅射半径" pValue="1.6格" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
@@ -79,10 +79,10 @@ canonical: /upgrade/super-dragon
     <TimelineItem date="2026/11/16">
     <TimelineRow>19 本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2026/04/27">
+    <TimelineItem date="2026/04/27">
     <TimelineRow>飞龙新增 13 级，对应的超级飞龙开放 13 级。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2025/03/27">
+    <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/02/10">

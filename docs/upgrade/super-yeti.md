@@ -97,7 +97,7 @@ canonical: /upgrade/super-yeti
 
 <UnitProperties>
     <UnitProperty pKey="部队类型" pValue="地面辅助单位" />
-    <UnitProperty pKey="攻击偏好" pValue="建筑 （4倍伤害）<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
+    <UnitProperty pKey="攻击偏好" pValue="<span class='cp-property-fn'>建筑 （4倍伤害）&#8288;<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup></span>" />
     <UnitProperty pKey="伤害类型" pValue="链式伤害" />
     <UnitProperty pKey="连锁距离" pValue="3格以内" />
     <UnitProperty pKey="最大目标数量" pValue="3 （含初始目标）" />
@@ -105,9 +105,9 @@ canonical: /upgrade/super-yeti
     <UnitProperty pKey="连锁衰减" pValue="20% （逐级递减）" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
     <UnitProperty pKey="目标数量" pValue="3" />
-    <UnitProperty pKey="占据人口" pValue="3<sup id='ref-3' style='scroll-margin-top: 160px'><a href='#fn-3' title='查看脚注'>③</a></sup>" />
+    <UnitProperty pKey="占据人口" pValue="<span class='cp-property-fn'>3&#8288;<sup id='ref-3' style='scroll-margin-top: 160px'><a href='#fn-3' title='查看脚注'>③</a></sup></span>" />
     <UnitProperty pKey="移动速度" pValue="3格/秒" />
-    <UnitProperty pKey="攻击时机" pValue="到达目标后0.5秒<sup id='ref-4' style='scroll-margin-top: 160px'><a href='#fn-4' title='查看脚注'>④</a></sup>" />
+    <UnitProperty pKey="攻击时机" pValue="<span class='cp-property-fn'>到达目标后0.5秒&#8288;<sup id='ref-4' style='scroll-margin-top: 160px'><a href='#fn-4' title='查看脚注'>④</a></sup></span>" />
     <UnitProperty pKey="攻击距离" pValue="2.5格" />
 </UnitProperties>
 
@@ -142,10 +142,10 @@ canonical: /upgrade/super-yeti
     <TimelineItem date="2026/11/16">
     <TimelineRow>19 本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2026/04/27">
+    <TimelineItem date="2026/04/27">
     <TimelineRow>大雪怪新增 8 级，对应的超级雪怪开放 8 级。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2025/05/12">
+    <TimelineItem date="2025/05/12">
         <TimelineRow>超级大雪怪于2025年5月的“迷你大舞台”活动中正式推出，并作为永久兵种加入游戏。</TimelineRow>
         <TimelineRow>与之前相比，6-7级超级大雪怪可分裂出的雷电小雪怪数量略微减少。</TimelineRow>
     </TimelineItem>

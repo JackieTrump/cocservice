@@ -32,8 +32,8 @@ canonical: /upgrade/archer-queen
     <UnitProperty pKey="攻击速度" pValue="0.75秒/次" />
     <UnitProperty pKey="攻击距离" pValue="5格" />
     <UnitProperty pKey="所需大本等级" pValue="8" />
-    <UnitProperty pKey="搜索半径" pValue="10格<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
-    <UnitProperty pKey="巡逻半径" pValue="3格<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
+    <UnitProperty pKey="搜索半径" pValue="<span class='cp-property-fn'>10格&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
+    <UnitProperty pKey="巡逻半径" pValue="<span class='cp-property-fn'>3格&#8288;<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup></span>" />
     <UnitProperty pKey="技能持续时间" pValue="与具体装备有关" />
 </UnitProperties>
 
@@ -230,6 +230,9 @@ const tableExtraInfo = [
         <TimelineRow>升级时间：71~75级由4天12小时缩短为4天，76~80级由5天缩短为4天12小时，81~85级由6天缩短为5天，86~90级由7天缩短为6天，91~95级由8天缩短为7天。</TimelineRow>
         <TimelineRow>暗黑重油费用：82~85级分别由19万、20万、21万、22万降至18.5万、19万、19.5万、20万；86~90级分别由23万、24万、25万、26万、27万降至21.5万、22.5万、23.5万、24.5万、25.5万。</TimelineRow>
     </TimelineItem>
+    <TimelineItem date="2026/02/23">
+        <TimelineRow>降低部分等级的升级费用和时间；本条来源未列出具体等级及新旧值。 <a href="https://clashofclans.fandom.com/wiki/Archer_Queen#History" target="_blank" rel="noopener noreferrer">来源</a></TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增101~105级弓箭女皇。</TimelineRow>
     </TimelineItem>
@@ -301,5 +304,6 @@ const tableExtraInfo = [
     <TimelineItem date="2019/04/02">
         <TimelineRow>为了让英雄能穿上皮肤，英雄的模型被更改。</TimelineRow>
     </TimelineItem>
+
     <TimelineItem :historyBottom="true" />
 </Timeline>

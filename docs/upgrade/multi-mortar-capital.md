@@ -57,7 +57,7 @@ canonical: /upgrade/multi-mortar-capital
     <UnitProperty pKey="伤害半径" pValue="1.7格" />
     <UnitProperty pKey="攻击的目标" pValue="仅地面目标" />
     <UnitProperty pKey="射程" pValue="3~10格" />
-    <UnitProperty pKey="攻速" pValue="7秒/轮<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="攻速" pValue="<span class='cp-property-fn'>7秒/轮&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
 </UnitProperties>
 
 <span id="fn-1" style="scroll-margin-top: 160px">①</span> 多管迫击炮的攻击节奏是：4连发期间每发0.5秒，之后休息5秒。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>

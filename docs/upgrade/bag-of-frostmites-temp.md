@@ -36,7 +36,7 @@ canonical: /upgrade/bag-of-frostmites-temp
     <UnitProperty pKey="伤害半径" pValue="0.8格" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
     <UnitProperty pKey="移动速度" pValue="3格/秒" />
-    <UnitProperty pKey="攻击时机" pValue="到达目标后0.5秒<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="攻击时机" pValue="<span class='cp-property-fn'>到达目标后0.5秒&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="攻击距离" pValue="2格" />
     <UnitProperty pKey="每秒伤害" pValue="15" />
     <UnitProperty pKey="每次伤害" pValue="15" />
@@ -51,21 +51,21 @@ canonical: /upgrade/bag-of-frostmites-temp
 
 <UnitTable>
 
-| 等级 | 冰冻时间 |生成的<br>小冰怪数量|对应的<br>大本等级|
+| 等级 | 冰冻时间（秒） |生成的<br>小冰怪数量|对应的<br>大本等级|
 |  --- |   ---   |        ---        |       ----     |
-|   3  |  1.5秒 |          8        |        6       |
-|   3  |  1.7秒 |          9        |        7       |
-|   3  |  1.9秒 |         10        |        8       |
-|   4  |  2.1秒 |         11        |        9       |
-|   5  |  2.3秒 |         12        |       10       |
-|   6  |  2.5秒 |         13        |       11       |
-|   7  |  2.7秒 |         14        |       12       |
-|   8  |  2.9秒 |         15        |       13       |
-|   9  |  3.1秒 |         16        |       14       |
-|  10  |  3.3秒 |         16        |       15       |
-|  11  |  3.5秒 |         17        |       16       |
-|  12  |  3.7秒 |         17        |       17       |
-|  13  |  3.9秒 |         18        |       18       |
+|   1  |  1.5 |          8        |        6       |
+|   2  |  1.7 |          9        |        7       |
+|   3  |  1.9 |         10        |        8       |
+|   4  |  2.1 |         11        |        9       |
+|   5  |  2.3 |         12        |       10       |
+|   6  |  2.5 |         13        |       11       |
+|   7  |  2.7 |         14        |       12       |
+|   8  |  2.9 |         15        |       13       |
+|   9  |  3.1 |         16        |       14       |
+|  10  |  3.3 |         16        |       15       |
+|  11  |  3.5 |         17        |       16       |
+|  12  |  3.7 |         17        |       17       |
+|  13  |  3.9 |         18        |       18       |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
@@ -81,7 +81,7 @@ canonical: /upgrade/bag-of-frostmites-temp
         <TimelineRow>袋装小冰怪的持续时间整体缩短1秒，减速比例由50%降低至30%。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/18">
-        <TimelineRow>该法术在饼干大作战活动中首次推出，在活动中获取5 500香甜圣水（任务点数）即可解锁。</TimelineRow>
+        <TimelineRow>该法术在饼干大作战活动中首次推出，在活动中获取5500香甜圣水（任务点数）即可解锁。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

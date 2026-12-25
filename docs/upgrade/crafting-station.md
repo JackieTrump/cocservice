@@ -39,7 +39,7 @@ canonical: /upgrade/crafting-station
 <UnitProperties>
     <UnitProperty pKey="占地面积" pValue="3×3" />
     <UnitProperty pKey="判定面积" pValue="2×2" :isJudgeSquare="true" />
-    <UnitProperty pKey="生命值" pValue="1 000<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="生命值" pValue="<span class='cp-property-fn'>1 000&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="升级费用" pValue="无" />
     <UnitProperty pKey="升级时间" pValue="无" />
 </UnitProperties>

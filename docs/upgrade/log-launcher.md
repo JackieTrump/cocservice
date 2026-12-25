@@ -44,7 +44,7 @@ canonical: /upgrade/log-launcher
     <UnitProperty pKey="攻击距离" pValue="20格" />
     <UnitProperty pKey="攻击速度" pValue="3秒/次" />
     <UnitProperty pKey="移动速度" pValue="0.7格/秒" />
-    <UnitProperty pKey="掉血速度" pValue="每秒156血<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="掉血速度" pValue="<span class='cp-property-fn'>每秒156血&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="所需攻城机器工坊等级" pValue="5" />
     <UnitProperty pKey="所需大本等级" pValue="13" />
     <UnitProperty pKey="建造时间" pValue="无" trainingSystem="2025" />
@@ -93,7 +93,7 @@ const tableExtraInfo = [
     <TimelineRow>新增 6 级攻城滚木车。</TimelineRow>
     <TimelineRow>攻城机器开始受到小火灵留下的火焰伤害；不再受到 14—16 本大本营毒药、生命宝石效果及守护者学徒光环的影响。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2025/03/27">
+    <TimelineItem date="2025/03/27">
         <TimelineRow>攻城机器的建造时间被取消。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/11/25">

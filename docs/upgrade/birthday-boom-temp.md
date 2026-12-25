@@ -25,7 +25,7 @@ canonical: /upgrade/birthday-boom-temp
     <UnitProperty pKey="占据的法术空间" pValue="2" />
     <UnitProperty pKey="所需法术工厂等级" pValue="1" />
     <UnitProperty pKey="所需大本等级" pValue="5" />
-    <UnitProperty pKey="法术配置费用" pValue="未知<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="法术配置费用" pValue="<span class='cp-property-fn'>未知&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="法术配置时间" pValue="360" trainingSystem="legacy" :noGoldPass="true" />
 </UnitProperties>
 

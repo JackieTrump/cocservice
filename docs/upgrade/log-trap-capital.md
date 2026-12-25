@@ -53,7 +53,7 @@ canonical: /upgrade/log-trap-capital
     <UnitProperty pKey="占地面积" pValue="2×2" />
     <UnitProperty pKey="伤害类型" pValue="范围伤害" />
     <UnitProperty pKey="伤害目标" pValue="仅地面目标" />
-    <UnitProperty pKey="触发距离" pValue="9格<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="触发距离" pValue="<span class='cp-property-fn'>9格&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="穿透区域宽度" pValue="1格" />
 </UnitProperties>
 

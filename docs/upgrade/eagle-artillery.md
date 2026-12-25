@@ -72,10 +72,10 @@ canonical: /upgrade/eagle-artillery
 <UnitProperties>
     <UnitProperty pKey="占地面积" pValue="4×4" />
     <UnitProperty pKey="判定面积" pValue="3×3" :isJudgeSquare="true" />
-    <UnitProperty pKey="伤害类型" pValue="范围伤害<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="伤害类型" pValue="<span class='cp-property-fn'>范围伤害&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
     <UnitProperty pKey="射程" pValue="7~50格" />
-    <UnitProperty pKey="攻速" pValue="11.53秒一轮<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
+    <UnitProperty pKey="攻速" pValue="<span class='cp-property-fn'>11.53秒一轮&#8288;<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup></span>" />
     <UnitProperty pKey="触发所需的人口数" pValue="200" />
     <UnitProperty pKey="弹药数量" pValue="90" />
     <UnitProperty pKey="触发后的攻击延迟" pValue="1.25秒" />

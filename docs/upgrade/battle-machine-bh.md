@@ -47,7 +47,7 @@ canonical: /upgrade/battle-machine-bh
 
 <UnitProperties>
     <UnitProperty pKey="技能名称" pValue="电磁战锤" />
-    <UnitProperty pKey="技能描述" pValue="见说明<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="技能描述" pValue="<span class='cp-property-fn'>见说明&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="能量条充能速度" pValue="13秒/格" />
     <UnitProperty pKey="技能生效时间" pValue="3次攻击" />
     <UnitProperty pKey="伤害类型" pValue="链式伤害" />

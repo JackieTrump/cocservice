@@ -113,7 +113,7 @@ const tableExtraInfoMultiMode = [
 <UnitProperties>
     <UnitProperty pKey="占地面积" pValue="2×2" />
     <UnitProperty pKey="判定面积" pValue="1×1" :isJudgeSquare="true" />
-    <UnitProperty pKey="伤害类型" pValue="可调整<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="伤害类型" pValue="<span class='cp-property-fn'>可调整&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
     <UnitProperty pKey="射程" pValue="9格" />
     <UnitProperty pKey="攻速" pValue="0.128秒/次" />
@@ -201,7 +201,7 @@ const tableExtraInfoMultiMode = [
 <UnitProperties>
     <UnitProperty pKey="占地面积" pValue="2×2" />
     <UnitProperty pKey="判定面积" pValue="1×1" :isJudgeSquare="true" />
-    <UnitProperty pKey="伤害类型" pValue="可调整<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
+    <UnitProperty pKey="伤害类型" pValue="<span class='cp-property-fn'>可调整&#8288;<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup></span>" />
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
     <UnitProperty pKey="射程" pValue="10格" />
     <UnitProperty pKey="攻速" pValue="0.128秒/次" />
@@ -237,6 +237,9 @@ const tableExtraInfoMultiMode = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/04/27">
+        <TimelineRow>为 18 本的 12 级地狱之塔新增两级超级充能，单一目标和多重目标模式均适用。<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-sound-of-clash-update/" target="_blank" rel="noopener noreferrer">来源：Supercell 官方更新公告</a>。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/02/23">
         <TimelineRow>在18本添加了12级地狱之塔。</TimelineRow>
         <TimelineRow>移除了地狱之塔的充能等级。</TimelineRow>
@@ -310,9 +313,10 @@ const tableExtraInfoMultiMode = [
     <TimelineItem date="2019/09/11">
         <TimelineRow>2~3级地狱塔的伤害降低。</TimelineRow>
     </TimelineItem>
-        <TimelineItem date="2019/04/02">
+    <TimelineItem date="2019/04/02">
         <TimelineRow>4级地狱之塔的升级费用降低。</TimelineRow>
         <TimelineRow>玩家上线后，地狱之塔的弹药将自动被填充，填充不再需要花费暗黑重油。然而，如果玩家不上线， 地狱之塔的弹药就不会被填充，所以你仍然可以攻击到地狱之塔的弹药用完的村庄。</TimelineRow>
     </TimelineItem>
+
     <TimelineItem :historyBottom="true" />
 </Timeline>

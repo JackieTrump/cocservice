@@ -36,7 +36,7 @@ canonical: /upgrade/drop-ship-bh
     <UnitProperty pKey="攻击速度" pValue="3.5秒/次" />
     <UnitProperty pKey="攻击距离" pValue="0.5格" />
     <UnitProperty pKey="每次召唤的骷髅数量" pValue="3" />
-    <UnitProperty pKey="骷髅上限" pValue="9<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="骷髅上限" pValue="<span class='cp-property-fn'>9&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="死亡伤害半径" pValue="2格" />
     <UnitProperty pKey="死亡伤害延时" pValue="0.416秒" />
     <UnitProperty pKey="每个兵营的部队数量" pValue="1" />
@@ -51,7 +51,7 @@ canonical: /upgrade/drop-ship-bh
 <UnitProperties>
     <UnitProperty pKey="技能名称" pValue="骷髅轰炸" />
     <UnitProperty pKey="技能类型" pValue="一次性技能" />
-    <UnitProperty pKey="技能描述" pValue="见说明<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
+    <UnitProperty pKey="技能描述" pValue="<span class='cp-property-fn'>见说明&#8288;<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup></span>" />
     <UnitProperty pKey="技能爆炸半径" pValue="2.25格" />
 </UnitProperties>
 

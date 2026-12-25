@@ -19,7 +19,7 @@ canonical: /upgrade/haste-spell
     <UnitProperty pKey="作用类型" pValue="范围内脉冲赋能" />
     <UnitProperty pKey="作用目标" pValue="我方部队和英雄" />
     <UnitProperty pKey="每次脉冲间隔时间" pValue="0.3秒" />
-    <UnitProperty pKey="脉冲有效时间" pValue="1秒<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="脉冲有效时间" pValue="<span class='cp-property-fn'>1秒&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="占用的法术空间" pValue="1" />
     <UnitProperty pKey="所需暗黑法术工厂等级" pValue="3" />
     <UnitProperty pKey="所需大本等级" pValue="9" />

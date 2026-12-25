@@ -42,7 +42,7 @@ canonical: /upgrade/barcher-temp
 <SmallTitle>特殊技能的属性</SmallTitle>
 
 <UnitProperties>
-    <UnitProperty pKey="特殊技能" pValue="狂暴披风<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="特殊技能" pValue="<span class='cp-property-fn'>狂暴披风&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="伤害提升" pValue="100%" />
     <UnitProperty pKey="攻速提升" pValue="100%" />
     <UnitProperty pKey="移速提升" pValue="2.5格/秒" />

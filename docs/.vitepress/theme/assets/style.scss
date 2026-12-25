@@ -1018,3 +1018,20 @@ table th:has(> .cp-th-wrap-footnote) sup:has(> a[href^="#fn-"]) {
 }
 
 
+
+/* property-value footnote marker (local class .cp-property-fn): text + sup stay inline in one inline-block; sup keeps standard pValue spacing (6px) and superscript; avoids flex-wrap dropping the marker to next line on narrow PC columns */
+.cp-property-fn {
+    position: relative;
+    display: inline-block;
+    max-width: 100%;
+}
+
+.cp-property-fn > sup:has(> a[href^="#fn-"]) {
+    display: inline;
+    transform: none;
+}
+
+/* property rows containing a pValue footnote: reclaim right padding so text + 6px gap + marker fits on one line at PC width 1366+ */
+.cp-unit-property:has(> .cp-unit-property-value > .cp-property-fn) .cp-unit-property-value {
+    padding-right: 0.25rem;
+}

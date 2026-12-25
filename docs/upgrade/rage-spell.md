@@ -28,7 +28,7 @@ canonical: /upgrade/rage-spell
     <UnitProperty pKey="作用半径" pValue="5格" />
     <UnitProperty pKey="作用类型" pValue="范围内脉冲赋能" />
     <UnitProperty pKey="作用目标" pValue="我方部队和英雄" />
-    <UnitProperty pKey="脉冲次数" pValue="60<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="脉冲次数" pValue="<span class='cp-property-fn'>60&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="两次脉冲的间隔时间" pValue="0.3秒" />
     <UnitProperty pKey="每次脉冲的作用时间" pValue="1秒" />
     <UnitProperty pKey="法术持续时间" pValue="18秒" />

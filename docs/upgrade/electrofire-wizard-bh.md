@@ -80,7 +80,7 @@ const tableExtraInfoElectroMode = [
 <UnitProperties>
     <UnitProperty pKey="技能名称" pValue="电击模式" />
     <UnitProperty pKey="技能类型" pValue="模式切换技能" />
-    <UnitProperty pKey="技能描述" pValue="见说明<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="技能描述" pValue="<span class='cp-property-fn'>见说明&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
 </UnitProperties>
 
 <span id="fn-1" style="scroll-margin-top: 160px">①</span> 烈火模式（默认）：射出随时间增加伤害的烈焰射线。电击模式：发射蓄能缓慢但可在多个目标间弹跳的雷电攻击。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
@@ -136,7 +136,7 @@ const tableExtraInfoElectroMode = [
 <UnitProperties>
     <UnitProperty pKey="技能名称" pValue="电击模式" />
     <UnitProperty pKey="技能类型" pValue="模式切换技能" />
-    <UnitProperty pKey="技能描述" pValue="见说明<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
+    <UnitProperty pKey="技能描述" pValue="<span class='cp-property-fn'>见说明&#8288;<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup></span>" />
 </UnitProperties>
 
 <span id="fn-2" style="scroll-margin-top: 160px">②</span> 烈火模式（默认）：射出随时间增加伤害的烈焰射线。电击模式：发射蓄能缓慢但可在多个目标间弹跳的雷电攻击。&#8288;<a href="#ref-2" title="返回升级数据">↩</a>

@@ -42,8 +42,8 @@ canonical: /upgrade/guard-post-bh
 <UnitProperties>
     <UnitProperty pKey="占地面积" pValue="2×2" />
     <UnitProperty pKey="判定面积" pValue="1×1" :isJudgeSquare="true" />
-    <UnitProperty pKey="追击距离" pValue="7格<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
-    <UnitProperty pKey="巡逻距离" pValue="3格<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
+    <UnitProperty pKey="追击距离" pValue="<span class='cp-property-fn'>7格&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
+    <UnitProperty pKey="巡逻距离" pValue="<span class='cp-property-fn'>3格&#8288;<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup></span>" />
     <UnitProperty pKey="防守的部队" pValue="<div style='line-height: 2'><a href='/upgrade/raged-barbarian-bh'>狂暴野蛮人</a> ×1<br><a href='/upgrade/sneaky-archer-bh'>隐秘弓箭手</a> ×1</div>" />
 </UnitProperties>
 

@@ -36,7 +36,7 @@ canonical: /upgrade/super-bowler
     <UnitProperty pKey="占据人口" pValue="30" />
     <UnitProperty pKey="移动速度" pValue="1.75格/秒" />
     <UnitProperty pKey="攻击速度" pValue="2.2秒/次" />
-    <UnitProperty pKey="攻击距离" pValue="3格<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="攻击距离" pValue="<span class='cp-property-fn'>3格&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="最低巨石投手等级" pValue="4" />
     <UnitProperty pKey="最低大本等级" pValue="12" />
     <UnitProperty pKey="强化费用" pValue="2.5万黑油" />
@@ -70,7 +70,7 @@ canonical: /upgrade/super-bowler
     <TimelineItem date="2026/11/16">
     <TimelineRow>19 本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2025/11/17">
+    <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增10级巨石投手，超级部队的等级也相应更新。</TimelineRow>
         <TimelineRow>9级超级巨石投手的每秒伤害和生命值增加。</TimelineRow>
     </TimelineItem>

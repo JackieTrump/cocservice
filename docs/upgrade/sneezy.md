@@ -42,7 +42,7 @@ canonical: /upgrade/sneezy
     <UnitProperty pKey="占据人口" pValue="20" />
     <UnitProperty pKey="移动速度" pValue="3格/秒" />
     <UnitProperty pKey="攻击速度" pValue="0.8秒/次" />
-    <UnitProperty pKey="攻击距离" pValue="见说明<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="攻击距离" pValue="<span class='cp-property-fn'>见说明&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="每次召唤的鼻涕小怪数量" pValue="2" />
     <UnitProperty pKey="召唤频率" pValue="10秒/次" />
     <UnitProperty pKey="所需战宠小屋等级" pValue="11" />

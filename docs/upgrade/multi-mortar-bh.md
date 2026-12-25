@@ -47,7 +47,7 @@ canonical: /upgrade/multi-mortar-bh
     <UnitProperty pKey="伤害半径" pValue="1.5格" />
     <UnitProperty pKey="攻击的目标" pValue="仅地面目标" />
     <UnitProperty pKey="射程" pValue="4~11格" />
-    <UnitProperty pKey="攻速" pValue="7秒/轮<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="攻速" pValue="<span class='cp-property-fn'>7秒/轮&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
 </UnitProperties>
 
 <span id="fn-1" style="scroll-margin-top: 160px">①</span> 多管迫击炮的攻击节奏是：4连发期间每发0.5秒，之后停顿3.5秒。如果目标在多管还没打完4连发之前死亡，导致多管没有发射全部4发炮弹时，每发没有射出去的炮弹会减少0.5秒攻击间隔。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>

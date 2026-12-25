@@ -52,7 +52,7 @@ canonical: /upgrade/frosty
     <UnitProperty pKey="攻击的目标" pValue="地面和空中目标" />
     <UnitProperty pKey="占据人口" pValue="1" />
     <UnitProperty pKey="移动速度" pValue="3格/秒" />
-    <UnitProperty pKey="攻击时机" pValue="到达目标后0.5秒<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="攻击时机" pValue="<span class='cp-property-fn'>到达目标后0.5秒&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="攻击距离" pValue="2格" />
     <UnitProperty pKey="每秒伤害" pValue="15" />
     <UnitProperty pKey="每次伤害" pValue="15" />

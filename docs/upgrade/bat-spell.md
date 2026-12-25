@@ -33,7 +33,7 @@ canonical: /upgrade/bat-spell
 <UnitProperties>
     <UnitProperty pKey="作用半径" pValue="2.25格" />
     <UnitProperty pKey="作用类型" pValue="在指定范围内召唤蝙蝠" />
-    <UnitProperty pKey="蝙蝠生成速度" pValue="见说明<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
+    <UnitProperty pKey="蝙蝠生成速度" pValue="<span class='cp-property-fn'>见说明&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
     <UnitProperty pKey="占用的法术空间" pValue="1" />
     <UnitProperty pKey="所需暗黑法术工厂等级" pValue="5" />
     <UnitProperty pKey="所需大本等级" pValue="10" />

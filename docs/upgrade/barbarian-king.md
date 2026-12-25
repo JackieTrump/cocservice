@@ -33,8 +33,8 @@ canonical: /upgrade/barbarian-king
     <UnitProperty pKey="攻击速度" pValue="1.2秒/次" />
     <UnitProperty pKey="攻击距离" pValue="1格" />
     <UnitProperty pKey="所需大本等级" pValue="4" />
-    <UnitProperty pKey="搜索半径" pValue="10格<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
-    <UnitProperty pKey="巡逻半径" pValue="3格<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
+    <UnitProperty pKey="搜索半径" pValue="<span class='cp-property-fn'>10格&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
+    <UnitProperty pKey="巡逻半径" pValue="<span class='cp-property-fn'>3格&#8288;<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup></span>" />
     <UnitProperty pKey="技能持续时间" pValue="10秒" />
 </UnitProperties>
 

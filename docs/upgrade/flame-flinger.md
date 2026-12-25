@@ -45,10 +45,10 @@ canonical: /upgrade/flame-flinger
     <UnitProperty pKey="攻击的目标" pValue="仅地面目标" />
     <UnitProperty pKey="占据人口" pValue="30" />
     <UnitProperty pKey="攻击距离" pValue="11格" />
-    <UnitProperty pKey="攻击速度" pValue="约5.4秒/次<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup>" />
-    <UnitProperty pKey="首次进攻时机" pValue="到达目标后4.5秒<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup>" />
+    <UnitProperty pKey="攻击速度" pValue="<span class='cp-property-fn'>约5.4秒/次&#8288;<sup id='ref-1' style='scroll-margin-top: 160px'><a href='#fn-1' title='查看脚注'>①</a></sup></span>" />
+    <UnitProperty pKey="首次进攻时机" pValue="<span class='cp-property-fn'>到达目标后4.5秒&#8288;<sup id='ref-2' style='scroll-margin-top: 160px'><a href='#fn-2' title='查看脚注'>②</a></sup></span>" />
     <UnitProperty pKey="移动速度" pValue="0.8格/秒" />
-    <UnitProperty pKey="掉血速度" pValue="每秒17血<sup id='ref-3' style='scroll-margin-top: 160px'><a href='#fn-3' title='查看脚注'>③</a></sup>" />
+    <UnitProperty pKey="掉血速度" pValue="<span class='cp-property-fn'>每秒17血&#8288;<sup id='ref-3' style='scroll-margin-top: 160px'><a href='#fn-3' title='查看脚注'>③</a></sup></span>" />
     <UnitProperty pKey="投掷物伤害半径" pValue="1格" />
     <UnitProperty pKey="熔岩半径" pValue="2.5格" />
     <UnitProperty pKey="熔岩持续时间" pValue="30秒" />
