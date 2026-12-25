@@ -23,7 +23,7 @@ canonical: /upgrade/workshop
         <UnitImg imgTitle="6级" imgSrc="Workshop6.png" />
         <UnitImg imgTitle="7级" imgSrc="Workshop7.png" />
         <UnitImg imgTitle="8级" imgSrc="Workshop8.png" />
-        <UnitImg imgTitle="9级（图片待更新）" imgSrc="../../../global/image-placeholder.svg" />
+        <UnitImg imgTitle="9级" imgSrc="workshop-9.webp" />
     </UnitImgGroup>
 </Panel>
 

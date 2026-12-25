@@ -31,7 +31,7 @@ canonical: /upgrade/army-camp
         <UnitImg imgTitle="11级" imgSrc="Army_Camp11.png" />
         <UnitImg imgTitle="12级" imgSrc="Army_Camp12.png" />
         <UnitImg imgTitle="13级" imgSrc="Army_Camp13.png" imgHd="Army_Camp13_hd.png" />
-        <UnitImg imgTitle="14级（图片待更新）" imgSrc="../../../global/image-placeholder.svg" />
+        <UnitImg imgTitle="14级" imgSrc="army-camp-14.webp" />
     </UnitImgGroup>
 </Panel>
 

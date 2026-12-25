@@ -23,6 +23,7 @@ canonical: /upgrade/scattershot
         <UnitImg imgTitle="4级" imgSrc="Scattershot4.png" />
         <UnitImg imgTitle="5级" imgSrc="Scattershot5.png" />
         <UnitImg imgTitle="6级" imgSrc="Scattershot6.png" />
+        <UnitImg imgTitle="7级" imgSrc="scattershot-7.webp" />
     </UnitImgGroup>
         <UnitImgGroup title="无弹药" :folder="$frontmatter.imgFolder">
         <UnitImg imgTitle="1级" imgSrc="Scattershot1_Depleted.png" />
@@ -31,7 +32,7 @@ canonical: /upgrade/scattershot
         <UnitImg imgTitle="4级" imgSrc="Scattershot4_Depleted.png" />
         <UnitImg imgTitle="5级" imgSrc="Scattershot5_Depleted.png" />
         <UnitImg imgTitle="6级" imgSrc="Scattershot6_Depleted.png" />
-        <UnitImg imgTitle="7级（图片待更新）" imgSrc="../../../global/image-placeholder.svg" />
+        <UnitImg imgTitle="7级（弹药耗尽）" imgSrc="scattershot-7-depleted.webp" />
     </UnitImgGroup>
 </Panel>
 

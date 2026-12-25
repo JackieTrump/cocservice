@@ -23,6 +23,7 @@ canonical: /upgrade/giant-bomb
         <UnitImg imgTitle="7-8级" imgSrc="Giant_Bomb7.png" />
         <UnitImg imgTitle="9-10级" imgSrc="Giant_Bomb9.png" />
         <UnitImg imgTitle="11级" imgSrc="Giant_Bomb11.png" />
+        <UnitImg imgTitle="12级" imgSrc="giant-bomb-12.webp" />
     </UnitImgGroup>
     <UnitImgGroup title="未重新布置" :folder="$frontmatter.imgFolder">
         <UnitImg imgTitle="1-2级" imgSrc="Giant_Bomb1_unarmed.png" />
@@ -31,7 +32,6 @@ canonical: /upgrade/giant-bomb
         <UnitImg imgTitle="7-8级" imgSrc="Giant_Bomb7_unarmed.png" />
         <UnitImg imgTitle="9-10级" imgSrc="Giant_Bomb9_unarmed.png" />
         <UnitImg imgTitle="11级" imgSrc="Giant_Bomb11_unarmed.png" />
-        <UnitImg imgTitle="12级（图片待更新）" imgSrc="../../../global/image-placeholder.svg" />
     </UnitImgGroup>
 </Panel>
 

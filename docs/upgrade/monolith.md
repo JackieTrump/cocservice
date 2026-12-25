@@ -19,7 +19,7 @@ canonical: /upgrade/monolith
         <UnitImg imgTitle="2级" imgSrc="Monolith2.png" />
         <UnitImg imgTitle="3级" imgSrc="Monolith3.png" imgHd="Monolith3_hd.png" />
         <UnitImg imgTitle="4级" imgSrc="Monolith4.png" imgHd="Monolith4_hd.png" />
-        <UnitImg imgTitle="5级（图片待更新）" imgSrc="../../../global/image-placeholder.svg" />
+        <UnitImg imgTitle="5级" imgSrc="monolith-5.webp" />
     </UnitImgGroup>
 </Panel>
 
