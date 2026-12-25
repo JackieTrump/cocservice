@@ -28,19 +28,21 @@ canonical: /upgrade/skeleton-trap
         <UnitImg imgTitle="1-2级" imgSrc="Skeleton_Trap1.png" />
         <UnitImg imgTitle="3-4级" imgSrc="Skeleton_Trap3.png" />
         <UnitImg imgTitle="5级" imgSrc="Skeleton_Trap5.png" />
+        <UnitImg imgTitle="6级" imgSrc="skeleton-trap-6.webp" />
     </UnitImgGroup>
     <UnitImgGroup title="空中模式" :folder="$frontmatter.imgFolder">
         <UnitImg imgTitle="1-2级" imgSrc="Skeleton_Trap1_Air.png" />
         <UnitImg imgTitle="3-4级" imgSrc="Skeleton_Trap3_Air.png" />
         <UnitImg imgTitle="5级" imgSrc="Skeleton_Trap5_Air.png" />
+        <UnitImg imgTitle="6级" imgSrc="skeleton-trap-6-air.webp" />
     </UnitImgGroup>
     <UnitImgGroup title="未重新布置" :folder="$frontmatter.imgFolder">
         <UnitImg imgTitle="1-2级" imgSrc="Skeleton_Trap1_unarmed.png" />
         <UnitImg imgTitle="3-4级" imgSrc="Skeleton_Trap3_unarmed.png" />
         <UnitImg imgTitle="5级" imgSrc="Skeleton_Trap5_unarmed.png" />
+        <UnitImg imgTitle="6级" imgSrc="skeleton-trap-6-unarmed.webp" />
     </UnitImgGroup>
-    <p>（6级图片待补充）</p>
-</Panel>
+    </Panel>
 
 
 <SmallTitle>建筑数量对照表</SmallTitle>

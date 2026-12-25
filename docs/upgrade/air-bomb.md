@@ -26,10 +26,15 @@ canonical: /upgrade/air-bomb
         <UnitImg imgTitle="9-10级" imgSrc="Air_Bomb9.png" />
         <UnitImg imgTitle="11-12级" imgSrc="Air_Bomb11.png" />
         <UnitImg imgTitle="13级" imgSrc="Air_Bomb13.png" />
+        <UnitImg imgTitle="14级" imgSrc="air-bomb-14.webp" />
         <UnitImg imgTitle="未重新布置" imgSrc="Air_Bomb_unarmed.png" />
     </UnitImgGroup>
-    <p>（14级图片待补充）</p>
-</Panel>
+<UnitImgGroup title="锁定目标" :folder="$frontmatter.imgFolder">
+    <UnitImg imgTitle="11-12级" imgSrc="air-bomb-targeting-11-12.webp" />
+    <UnitImg imgTitle="13级" imgSrc="air-bomb-targeting-13.webp" />
+    <UnitImg imgTitle="14级" imgSrc="air-bomb-targeting-14.webp" />
+</UnitImgGroup>
+    </Panel>
 
 
 <SmallTitle>建筑数量对照表</SmallTitle>

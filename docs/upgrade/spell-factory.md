@@ -25,6 +25,8 @@ canonical: /upgrade/spell-factory
         <UnitImg imgTitle="6级" imgSrc="Spell_Factory6.png" />
         <UnitImg imgTitle="7级" imgSrc="Spell_Factory7.png" />
         <UnitImg imgTitle="8级" imgSrc="Spell_Factory8.png" />
+        <UnitImg imgTitle="9级" imgSrc="spell-factory-9.webp" />
+        <UnitImg imgTitle="10级" imgSrc="spell-factory-10.webp" />
     </UnitImgGroup>
     <UnitImgGroup title="法术配置中" :folder="$frontmatter.imgFolder">
         <UnitImg imgTitle="1级" imgSrc="Spell_Factory1_Active.png" />
@@ -35,9 +37,10 @@ canonical: /upgrade/spell-factory
         <UnitImg imgTitle="6级" imgSrc="Spell_Factory6_Active.png" />
         <UnitImg imgTitle="7级" imgSrc="Spell_Factory7_Active.png" />
         <UnitImg imgTitle="8级" imgSrc="Spell_Factory8_Active.png" />
+        <UnitImg imgTitle="9级" imgSrc="spell-factory-9-active.webp" />
+        <UnitImg imgTitle="10级" imgSrc="spell-factory-10-active.webp" />
     </UnitImgGroup>
-    <p>（9~10级图片待补充）</p>
-</Panel>
+    </Panel>
 
 
 <SmallTitle>建筑数量对照表</SmallTitle>

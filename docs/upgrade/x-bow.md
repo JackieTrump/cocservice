@@ -29,6 +29,8 @@ canonical: /upgrade/x-bow
         <UnitImg imgTitle="10级" imgSrc="X-Bow10.png" />
         <UnitImg imgTitle="11级" imgSrc="X-Bow11.png" />
         <UnitImg imgTitle="12级" imgSrc="X-Bow12.png" />
+        <UnitImg imgTitle="13级" imgSrc="x-bow-13-ground.webp" />
+        <UnitImg imgTitle="14级" imgSrc="x-bow-14-ground.webp" />
     </UnitImgGroup>
     <UnitImgGroup title="地空模式" :folder="$frontmatter.imgFolder">
         <UnitImg imgTitle="1级" imgSrc="X-Bow1_Air.png" />
@@ -43,6 +45,8 @@ canonical: /upgrade/x-bow
         <UnitImg imgTitle="10级" imgSrc="X-Bow10_Air.png" />
         <UnitImg imgTitle="11级" imgSrc="X-Bow11_Air.png" />
         <UnitImg imgTitle="12级" imgSrc="X-Bow12_Air.png" />
+        <UnitImg imgTitle="13级" imgSrc="x-bow-13-air.webp" />
+        <UnitImg imgTitle="14级" imgSrc="x-bow-14-air.webp" />
     </UnitImgGroup>
     <UnitImgGroup title="地面模式（无弹药）" :folder="$frontmatter.imgFolder">
         <UnitImg imgTitle="1级" imgSrc="X-Bow1_Depleted.png" />
@@ -57,6 +61,8 @@ canonical: /upgrade/x-bow
         <UnitImg imgTitle="10级" imgSrc="X-Bow10_Depleted.png" />
         <UnitImg imgTitle="11级" imgSrc="X-Bow11_Depleted.png" />
         <UnitImg imgTitle="12级" imgSrc="X-Bow12_Depleted.png" />
+        <UnitImg imgTitle="13级" imgSrc="x-bow-13-ground-depleted.webp" />
+        <UnitImg imgTitle="14级" imgSrc="x-bow-14-ground-depleted.webp" />
     </UnitImgGroup>
     <UnitImgGroup title="地空模式（无弹药）" :folder="$frontmatter.imgFolder">
         <UnitImg imgTitle="1级" imgSrc="X-Bow1_Air_Depleted.png" />
@@ -71,9 +77,10 @@ canonical: /upgrade/x-bow
         <UnitImg imgTitle="10级" imgSrc="X-Bow10_Air_Depleted.png" />
         <UnitImg imgTitle="11级" imgSrc="X-Bow11_Air_Depleted.png" />
         <UnitImg imgTitle="12级" imgSrc="X-Bow12_Air_Depleted.png" />
+        <UnitImg imgTitle="13级" imgSrc="x-bow-13-air-depleted.webp" />
+        <UnitImg imgTitle="14级" imgSrc="x-bow-14-air-depleted.webp" />
     </UnitImgGroup>
-    <p>（13~14级图片待补充）</p>
-</Panel>
+    </Panel>
 
 
 <SmallTitle>建筑数量对照表</SmallTitle>
