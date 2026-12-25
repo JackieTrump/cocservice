@@ -31,6 +31,7 @@ canonical: /upgrade/giant-bomb
         <UnitImg imgTitle="7-8级" imgSrc="Giant_Bomb7_unarmed.png" />
         <UnitImg imgTitle="9-10级" imgSrc="Giant_Bomb9_unarmed.png" />
         <UnitImg imgTitle="11级" imgSrc="Giant_Bomb11_unarmed.png" />
+        <UnitImg imgTitle="12级（图片待更新）" imgSrc="../../../global/image-placeholder.svg" />
     </UnitImgGroup>
 </Panel>
 
@@ -89,6 +90,7 @@ const tableExtraInfo = [
 |   9  |   425   |   4格  |   3.2M  |  2        |                    |       15      |
 |  10  |   450   |   4格  |   5.5M  |  4        |                    |       16      |
 |  11  |   475   |   4格  |    10M  |  5        |                    |       17      |
+| 12 | 490 | 4.2格 | 9M | 5 |  | 18 |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
@@ -150,6 +152,5 @@ const tableExtraInfo = [
     <TimelineItem date="2019/04/02">
         <TimelineRow>玩家上线后，所有的陷阱将自动被重新布置，重新布置不再需要花费金币。然而，如果玩家不上线，陷阱就不会被重新布置，所以你仍然可以攻击到陷阱失效的村庄。</TimelineRow>
     </TimelineItem>
-
     <TimelineItem :historyBottom="true" />
 </Timeline>

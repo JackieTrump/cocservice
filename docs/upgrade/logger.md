@@ -74,6 +74,9 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/12/08">
+        <TimelineRow>滚木守卫的击退距离从1.5格降至1格。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/11/16">
         <TimelineRow>19级大本营推出后，守卫归属与升级迁移至<a href="/upgrade/guardian-shrine">守卫神殿</a>。</TimelineRow>
     </TimelineItem>
@@ -83,6 +86,9 @@ const tableExtraInfo = [
     <TimelineItem date="2026/04/27">
         <TimelineRow>新增滚木手。</TimelineRow>
         <TimelineRow>守卫被冻结时，不再触发激活。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/04/26">
+        <TimelineRow>公布滚木守卫，共5级。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

@@ -79,11 +79,14 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
-   <TimelineItem date="2026/12/08">
+    <TimelineItem date="2026/12/08">
         <TimelineRow>修复了1格范围内的目标会同时受到攻击和法术溅射重叠伤害的问题。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/11/16">
         <TimelineRow>19级大本营推出，新增合并建筑烟花炮手塔（最高2级）。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/11/13">
+        <TimelineRow>公布烟花炮手塔。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

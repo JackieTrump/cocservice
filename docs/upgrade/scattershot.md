@@ -31,6 +31,7 @@ canonical: /upgrade/scattershot
         <UnitImg imgTitle="4级" imgSrc="Scattershot4_Depleted.png" />
         <UnitImg imgTitle="5级" imgSrc="Scattershot5_Depleted.png" />
         <UnitImg imgTitle="6级" imgSrc="Scattershot6_Depleted.png" />
+        <UnitImg imgTitle="7级（图片待更新）" imgSrc="../../../global/image-placeholder.svg" />
     </UnitImgGroup>
 </Panel>
 
@@ -98,6 +99,7 @@ const tableExtraInfo = [
 |   4  |   175   |  400-560  | 140-400 |  5100  |  11.5M  |    8      |                     |        15       |
 |   5  |   180   |  420-576  | 150-420 |  5410  |    12M  |    8,12   |                     |        16       |
 |   6  |   185   |  440-592  | 155-440 |  5600  |  16.5M  |   10,12   |                     |        17       |
+| 7 | 190 | 450-608 | 160-450 | 5800 | 19.5M | 10,12 |  | 18 |
 | ⚡1  |   188   | 440 - 601.6 | 155-440 |  5600 |     11M  |    5      |                     |        17       |
 | ⚡2  |   188   | 440 - 601.6 | 155-440 |  5750 |      7M  |    7      |                     |        17       |
 </UnitTable>
@@ -106,10 +108,10 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2026/12/08">
-        <TimelineRow>投石炮永久移除超级充能，普通等级上限仍为 7 级。 <a href="https://clashofclans.fandom.com/wiki/Scattershot?oldid=627042" target="_blank" rel="noopener noreferrer">维基记录</a></TimelineRow>
+        <TimelineRow>投石炮永久移除超级充能，普通等级上限仍为7级。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/11/16">
-        <TimelineRow>7 级升级时间从 15 天缩短至 10 天 12 小时；6 级和 7 级升级费用分别降至 1,550 万和 1,950 万金币。</TimelineRow>
+        <TimelineRow>7级升级时间从15天缩短至10天12小时；6级和7级升级费用分别降至1,550万和1,950万金币。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/06/16">
         <TimelineRow>投石炮新增2个蓄能等级。</TimelineRow>
@@ -118,7 +120,7 @@ const tableExtraInfo = [
         <TimelineRow>新增7级投石炮，移除6级蓄能；1级升级时间6天→5天，6级10天12小时→9天，同时调整单位描述。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/02/23">
-        <TimelineRow>调整全部蓄能等级的时间： 蓄能1级： 5天 → 2天 12小时 蓄能2级： 7天 → 4天 调整全部蓄能等级的费用： 蓄能1级： 11,000,000 → 6,000,000 金币 蓄能2级： 7,000,000 → 3,500,000 金币</TimelineRow>
+        <TimelineRow>调整全部蓄能等级的时间： 蓄能1级： 5天 → 2天12小时 蓄能2级： 7天 → 4天 调整全部蓄能等级的费用： 蓄能1级： 11,000,000 → 6,000,000金币 蓄能2级： 7,000,000 → 3,500,000金币</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>6级投石炮的升级时间和升级费用减少。</TimelineRow>
@@ -180,6 +182,5 @@ const tableExtraInfo = [
     <TimelineItem date="2019/12/09">
         <TimelineRow>13本推出，并在13本新增建筑：投石炮。</TimelineRow>
     </TimelineItem>
-
     <TimelineItem :historyBottom="true" />
 </Timeline>

@@ -19,6 +19,7 @@ canonical: /upgrade/monolith
         <UnitImg imgTitle="2级" imgSrc="Monolith2.png" />
         <UnitImg imgTitle="3级" imgSrc="Monolith3.png" imgHd="Monolith3_hd.png" />
         <UnitImg imgTitle="4级" imgSrc="Monolith4.png" imgHd="Monolith4_hd.png" />
+        <UnitImg imgTitle="5级（图片待更新）" imgSrc="../../../global/image-placeholder.svg" />
     </UnitImgGroup>
 </Panel>
 
@@ -76,6 +77,7 @@ const tableExtraInfo = [
 |   2  |       175      |       262.5      |   12%   |  5050  |   250k  |     8     |                     |       15       |
 |   3  |       193      |       289.5      |   13%   |  5353  |   260k  |     9     |                     |       16       |
 |   4  |       209      |       313.5      |   14%   |  5656  |   300k  |    12     |                     |       17       |
+| 5 | 225 | 337.5 | 15% | 5959 | 405k | 12 |  | 18 |
 | ⚡1  |       219      |       328.5      |   14%   |  5656  |   150k  |     5     |                     |       17       |
 | ⚡2  |       219      |       328.5      |   14%   |  5858  |   130k  |     7     |                     |       17       |
 </UnitTable>
@@ -117,6 +119,5 @@ const tableExtraInfo = [
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增建筑：巨石碑。</TimelineRow>
     </TimelineItem>
-
     <TimelineItem :historyBottom="true" />
 </Timeline>

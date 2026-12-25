@@ -31,6 +31,7 @@ canonical: /upgrade/army-camp
         <UnitImg imgTitle="11级" imgSrc="Army_Camp11.png" />
         <UnitImg imgTitle="12级" imgSrc="Army_Camp12.png" />
         <UnitImg imgTitle="13级" imgSrc="Army_Camp13.png" imgHd="Army_Camp13_hd.png" />
+        <UnitImg imgTitle="14级（图片待更新）" imgSrc="../../../global/image-placeholder.svg" />
     </UnitImgGroup>
 </Panel>
 
@@ -88,13 +89,14 @@ const tableExtraInfo = [
 |   11 |          75        |   800  |   7.5M  |  5       |                       |        13       |
 |   12 |          80        |   850  |    10M  |  6       |                       |        15       |
 |   13 |          85        |   900  |    17M  | 10       |                       |        17       |
+| 14 | 88 | 950 | 24M | 13 |  | 18 |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
     <TimelineItem date="2026/04/27">
-        <TimelineRow>新增 14 级兵营；13 级升级时间由 10 天缩短为 7 天 12 小时。 <a href="https://clashofclans.fandom.com/wiki/Army_Camp#History" target="_blank" rel="noopener noreferrer">来源</a></TimelineRow>
+        <TimelineRow>新增14级兵营；13级升级时间由10天缩短为7天12小时。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>13级兵营的升级时间和升级费用减少。</TimelineRow>
@@ -143,6 +145,5 @@ const tableExtraInfo = [
         <TimelineRow>8~9级兵营的升级费用降低。</TimelineRow>
         <TimelineRow>5~9级兵营的升级时间减少。</TimelineRow>
     </TimelineItem>
-
     <TimelineItem :historyBottom="true" />
 </Timeline>

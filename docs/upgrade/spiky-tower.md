@@ -61,8 +61,14 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/12/21">
+        <TimelineRow>尖刺塔新增0.6秒的反击冷却时间。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/11/16">
         <TimelineRow>19级大本营「泰坦大战」更新上线，全新防御建筑尖刺塔推出，最高可升至2级。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/11/13">
+        <TimelineRow>公布尖刺塔。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
 </Timeline>

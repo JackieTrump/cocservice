@@ -23,6 +23,7 @@ canonical: /upgrade/workshop
         <UnitImg imgTitle="6级" imgSrc="Workshop6.png" />
         <UnitImg imgTitle="7级" imgSrc="Workshop7.png" />
         <UnitImg imgTitle="8级" imgSrc="Workshop8.png" />
+        <UnitImg imgTitle="9级（图片待更新）" imgSrc="../../../global/image-placeholder.svg" />
     </UnitImgGroup>
 </Panel>
 
@@ -75,13 +76,14 @@ const tableExtraInfo = [
 |   6  |           3          |  1500 |    10M   |   5,12  |                    |       14      |<a href="/upgrade/flame-flinger">攻城烈焰车</a>|
 |   7  |           3          |  1600 |    11M   |   6     |                    |       15      |<a href="/upgrade/battle-drill">攻城钻机</a>|
 |   8  |           3          |  1700 |    13M   |   7     |                    |       16      |<a href="/upgrade/troop-launcher">部队发射器</a>|
+| 9 | 3 | 1800 | 18.5M | 10,12 |  | 17 |<a href="/upgrade/sky-wagon">空中战车</a>|
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
     <TimelineItem date="2026/04/27">
-        <TimelineRow>新增 9 级攻城机器工坊，解锁空中战车。 <a href="https://clashofclans.fandom.com/wiki/Workshop#History" target="_blank" rel="noopener noreferrer">来源</a></TimelineRow>
+        <TimelineRow>新增9级攻城机器工坊，解锁空中战车。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/06">
         <TimelineRow>3~8级攻城机器工坊的升级时间减少。</TimelineRow>
@@ -125,6 +127,5 @@ const tableExtraInfo = [
         <TimelineRow>13本可以将攻城机器工坊升到4级了，新攻城机器：攻城训练营。</TimelineRow>
         <TimelineRow>攻城机器工坊的占地面积由5*5改为4*4，但是判定面积没变。</TimelineRow>
     </TimelineItem>
-
     <TimelineItem :historyBottom="true" />
 </Timeline>
