@@ -77,11 +77,15 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19 本更新：狂暴宝石的光环最多影响合计 260 人口的部队。<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/" target="_blank" rel="noopener noreferrer">官方公告</a></TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2024/09/09">
         <TimelineRow>1-14级狂暴宝石装备给光环内部队提供的伤害加成比例提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/12/12">
         <TimelineRow>游戏新增装备系统，狂暴宝石是第一批推出的装备。</TimelineRow>
     </TimelineItem>
+
     <TimelineItem :historyBottom="true" />
 </Timeline>

@@ -93,6 +93,9 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/04/27">
+        <TimelineRow>修复大牦有时迟迟不攻击城墙的寻路问题。 <a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-sound-of-clash-update/" target="_blank" rel="noopener noreferrer">官方公告</a></TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/03/24">
         <TimelineRow>2~15级大牦的升级费用降低。</TimelineRow>
     </TimelineItem>
@@ -116,5 +119,6 @@ const tableExtraInfo = [
     <TimelineItem date="2021/04/12">
         <TimelineRow>部落冲突推出战宠，其中莱希、闪枭、大牦、独角是第一批推出的。</TimelineRow>
     </TimelineItem>
+
     <TimelineItem :historyBottom="true" />
 </Timeline>

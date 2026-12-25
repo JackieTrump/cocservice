@@ -163,13 +163,13 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
-<TimelineItem date="2026/11/16">
+    <TimelineItem date="2026/11/16">
     <TimelineRow>19本版本新增7级德鲁伊。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2026/07/14">
+    <TimelineItem date="2026/07/14">
     <TimelineRow>调整5至6级的每秒治疗量： 5级： 100 → 105 6级： 105 → 115</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2026/04/27">
+    <TimelineItem date="2026/04/27">
     <TimelineRow>新增6级德鲁伊。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/01/12">

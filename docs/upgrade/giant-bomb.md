@@ -94,6 +94,9 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/04/27">
+        <TimelineRow>新增12级巨型炸弹。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>11级巨型炸弹的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
@@ -147,5 +150,6 @@ const tableExtraInfo = [
     <TimelineItem date="2019/04/02">
         <TimelineRow>玩家上线后，所有的陷阱将自动被重新布置，重新布置不再需要花费金币。然而，如果玩家不上线，陷阱就不会被重新布置，所以你仍然可以攻击到陷阱失效的村庄。</TimelineRow>
     </TimelineItem>
+
     <TimelineItem :historyBottom="true" />
 </Timeline>

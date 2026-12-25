@@ -48,6 +48,12 @@ canonical: /upgrade/helper-hut
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/03/01">
+        <TimelineRow>帮手小屋新增探矿者。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/02/16">
+        <TimelineRow>公布黄金令牌重做及新帮手探矿者，后者通过黄金令牌福利解锁。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/02/10">
         <TimelineRow>新帮手：炼金术士。</TimelineRow>
     </TimelineItem>

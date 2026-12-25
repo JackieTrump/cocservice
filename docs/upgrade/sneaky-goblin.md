@@ -65,10 +65,10 @@ canonical: /upgrade/sneaky-goblin
     <TimelineItem date="2026/11/16">
     <TimelineRow>19 本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2026/04/27">
+    <TimelineItem date="2026/04/27">
     <TimelineRow>新增10级隐秘哥布林。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2025/03/27">
+    <TimelineItem date="2025/03/27">
         <TimelineRow>部队的训练时间取消，但增加了捐赠费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2023/06/12">

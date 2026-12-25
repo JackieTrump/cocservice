@@ -72,7 +72,7 @@ canonical: /upgrade/super-wizard
     <TimelineItem date="2026/11/16">
     <TimelineRow>19 本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2026/01/28">
+    <TimelineItem date="2026/01/28">
         <TimelineRow>所有等级超级法师的生命值提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/11/17">

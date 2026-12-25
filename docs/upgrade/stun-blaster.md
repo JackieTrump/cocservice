@@ -76,8 +76,15 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/02/27">
+        <TimelineRow>公布爆震器的技能机制。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/02/23">
         <TimelineRow>新装备：爆震器。</TimelineRow>
     </TimelineItem>
+    <TimelineItem date="2026/02/22">
+        <TimelineRow>飞龙公爵公布时展示爆震器。 <a href="https://clashofclans.fandom.com/wiki/Stun_Blaster#History" target="_blank" rel="noopener noreferrer">来源</a></TimelineRow>
+    </TimelineItem>
+
     <TimelineItem :historyBottom="true" />
 </Timeline>

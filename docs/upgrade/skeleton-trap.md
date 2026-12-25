@@ -182,5 +182,5 @@ const tableExtraInfo = [
         <TimelineItem date="2018/03/05">
         <TimelineRow>新增4级骷髅陷阱。</TimelineRow>
     </TimelineItem>
-<TimelineItem :historyBottom="true" />
+    <TimelineItem :historyBottom="true" />
 </Timeline>

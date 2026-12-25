@@ -83,6 +83,12 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/08/31">
+        <TimelineRow>擎天巨柱新增2个蓄能等级。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2026/06/16">
+        <TimelineRow>新增5级擎天巨柱，移除4级蓄能。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>4级巨石碑的升级时间减少。</TimelineRow>
     </TimelineItem>
@@ -111,5 +117,6 @@ const tableExtraInfo = [
     <TimelineItem date="2022/10/10">
         <TimelineRow>15本推出，并在15本新增建筑：巨石碑。</TimelineRow>
     </TimelineItem>
+
     <TimelineItem :historyBottom="true" />
 </Timeline>

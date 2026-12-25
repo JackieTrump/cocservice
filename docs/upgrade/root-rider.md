@@ -80,10 +80,10 @@ const tableExtraInfo = [
     <TimelineItem date="2026/11/16">
     <TimelineRow>19 本版本新增 5 级。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2026/04/27">
+    <TimelineItem date="2026/04/27">
     <TimelineRow>新增 4 级根蔓骑士。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2025/10/06">
+    <TimelineItem date="2025/10/06">
         <TimelineRow>2~3级根蔓骑士的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">

@@ -97,13 +97,13 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
-<TimelineItem date="2026/11/16">
+    <TimelineItem date="2026/11/16">
     <TimelineRow>19本版本新增16级野猪骑士。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/10/17">
     <TimelineRow>官方预告：野猪骑士生命值提高。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2026/02/23">
+    <TimelineItem date="2026/02/23">
         <TimelineRow>在18本新增15级野猪骑士。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/11/17">

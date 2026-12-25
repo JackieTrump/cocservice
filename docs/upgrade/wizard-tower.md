@@ -107,6 +107,9 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2025/11/17">
+        <TimelineRow>17 级法师塔的升级时间和升级费用减少。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/10/06">
         <TimelineRow>16级法师塔的升级时间减少。</TimelineRow>
     </TimelineItem>
@@ -147,7 +150,7 @@ const tableExtraInfo = [
     <TimelineItem date="2021/12/09">
         <TimelineRow>1~6、8~13级法师塔的升级费用降低。</TimelineRow>
     </TimelineItem>
-        <TimelineItem date="2021/06/15">
+    <TimelineItem date="2021/06/15">
         <TimelineRow>14本新增14级法师塔。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
@@ -162,10 +165,11 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2019/06/18">
         <TimelineRow>8~9级法师塔的伤害降低。</TimelineRow>
-    </TimelineItem>    
-        <TimelineItem date="2019/04/02">
+    </TimelineItem>
+    <TimelineItem date="2019/04/02">
         <TimelineRow>所有等级法师塔的升级时间减少。</TimelineRow>
         <TimelineRow>7~9级法师塔的升级费用降低。</TimelineRow>
     </TimelineItem>
+
     <TimelineItem :historyBottom="true" />
 </Timeline>

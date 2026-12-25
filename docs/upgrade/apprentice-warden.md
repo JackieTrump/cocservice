@@ -84,6 +84,9 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/04/27">
+        <TimelineRow>生命光环不再影响攻城机器。 <a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-sound-of-clash-update/" target="_blank" rel="noopener noreferrer">官方公告</a></TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/10/06">
         <TimelineRow>4级守护者学徒的升级时间减少。</TimelineRow>
     </TimelineItem>
@@ -112,5 +115,6 @@ const tableExtraInfo = [
     <TimelineItem date="2023/06/12">
         <TimelineRow>13本可解锁新兵种：守护者学徒。</TimelineRow>
     </TimelineItem>
+
     <TimelineItem :historyBottom="true" />
 </Timeline>

@@ -119,6 +119,9 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19 本版本新增 18 级。<a href="https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/" target="_blank" rel="noopener noreferrer">官方公告</a></TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>新增17级圣水收集器，16本可解锁。</TimelineRow>
     </TimelineItem>
@@ -164,5 +167,6 @@ const tableExtraInfo = [
     <TimelineItem date="2019/04/02">
         <TimelineRow>包含大量降低发展成本和提高发展速度的调整，其中7~13级圣水收集器的升级时间减少。</TimelineRow>
     </TimelineItem>
+
     <TimelineItem :historyBottom="true" />
 </Timeline>

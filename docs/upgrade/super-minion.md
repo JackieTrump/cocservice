@@ -74,7 +74,7 @@ canonical: /upgrade/super-minion
     <TimelineItem date="2026/11/16">
     <TimelineRow>19 本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2026/01/28">
+    <TimelineItem date="2026/01/28">
         <TimelineRow>超级亡灵的“远程狙杀”技能在进攻时的远距离攻击次数由7次改为8次，防守时保持3次不变。</TimelineRow>
         <TimelineRow>超级亡灵的“远程狙杀”技能的射程由10格提升到10.25格。</TimelineRow>
     </TimelineItem>

@@ -93,10 +93,10 @@ const tableExtraInfo = [
     <TimelineItem date="2026/11/16">
     <TimelineRow>19 本版本新增 13 级。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2026/04/27">
+    <TimelineItem date="2026/04/27">
     <TimelineRow>新增 12 级瓦基丽武神。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2025/10/06">
+    <TimelineItem date="2025/10/06">
         <TimelineRow>5~11级瓦基丽武神的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">

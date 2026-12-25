@@ -99,7 +99,7 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
-<TimelineItem date="2026/11/16">
+    <TimelineItem date="2026/11/16">
     <TimelineRow>19本版本新增15级亡灵。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2025/11/17">

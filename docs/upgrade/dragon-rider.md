@@ -79,16 +79,16 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
-<TimelineItem date="2026/11/16">
+    <TimelineItem date="2026/11/16">
     <TimelineRow>19本版本新增7级龙骑士。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/07/14">
     <TimelineRow>6 级龙骑士生命值由 6000 降至 5900，每秒伤害由 510 降至 490。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2026/05/26">
+    <TimelineItem date="2026/05/26">
     <TimelineRow>6 级龙骑士生命值由 6200 降至 6000，每秒伤害由 520 降至 510。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2025/11/17">
+    <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增6级龙骑士。</TimelineRow>
         <TimelineRow>5级龙骑士的升级费用和升级时间减少。</TimelineRow>
     </TimelineItem>

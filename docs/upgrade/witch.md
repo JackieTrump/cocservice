@@ -136,7 +136,7 @@ const tableExtraInfo = [
     <TimelineItem date="2026/11/16">
     <TimelineRow>19 本版本新增 9 级。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2026/02/23">
+    <TimelineItem date="2026/02/23">
         <TimelineRow>在18本添加了8级女巫。</TimelineRow>
         <TimelineRow>添加了2级骷髅。</TimelineRow>
     </TimelineItem>

@@ -80,6 +80,9 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/04/27">
+        <TimelineRow>新增 9 级攻城机器工坊，解锁空中战车。 <a href="https://clashofclans.fandom.com/wiki/Workshop#History" target="_blank" rel="noopener noreferrer">来源</a></TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/10/06">
         <TimelineRow>3~8级攻城机器工坊的升级时间减少。</TimelineRow>
     </TimelineItem>
@@ -117,10 +120,11 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2020/12/07">
         <TimelineRow>13本可以将攻城机器工坊升到5级了，新攻城机器：攻城滚木车。</TimelineRow>
-    </TimelineItem> 
-        <TimelineItem date="2019/04/02">
+    </TimelineItem>
+    <TimelineItem date="2019/04/02">
         <TimelineRow>13本可以将攻城机器工坊升到4级了，新攻城机器：攻城训练营。</TimelineRow>
         <TimelineRow>攻城机器工坊的占地面积由5*5改为4*4，但是判定面积没变。</TimelineRow>
-    </TimelineItem>    
+    </TimelineItem>
+
     <TimelineItem :historyBottom="true" />
 </Timeline>

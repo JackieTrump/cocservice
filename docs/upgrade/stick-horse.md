@@ -97,7 +97,7 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
-<TimelineItem date="2026/02/23">
+    <TimelineItem date="2026/02/23">
         <TimelineRow>修复进入弹跳法术范围后，木棍马驹的跳跃技能失效的问题。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/02/09">

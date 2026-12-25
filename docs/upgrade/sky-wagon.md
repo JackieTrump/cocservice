@@ -92,8 +92,15 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/05/26">
+        <TimelineRow>木桶数量：1至2级5→4，3至4级6→5。召唤部队等级（亡灵、气球兵、飞龙宝宝）：1级11/10/9→10/9/8，2级12/11/10→11/10/9，3级13/12/11→12/11/10，4级14/13/12→13/12/11。每桶亡灵数量：1级3→2，2级4→3，3至4级5→4。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/04/27">
         <TimelineRow>新增攻城机器：空中战车。</TimelineRow>
     </TimelineItem>
+    <TimelineItem date="2026/04/26">
+        <TimelineRow>公布空中战车，共4级。 <a href="https://clashofclans.fandom.com/wiki/Sky_Wagon#History" target="_blank" rel="noopener noreferrer">来源</a></TimelineRow>
+    </TimelineItem>
+
     <TimelineItem :historyBottom="true" />
 </Timeline>

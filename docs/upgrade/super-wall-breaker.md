@@ -93,7 +93,7 @@ canonical: /upgrade/super-wall-breaker
     <TimelineItem date="2026/11/16">
     <TimelineRow>19 本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2025/11/17">
+    <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增14级炸弹人，超级部队的等级也相应更新。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/03/27">

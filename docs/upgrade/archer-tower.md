@@ -218,6 +218,9 @@ const tableExtraInfoFastAttackMode = tableExtraInfoStandardMode;
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/02/23">
+        <TimelineRow>改装箭塔射程从7格增加至8格。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/10/06">
         <TimelineRow>16~21级箭塔的升级时间减少。</TimelineRow>
     </TimelineItem>
@@ -289,5 +292,6 @@ const tableExtraInfoFastAttackMode = tableExtraInfoStandardMode;
     <TimelineItem date="2019/02/22">
         <TimelineRow>10~16级箭塔的伤害降低。</TimelineRow>
     </TimelineItem>
+
     <TimelineItem :historyBottom="true" />
 </Timeline>

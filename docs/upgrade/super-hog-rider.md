@@ -162,10 +162,10 @@ canonical: /upgrade/super-hog-rider
     <TimelineItem date="2026/11/16">
     <TimelineRow>19 本版本对应的普通兵种新增等级，超级兵属性随之更新。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2026/10/17">
+    <TimelineItem date="2026/10/17">
     <TimelineRow>官方预告：超级野猪骑士生命值提高。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2026/02/23">
+    <TimelineItem date="2026/02/23">
         <TimelineRow>18本新增15级野猪骑士，超级部队的等级也相应更新。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/06/30">

@@ -96,6 +96,12 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/02/23">
+        <TimelineRow>18 本新增 12 级战宠小屋，可解锁新战宠：贪婪渡鸦。</TimelineRow>
+    </TimelineItem>
+    <TimelineItem date="2025/11/17">
+        <TimelineRow>11 级战宠小屋的升级时间和升级费用减少。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/10/06">
         <TimelineRow>1~10级战宠小屋的升级时间减少。</TimelineRow>
     </TimelineItem>
@@ -127,6 +133,7 @@ const tableExtraInfo = [
     </TimelineItem>
     <TimelineItem date="2021/04/12">
         <TimelineRow>14本推出，新建筑：战宠小屋，可解锁四种新战宠。</TimelineRow>
-    </TimelineItem>  
+    </TimelineItem>
+
     <TimelineItem :historyBottom="true" />
 </Timeline>

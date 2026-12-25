@@ -75,10 +75,10 @@ const tableExtraInfo = [
     <TimelineItem date="2026/11/16">
     <TimelineRow>19 本版本新增 5 级。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2026/09/22">
+    <TimelineItem date="2026/09/22">
     <TimelineRow>移动速度从18降至16；3、4级生命值分别从2,600、2,800降至2,500、2,650，伤害分别从230、240降至220、230。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2026/02/23">
+    <TimelineItem date="2026/02/23">
         <TimelineRow>4级巨矛投手的每秒伤害和生命值减少（回滚到2026/01平衡性调整的数据）。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/01/28">

@@ -97,16 +97,16 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
-<TimelineItem date="2026/11/16">
+    <TimelineItem date="2026/11/16">
     <TimelineRow>19本版本新增13级掘地矿工。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/10/17">
     <TimelineRow>官方预告：高等级掘地矿工生命值提高。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2026/02/23">
+    <TimelineItem date="2026/02/23">
     <TimelineRow>调整地下单位的战斗逻辑，使其面对多个骷髅兵时的行为更稳定。</TimelineRow>
 </TimelineItem>
-<TimelineItem date="2025/11/17">
+    <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增12级掘地矿工。</TimelineRow>
         <TimelineRow>11级掘地矿工的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
