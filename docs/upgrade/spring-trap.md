@@ -24,14 +24,15 @@ canonical: /upgrade/spring-trap
         <UnitImg imgTitle="9-10级" imgSrc="Spring_Trap9.png" />
         <UnitImg imgTitle="11-12级" imgSrc="Spring_Trap11.png" />
         <UnitImg imgTitle="13级" imgSrc="Spring_Trap13.png" />
+        <UnitImg imgTitle="14级" imgSrc="spring-trap-14.webp" />
     </UnitImgGroup>
     <UnitImgGroup title="未重新布置" :folder="$frontmatter.imgFolder">
         <UnitImg imgTitle="1-2级" imgSrc="Spring_Trap1_unarmed.png" />
         <UnitImg imgTitle="3-6级" imgSrc="Spring_Trap3_unarmed.png" />
         <UnitImg imgTitle="7-13级" imgSrc="Spring_Trap7_unarmed.png" />
+        <UnitImg imgTitle="14级" imgSrc="spring-trap-14-unarmed.webp" />
     </UnitImgGroup>
-    <p>（14级图片待补充）</p>
-</Panel>
+    </Panel>
 
 
 <SmallTitle>建筑数量对照表</SmallTitle>

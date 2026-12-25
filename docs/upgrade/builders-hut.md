@@ -24,6 +24,8 @@ canonical: /upgrade/builders-hut
         <UnitImg imgTitle="5级" imgSrc="Builders_Hut5.png" />
         <UnitImg imgTitle="6级" imgSrc="Builders_Hut6.png" imgHd="Builders_Hut6_hd.png" />
         <UnitImg imgTitle="7级" imgSrc="Builders_Hut7.png" imgHd="Builders_Hut7_hd.png" />
+        <UnitImg imgTitle="8级" imgSrc="builders-hut-8.webp" />
+        <UnitImg imgTitle="9级" imgSrc="builders-hut-9.webp" />
     </UnitImgGroup>
     <UnitImgGroup title="激活状态" :folder="$frontmatter.imgFolder">
         <UnitImg imgTitle="1级" imgSrc="Builders_Hut1.png" />
@@ -33,9 +35,10 @@ canonical: /upgrade/builders-hut
         <UnitImg imgTitle="5级" imgSrc="Builders_Hut5_Active.png" />
         <UnitImg imgTitle="6级" imgSrc="Builders_Hut6_Active.png" />
         <UnitImg imgTitle="7级" imgSrc="Builders_Hut7_Active.png" />
+        <UnitImg imgTitle="8级（工作状态）" imgSrc="builders-hut-8-active.webp" />
+        <UnitImg imgTitle="9级" imgSrc="builders-hut-9-active.webp" />
     </UnitImgGroup>
-    <p>（8~9级图片待补充）</p>
-</Panel>
+    </Panel>
 
 
 <SmallTitle>建筑数量对照表</SmallTitle>

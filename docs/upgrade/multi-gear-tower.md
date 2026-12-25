@@ -50,9 +50,9 @@ const tableExtraInfoFastAttackMode = tableExtraInfoLongRageMode;
         <UnitImg imgTitle="1级" imgSrc="Multi-Gear_Tower1_LongRange.png" imgHd="Multi-Gear_Tower1_LongRange_hd.png" />
         <UnitImg imgTitle="2级" imgSrc="Multi-Gear_Tower2_LongRange.png" imgHd="Multi-Gear_Tower2_LongRange_hd.png" />
         <UnitImg imgTitle="3级" imgSrc="Multi-Gear_Tower3_LongRange.png" imgHd="Multi-Gear_Tower3_LongRange_hd.png" />
+        <UnitImg imgTitle="4级" imgSrc="multi-gear-tower-4-longrange.webp" />
     </UnitImgGroup>
-    <p>（4级图片待补充）</p>
-</Panel>
+    </Panel>
 
 
 <SmallTitle>各大本等级的复合机械塔数量</SmallTitle>
@@ -108,9 +108,9 @@ const tableExtraInfoFastAttackMode = tableExtraInfoLongRageMode;
         <UnitImg imgTitle="1级" imgSrc="Multi-Gear_Tower1_FastAttack.png" imgHd="Multi-Gear_Tower1_FastAttack_hd.png" />
         <UnitImg imgTitle="2级" imgSrc="Multi-Gear_Tower2_FastAttack.png" imgHd="Multi-Gear_Tower2_FastAttack_hd.png" />
         <UnitImg imgTitle="3级" imgSrc="Multi-Gear_Tower3_FastAttack.png" imgHd="Multi-Gear_Tower3_FastAttack_hd.png" />
+        <UnitImg imgTitle="4级" imgSrc="multi-gear-tower-4-fastattack.webp" />
     </UnitImgGroup>
-    <p>（4级图片待补充）</p>
-</Panel>
+    </Panel>
 
 <SmallTitle>各大本等级的复合机械塔数量</SmallTitle>
 
