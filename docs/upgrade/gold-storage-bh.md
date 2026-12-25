@@ -33,10 +33,10 @@ canonical: /upgrade/gold-storage-bh
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1-5, 6-10" />
-    <BuildingNumRow title="合计" num="1, 2" />
-    <BuildingNumRow title="第一区域的建筑数量上限" num="\, 1" />
-    <BuildingNumRow title="第二区域的建筑数量上限" num="\, 1" />
+    <BuildingNumRow title="大本等级" num="1-2, 3-5, 6-10" />
+    <BuildingNumRow title="合计" num="0, 1, 2" />
+    <BuildingNumRow title="第一区域的建筑数量上限" num="\, \, 1" />
+    <BuildingNumRow title="第二区域的建筑数量上限" num="\, \, 1" />
 </BuildingNum>
 
 <SmallTitle>属性</SmallTitle>

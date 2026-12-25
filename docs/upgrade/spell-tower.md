@@ -35,7 +35,7 @@ canonical: /upgrade/spell-tower
 <SmallTitle>各大本等级的法术塔数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1-14, 15-18" />
+    <BuildingNumRow title="大本等级" num="1-14, 15-19" />
     <BuildingNumRow title="建筑数量" num="     0,       2" />
 </BuildingNum>
 
@@ -79,7 +79,7 @@ canonical: /upgrade/spell-tower
 <SmallTitle>各大本等级的法术塔数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1-14, 15-18" />
+    <BuildingNumRow title="大本等级" num="1-14, 15-19" />
     <BuildingNumRow title="建筑数量" num="     0,       2" />
 </BuildingNum>
 
@@ -120,7 +120,7 @@ canonical: /upgrade/spell-tower
 <SmallTitle>各大本等级的法术塔数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1-14, 15-18" />
+    <BuildingNumRow title="大本等级" num="1-14, 15-19" />
     <BuildingNumRow title="建筑数量" num="     0,       2" />
 </BuildingNum>
 
@@ -158,7 +158,7 @@ canonical: /upgrade/spell-tower
 <SmallTitle>各大本等级的法术塔数量</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1-14, 15-18" />
+    <BuildingNumRow title="大本等级" num="1-14, 15-19" />
     <BuildingNumRow title="建筑数量" num="     0,       2" />
 </BuildingNum>
 

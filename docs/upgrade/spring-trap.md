@@ -37,8 +37,8 @@ canonical: /upgrade/spring-trap
 <SmallTitle>建筑数量对照表</SmallTitle>
 
 <BuildingNum>
-    <BuildingNumRow title="大本等级" num="1-3, 4-5, 6-7, 8-11, 12, 13-18" />
-    <BuildingNumRow title="建筑数量" num="    0,     2,     4,      6,  8,       9" />
+    <BuildingNumRow title="大本等级" num="1-3, 4-5, 6-7, 8-11, 12, 13-18, 19" />
+    <BuildingNumRow title="建筑数量" num="    0,     2,     4,      6,  8,       9, 10" />
 </BuildingNum>
 
 <SmallTitle>重要说明</SmallTitle>
