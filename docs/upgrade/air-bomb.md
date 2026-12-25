@@ -30,6 +30,11 @@ canonical: /upgrade/air-bomb
         <UnitImg imgTitle="未重新布置" imgSrc="Air_Bomb_unarmed.png" />
     </UnitImgGroup>
 <UnitImgGroup title="锁定目标" :folder="$frontmatter.imgFolder">
+        <UnitImg imgTitle="1-2级" imgSrc="air-bomb-targeting-1-2.webp" />
+        <UnitImg imgTitle="3-4级" imgSrc="air-bomb-targeting-3-4.webp" />
+        <UnitImg imgTitle="5-6级" imgSrc="air-bomb-targeting-5-6.webp" />
+        <UnitImg imgTitle="7-8级" imgSrc="air-bomb-targeting-7-8.webp" />
+        <UnitImg imgTitle="9-10级" imgSrc="air-bomb-targeting-9-10.webp" />
     <UnitImg imgTitle="11-12级" imgSrc="air-bomb-targeting-11-12.webp" />
     <UnitImg imgTitle="13级" imgSrc="air-bomb-targeting-13.webp" />
     <UnitImg imgTitle="14级" imgSrc="air-bomb-targeting-14.webp" />
