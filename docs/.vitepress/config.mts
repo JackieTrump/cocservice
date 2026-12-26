@@ -133,7 +133,7 @@ export default defineConfig({
     },
     externalLinks: {
       target: "_blank",
-      rel: "noopener noreferrer"
+      rel: "noopener noreferrer nofollow"
     }
   },
   // 打开sitemap.xml时间戳，暂时注释掉

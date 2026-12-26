@@ -22,12 +22,12 @@ hasUpdateTime: false
     <p> 安装包功能优先保障，只要有时间我们一定安排。<strong>以后大家仍然可以在这里下载安装包</strong>。</p>
     <!-- <p>2. 除了安装包功能外，其他版块基本处于放养状态，有人在 Github 提交就更新一下，没人提交就随缘更新。</p>
     <p>3. 之前说的计算功能会砍掉一大半，只保留装备升级计算和英雄升级计算，其他功能都不准备再做了。</p>
-    <p>想成为维护人员吗？<a href="https://github.com/lemonicy/clashpost" target="_blank" rel="nofollow noreferrer">前往 Github</a>，让网站持续服务 coc 玩家。</p> -->
+    <p>想成为维护人员吗？<a href="https://github.com/lemonicy/clashpost" target="_blank" rel="nofollow noreferrer noopener">前往 Github</a>，让网站持续服务 coc 玩家。</p> -->
 </Panel>
 <!-- <Panel title="网站的开源地址在哪里？">
-    <p>虽然说现在网站已经不再积极维护，不过你仍然可以 <a href="https://github.com/lemonicy/clashpost" target="_blank" rel="nofollow noreferrer">前往 Github</a> 给本项目续命。</p>
+    <p>虽然说现在网站已经不再积极维护，不过你仍然可以 <a href="https://github.com/lemonicy/clashpost" target="_blank" rel="nofollow noreferrer noopener">前往 Github</a> 给本项目续命。</p>
     <p>相关注意事项已在项目中说明，如果还有问题，可通过下方的联系方式联系作者。另外，在 Github 做操作的时候务必隐藏个人信息，你也不想步那位
-        <a href="https://www.sohu.com/a/724375120_121333743" target="_blank" rel="nofollow noreferrer">承德程序员</a> 的后尘吧。</p>
+        <a href="https://www.sohu.com/a/724375120_121333743" target="_blank" rel="nofollow noreferrer noopener">承德程序员</a> 的后尘吧。</p>
 </Panel> -->
 <!-- <Panel title="这个网站能投放广告吗？">
     <p>以前是可以投放的，现在不能了。</p>
@@ -43,7 +43,7 @@ hasUpdateTime: false
 <Panel title="网站和辅助什么关系？为什么他们那边会挂你的网站？">
     <p>别人挂这个网站单纯是因为这边能下载 coc 安装包，并不意味着双方有任何关系，仅此而已。</p>
     <p>我们并没有开发任何 coc 辅助，也没有代言云手机，相关问题请找辅助或云手机厂商，别人的事情我们真管不着，反馈到我这里也没用。</p>
-    <p>部落驿站（原部落冲突指导）官方网址为：<a href="https://www.cocservice.top">www.cocservice.top</a>，其他任何网址、站点均与本站无关。请认准官方网址并加入书签，防止走丢。</p>
+    <p>部落驿站（原部落冲突指导）官方网址为：<a href="/" rel="noopener noreferrer">www.cocservice.top</a>，其他任何网址、站点均与本站无关。请认准官方网址并加入书签，防止走丢。</p>
 </Panel>
 <!-- <Panel title="Discord 群为什么把我踢了？">
     <p>Discord 群会不定期清理长时间不上线的成员。清理死鱼时不会拉黑，你可以使用下方的链接再次加入。</p>
