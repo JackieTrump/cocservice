@@ -245,9 +245,11 @@ onBeforeUnmount(() => {
 - 2026/11/16「泰坦大战」上线[19级大本营](/upgrade/town-hall)：
   - 新建筑：[尖刺塔](/upgrade/spiky-tower)、[守卫神殿](/upgrade/guardian-shrine)、[烟花炮手塔](/upgrade/firecracker-tower)、[小队训练营](/upgrade/squad-barracks)
   - 实验室开放新等级：[实验室](/upgrade/laboratory)新增17级
+  - 新等级：[兵营](/upgrade/army-camp)14级、[巨型炸弹](/upgrade/giant-bomb)12级、[散射炮](/upgrade/scattershot)7级、[攻城机器工坊](/upgrade/workshop)9级、[巨石碑](/upgrade/monolith)5级、[铁匠铺](/upgrade/blacksmith)10-11级
   - 新小队：[野蛮人弓箭手小队](/upgrade/barch-squad)、[巨人法师小队](/upgrade/giant-wizard-squad)、[炸弹人小队](/upgrade/wall-breaker-squad)、[亡灵小队](/upgrade/minion-squad)、[气球兵小队](/upgrade/balloon-squad)、[女巫戈仑小队](/upgrade/golem-witch-squad)、[野猪骑士小队](/upgrade/hog-rider-squad)、[掘地矿工小队](/upgrade/miner-squad)、[天使小队](/upgrade/healer-squad)、[皮卡泰坦小队](/upgrade/pekka-titan-squad)、[飞龙小队](/upgrade/dragon-squad)、[飞龙宝宝小队](/upgrade/baby-dragon-squad)
   - 新法术：[英勇法术](/upgrade/heroic-spell)
   - 守卫开放新等级：[粉碎者](/upgrade/smasher)新增6-10级
+- 2026/06/16 新法术：[愤怒法术](/upgrade/angry-spell)。
 - 2026年2-3月官方更新：
   - 新英雄：[飞龙公爵](/upgrade/dragon-duke)
   - 新战宠：[贪婪渡鸦](/upgrade/greedy-raven)
