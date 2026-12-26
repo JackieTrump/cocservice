@@ -1,7 +1,7 @@
 export const authors = {
   asriel: {
-    avatarSm: 'f76f4617cfb04a9b4e75f6020a637b5b-sm.png',
-    avatarMd: 'f76f4617cfb04a9b4e75f6020a637b5b-md.png',
+    avatarSm: 'f76f4617cfb04a9b4e75f6020a637b5b-sm.jpg',
+    avatarMd: 'f76f4617cfb04a9b4e75f6020a637b5b-md.jpg',
     nickName: '拥抱鲜花的小羊',
     signature: '这个羊羊不能吃',
   },
@@ -71,8 +71,8 @@ export const authors = {
     signature: '因为总跑丢所以不定期才更新的一只黑鼻羊',
   },
   jack: {
-    avatarSm: '2c9caaf3f969eab636c860a2da3419af-sm.jpg',
-    avatarMd: '2c9caaf3f969eab636c860a2da3419af.jpg',
+    avatarSm: '2c9caaf3f969eab636c860a2da3419af-sm.png',
+    avatarMd: '2c9caaf3f969eab636c860a2da3419af.png',
     nickName: '顶呱呱',
     signature: '用爱发电的 COC 玩家',
   },
@@ -132,8 +132,8 @@ export const authors = {
     signature: '烏龜授權賬戶，由網站作者運營。創作者代碼：TURTLE',
   },
   xbb: {
-    avatarSm: 'b7d6bd8c228dc816316a8674f53be74e-sm.jpg',
-    avatarMd: 'b7d6bd8c228dc816316a8674f53be74e-md.jpg',
+    avatarSm: 'b7d6bd8c228dc816316a8674f53be74e-sm.png',
+    avatarMd: 'b7d6bd8c228dc816316a8674f53be74e-md.png',
     nickName: 'XBB | X Team',
     signature: 'XBB 授權賬戶，由網站作者運營。',
   },
