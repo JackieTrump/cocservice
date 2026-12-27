@@ -43,7 +43,7 @@ hasUpdateTime: false
 <Panel title="网站和辅助什么关系？为什么他们那边会挂你的网站？">
     <p>别人挂这个网站单纯是因为这边能下载 coc 安装包，并不意味着双方有任何关系，仅此而已。</p>
     <p>我们并没有开发任何 coc 辅助，也没有代言云手机，相关问题请找辅助或云手机厂商，别人的事情我们真管不着，反馈到我这里也没用。</p>
-    <p>部落驿站（原部落冲突指导）官方网址为：<a href="/" rel="noopener noreferrer">www.cocservice.top</a>，其他任何网址、站点均与本站无关。请认准官方网址并加入书签，防止走丢。</p>
+    <p>部落驿站（原部落冲突指导）官方网址为：<a href="https://www.cocservice.top" target="_top" rel="noopener noreferrer">www.cocservice.top</a>，其他任何网址、站点均与本站无关。请认准官方网址并加入书签，防止走丢。</p>
 </Panel>
 <!-- <Panel title="Discord 群为什么把我踢了？">
     <p>Discord 群会不定期清理长时间不上线的成员。清理死鱼时不会拉黑，你可以使用下方的链接再次加入。</p>
