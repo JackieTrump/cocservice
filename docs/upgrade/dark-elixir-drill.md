@@ -9,7 +9,7 @@ wiki: https://clashofclans.fandom.com/wiki/Dark_Elixir_Drill
 canonical: /upgrade/dark-elixir-drill
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Dark_Elixir_Drill11.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="dark-elixir-drill-12.webp" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 
@@ -26,6 +26,7 @@ canonical: /upgrade/dark-elixir-drill
         <UnitImg imgTitle="9级" imgSrc="Dark_Elixir_Drill9.png" />
         <UnitImg imgTitle="10级" imgSrc="Dark_Elixir_Drill10.png" />
         <UnitImg imgTitle="11级" imgSrc="Dark_Elixir_Drill11.png" />
+        <UnitImg imgTitle="12级" imgSrc="dark-elixir-drill-12.webp" />
     </UnitImgGroup>
 </Panel>
 
@@ -92,9 +93,10 @@ const tableExtraInfo = [
 |   6  |   100   |          1800           |    0,18          |            3          |           30           |   1160  |   1.8M   |   1,12  |                    |         9       |
 |   7  |   120   |          2400           |    0,20          |            4          |           35           |   1280  |   2.1M   |   1,18  |                    |        10       |
 |   8  |   140   |          3000           |    0,21,25,43    |            5          |           40           |   1380  |   2.4M   |   2     |                    |        11       |
-|   9  |   160   |          3600           |    0,22,30       |            6          |           45           |   1480  |   3.7M   |   2,12  |                    |        12       |
-|  10  |   180   |          4200           |    0,23,20       |            7          |           50           |   1550  |   5.3M   |   3     |                    |        14       |
-|  11  |   200   |          4600           |    0,23           |           8          |           55           |   1600  |   12M    |   6     |                    |        16       |
+| 9 | 160 | 3600 | 0,22,30 | 6 | 45 | 1480 | 3M | 2,6 |  | 12 |
+| 10 | 180 | 4200 | 0,23,20 | 7 | 50 | 1550 | 4.4M | 2,12 |  | 14 |
+| 11 | 200 | 4600 | 0,23 | 8 | 55 | 1600 | 8M | 5 |  | 16 |
+| 12 | 220 | 5060 | 0,23 | 待更新 | 60 | 1650 | 12.5M | 6,12 |  | 18 |
 | ⚡1  |   209   |          4807           |    0,23          |            8          |           55           |   1600  |   5.1M   |   3     |                    |        18       |
 | ⚡2  |   218   |          5014           |    0,23          |            8          |           55           |   1600  |   4.5M   |   4     |                    |        18       |
 | ⚡3  |   218   |          5014           |    0,23          |            8          |           55           |   1650  |   3.9M   |   5     |                    |        18       |
