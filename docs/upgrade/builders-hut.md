@@ -2,7 +2,7 @@
 title: "建筑工人小屋升级数据 - 部落冲突"
 navTitle: "建筑工人小屋"
 shownTitle: "建筑工人小屋"
-description: "建筑工人小屋各等级升级数据，含生命值、升级费用、升级时间与所需大本等级。"
+description: "部落冲突（COC）建筑工人小屋升级数据与属性表，涵盖各等级生命值、升级费用、升级时间与所需大本等级，助你快速查阅建筑工人小屋的升级需求。"
 flavorText: "没有建筑工人一切都免谈！您可以雇佣多个建筑工人同时开始多个项目的建造或升级，或者使用宝石加快施工速度。"
 module: upgrade-home
 imgFolder: home_buildings/0500

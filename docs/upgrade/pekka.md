@@ -2,7 +2,7 @@
 title: "皮卡超人升级数据 - 部落冲突"
 navTitle: "皮卡超人"
 shownTitle: "皮卡超人"
-description: "皮卡超人各等级升级数据，含每秒伤害、每次伤害、生命值、升级费用与升级时间。"
+description: "部落冲突（COC）皮卡超人升级数据与属性表，涵盖各等级每秒伤害、每次伤害、生命值、升级费用与升级时间，助你快速查阅皮卡超人的战斗属性。"
 flavorText: "皮卡超人是骑士？是武士？还是机器人？只有天知道！皮卡超人的重型盔甲可以抵御强大的攻击。"
 module: upgrade-home
 imgFolder: home_tech/0009

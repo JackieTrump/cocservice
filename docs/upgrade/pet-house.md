@@ -2,7 +2,7 @@
 title: "战宠小屋升级数据 - 部落冲突"
 navTitle: "战宠小屋"
 shownTitle: "战宠小屋"
-description: "战宠小屋各等级升级数据，含升级费用、升级时间、生命值、解锁战宠与所需大本等级。"
+description: "部落冲突（COC）战宠小屋升级数据与属性表，涵盖各等级生命值、升级费用、升级时间、解锁战宠与所需大本等级，助你快速查阅战宠小屋的升级需求。"
 flavorText: "英雄配战宠，战斗如有神！建造战宠小屋，解锁强力战宠，让它们在战场上发挥各自的能力，与您的英雄并肩作战。"
 module: upgrade-home
 imgFolder: home_buildings/0487
