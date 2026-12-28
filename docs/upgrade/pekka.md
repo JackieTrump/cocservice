@@ -2,7 +2,8 @@
 title: "皮卡超人升级数据 - 部落冲突"
 navTitle: "皮卡超人"
 shownTitle: "皮卡超人"
-description: "皮卡超人是骑士？是武士？还是机器人？只有天知道！皮卡超人的重型盔甲可以抵御强大的攻击。"
+description: "皮卡超人各等级升级数据，含每秒伤害、每次伤害、生命值、升级费用与升级时间。"
+flavorText: "皮卡超人是骑士？是武士？还是机器人？只有天知道！皮卡超人的重型盔甲可以抵御强大的攻击。"
 module: upgrade-home
 imgFolder: home_tech/0009
 wiki: https://clashofclans.fandom.com/wiki/P.E.K.K.A
@@ -13,7 +14,7 @@ canonical: /upgrade/pekka
 - *如想查看都城的雷霆皮卡（原超级皮卡），请访问：[都城雷霆皮卡](/upgrade/power-pekka-capital)。*
 - *如想查看作为临时兵种推出的强化版皮卡，请访问：[皮卡凯恩](/upgrade/kane-temp)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="P.E.K.K.A_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="P.E.K.K.A_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

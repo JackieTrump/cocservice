@@ -2,7 +2,8 @@
 title: "建筑工人小屋升级数据 - 部落冲突"
 navTitle: "建筑工人小屋"
 shownTitle: "建筑工人小屋"
-description: "没有建筑工人一切都免谈！您可以雇佣多个建筑工人同时开始多个项目的建造或升级，或者使用宝石加快施工速度。"
+description: "建筑工人小屋各等级升级数据，含生命值、升级费用、升级时间与所需大本等级。"
+flavorText: "没有建筑工人一切都免谈！您可以雇佣多个建筑工人同时开始多个项目的建造或升级，或者使用宝石加快施工速度。"
 module: upgrade-home
 imgFolder: home_buildings/0500
 wiki: https://clashofclans.fandom.com/wiki/Builder%27s_Hut
@@ -11,7 +12,7 @@ canonical: /upgrade/builders-hut
 
 - *如想查看村庄内类似于建筑工人小屋的另一种建筑，请访问：[小博木屋（巴布小屋）](/upgrade/bobs-hut)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Builders_Hut7_hd.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Builders_Hut7_hd.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

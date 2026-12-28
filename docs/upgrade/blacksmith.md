@@ -2,7 +2,8 @@
 title: "铁匠铺升级数据 - 部落冲突"
 navTitle: "铁匠铺"
 shownTitle: "铁匠铺"
-description: "把合适的魔法矿石带到这来，升级英雄的装备，让他们变得更加强大！熔炉冒出的烟可用于熏制美味的牛腩，虽然这并不健康。"
+description: "铁匠铺各等级升级数据，含生命值、矿石容量、升级费用、升级时间、解锁装备与装备等级上限。"
+flavorText: "把合适的魔法矿石带到这来，升级英雄的装备，让他们变得更加强大！熔炉冒出的烟可用于熏制美味的牛腩，虽然这并不健康。"
 module: upgrade-home
 imgFolder: home_buildings/0488
 wiki: https://clashofclans.fandom.com/wiki/Blacksmith
@@ -10,7 +11,7 @@ canonical: /upgrade/blacksmith
 officialEquipmentGuide: https://supercell.com/en/games/clashofclans/zh-hans/blog/news/an-all-new-equipment-rarity-is-coming-to-clash-of-clans/
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="blacksmith-11.webp" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="blacksmith-11.webp" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

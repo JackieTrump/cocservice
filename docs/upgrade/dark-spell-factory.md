@@ -2,7 +2,8 @@
 title: "暗黑法术工厂升级数据 - 部落冲突"
 navTitle: "暗黑法术工厂"
 shownTitle: "暗黑法术工厂"
-description: "只有那些最聪明，或者最鲁莽的法术大师才敢使用暗黑重油来配制法术。要精通这些空间较小的暗黑法术需要敏锐的洞察力，不过这也能带来独一无二的战术优势。"
+description: "暗黑法术工厂各等级升级数据，含生命值、升级费用、升级时间、解锁法术与所需大本等级。"
+flavorText: "只有那些最聪明，或者最鲁莽的法术大师才敢使用暗黑重油来配制法术。要精通这些空间较小的暗黑法术需要敏锐的洞察力，不过这也能带来独一无二的战术优势。"
 module: upgrade-home
 imgFolder: home_buildings/0485
 wiki: https://clashofclans.fandom.com/wiki/Dark_Spell_Factory
@@ -11,7 +12,7 @@ canonical: /upgrade/dark-spell-factory
 
 - *如想查看配置圣水法术的法术工厂，请访问：[法术工厂](/upgrade/spell-factory)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Dark_Spell_Factory7_hd.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Dark_Spell_Factory7_hd.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 
