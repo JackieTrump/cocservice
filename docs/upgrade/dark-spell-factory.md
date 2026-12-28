@@ -24,6 +24,7 @@ canonical: /upgrade/dark-spell-factory
         <UnitImg imgTitle="5级" imgSrc="Dark_Spell_Factory5.png" />
         <UnitImg imgTitle="6级" imgSrc="Dark_Spell_Factory6.png" />
         <UnitImg imgTitle="7级" imgSrc="Dark_Spell_Factory7.png" />
+        <UnitImg imgTitle="8级" imgSrc="dark-spell-factory-8.webp" />
     </UnitImgGroup>
     <UnitImgGroup title="法术配置中" :folder="$frontmatter.imgFolder">
         <UnitImg imgTitle="1级" imgSrc="Dark_Spell_Factory1_Active.png" />
@@ -33,6 +34,7 @@ canonical: /upgrade/dark-spell-factory
         <UnitImg imgTitle="5级" imgSrc="Dark_Spell_Factory5_Active.png" />
         <UnitImg imgTitle="6级" imgSrc="Dark_Spell_Factory6_Active.png" />
         <UnitImg imgTitle="7级" imgSrc="Dark_Spell_Factory7_Active.png" />
+        <UnitImg imgTitle="8级" imgSrc="dark-spell-factory-8-active.webp" />
     </UnitImgGroup>
 </Panel>
 
@@ -84,6 +86,7 @@ const tableExtraInfo = [
 |   5  |          1         |   840  |  2.5M   |   5     |                       |     10     |<a href="/upgrade/bat-spell">蝙蝠法术</a>|
 |   6  |          1         |   950  |    4M   |   6     |                       |     12     |<a href="/upgrade/overgrowth-spell">蔓生法术</a>|
 |   7  |          1         |  1010  |   11M   |   7     |                       |     14     |<a href="/upgrade/ice-block-spell">冰障法术</a>|
+| 8 | 1 | 1070 | 18M | 10 |  | 15 | <a href="/upgrade/angry-spell">愤怒法术</a> |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>

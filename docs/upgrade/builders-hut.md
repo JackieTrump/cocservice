@@ -35,7 +35,7 @@ canonical: /upgrade/builders-hut
         <UnitImg imgTitle="5级" imgSrc="Builders_Hut5_Active.png" />
         <UnitImg imgTitle="6级" imgSrc="Builders_Hut6_Active.png" />
         <UnitImg imgTitle="7级" imgSrc="Builders_Hut7_Active.png" />
-        <UnitImg imgTitle="8级（工作状态）" imgSrc="builders-hut-8-active.webp" />
+        <UnitImg imgTitle="8级" imgSrc="builders-hut-8-active.webp" />
         <UnitImg imgTitle="9级" imgSrc="builders-hut-9-active.webp" />
     </UnitImgGroup>
     </Panel>
