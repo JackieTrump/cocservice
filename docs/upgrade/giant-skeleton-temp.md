@@ -63,16 +63,16 @@ canonical: /upgrade/giant-skeleton-temp
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
-    <TimelineItem date="2022/10">
+    <TimelineItem date="2022/10/22">
         <TimelineRow>该兵种第4次推出。</TimelineRow>
     </TimelineItem>
-    <TimelineItem date="2018/10">
+    <TimelineItem date="2018/10/26">
         <TimelineRow>该兵种第3次推出。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2017/12/28">
         <TimelineRow>该兵种第2次推出，有效期至2018/01/03。</TimelineRow>
     </TimelineItem>
-    <TimelineItem date="2017/10">
+    <TimelineItem date="2017/10/28">
         <TimelineRow>该兵种第1次推出。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
