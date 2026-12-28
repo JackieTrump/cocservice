@@ -57,10 +57,10 @@ canonical: /upgrade/super-dragon
 
 |      等级     |  平均每秒伤害  | 每次伤害 | 生命值 |所需大本等级|
 |      ---      |      ----     |  ----   |  ---- |    ----   |
-| 3<sup id="ref-2" style="scroll-margin-top: 160px"><a href="#fn-2" title="查看脚注">②</a></sup> | 286 | 108 | 3900 | 8 |
-| 4<sup><a href="#fn-2" title="查看脚注">②</a></sup> | 309 | 117 | 4500 | 9 |
-| 5<sup><a href="#fn-2" title="查看脚注">②</a></sup> | 333 | 126 | 5100 | 10 |
-| 6<sup><a href="#fn-2" title="查看脚注">②</a></sup> | 357 | 135 | 5600 | 11 |
+| 3<sup id="ref-2" style="scroll-margin-top: 160px"><a href="#fn-2" title="查看脚注">②</a></sup> | 300 | 108 | 3900 | 8 |
+| 4<sup><a href="#fn-2" title="查看脚注">②</a></sup> | 325 | 117 | 4500 | 9 |
+| 5<sup><a href="#fn-2" title="查看脚注">②</a></sup> | 351 | 126 | 5100 | 10 |
+| 6<sup><a href="#fn-2" title="查看脚注">②</a></sup> | 376 | 135 | 5600 | 11 |
 | 7 | 401 | 144.07 | 6100 | 12 |
 | 8 | 426 | 153.03 | 6400 | 13 |
 | 9 | 451 | 161.99 | 6700 | 14 |
