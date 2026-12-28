@@ -2,14 +2,15 @@
 title: "战宠小屋升级数据 - 部落冲突"
 navTitle: "战宠小屋"
 shownTitle: "战宠小屋"
-description: "英雄配战宠，战斗如有神！建造战宠小屋，解锁强力战宠，让它们在战场上发挥各自的能力，与您的英雄并肩作战。"
+description: "战宠小屋各等级升级数据，含升级费用、升级时间、生命值、解锁战宠与所需大本等级。"
+flavorText: "英雄配战宠，战斗如有神！建造战宠小屋，解锁强力战宠，让它们在战场上发挥各自的能力，与您的英雄并肩作战。"
 module: upgrade-home
 imgFolder: home_buildings/0487
 wiki: https://clashofclans.fandom.com/wiki/Pet_House
 canonical: /upgrade/pet-house
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Pet_House11_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Pet_House12_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 
@@ -26,6 +27,7 @@ canonical: /upgrade/pet-house
         <UnitImg imgTitle="9级" imgSrc="Pet_House9.png" />
         <UnitImg imgTitle="10级" imgSrc="Pet_House10.png" />
         <UnitImg imgTitle="11级" imgSrc="Pet_House11.png" imgHd="Pet_House11_hd.png" />
+        <UnitImg imgTitle="12级" imgSrc="pet-house-12.webp" />
     </UnitImgGroup>
 </Panel>
 
@@ -80,17 +82,18 @@ const tableExtraInfo = [
 
 | 等级 |  生命值 | 升级费用 |  升级时间 |升级后可获<br>得的经验|所需<br>大本等级| 解锁的战宠 |
 | ---- |   ---  |   ---    |   ---    |         ---        |       ---     |    ---    |
-|   1  |   700  |     3M   |   1      |                    |       14      |<a href="/upgrade/lassi">莱希</a>|
-|   2  |   800  |     4M   |   2      |                    |       14      |<a href="/upgrade/electro-owl">闪枭</a>|
-|   3  |   900  |     5M   |   3      |                    |       14      |<a href="/upgrade/mighty-yak">大牦</a>|
-|   4  |  1000  |     6M   |   3,12   |                    |       14      |<a href="/upgrade/unicorn">独角</a>|
-|   5  |  1050  |     7M   |   4      |                    |       15      |<a href="/upgrade/frosty">冰牙</a>|
-|   6  |  1100  |     8M   |   4,12   |                    |       15      |<a href="/upgrade/diggy">地兽</a>|
-|   7  |  1150  |     9M   |   5      |                    |       15      |<a href="/upgrade/poison-lizard">猛蜥</a>|
-|   8  |  1200  |    10M   |   5,12   |                    |       15      |<a href="/upgrade/phoenix">凤凰</a>|
-|   9  |  1250  |    11M   |   6      |                    |       16      |<a href="/upgrade/spirit-fox">灵狐</a>|
-|  10  |  1300  |    12M   |   7      |                    |       16      |<a href="/upgrade/angry-jelly">愤怒水母</a>|
-|  11  |  1350  |    22M   |  15,12   |                    |       17      |<a href="/upgrade/sneezy">阿啾</a>|
+| 1 | 700 | 3M | 1 | 293 | 14 | <a href="/upgrade/lassi">莱希</a> |
+| 2 | 800 | 4M | 2 | 415 | 14 | <a href="/upgrade/electro-owl">闪枭</a> |
+| 3 | 900 | 5M | 3 | 509 | 14 | <a href="/upgrade/mighty-yak">大牦</a> |
+| 4 | 1000 | 6M | 3,12 | 549 | 14 | <a href="/upgrade/unicorn">独角</a> |
+| 5 | 1050 | 7M | 4 | 587 | 15 | <a href="/upgrade/frosty">冰牙</a> |
+| 6 | 1100 | 8M | 4,12 | 623 | 15 | <a href="/upgrade/diggy">地兽</a> |
+| 7 | 1150 | 9M | 5 | 657 | 15 | <a href="/upgrade/poison-lizard">猛蜥</a> |
+| 8 | 1200 | 10M | 5,12 | 689 | 15 | <a href="/upgrade/phoenix">凤凰</a> |
+| 9 | 1250 | 11M | 6 | 720 | 16 | <a href="/upgrade/spirit-fox">灵狐</a> |
+| 10 | 1300 | 12M | 7 | 777 | 16 | <a href="/upgrade/angry-jelly">愤怒水母</a> |
+| 11 | 1350 | 15M | 8 | 831 | 17 | <a href="/upgrade/sneezy">阿啾</a> |
+| 12 | 1400 | 23M | 12,12 | 1039 | 18 | <a href="/upgrade/greedy-raven">贪婪渡鸦</a> |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
