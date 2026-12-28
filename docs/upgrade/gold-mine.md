@@ -11,7 +11,7 @@ canonical: /upgrade/gold-mine
 
 - *如想查看夜世界的金矿，请访问：[夜世界金矿](/upgrade/gold-mine-bh)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Gold_Mine17.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="gold-mine-18.webp" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 
@@ -34,6 +34,7 @@ canonical: /upgrade/gold-mine
         <UnitImg imgTitle="15级" imgSrc="Gold_Mine15.png" />
         <UnitImg imgTitle="16级" imgSrc="Gold_Mine16.png" />
         <UnitImg imgTitle="17级" imgSrc="Gold_Mine17.png" />
+        <UnitImg imgTitle="18级" imgSrc="gold-mine-18.webp" />
     </UnitImgGroup>
 </Panel>
 
@@ -100,18 +101,16 @@ const tableExtraInfo = [
 |   6  |  1300   |           20k           |    0,15,23,5     |          100          |            5           |    550  |   7.0k  |  0, 0,15    |                    |         3       |
 |   7  |  1600   |           30k           |    0,18,45       |          160          |            6           |    600  |    14k  |  0, 0,30    |                    |         4       |
 |   8  |  1900   |           50k           |    1, 2,18,57    |          220          |            7           |    660  |    28k  |  0, 1       |                    |         4       |
-|   9  |  2200   |           75k           |    1,10, 5,27    |          300          |            8           |    720  |    56k  |  0, 2       |                    |         5       |
-|  10  |  2800   |          100k           |    1,11,42,52    |          400          |            9           |    780  |    75k  |  0, 3       |                    |         5       |
-|  11  |  3500   |          150k           |    1,18,51,26    |          500          |           10           |    860  |    85k  |  0, 4       |                    |         7       |
-|  12  |  4200   |          200k           |    1,23,37,9     |          600          |           10           |    960  |   170k  |  0, 6       |                    |         8       |
-|  13  |  4900   |          250k           |    2, 3, 1,14    |          700          |           11           |   1080  |   400k  |  0, 8       |                    |        10       |
-|  14  |  5600   |          300k           |    2, 5,34,18    |          800          |           11           |   1180  |   800k  |  0,10       |                    |        11       |
-|  15  |  6300   |          350k           |    2, 7,33,20    |          900          |           11           |   1280  |   1.2M  |  0,18       |                    |        12       |
-|  16  |  7000   |          385k           |    2, 7          |         1000          |           11           |   1350  |     2M  |  2          |                    |        14       |
-|  17  |  7560   |          420k           |    2, 7,33,20    |         1000          |           11           |   1400  |     8M  |  4          |                    |        16       |
-| ⚡1  |  7857   |        436.5k           |    2, 7,33,20   |          1000         |           11           |   1400  |   1.7M  |  2          |                    |        18       |
-| ⚡2  |  8154   |          453k           |    2, 7,33,20   |          1000         |           11           |   1400  |   1.5M  |  3          |                    |        18       |
-| ⚡3  |  8154   |          453k           |    2, 7,33,20   |          1000         |           11           |   1450  |   1.3M  |  4          |                    |        18       |
+| 9 | 2200 | 75k | 1,10, 5,27 | 300 | 8 | 720 | 56k | 0,1,30 |  | 5 |
+| 10 | 2800 | 100k | 1,11,42,52 | 400 | 9 | 780 | 75k | 0,2 |  | 5 |
+| 11 | 3500 | 150k | 1,18,51,26 | 500 | 10 | 860 | 85k | 0,3 |  | 7 |
+| 12 | 4200 | 200k | 1,23,37,9 | 600 | 10 | 960 | 170k | 0,4 |  | 8 |
+| 13 | 4900 | 250k | 2, 3, 1,14 | 700 | 11 | 1080 | 400k | 0,5 |  | 10 |
+| 14 | 5600 | 300k | 2, 5,34,18 | 800 | 11 | 1180 | 800k | 0,6 |  | 11 |
+| 15 | 6300 | 350k | 2, 7,33,20 | 900 | 11 | 1280 | 1.2M | 0,10 |  | 12 |
+| 16 | 7000 | 385k | 2, 7 | 1000 | 11 | 1350 | 2M | 1 |  | 14 |
+| 17 | 7560 | 420k | 2, 7,33,20 | 1000 | 11 | 1400 | 4.2M | 2 |  | 16 |
+| 18 | 8190 | 455k | 2,7,33,20 | 待更新 | 11 | 1450 | 8.5M | 3 |  | 18 |
 </UnitTable>
 
 <span id="fn-1" style="scroll-margin-top: 160px">①</span> 采集器容量满后将停止工作，直到玩家收集采集器内的资源。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
@@ -121,6 +120,7 @@ const tableExtraInfo = [
 <Timeline>
     <TimelineItem date="2026/11/16">
         <TimelineRow>19本版本新增18级。</TimelineRow>
+        <TimelineRow>超级充能移除：建筑获得新等级后不再支持超级充能，已有超充清空，未完成升级全额退还，已完成的不退还。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>新增17级金矿，16本可解锁。</TimelineRow>
