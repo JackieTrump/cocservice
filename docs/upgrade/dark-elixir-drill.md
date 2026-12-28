@@ -97,9 +97,6 @@ const tableExtraInfo = [
 | 10 | 180 | 4200 | 0,23,20 | 7 | 50 | 1550 | 4.4M | 2,12 |  | 14 |
 | 11 | 200 | 4600 | 0,23 | 8 | 55 | 1600 | 8M | 5 |  | 16 |
 | 12 | 220 | 5060 | 0,23 | 待更新 | 60 | 1650 | 12.5M | 6,12 |  | 18 |
-| ⚡1  |   209   |          4807           |    0,23          |            8          |           55           |   1600  |   5.1M   |   3     |                    |        18       |
-| ⚡2  |   218   |          5014           |    0,23          |            8          |           55           |   1600  |   4.5M   |   4     |                    |        18       |
-| ⚡3  |   218   |          5014           |    0,23          |            8          |           55           |   1650  |   3.9M   |   5     |                    |        18       |
 </UnitTable>
 
 <span id="fn-1" style="scroll-margin-top: 160px">①</span> 采集器容量满后将停止工作，直到玩家收集采集器内的资源。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
@@ -109,6 +106,7 @@ const tableExtraInfo = [
 <Timeline>
     <TimelineItem date="2026/11/16">
         <TimelineRow>19本版本新增12级。</TimelineRow>
+        <TimelineRow>超级充能移除：建筑获得新等级后不再支持超级充能，已有超充清空，未完成升级全额退还，已完成的不退还。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>新增11级暗黑重油钻井，16本可解锁。</TimelineRow>

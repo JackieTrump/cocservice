@@ -109,9 +109,6 @@ const tableExtraInfo = [
 |  15  |  6300   |          350k           |    2, 7,33,20    |          900          |           11           |   1280  |   1.2M  |  0,18       |                    |        12       |
 |  16  |  7000   |          385k           |    2, 7          |         1000          |           11           |   1350  |     2M  |  2          |                    |        14       |
 |  17  |  7560   |          420k           |    2, 7,33,20    |         1000          |           11           |   1400  |     8M  |  4          |                    |        16       |
-| ⚡1  |  7857   |        436.5k           |    2, 7,33,20   |          1000         |           11           |   1400  |   1.7M  |  2          |                    |        18       |
-| ⚡2  |  8154   |          453k           |    2, 7,33,20   |          1000         |           11           |   1400  |   1.5M  |  3          |                    |        18       |
-| ⚡3  |  8154   |          453k           |    2, 7,33,20   |          1000         |           11           |   1450  |   1.3M  |  4          |                    |        18       |
 </UnitTable> 
 
 <span id="fn-1" style="scroll-margin-top: 160px">①</span> 采集器容量满后将停止工作，直到玩家收集采集器内的资源。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
@@ -121,6 +118,7 @@ const tableExtraInfo = [
 <Timeline>
     <TimelineItem date="2026/11/16">
         <TimelineRow>19本版本新增18级。</TimelineRow>
+        <TimelineRow>超级充能移除：建筑获得新等级后不再支持超级充能，已有超充清空，未完成升级全额退还，已完成的不退还。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>新增17级圣水收集器，16本可解锁。</TimelineRow>
