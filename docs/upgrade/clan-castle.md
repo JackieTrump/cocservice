@@ -9,7 +9,7 @@ wiki: https://clashofclans.fandom.com/wiki/Clan_Castle
 canonical: /upgrade/clan-castle
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Clan_Castle14_hd.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="clan-castle-15.webp" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 
@@ -139,6 +139,7 @@ const tableExtraInfo = [
 |    16   |    520万     |  26 000  |
 |    17   |    560万     |  30 000  |
 |    18   |    600万     |  32 000  |
+| 19 | 待更新 | 待更新 |
 </Table>
 </SwitchTabGroup>
 
@@ -166,6 +167,7 @@ const tableExtraInfo = [
 |    16   |    572万     |  28 600  |
 |    17   |    616万     |  33 000  |
 |    18   |    660万     |  35 200  |
+| 19 | 待更新 | 待更新 |
 </Table>
 </SwitchTabGroup>
 
@@ -193,6 +195,7 @@ const tableExtraInfo = [
 |    16   |    624万     |  31 200  |
 |    17   |    672万     |  36 000  |
 |    18   |    720万     |  38 400  |
+| 19 | 待更新 | 待更新 |
 </Table>
 </SwitchTabGroup>
 
@@ -220,6 +223,7 @@ const tableExtraInfo = [
 |    16   |    676万     |  33 800  |
 |    17   |    728万     |  39 000  |
 |    18   |    780万     |  41 600  |
+| 19 | 待更新 | 待更新 |
 </Table>
 </SwitchTabGroup>
 
@@ -247,6 +251,7 @@ const tableExtraInfo = [
 |    16   |    728万     |  36 400  |
 |    17   |    784万     |  42 000  |
 |    18   |    840万     |  44 800  |
+| 19 | 待更新 | 待更新 |
 </Table>
 </SwitchTabGroup>
 
@@ -274,6 +279,7 @@ const tableExtraInfo = [
 |    16   |    780万     |  39 000  |
 |    17   |    840万     |  45 000  |
 |    18   |    900万     |  48 000  |
+| 19 | 待更新 | 待更新 |
 </Table>
 </SwitchTabGroup>
 
