@@ -152,6 +152,7 @@ if (activeTabCookieValue === "home-techniques") {
         <ListItem name="守护者学徒" imgSrc="0089/Apprentice_Warden_thumb.png" link="apprentice-warden" />
         <ListItem name="德鲁伊" imgSrc="008a/Druid_thumb.png" link="druid" />
         <ListItem name="烈焰熔炉" imgSrc="008b/Furnace_thumb.png" link="furnace" />
+        <ListItem name="废墟女巫" imgSrc="0013/ruin-witch-1.webp" link="ruin-witch" />
     </ListItems>
     <ListItems title="超级兵" imgFolder="home_tech">
         <ListItem name="超级野蛮人" imgSrc="0600/Super_Barbarian_thumb.png" link="super-barbarian" />

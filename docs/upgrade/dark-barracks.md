@@ -13,7 +13,7 @@ canonical: /upgrade/dark-barracks
 - *如想查看夜世界的建筑大师训练营，请访问：[夜世界建筑大师训练营](/upgrade/builder-barracks-bh)。*
 - *都城的训练营比较多，这里就不放链接了，如有需求请自行前往相关页面查看。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Dark_Barracks12_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="dark-barracks.webp" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 
@@ -31,6 +31,7 @@ canonical: /upgrade/dark-barracks
         <UnitImg imgTitle="10级" imgSrc="Dark_Barracks10.png" />
         <UnitImg imgTitle="11级" imgSrc="Dark_Barracks11.png" />
         <UnitImg imgTitle="12级" imgSrc="Dark_Barracks12.png" imgHd="Dark_Barracks12_hd.png" />
+        <UnitImg imgTitle="13级" imgSrc="dark-barracks-13.webp" />
     </UnitImgGroup>
 </Panel>
 
@@ -87,6 +88,7 @@ const tableExtraInfo = [
 |   10 |   950 |    10M  |   7,12   |                      |        13       |<a href="/upgrade/apprentice-warden">守护者学徒</a>|
 |   11 |  1000 |    12M  |   8      |                      |        14       |<a href="/upgrade/druid">德鲁伊</a>|
 |   12 |  1050 |    20M  |  12      |                      |        15       |<a href="/upgrade/furnace">烈焰熔炉</a>|
+| 13 | 1100 | 15.5M | 10 |  | 16 | <a href="/upgrade/ruin-witch">废墟女巫</a> |
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
