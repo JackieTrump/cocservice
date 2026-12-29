@@ -46,17 +46,19 @@ canonical: /upgrade/party-wizard-temp
 
 | 等级 | 每秒伤害 | 每次伤害 | 生命值 | 对应的大本等级 |
 | ---- |  ----   |  ----   |  ----  |      ----    |
-|   1  |    75   |    75   |    60  | 1<sup id="ref-1" style="scroll-margin-top: 160px"><a href="#fn-1" title="查看脚注">①</a></sup>|
-|   2  |   105   |   105   |    72  |       5      |
-|   3  |   135   |   135   |    86  |       6      |
-|   4  |   187   |   187   |   104  |       7      |
-|   5  |   255   |   255   |   125  |       8      |
-|   6  |   277   |   277   |   140  |       9      |
-|   7  |   300   |   300   |   152  |      10      |
-|   8  |   322   |   322   |   168  |      11      |
-|   9  |   345   |   345   |   184  |      12      |
-|  10  |   367   |   367   |   200  |      13      |
-|  11  |   390   |   390   |   216  |      15      |
+| 1<sup id="ref-1" style="scroll-margin-top: 160px"><a href="#fn-1" title="查看脚注">①</a></sup> | 95 | 95 | 90 | 6 |
+| 2 | 125 | 125 | 110 | 7 |
+| 3 | 155 | 155 | 130 | 8 |
+| 4 | 205 | 205 | 155 | 9 |
+| 5 | 270 | 270 | 180 | 10 |
+| 6 | 295 | 295 | 205 | 11 |
+| 7 | 320 | 320 | 230 | 12 |
+| 8 | 345 | 345 | 255 | 13 |
+| 9 | 370 | 370 | 280 | 14 |
+| 10 | 395 | 395 | 305 | 15 |
+| 11 | 420 | 420 | 330 | 16 |
+| 12 | 445 | 445 | 355 | 17 |
+| 13 | 470 | 470 | 380 | 18 |
 </UnitTable>
 
 <span id="fn-1" style="scroll-margin-top: 160px">①</span> 游戏内部确实规定了1级派对法师的属性，但是派对法师5本才会解锁，这时候系统会自动把派对法师升到2级，所以1级派对法师实际上不会出现。&#8288;<a href="#ref-1" title="返回升级数据">↩</a>
@@ -64,16 +66,16 @@ canonical: /upgrade/party-wizard-temp
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
-    <TimelineItem date="2023/08">
+    <TimelineItem date="2023/08/02">
         <TimelineRow>该兵种第4次推出。</TimelineRow>
     </TimelineItem>
-    <TimelineItem date="2021/08">
+    <TimelineItem date="2021/08/02">
         <TimelineRow>该兵种第3次推出。</TimelineRow>
     </TimelineItem>
-    <TimelineItem date="2020/08">
+    <TimelineItem date="2020/08/13">
         <TimelineRow>该兵种第2次推出。</TimelineRow>
     </TimelineItem>
-    <TimelineItem date="2019/08">
+    <TimelineItem date="2019/08/02">
         <TimelineRow>该兵种第1次推出。</TimelineRow>
     </TimelineItem>
     <TimelineItem :historyBottom="true" />
