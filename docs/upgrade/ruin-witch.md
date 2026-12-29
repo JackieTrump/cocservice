@@ -104,6 +104,7 @@ const tableExtraInfo0 = [
     <TimelineItem date="2026/06/13">
         <TimelineRow>公布废墟女巫。</TimelineRow>
     </TimelineItem>
+    <TimelineItem :historyBottom="true" />
 </Timeline>
 
 </SwitchTabGroup>
@@ -161,6 +162,7 @@ const tableExtraInfo0 = [
     <TimelineItem date="2026/06/16">
         <TimelineRow>新增废墟骑士，共4级。</TimelineRow>
     </TimelineItem>
+    <TimelineItem :historyBottom="true" />
 </Timeline>
 
 </SwitchTabGroup>
