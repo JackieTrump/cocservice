@@ -72,6 +72,7 @@ if (activeTabCookieValue === "home-techniques") {
         <ListItem name="尖刺足球" imgSrc="0705/Spiky_Ball_thumb.png" link="spiky-ball" :lazyLoading="false" />
         <ListItem name="灵蛇手镯" imgSrc="0706/Snake_Bracelet_thumb.png" link="snake-bracelet" :lazyLoading="false" />
         <ListItem name="木棍马驹" imgSrc="0707/Stick_Horse_thumb.png" link="stick-horse" :lazyLoading="false" />
+        <ListItem name="暴雪战斧" imgSrc="0708/blizzard-axe.webp" link="blizzard-axe" :lazyLoading="false" />
     </ListItems>
     <ListItems title="装备（弓箭女皇）" imgFolder="home_heroes">
         <ListItem name="弓箭手木偶" imgSrc="0740/Archer_Puppet_thumb.png" link="archer-puppet" />

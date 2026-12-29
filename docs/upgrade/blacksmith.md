@@ -110,7 +110,7 @@ const tableExtraInfo = [
 
 <SmallTitle>英雄装备等级上限</SmallTitle>
 
-18本可将铁匠铺升到11级，把已获得的传奇装备从30级继续升到33级。首件传奇装备暴雪战斧通过铸造活动获取。
+18本可将铁匠铺升到11级，把已获得的传奇装备从30级继续升到33级。首件传奇装备[暴雪战斧](/upgrade/blizzard-axe)通过铸造活动获取。
 
 <UnitTable>
 
