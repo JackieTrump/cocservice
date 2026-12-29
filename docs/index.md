@@ -242,6 +242,7 @@ onBeforeUnmount(() => {
 <div class="homepage-recommend-item">
 <SmallTitle>最新动态</SmallTitle>
 
+- 2026/12/10 新装备：[暴雪战斧](/upgrade/blizzard-axe)。
 - 2026/11/16「泰坦大战」上线[19级大本营](/upgrade/town-hall)：
   - 新建筑：[尖刺塔](/upgrade/spiky-tower)、[守卫神殿](/upgrade/guardian-shrine)、[烟花炮手塔](/upgrade/firecracker-tower)、[小队训练营](/upgrade/squad-barracks)
   - 实验室新增等级：[实验室](/upgrade/laboratory)
@@ -253,7 +254,6 @@ onBeforeUnmount(() => {
 - 2026/06/16：
   - 新法术：[愤怒法术](/upgrade/angry-spell)
   - 新兵种：[废墟女巫](/upgrade/ruin-witch)
-- 2026/12/10 新装备：[暴雪战斧](/upgrade/blizzard-axe)。
 - 2026/02：
   - 新英雄：[飞龙公爵](/upgrade/dragon-duke)
   - 新战宠：[贪婪渡鸦](/upgrade/greedy-raven)
