@@ -161,6 +161,9 @@ canonical: /upgrade/witch-golem-temp
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/10/08">
+        <TimelineRow>该兵种第3次推出，有效期至2026/10/25。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2024/10/11">
         <TimelineRow>该兵种第2次推出，是2024年合体狂热活动中的五个临时兵种之一。</TimelineRow>
         <TimelineRow>与2023版相比，该兵种新增了第11个等级。</TimelineRow>

@@ -63,6 +63,9 @@ canonical: /upgrade/giant-skeleton-temp
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/10/08">
+        <TimelineRow>该兵种第5次推出，有效期至2026/10/25。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2022/10/22">
         <TimelineRow>该兵种第4次推出。</TimelineRow>
     </TimelineItem>
