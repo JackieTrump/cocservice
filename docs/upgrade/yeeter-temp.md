@@ -125,6 +125,9 @@ canonical: /upgrade/yeeter-temp
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/09/09">
+        <TimelineRow>该兵种第2次推出，有效期至2026/09/22。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/04/01">
         <TimelineRow>该兵种第1次推出，有效期至2025/05/01。</TimelineRow>
     </TimelineItem>

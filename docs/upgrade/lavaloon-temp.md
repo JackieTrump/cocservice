@@ -128,6 +128,9 @@ canonical: /upgrade/lavaloon-temp
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/10/08">
+        <TimelineRow>该兵种第4次推出，有效期至2026/10/25。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/10/10">
         <TimelineRow>该兵种第3次推出，有效期至2025/11/01。</TimelineRow>
         <TimelineRow>熔岩气球占用的人口数由23调整为35。</TimelineRow>

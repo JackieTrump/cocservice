@@ -79,6 +79,9 @@ canonical: /upgrade/giant-giant-temp
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/09/09">
+        <TimelineRow>该兵种第3次推出，有效期至2026/09/22。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/01/28">
         <TimelineRow>该兵种第2次推出，有效期至2026/02/02。</TimelineRow>
         <TimelineRow>与上次推出时相比，大守护者对霸天巨人的跟随权重降低，天鹰火炮对霸天巨人的攻击权重降低。</TimelineRow>
