@@ -39,6 +39,9 @@ canonical: /upgrade/yellow-card-temp
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/06/15">
+        <TimelineRow>该法术第2次推出，有效期至2026/06/30。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2023/5/7">
         <TimelineRow>该法术在并肩哈兰德活动中首次推出，在活动中获取3 000足球（任务点数）即可解锁。</TimelineRow>
     </TimelineItem>

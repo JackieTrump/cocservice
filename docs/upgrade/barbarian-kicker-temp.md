@@ -68,6 +68,9 @@ canonical: /upgrade/barbarian-kicker-temp
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/06/15">
+        <TimelineRow>该兵种第3次推出，有效期至2026/06/30。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/08/11">
         <TimelineRow>该兵种第2次推出，有效期至2025/08/19。</TimelineRow>
         <TimelineRow>这次推出后，任意球野蛮人需要6本才能解锁（之前是3本）。</TimelineRow>
