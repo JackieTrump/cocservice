@@ -2,14 +2,15 @@
 title: "雷霆泰坦（雷电泰坦）升级数据 - 部落冲突"
 navTitle: "雷霆泰坦"
 shownTitle: "雷霆泰坦（雷电泰坦）"
-description: "雷霆泰坦从不控制自己与生俱来的魔力，在战场上，她就是无比强大的存在。她将自己的一部分魔力转化为一条威力十足的电鞭，而剩下的魔力则围绕在她身边，破坏周遭的一切。"
+description: "部落冲突（COC）雷霆泰坦升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅雷霆泰坦的数据。"
+flavorText: "雷霆泰坦从不控制自己与生俱来的魔力，在战场上，她就是无比强大的存在。她将自己的一部分魔力转化为一条威力十足的电鞭，而剩下的魔力则围绕在她身边，破坏周遭的一切。"
 module: upgrade-home
 imgFolder: home_tech/000f
 wiki: https://clashofclans.fandom.com/wiki/Electro_Titan
 canonical: /upgrade/electro-titan
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Electro_Titan_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Electro_Titan_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

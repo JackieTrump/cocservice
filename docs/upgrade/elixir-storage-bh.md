@@ -2,7 +2,8 @@
 title: "夜世界圣水瓶升级数据 - 部落冲突"
 navTitle: "圣水瓶"
 shownTitle: "圣水瓶"
-description: "圣水瓶用来保存从地下收集的圣水。升级圣水瓶以提升其存储上限。"
+description: "部落冲突（COC）圣水瓶升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅圣水瓶的数据。"
+flavorText: "圣水瓶用来保存从地下收集的圣水。升级圣水瓶以提升其存储上限。"
 module: upgrade-bh
 imgFolder: bh_buildings/1204
 wiki: https://clashofclans.fandom.com/wiki/Elixir_Storage/Builder_Base
@@ -11,7 +12,7 @@ canonical: /upgrade/elixir-storage-bh
 
 - *如想查看家乡的圣水瓶，请访问：[圣水瓶](/upgrade/elixir-storage)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Elixir_Storage10.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Elixir_Storage10.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

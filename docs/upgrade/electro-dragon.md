@@ -2,14 +2,15 @@
 title: "雷电飞龙升级数据 - 部落冲突"
 navTitle: "雷电飞龙"
 shownTitle: "雷电飞龙"
-description: "雷电飞龙拥有钢铁般坚硬的鳞片，还能从高空中喷吐雷电。它最喜欢从空中对敌方实施毁灭性打击。被消灭时，雷电飞龙还会释放雷电再次劈向敌方！"
+description: "部落冲突（COC）雷电飞龙升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅雷电飞龙的数据。"
+flavorText: "雷电飞龙拥有钢铁般坚硬的鳞片，还能从高空中喷吐雷电。它最喜欢从空中对敌方实施毁灭性打击。被消灭时，雷电飞龙还会释放雷电再次劈向敌方！"
 module: upgrade-home
 imgFolder: home_tech/000c
 wiki: https://clashofclans.fandom.com/wiki/Electro_Dragon
 canonical: /upgrade/electro-dragon
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Electro_Dragon_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Electro_Dragon_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

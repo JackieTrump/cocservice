@@ -2,14 +2,15 @@
 title: "冰冻陷阱升级数据 - 部落冲突"
 navTitle: "冰冻陷阱"
 shownTitle: "冰冻陷阱"
-description: "冻住进攻中的敌军，冻起来！"
+description: "部落冲突（COC）冰冻陷阱升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅冰冻陷阱的数据。"
+flavorText: "冻住进攻中的敌军，冻起来！"
 module: upgrade-temp
 imgFolder: temp_others/0f02
 wiki: https://clashofclans.fandom.com/wiki/Freeze_Trap
 canonical: /upgrade/freeze-trap-temp
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Freeze_Trap.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Freeze_Trap.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>更多图片</SmallTitle>
 

@@ -2,7 +2,8 @@
 title: "飞龙公爵升级数据 - 部落冲突"
 navTitle: "飞龙公爵"
 shownTitle: "飞龙公爵"
-description: "这名坦克型飞行英雄因为情绪管理问题被关了起来，一旦远离友方飞行单位，他就会变得更加愤怒与强大！进入皇室狂暴状态后，他的伤害会提升100、攻击速度提升50%，同时使自身受到的陷阱伤害减半。在防守时，他只能被敌方的对空单位攻击。"
+description: "部落冲突（COC）飞龙公爵升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅飞龙公爵的数据。"
+flavorText: "这名坦克型飞行英雄因为情绪管理问题被关了起来，一旦远离友方飞行单位，他就会变得更加愤怒与强大！进入皇室狂暴状态后，他的伤害会提升100、攻击速度提升50%，同时使自身受到的陷阱伤害减半。在防守时，他只能被敌方的对空单位攻击。"
 module: upgrade-home
 imgFolder: home_heroes/0205
 wiki: https://clashofclans.fandom.com/wiki/Dragon_Duke
@@ -11,7 +12,7 @@ canonical: /upgrade/dragon-duke
 
 - *如想查看飞龙公爵的创作原型，请访问：[飞龙](/upgrade/dragon)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Dragon_Duke_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Dragon_Duke_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>重要说明</SmallTitle>
 

@@ -2,7 +2,8 @@
 title: "飞龙（大龙、火龙）升级数据 - 部落冲突"
 navTitle: "飞龙"
 shownTitle: "飞龙（大龙、火龙）"
-description: "飞龙喷出的烈焰让人胆寒，这种恐怖的空中生物面对敌军毫不留情，任何人都难以逃出它的魔掌。"
+description: "部落冲突（COC）飞龙升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅飞龙的数据。"
+flavorText: "飞龙喷出的烈焰让人胆寒，这种恐怖的空中生物面对敌军毫不留情，任何人都难以逃出它的魔掌。"
 module: upgrade-home
 imgFolder: home_tech/0008
 wiki: https://clashofclans.fandom.com/wiki/Dragon
@@ -11,7 +12,7 @@ canonical: /upgrade/dragon
 
 - *如想查看该兵种的强化版本，请访问：[超级飞龙](/upgrade/super-dragon)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Dragon_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Dragon_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

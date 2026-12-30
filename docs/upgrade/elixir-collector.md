@@ -2,7 +2,8 @@
 title: "圣水收集器升级数据 - 部落冲突"
 navTitle: "圣水收集器"
 shownTitle: "圣水收集器"
-description: "圣水收集器可以从村庄地下的圣泉中收集圣水。升级您的圣水收集器以使圣水产量最大化。"
+description: "部落冲突（COC）圣水收集器升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅圣水收集器的数据。"
+flavorText: "圣水收集器可以从村庄地下的圣泉中收集圣水。升级您的圣水收集器以使圣水产量最大化。"
 module: upgrade-home
 imgFolder: home_buildings/0402
 wiki: https://clashofclans.fandom.com/wiki/Elixir_Collector
@@ -11,7 +12,7 @@ canonical: /upgrade/elixir-collector
 
 - *如想查看夜世界的圣水收集器，请访问：[夜世界圣水收集器](/upgrade/elixir-collector-bh)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="elixir-collector-18.webp" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="elixir-collector-18.webp" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

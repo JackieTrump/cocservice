@@ -2,7 +2,8 @@
 title: "夜世界防空火炮升级数据 - 部落冲突"
 navTitle: "防空火炮"
 shownTitle: "防空火炮"
-description: "发射一连串的小型火箭来驱赶“飞虫”！就像灭虫器一样，但它的造型更加美观。"
+description: "部落冲突（COC）防空火炮升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅防空火炮的数据。"
+flavorText: "发射一连串的小型火箭来驱赶“飞虫”！就像灭虫器一样，但它的造型更加美观。"
 module: upgrade-bh
 imgFolder: bh_buildings/1104
 wiki: https://clashofclans.fandom.com/wiki/Firecrackers
@@ -12,7 +13,7 @@ canonical: /upgrade/firecrackers-bh
 - *如想查看家乡的防空火箭，请访问：[防空火箭](/upgrade/air-defense)。*
 - *如想查看都城的防空火箭，请访问：[都城防空火箭](/upgrade/air-defense-capital)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Firecrackers10.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Firecrackers10.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

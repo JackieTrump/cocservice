@@ -2,14 +2,15 @@
 title: "助燃器装备升级数据 - 部落冲突"
 navTitle: "助燃器"
 shownTitle: "助燃器"
-description: "助燃器是飞龙公爵的两件初始装备之一，另一件是烈焰之心。使用时，助燃器在飞龙公爵面前喷出锥形的火焰造成大量伤害。烈焰之心装备还可以增加飞龙公爵生命值以及技能状态下的生命值恢复量。"
+description: "部落冲突（COC）助燃器升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅助燃器的数据。"
+flavorText: "助燃器是飞龙公爵的两件初始装备之一，另一件是烈焰之心。使用时，助燃器在飞龙公爵面前喷出锥形的火焰造成大量伤害。烈焰之心装备还可以增加飞龙公爵生命值以及技能状态下的生命值恢复量。"
 module: upgrade-home
 imgFolder: home_heroes/07e1
 wiki: https://clashofclans.fandom.com/wiki/Flame_Blower
 canonical: /upgrade/flame-blower
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Flame_Blower_info.png" :imgAlt="$frontmatter.navTitle" description="吹出炽热烈焰，灼烧敌人和建筑。" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Flame_Blower_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>说明</SmallTitle>
 

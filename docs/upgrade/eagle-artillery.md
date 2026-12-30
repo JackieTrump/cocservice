@@ -2,7 +2,8 @@
 title: "天鹰火炮（鸟炮）升级数据 - 部落冲突"
 navTitle: "天鹰火炮"
 shownTitle: "天鹰火炮（鸟炮）"
-description: "天鹰火炮的攻击范围几乎覆盖了地图的每个角落，它发射的火炮可以对汹汹而来的敌方部队造成溅射伤害。然而，只有大规模的部队才会触发天鹰火炮。"
+description: "部落冲突（COC）天鹰火炮升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅天鹰火炮的数据。"
+flavorText: "天鹰火炮的攻击范围几乎覆盖了地图的每个角落，它发射的火炮可以对汹汹而来的敌方部队造成溅射伤害。然而，只有大规模的部队才会触发天鹰火炮。"
 module: upgrade-home
 imgFolder: home_buildings/030b
 wiki: https://clashofclans.fandom.com/wiki/Eagle_Artillery
@@ -11,7 +12,7 @@ canonical: /upgrade/eagle-artillery
 
 - *如想查看大本营和天鹰火炮合并后的大本武器，请移步：[地狱火炮](/upgrade/inferno-artillery)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Eagle_Artillery7_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Eagle_Artillery7_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

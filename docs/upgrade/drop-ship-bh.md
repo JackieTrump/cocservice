@@ -2,14 +2,15 @@
 title: "夜世界骷髅气球升级数据 - 部落冲突"
 navTitle: "骷髅气球"
 shownTitle: "骷髅气球"
-description: "里面挤满的不是炸弹，而是骷髅兵，骷髅兵从气球里直接跳到敌军旁边发动攻击！"
+description: "部落冲突（COC）骷髅气球升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅骷髅气球的数据。"
+flavorText: "里面挤满的不是炸弹，而是骷髅兵，骷髅兵从气球里直接跳到敌军旁边发动攻击！"
 module: upgrade-bh
 imgFolder: bh_tech/1008
 wiki: https://clashofclans.fandom.com/wiki/Drop_Ship
 canonical: /upgrade/drop-ship-bh
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Drop_Ship_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Drop_Ship_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

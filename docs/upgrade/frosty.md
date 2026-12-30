@@ -2,14 +2,15 @@
 title: "冰牙（霜牙）升级数据 - 部落冲突"
 navTitle: "冰牙"
 shownTitle: "冰牙（霜牙）"
-description: "冰牙是最冷酷的战宠......又冷又酷。它不仅能呼出冰冷的气息减缓敌人的速度，还能释放出一群小冰怪，进一步减缓敌方防御建筑的攻击速度，帮助它的英雄驰骋战场。"
+description: "部落冲突（COC）冰牙升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅冰牙的数据。"
+flavorText: "冰牙是最冷酷的战宠......又冷又酷。它不仅能呼出冰冷的气息减缓敌人的速度，还能释放出一群小冰怪，进一步减缓敌方防御建筑的攻击速度，帮助它的英雄驰骋战场。"
 module: upgrade-home
 imgFolder: home_heroes/0284
 wiki: https://clashofclans.fandom.com/wiki/Frosty
 canonical: /upgrade/frosty
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Frosty_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Frosty_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

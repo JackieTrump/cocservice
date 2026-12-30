@@ -2,7 +2,8 @@
 title: "攻城烈焰车（投石车）升级数据 - 部落冲突"
 navTitle: "攻城烈焰车"
 shownTitle: "攻城烈焰车（投石车）"
-description: "这架可爱的攻城机器能投掷出多个烈焰精灵，不仅会给敌方村庄造成重击，还会留下一片持续燃烧的区域。攻城烈焰车的攻击范围很远，足以让自己在攻击时远离危险，但要小心攻击范围更远的防御建筑和陷阱！法术对攻城烈焰车无效。"
+description: "部落冲突（COC）攻城烈焰车升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅攻城烈焰车的数据。"
+flavorText: "这架可爱的攻城机器能投掷出多个烈焰精灵，不仅会给敌方村庄造成重击，还会留下一片持续燃烧的区域。攻城烈焰车的攻击范围很远，足以让自己在攻击时远离危险，但要小心攻击范围更远的防御建筑和陷阱！法术对攻城烈焰车无效。"
 module: upgrade-home
 imgFolder: home_tech/0245
 wiki: https://clashofclans.fandom.com/wiki/Flame_Flinger
@@ -11,7 +12,7 @@ canonical: /upgrade/flame-flinger
 
 - *玩家所说的投石车指的是攻城烈焰车，而不是投石炮，投石炮的数据请参考：[投石炮](/upgrade/scattershot)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Flame_Flinger.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Flame_Flinger.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

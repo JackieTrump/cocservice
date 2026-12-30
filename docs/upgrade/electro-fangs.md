@@ -2,14 +2,15 @@
 title: "雷电獠牙装备升级数据 - 部落冲突"
 navTitle: "雷电獠牙"
 shownTitle: "雷电獠牙"
-description: "雷电獠牙是飞龙公爵的普通装备。带上它后，飞龙公爵的攻击会附带连锁闪电，能对初始目标附近的单位造成递减伤害，同时还会提高飞龙公爵的生命值。"
+description: "部落冲突（COC）雷电獠牙升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅雷电獠牙的数据。"
+flavorText: "雷电獠牙是飞龙公爵的普通装备。带上它后，飞龙公爵的攻击会附带连锁闪电，能对初始目标附近的单位造成递减伤害，同时还会提高飞龙公爵的生命值。"
 module: upgrade-home
 imgFolder: home_heroes/07e4
 wiki: https://clashofclans.fandom.com/wiki/Electro_Fangs
 canonical: /upgrade/electro-fangs
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Electro_Fangs_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Electro_Fangs_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>说明</SmallTitle>
 

@@ -2,14 +2,15 @@
 title: "龙骑士升级数据 - 部落冲突"
 navTitle: "龙骑士"
 shownTitle: "龙骑士"
-description: "这台热衷破坏的飞行机器很乐意，甚至是非常兴奋能够摧毁范围内的任何防御建筑。坐在里面的骷髅兵发誓说他绝不会碰那些控制装置。"
+description: "部落冲突（COC）龙骑士升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅龙骑士的数据。"
+flavorText: "这台热衷破坏的飞行机器很乐意，甚至是非常兴奋能够摧毁范围内的任何防御建筑。坐在里面的骷髅兵发誓说他绝不会碰那些控制装置。"
 module: upgrade-home
 imgFolder: home_tech/000e
 wiki: https://clashofclans.fandom.com/wiki/Dragon_Rider
 canonical: /upgrade/dragon-rider
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Dragon_Rider_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Dragon_Rider_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

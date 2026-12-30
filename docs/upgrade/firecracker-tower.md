@@ -2,7 +2,7 @@
 title: "烟花炮手塔升级数据 - 部落冲突"
 navTitle: "烟花炮手塔"
 shownTitle: "烟花炮手塔"
-description: "部落冲突（COC）烟花炮手塔升级数据与属性表，涵盖各级每秒伤害、每次伤害、火花溅射伤害、生命值与升级费用，助你快速查阅溅射衰减机制。"
+description: "部落冲突（COC）烟花炮手塔升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅烟花炮手塔的数据。"
 flavorText: "由21级箭塔与7级投石炮合并而成，发射火箭攻击地面与空中目标，命中造成范围伤害并向后方散射火花。"
 module: upgrade-home
 imgFolder: home_buildings/firecracker-tower

@@ -2,7 +2,8 @@
 title: "火焰喷射器升级数据 - 部落冲突"
 navTitle: "火焰喷射器"
 shownTitle: "火焰喷射器"
-description: "火焰喷射器喷射火焰的速度比 X 连弩的攻速还要快！即使打歪了，火焰喷射器的攻击也会越过目标，对后方的敌人造成伤害。它只能朝向一个方向，所以要仔细考虑如何放置它！"
+description: "部落冲突（COC）火焰喷射器升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅火焰喷射器的数据。"
+flavorText: "火焰喷射器喷射火焰的速度比 X 连弩的攻速还要快！即使打歪了，火焰喷射器的攻击也会越过目标，对后方的敌人造成伤害。它只能朝向一个方向，所以要仔细考虑如何放置它！"
 module: upgrade-home
 imgFolder: home_buildings/0316
 wiki: https://clashofclans.fandom.com/wiki/Firespitter
@@ -11,7 +12,7 @@ canonical: /upgrade/firespitter
 
 - 如想查看夜世界的一座机制类似的建筑，请访问：[夜世界熔岩火炮](/upgrade/roaster-bh)。
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Firespitter3.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Firespitter3.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

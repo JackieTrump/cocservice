@@ -2,7 +2,8 @@
 title: "夜世界电火法师升级数据 - 部落冲突"
 navTitle: "电火法师"
 shownTitle: "电火法师"
-description: "作为精通魔法的时尚达人，电火法师既可释放烈火焚烧单一目标，也可使用超强电流电击多重目标。"
+description: "部落冲突（COC）电火法师升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅电火法师的数据。"
+flavorText: "作为精通魔法的时尚达人，电火法师既可释放烈火焚烧单一目标，也可使用超强电流电击多重目标。"
 module: upgrade-bh
 imgFolder: bh_tech/100b
 wiki: https://clashofclans.fandom.com/wiki/Electrofire_Wizard
@@ -48,7 +49,7 @@ const tableExtraInfoElectroMode = [
 
 <!-- ↓↓↓ 烈火模式 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-0" class="cp-unit-items">
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Electrofire_Wizard_Fire_info.png" imgAlt="电火法师（烈火模式）" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Electrofire_Wizard_Fire_info.png" imgAlt="电火法师（烈火模式）" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 
