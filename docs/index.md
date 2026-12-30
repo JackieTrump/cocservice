@@ -12,17 +12,29 @@ head:
   - |
      {
         "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": "部落驿站",
-        "alternateName": ["部落冲突驿站", "部落冲突指导", "COC驿站"],
-        "url": "https://www.cocservice.top/",
-        "inLanguage": "zh-Hans",
-        "publisher": {
-          "@type": "Organization",
-          "name": "部落驿站",
-          "url": "https://www.cocservice.top/",
-          "logo": "https://www.cocservice.top/favicon-512.png"
-        }
+        "@graph":[
+          {
+      "@type": "WebSite",
+      "@id": "https://www.cocservice.top/#website",
+      "name": "部落驿站",
+      "alternateName": ["部落冲突指导","部落冲突驿站", "COC驿站"],
+      "url": "https://www.cocservice.top/",
+      "inLanguage": "zh-Hans",
+      "publisher": { "@id": "https://www.cocservice.top/#organization" }
+          },
+          {
+      "@type": "Organization",
+      "@id": "https://www.cocservice.top/#organization",
+      "name": "部落驿站",
+      "url": "https://www.cocservice.top/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.cocservice.top/favicon-512.png",
+        "width": 512,
+        "height": 512
+      }
+      }
+        ]
       }
 ---
 
