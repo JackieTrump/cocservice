@@ -129,7 +129,7 @@ canonical: /upgrade/lavaloon-temp
 
 <Timeline>
     <TimelineItem date="2026/10/08">
-        <TimelineRow>该兵种第4次推出，有效期至2026/10/25。</TimelineRow>
+        <TimelineRow>该兵种第4次推出，有效期至2026/10/25。同一活动新增临时兵种：<a href="/upgrade/totem-thrower-temp">图腾投手</a>。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/10/10">
         <TimelineRow>该兵种第3次推出，有效期至2025/11/01。</TimelineRow>

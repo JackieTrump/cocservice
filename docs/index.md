@@ -263,6 +263,7 @@ onBeforeUnmount(() => {
   - 守卫新增等级：[粉碎者](/upgrade/smasher)
   - 新增建筑等级：[兵营](/upgrade/army-camp)、[攻城机器工坊](/upgrade/workshop)、[铁匠铺](/upgrade/blacksmith)、[散射炮](/upgrade/scattershot)、[巨石碑](/upgrade/monolith)
   - 新增陷阱等级：[巨型炸弹](/upgrade/giant-bomb)
+- 2026/10/08 新兵种：[图腾投手](/upgrade/totem-thrower-temp)。
 - 2026/06/16：
   - 新法术：[愤怒法术](/upgrade/angry-spell)
   - 新兵种：[废墟女巫](/upgrade/ruin-witch)

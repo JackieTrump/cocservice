@@ -89,6 +89,7 @@ if (activeTabCookieValue === "temp-troops") {
         <ListItem name="铁臂终结者" imgSrc="0e19/Disarmer_thumb.png" link="the-disarmer-temp" />
         <ListItem name="收债哥布林" imgSrc="0e1a/Debt_Collector_thumb.png" link="debt-collector-temp" />
         <ListItem name="陨石戈仑" imgSrc="0e1b/Meteor_Golem_thumb.png" link="meteor-golem-temp" />
+<ListItem name="图腾投手" imgSrc="0e1d/totem-thrower-info.webp" link="totem-thrower-temp" />
     </ListItems>
     <div class="cp-upgrade-index-tip">
         <SmallTitle>注意</SmallTitle>
