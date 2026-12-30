@@ -3,7 +3,7 @@ title: "愤怒法术升级数据 - 部落冲突"
 navTitle: "愤怒法术"
 shownTitle: "愤怒法术"
 englishName: "Angry Spell"
-description: "愤怒法术各等级升级数据，含愤怒持续时间、陷阱持续时间、升级花费与所需大本等级。"
+description: "部落冲突（COC）愤怒法术升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅愤怒法术的数据。"
 flavorText: "这个法术会让作用范围内的部队暂时陷入暴走状态，转而攻击防御建筑！"
 module: upgrade-home
 imgFolder: home_tech/0187

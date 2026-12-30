@@ -2,14 +2,15 @@
 title: "夜世界战斗直升机升级数据 - 部落冲突"
 navTitle: "战斗直升机"
 shownTitle: "战斗直升机"
-description: "快上直升机！建筑大师厌倦了锤城墙，于是他发明了可以飞跃城墙的新一代飞行器。战斗直升机可从远处发射威力巨大的炮弹，也可以使用爆弹冲锋技能靠近目标发动奇袭。"
+description: "部落冲突（COC）战斗直升机升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅战斗直升机的数据。"
+flavorText: "快上直升机！建筑大师厌倦了锤城墙，于是他发明了可以飞跃城墙的新一代飞行器。战斗直升机可从远处发射威力巨大的炮弹，也可以使用爆弹冲锋技能靠近目标发动奇袭。"
 module: upgrade-bh
 imgFolder: bh_tech/10f1
 wiki: https://clashofclans.fandom.com/wiki/Battle_Copter
 canonical: /upgrade/battle-copter-bh
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Battle_Copter_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Battle_Copter_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>更多图片</SmallTitle>
 

@@ -2,7 +2,8 @@
 title: "蝙蝠法术升级数据 - 部落冲突"
 navTitle: "蝙蝠法术"
 shownTitle: "蝙蝠法术"
-description: "在战场上任意地点召唤一群蝙蝠大军！在您最需要空中支援时施放蝙蝠法术。蝙蝠不会触发陷阱。"
+description: "部落冲突（COC）蝙蝠法术升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅蝙蝠法术的数据。"
+flavorText: "在战场上任意地点召唤一群蝙蝠大军！在您最需要空中支援时施放蝙蝠法术。蝙蝠不会触发陷阱。"
 module: upgrade-home
 imgFolder: home_tech/0184
 wiki: https://clashofclans.fandom.com/wiki/Bat_Spell
@@ -10,7 +11,7 @@ canonical: /upgrade/bat-spell
 ---
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Bat_Spell.png" :imgAlt="$frontmatter.navTitle" 
-    description="在战场上任意地点召唤一群蝙蝠大军！<br>在您最需要空中支援时施放蝙蝠法术。蝙蝠不会触发陷阱。"
+    :description="$frontmatter.flavorText || $frontmatter.description"
     :isSmallImg="true" />
 
 <SmallTitle>更多图片</SmallTitle>

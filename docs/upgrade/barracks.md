@@ -2,7 +2,8 @@
 title: "训练营升级数据 - 部落冲突"
 navTitle: "训练营"
 shownTitle: "训练营"
-description: "在训练营训练部队助您征战。升级训练营可解锁更高级的兵种，助您在史诗般的战斗中赢得胜利。"
+description: "部落冲突（COC）训练营升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅训练营的数据。"
+flavorText: "在训练营训练部队助您征战。升级训练营可解锁更高级的兵种，助您在史诗般的战斗中赢得胜利。"
 module: upgrade-home
 imgFolder: home_buildings/0481
 wiki: https://clashofclans.fandom.com/wiki/Barracks
@@ -13,7 +14,7 @@ canonical: /upgrade/barracks
 - *如想查看夜世界的建筑大师训练营，请访问：[夜世界建筑大师训练营](/upgrade/builder-barracks-bh)。*
 - *都城的训练营比较多，这里就不放链接了，如有需求请自行前往相关页面查看。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Barracks19_hd.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Barracks19_hd.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

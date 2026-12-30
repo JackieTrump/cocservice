@@ -2,7 +2,8 @@
 title: "气球兵升级数据 - 部落冲突"
 navTitle: "气球兵"
 shownTitle: "气球兵"
-description: "这些乘着气球的高级骷髅兵对于摧毁敌人的防御乐此不疲。精心部署气球兵，他们将为您扫除各种障碍！"
+description: "部落冲突（COC）气球兵升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅气球兵的数据。"
+flavorText: "这些乘着气球的高级骷髅兵对于摧毁敌人的防御乐此不疲。精心部署气球兵，他们将为您扫除各种障碍！"
 module: upgrade-home
 imgFolder: home_tech/0005
 wiki: https://clashofclans.fandom.com/wiki/Balloon
@@ -11,7 +12,7 @@ canonical: /upgrade/balloon
 
 - *如想查看该兵种的强化版本，请访问：[火箭气球兵（超球）](/upgrade/rocket-balloon)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Balloon_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Balloon_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

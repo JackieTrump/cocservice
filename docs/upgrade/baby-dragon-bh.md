@@ -2,7 +2,8 @@
 title: "夜世界飞龙宝宝升级数据 - 部落冲突"
 navTitle: "飞龙宝宝"
 shownTitle: "飞龙宝宝"
-description: "飞龙宝宝可爱又温暖，一发脾气就喜欢喷射火焰。没有哪个爱搞破坏的家伙能有它这么可爱。"
+description: "部落冲突（COC）飞龙宝宝升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅飞龙宝宝的数据。"
+flavorText: "飞龙宝宝可爱又温暖，一发脾气就喜欢喷射火焰。没有哪个爱搞破坏的家伙能有它这么可爱。"
 module: upgrade-bh
 imgFolder: bh_tech/1005
 wiki: https://clashofclans.fandom.com/wiki/Baby_Dragon/Builder_Base
@@ -11,7 +12,7 @@ canonical: /upgrade/baby-dragon-bh
 
 - *如想查看家乡的飞龙宝宝，请访问：[飞龙宝宝](/upgrade/baby-dragon)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Baby_Dragon_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Baby_Dragon_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

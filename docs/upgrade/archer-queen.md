@@ -2,7 +2,8 @@
 title: "弓箭女皇（女王）升级数据 - 部落冲突"
 navTitle: "弓箭女皇"
 shownTitle: "弓箭女皇（女王）"
-description: "这位优雅的女猎手掌握着毁灭性的力量，实力碾压其他所有弓箭手。虽然生命值不高，但她能用威力十足的十字连弩从远处攻击目标。在防守时她会拼尽全力守卫村庄。"
+description: "部落冲突（COC）弓箭女皇升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅弓箭女皇的数据。"
+flavorText: "这位优雅的女猎手掌握着毁灭性的力量，实力碾压其他所有弓箭手。虽然生命值不高，但她能用威力十足的十字连弩从远处攻击目标。在防守时她会拼尽全力守卫村庄。"
 module: upgrade-home
 imgFolder: home_heroes/0201
 wiki: https://clashofclans.fandom.com/wiki/Archer_Queen
@@ -11,7 +12,7 @@ canonical: /upgrade/archer-queen
 
 - *如想查看弓箭女皇的创作原型，请访问：[弓箭手](/upgrade/archer)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Archer_Queen_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Archer_Queen_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>重要说明</SmallTitle>
 

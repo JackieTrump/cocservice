@@ -2,7 +2,8 @@
 title: "守护者学徒（小咏王）升级数据 - 部落冲突"
 navTitle: "守护者学徒"
 shownTitle: "守护者学徒（小咏王）"
-description: "虽然守护者学徒雄心勃勃，但他只是一位学徒，所以他只能使用神奇的生命光环和没那么神奇的弹弓助部队一臂之力。"
+description: "部落冲突（COC）守护者学徒升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅守护者学徒的数据。"
+flavorText: "虽然守护者学徒雄心勃勃，但他只是一位学徒，所以他只能使用神奇的生命光环和没那么神奇的弹弓助部队一臂之力。"
 module: upgrade-home
 imgFolder: home_tech/0089
 wiki: https://clashofclans.fandom.com/wiki/Apprentice_Warden
@@ -11,7 +12,7 @@ canonical: /upgrade/apprentice-warden
 
 - *如想查看大守护者，请访问：[大守护者（咏王）](/upgrade/grand-warden)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Apprentice_Warden_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Apprentice_Warden_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

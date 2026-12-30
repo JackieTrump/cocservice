@@ -2,7 +2,8 @@
 title: "飞龙宝宝（小龙）升级数据 - 部落冲突"
 navTitle: "飞龙宝宝"
 shownTitle: "飞龙宝宝（小龙）"
-description: "会喷火的飞龙宝宝在其他空中部队旁边时显得有些害羞，不过要是落单了，它可会大发雷霆。当周围没有其他空中部队时，飞龙宝宝会变得狂暴，攻击伤害和攻击速度都会提升。"
+description: "部落冲突（COC）飞龙宝宝升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅飞龙宝宝的数据。"
+flavorText: "会喷火的飞龙宝宝在其他空中部队旁边时显得有些害羞，不过要是落单了，它可会大发雷霆。当周围没有其他空中部队时，飞龙宝宝会变得狂暴，攻击伤害和攻击速度都会提升。"
 module: upgrade-home
 imgFolder: home_tech/000a
 wiki: https://clashofclans.fandom.com/wiki/Baby_Dragon
@@ -12,7 +13,7 @@ canonical: /upgrade/baby-dragon
 - *如想查看该兵种的强化版本，请访问：[地狱飞龙](/upgrade/inferno-dragon)。*
 - *如想查看夜世界的飞龙宝宝，请访问：[夜世界飞龙宝宝](/upgrade/baby-dragon-bh)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Baby_Dragon_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Baby_Dragon_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

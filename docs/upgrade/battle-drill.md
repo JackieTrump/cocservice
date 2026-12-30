@@ -2,14 +2,15 @@
 title: "攻城钻机升级数据 - 部落冲突"
 navTitle: "攻城钻机"
 shownTitle: "攻城钻机"
-description: "攻城钻机完美体现了哥布林的聪明才智。它能够深入地底，钻向距离最近的防御建筑。到达目的地后，它会冒出地面，使用威力十足的钻头瘫痪并摧毁目标。"
+description: "部落冲突（COC）攻城钻机升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅攻城钻机的数据。"
+flavorText: "攻城钻机完美体现了哥布林的聪明才智。它能够深入地底，钻向距离最近的防御建筑。到达目的地后，它会冒出地面，使用威力十足的钻头瘫痪并摧毁目标。"
 module: upgrade-home
 imgFolder: home_tech/0246
 wiki: https://clashofclans.fandom.com/wiki/Battle_Drill
 canonical: /upgrade/battle-drill
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Battle_Drill_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Battle_Drill_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

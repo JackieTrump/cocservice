@@ -2,14 +2,15 @@
 title: "空气炮（吹风机）升级数据 - 部落冲突"
 navTitle: "空气炮"
 shownTitle: "空气炮（吹风机）"
-description: "空气炮利用强力气流控制着天空，可以击退飞行的敌人。空气炮仅能朝一个方向喷射气流，因此请旋转它们来发挥最大作用！。"
+description: "部落冲突（COC）空气炮升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅空气炮的数据。"
+flavorText: "空气炮利用强力气流控制着天空，可以击退飞行的敌人。空气炮仅能朝一个方向喷射气流，因此请旋转它们来发挥最大作用！。"
 module: upgrade-home
 imgFolder: home_buildings/0306
 wiki: https://clashofclans.fandom.com/wiki/Air_Sweeper
 canonical: /upgrade/air-sweeper
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Air_Sweeper7.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Air_Sweeper7.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

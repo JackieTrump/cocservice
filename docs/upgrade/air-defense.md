@@ -2,7 +2,8 @@
 title: "防空火箭升级数据 - 部落冲突"
 navTitle: "防空火箭"
 shownTitle: "防空火箭"
-description: "防空火箭是歼灭敌军空中部队的利器，可惜它不能攻击地面上的敌人。请巧妙部署防空火箭，最大限度保护您的领空。"
+description: "部落冲突（COC）防空火箭升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅防空火箭的数据。"
+flavorText: "防空火箭是歼灭敌军空中部队的利器，可惜它不能攻击地面上的敌人。请巧妙部署防空火箭，最大限度保护您的领空。"
 module: upgrade-home
 imgFolder: home_buildings/0304
 wiki: https://clashofclans.fandom.com/wiki/Air_Defense
@@ -12,7 +13,7 @@ canonical: /upgrade/air-defense
 - *如想查看夜世界的多管防空火炮，请访问：[夜世界防空火炮](/upgrade/firecrackers-bh)。*
 - *如想查看都城的多管防空火箭，请访问：[都城防空火箭](/upgrade/air-defense-capital)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Air_Defense16.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Air_Defense16.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

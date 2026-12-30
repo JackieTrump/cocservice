@@ -2,14 +2,15 @@
 title: "野蛮箭手升级数据 - 部落冲突"
 navTitle: "野蛮箭手"
 shownTitle: "野蛮箭手"
-description: "既像野蛮人一样强悍，也如弓箭手一般凶猛。野蛮箭手虽然长得怪异，但拥有惊人的进攻实力。"
+description: "部落冲突（COC）野蛮箭手升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅野蛮箭手的数据。"
+flavorText: "既像野蛮人一样强悍，也如弓箭手一般凶猛。野蛮箭手虽然长得怪异，但拥有惊人的进攻实力。"
 module: upgrade-temp
 imgFolder: temp_troops/0e09
 wiki: https://clashofclans.fandom.com/wiki/Barcher
 canonical: /upgrade/barcher-temp
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Barcher_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Barcher_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

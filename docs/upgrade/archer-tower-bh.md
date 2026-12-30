@@ -2,7 +2,8 @@
 title: "夜世界箭塔升级数据 - 部落冲突"
 navTitle: "箭塔"
 shownTitle: "箭塔"
-description: "没人能逃过弓箭手的箭。这种箭塔有一个特殊开关，可在远程攻击和快速攻击两种模式间切换！"
+description: "部落冲突（COC）箭塔升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅箭塔的数据。"
+flavorText: "没人能逃过弓箭手的箭。这种箭塔有一个特殊开关，可在远程攻击和快速攻击两种模式间切换！"
 module: upgrade-bh
 imgFolder: bh_buildings/1102
 wiki: https://clashofclans.fandom.com/wiki/Archer_Tower/Builder_Base
@@ -41,7 +42,7 @@ const tableExtraInfoFastAttackMode = tableExtraInfoStandardMode;
 <!-- ↓↓↓ 标准模式 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-0" class="cp-unit-items">
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Archer_Tower10.png" imgAlt="箭塔（标准模式）"
-    :description="$frontmatter.description" :isSmallImg="true" />
+    :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

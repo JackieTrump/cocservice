@@ -2,7 +2,8 @@
 title: "兵营升级数据 - 部落冲突"
 navTitle: "兵营"
 shownTitle: "兵营"
-description: "部队驻扎在兵营。建造并升级兵营以容纳更多部队。"
+description: "部落冲突（COC）兵营升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅兵营的数据。"
+flavorText: "部队驻扎在兵营。建造并升级兵营以容纳更多部队。"
 module: upgrade-home
 imgFolder: home_buildings/0480
 wiki: https://clashofclans.fandom.com/wiki/Army_Camp
@@ -12,7 +13,7 @@ canonical: /upgrade/army-camp
 - *如想查看夜世界的兵营，请访问：[夜世界兵营](/upgrade/army-camp-bh)。*
 - *如想查看都城的兵营，请访问：[都城兵营](/upgrade/army-camp-capital)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Army_Camp13_hd.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Army_Camp13_hd.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

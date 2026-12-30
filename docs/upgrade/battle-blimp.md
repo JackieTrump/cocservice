@@ -2,14 +2,15 @@
 title: "攻城飞艇升级数据 - 部落冲突"
 navTitle: "攻城飞艇"
 shownTitle: "攻城飞艇"
-description: "攻城飞艇可以无视地面障碍，并将您的部落援军直接运送至敌军村庄中心，在飞行途中还会不断投放炸弹。由于外壳不够结实，它很容易被敌军击落。法术对攻城飞艇无效。"
+description: "部落冲突（COC）攻城飞艇升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅攻城飞艇的数据。"
+flavorText: "攻城飞艇可以无视地面障碍，并将您的部落援军直接运送至敌军村庄中心，在飞行途中还会不断投放炸弹。由于外壳不够结实，它很容易被敌军击落。法术对攻城飞艇无效。"
 module: upgrade-home
 imgFolder: home_tech/0241
 wiki: https://clashofclans.fandom.com/wiki/Battle_Blimp
 canonical: /upgrade/battle-blimp
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Battle_Blimp_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Battle_Blimp_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

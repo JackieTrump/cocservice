@@ -2,7 +2,8 @@
 title: "空中炸弹（红炸）升级数据 - 部落冲突"
 navTitle: "空中炸弹"
 shownTitle: "空中炸弹（红炸）"
-description: "作为防空领域的一大革新之作，这种陷阱可以对小范围内的多个空中目标造成伤害。"
+description: "部落冲突（COC）空中炸弹升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅空中炸弹的数据。"
+flavorText: "作为防空领域的一大革新之作，这种陷阱可以对小范围内的多个空中目标造成伤害。"
 module: upgrade-home
 imgFolder: home_buildings/0382
 wiki: https://clashofclans.fandom.com/wiki/Air_Bomb
@@ -13,7 +14,7 @@ canonical: /upgrade/air-bomb
 - 如想查看夜世界的空中炸弹发射器，请访问：[夜世界空中炸弹发射器](/upgrade/air-bombs-bh)。
 - 如想查看都城的空中炸弹发射器，请访问：[都城空中炸弹发射器](/upgrade/air-bombs-capital)。
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Air_Bomb_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Air_Bomb_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

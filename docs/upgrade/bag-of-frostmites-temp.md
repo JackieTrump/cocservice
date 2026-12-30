@@ -2,14 +2,15 @@
 title: "袋装小冰怪升级数据 - 部落冲突"
 navTitle: "袋装小冰怪"
 shownTitle: "袋装小冰怪"
-description: "短暂冰冻目标区域，并缓慢召唤活蹦乱跳的小冰怪，来吸引附近防御设施的火力，并减缓其速度。"
+description: "部落冲突（COC）袋装小冰怪升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅袋装小冰怪的数据。"
+flavorText: "短暂冰冻目标区域，并缓慢召唤活蹦乱跳的小冰怪，来吸引附近防御设施的火力，并减缓其速度。"
 module: upgrade-temp
 imgFolder: temp_others/0e82
 wiki: https://clashofclans.fandom.com/wiki/Bag_of_Frostmites
 canonical: /upgrade/bag-of-frostmites-temp
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Bag_of_Frostmites.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Bag_of_Frostmites.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>重要说明</SmallTitle>
 

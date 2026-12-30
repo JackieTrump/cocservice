@@ -2,7 +2,8 @@
 title: "野蛮人之王（蛮王、男王）升级数据 - 部落冲突"
 navTitle: "野蛮人之王"
 shownTitle: "野蛮人之王（蛮王、男王）"
-description: "所有野蛮人中体型最大、最勇猛的一个。这个大块头能吸收大量伤害，并会用他的剑摧毁所有拦路之物。他在防守时会拼命守护领土。"
+description: "部落冲突（COC）野蛮人之王升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅野蛮人之王的数据。"
+flavorText: "所有野蛮人中体型最大、最勇猛的一个。这个大块头能吸收大量伤害，并会用他的剑摧毁所有拦路之物。他在防守时会拼命守护领土。"
 module: upgrade-home
 imgFolder: home_heroes/0200
 wiki: https://clashofclans.fandom.com/wiki/Barbarian_King
@@ -11,7 +12,7 @@ canonical: /upgrade/barbarian-king
 
 - *如想查看野蛮人之王的创作原型，请访问：[野蛮人](/upgrade/barbarian)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Barbarian_King_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Barbarian_King_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>重要说明</SmallTitle>
 
