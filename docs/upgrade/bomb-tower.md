@@ -2,7 +2,8 @@
 title: "炸弹塔升级数据 - 部落冲突"
 navTitle: "炸弹塔"
 shownTitle: "炸弹塔"
-description: "炸弹塔可以投掷炸弹轰炸附近的地面部队，被摧毁后会产生一个大爆炸！近战部队最好离它远点吧！"
+description: "部落冲突（COC）炸弹塔升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅炸弹塔的数据。"
+flavorText: "炸弹塔可以投掷炸弹轰炸附近的地面部队，被摧毁后会产生一个大爆炸！近战部队最好离它远点吧！"
 module: upgrade-home
 imgFolder: home_buildings/0308
 wiki: https://clashofclans.fandom.com/wiki/Bomb_Tower
@@ -11,7 +12,7 @@ canonical: /upgrade/bomb-tower
 
 - *如想查看都城的炸弹塔，请访问：[都城炸弹塔](/upgrade/bomb-tower-capital)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Bomb_Tower13.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Bomb_Tower13.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

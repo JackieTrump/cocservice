@@ -2,14 +2,15 @@
 title: "暗黑重油罐升级数据 - 部落冲突"
 navTitle: "暗黑重油罐"
 shownTitle: "暗黑重油罐"
-description: "暗黑重油蕴藏的巨大能量是圣水的三倍，无法存储在普通的圣水瓶中，所以我们得建造一个立方体的暗黑重油罐来存储它。"
+description: "部落冲突（COC）暗黑重油罐升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅暗黑重油罐的数据。"
+flavorText: "暗黑重油蕴藏的巨大能量是圣水的三倍，无法存储在普通的圣水瓶中，所以我们得建造一个立方体的暗黑重油罐来存储它。"
 module: upgrade-home
 imgFolder: home_buildings/0406
 wiki: https://clashofclans.fandom.com/wiki/Dark_Elixir_Storage
 canonical: /upgrade/dark-elixir-storage
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Dark_Elixir_Storage13.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Dark_Elixir_Storage13.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

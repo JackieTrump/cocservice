@@ -2,7 +2,8 @@
 title: "夜世界小博控制室（巴布控制台）升级数据 - 部落冲突"
 navTitle: "小博控制室"
 shownTitle: "小博控制室（巴布控制台）"
-description: "建筑大师最新发明的控制中心！全面升级后，小博会成为家乡村庄的又一位建筑工人！"
+description: "部落冲突（COC）小博控制室升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅小博控制室的数据。"
+flavorText: "建筑大师最新发明的控制中心！全面升级后，小博会成为家乡村庄的又一位建筑工人！"
 module: upgrade-bh
 imgFolder: bh_buildings/1284
 wiki: https://clashofclans.fandom.com/wiki/B.O.B_Control
@@ -11,7 +12,7 @@ canonical: /upgrade/bob-control-bh
 
 - 如想查看家乡的小博木屋，请访问：[小博木屋](/upgrade/bobs-hut)。
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="B.O.B_Control5.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="B.O.B_Control5.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

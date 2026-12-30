@@ -2,7 +2,8 @@
 title: "野蛮人攻城槌升级数据 - 部落冲突"
 navTitle: "野蛮人攻城槌"
 shownTitle: "野蛮人攻城槌"
-description: "四名野蛮人在前方进行一场大型圆木竞赛，以击倒目标，如果他们连接起来，会造成大量额外伤害；然后他们用剑继续战斗！"
+description: "部落冲突（COC）野蛮人攻城槌升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅野蛮人攻城槌的数据。"
+flavorText: "四名野蛮人在前方进行一场大型圆木竞赛，以击倒目标，如果他们连接起来，会造成大量额外伤害；然后他们用剑继续战斗！"
 module: upgrade-temp
 imgFolder: temp_troops/0e01
 wiki: https://clashofclans.fandom.com/wiki/Battle_Ram
@@ -17,7 +18,7 @@ canonical: /upgrade/battle-ram-temp
 </SwitchTabs>
 
 <!-- ↓↓↓ 图片是公共部分 ↓↓↓ -->
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Battle_Ram_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Battle_Ram_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

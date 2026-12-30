@@ -2,14 +2,15 @@
 title: "暗黑重油钻井（黑水采集器）升级数据 - 部落冲突"
 navTitle: "暗黑重油钻井"
 shownTitle: "暗黑重油钻井（黑水采集器）"
-description: "建筑工人们终于找到了提炼纯净暗黑重油的方法，这是一种非常稀有的魔法物质。"
+description: "部落冲突（COC）暗黑重油钻井升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅暗黑重油钻井的数据。"
+flavorText: "建筑工人们终于找到了提炼纯净暗黑重油的方法，这是一种非常稀有的魔法物质。"
 module: upgrade-home
 imgFolder: home_buildings/0403
 wiki: https://clashofclans.fandom.com/wiki/Dark_Elixir_Drill
 canonical: /upgrade/dark-elixir-drill
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="dark-elixir-drill-12.webp" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="dark-elixir-drill-12.webp" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

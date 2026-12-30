@@ -2,14 +2,15 @@
 title: "精制台升级数据 - 部落冲突"
 navTitle: "精制台"
 shownTitle: "精制台"
-description: "建造精工防御，按需升级它们的属性！精工防御将持续至当前精制阶段结束，新的防御将在下个阶段替代它们！尝试各种防御组合，说不定就能发现新的最爱！"
+description: "部落冲突（COC）精制台升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅精制台的数据。"
+flavorText: "建造精工防御，按需升级它们的属性！精工防御将持续至当前精制阶段结束，新的防御将在下个阶段替代它们！尝试各种防御组合，说不定就能发现新的最爱！"
 module: upgrade-home
 imgFolder: home_buildings/048a
 wiki: https://clashofclans.fandom.com/wiki/Crafting_Station
 canonical: /upgrade/crafting-station
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Crafting_Station_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Crafting_Station_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>建筑数量对照表</SmallTitle>
 

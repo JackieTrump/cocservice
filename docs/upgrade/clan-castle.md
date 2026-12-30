@@ -2,14 +2,15 @@
 title: "部落城堡升级数据 - 部落冲突"
 navTitle: "部落城堡"
 shownTitle: "部落城堡"
-description: "宝库以及部落成员增援的部队和法术都会存放在您的部落城堡中。"
+description: "部落冲突（COC）部落城堡升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅部落城堡的数据。"
+flavorText: "宝库以及部落成员增援的部队和法术都会存放在您的部落城堡中。"
 module: upgrade-home
 imgFolder: home_buildings/0407
 wiki: https://clashofclans.fandom.com/wiki/Clan_Castle
 canonical: /upgrade/clan-castle
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="clan-castle-15.webp" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="clan-castle-15.webp" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

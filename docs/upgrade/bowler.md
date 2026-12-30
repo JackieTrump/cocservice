@@ -2,7 +2,8 @@
 title: "巨石投手（蓝胖）升级数据 - 部落冲突"
 navTitle: "巨石投手"
 shownTitle: "巨石投手（蓝胖）"
-description: "这个蓝皮大个子一辈子只做两件简单的事：狂饮暗黑重油和扔石头。他扔出的巨石击中第一个目标后仍会向前弹跳，可以继续对撞到的目标造成伤害。"
+description: "部落冲突（COC）巨石投手升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅巨石投手的数据。"
+flavorText: "这个蓝皮大个子一辈子只做两件简单的事：狂饮暗黑重油和扔石头。他扔出的巨石击中第一个目标后仍会向前弹跳，可以继续对撞到的目标造成伤害。"
 module: upgrade-home
 imgFolder: home_tech/0086
 wiki: https://clashofclans.fandom.com/wiki/Bowler
@@ -11,7 +12,7 @@ canonical: /upgrade/bowler
 
 - *如想查看该兵种的强化版本，请访问：[超级巨石投手](/upgrade/super-bowler)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Bowler_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Bowler_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

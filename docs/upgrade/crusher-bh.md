@@ -2,7 +2,8 @@
 title: "夜世界撼地巨石升级数据 - 部落冲突"
 navTitle: "撼地巨石"
 shownTitle: "撼地巨石"
-description: "撼地巨石非常在意自己的私人空间。这块巨石会凶狠地砸向入侵的地面部队，将他们碾压！"
+description: "部落冲突（COC）撼地巨石升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅撼地巨石的数据。"
+flavorText: "撼地巨石非常在意自己的私人空间。这块巨石会凶狠地砸向入侵的地面部队，将他们碾压！"
 module: upgrade-bh
 imgFolder: bh_buildings/1105
 wiki: https://clashofclans.fandom.com/wiki/Crusher
@@ -11,7 +12,7 @@ canonical: /upgrade/crusher-bh
 
 - *如想查看都城的撼地巨石，请访问：[都城撼地巨石](/upgrade/crusher-capital)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Crusher10.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Crusher10.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

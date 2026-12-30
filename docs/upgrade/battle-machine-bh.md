@@ -2,14 +2,15 @@
 title: "夜世界战争机器升级数据 - 部落冲突"
 navTitle: "战争机器"
 shownTitle: "战争机器"
-description: "建筑大师的获奖发明，可以粉碎敌方建筑。只有它才能证明谁是这里最好的建筑工人！解锁电磁战锤技能，狠狠地击打敌人！"
+description: "部落冲突（COC）战争机器升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅战争机器的数据。"
+flavorText: "建筑大师的获奖发明，可以粉碎敌方建筑。只有它才能证明谁是这里最好的建筑工人！解锁电磁战锤技能，狠狠地击打敌人！"
 module: upgrade-bh
 imgFolder: bh_tech/10f0
 wiki: https://clashofclans.fandom.com/wiki/Battle_Machine
 canonical: /upgrade/battle-machine-bh
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Battle_Machine_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Battle_Machine_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>更多图片</SmallTitle>
 

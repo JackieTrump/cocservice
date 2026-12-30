@@ -2,7 +2,8 @@
 title: "小博木屋（巴布小屋）升级数据 - 部落冲突"
 navTitle: "小博木屋"
 shownTitle: "小博木屋（巴布小屋）"
-description: "小博和我们住在一起，就是个普通的建筑工人，绝不是什么被建筑大师基地控制的机器人。"
+description: "部落冲突（COC）小博木屋升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅小博木屋的数据。"
+flavorText: "小博和我们住在一起，就是个普通的建筑工人，绝不是什么被建筑大师基地控制的机器人。"
 module: upgrade-home
 imgFolder: home_buildings/0501
 wiki: https://clashofclans.fandom.com/wiki/B.O.B%27s_Hut
@@ -12,7 +13,7 @@ canonical: /upgrade/bobs-hut
 - *如想查看村庄内其他永久工人的住所，请访问：[建筑工人小屋](/upgrade/builders-hut)。*
 - *如想查看夜世界的小博控制室，请访问：[夜世界小博控制室](/upgrade/bob-control-bh)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="B.O.Bs_Hut.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="B.O.Bs_Hut.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>建筑数量对照表</SmallTitle>
 

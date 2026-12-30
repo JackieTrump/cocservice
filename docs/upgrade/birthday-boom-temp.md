@@ -2,14 +2,15 @@
 title: "生日大爆炸升级数据 - 部落冲突"
 navTitle: "生日大爆炸"
 shownTitle: "生日大爆炸"
-description: "为5周岁生日献上一份爆炸性惊喜。这份精美礼物可以对附近的敌军建筑和部队造成伤害和眩晕效果。"
+description: "部落冲突（COC）生日大爆炸升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅生日大爆炸的数据。"
+flavorText: "为5周岁生日献上一份爆炸性惊喜。这份精美礼物可以对附近的敌军建筑和部队造成伤害和眩晕效果。"
 module: upgrade-temp
 imgFolder: temp_others/0e81
 wiki: https://clashofclans.fandom.com/wiki/Birthday_Boom
 canonical: /upgrade/birthday-boom-temp
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Birthday_Boom.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Birthday_Boom.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>重要说明</SmallTitle>
 

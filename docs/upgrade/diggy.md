@@ -2,14 +2,15 @@
 title: "地兽（挖挖）升级数据 - 部落冲突"
 navTitle: "地兽"
 shownTitle: "地兽（挖挖）"
-description: "地兽生性腼腆，大部分时候都躲在地下。但在战斗中，它还是会做好自己分内的事：破土而出攻击建筑，助英雄一臂之力。地兽跟随的英雄被击倒后，它会寻找另一位英雄为其提供帮助。"
+description: "部落冲突（COC）地兽升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅地兽的数据。"
+flavorText: "地兽生性腼腆，大部分时候都躲在地下。但在战斗中，它还是会做好自己分内的事：破土而出攻击建筑，助英雄一臂之力。地兽跟随的英雄被击倒后，它会寻找另一位英雄为其提供帮助。"
 module: upgrade-home
 imgFolder: home_heroes/0285
 wiki: https://clashofclans.fandom.com/wiki/Diggy
 canonical: /upgrade/diggy
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Diggy_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Diggy_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

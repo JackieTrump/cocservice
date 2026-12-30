@@ -2,14 +2,15 @@
 title: "暗黑皇冠装备升级数据 - 部落冲突"
 navTitle: "暗黑皇冠"
 shownTitle: "暗黑皇冠"
-description: "暗黑皇冠是亡灵王子的一件史诗装备。"
+description: "部落冲突（COC）暗黑皇冠升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅暗黑皇冠的数据。"
+flavorText: "暗黑皇冠是亡灵王子的一件史诗装备。"
 module: upgrade-home
 imgFolder: home_heroes/0724
 wiki: https://clashofclans.fandom.com/wiki/Dark_Crown
 canonical: /upgrade/dark-crown
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Dark_Crown.png" :imgAlt="$frontmatter.navTitle" description="当友军被击倒时，提升生命值和伤害，共计3次。" :isSmallImg="true"  />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Dark_Crown.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true"  />
 
 <SmallTitle>说明</SmallTitle>
 

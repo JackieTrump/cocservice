@@ -2,7 +2,8 @@
 title: "夜世界炸弹兵升级数据 - 部落冲突"
 navTitle: "炸弹兵"
 shownTitle: "炸弹兵"
-description: "炸弹兵渴望毁灭、追求高质特效，他会炸毁看到的一切东西，对城墙可造成额外伤害！"
+description: "部落冲突（COC）炸弹兵升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅炸弹兵的数据。"
+flavorText: "炸弹兵渴望毁灭、追求高质特效，他会炸毁看到的一切东西，对城墙可造成额外伤害！"
 module: upgrade-bh
 imgFolder: bh_tech/1004
 wiki: https://clashofclans.fandom.com/wiki/Bomber
@@ -11,7 +12,7 @@ canonical: /upgrade/bomber-bh
 
 - 如想查看家乡的炸弹人，请访问：[炸弹人](/upgrade/wall-breaker)。
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Bomber_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Bomber_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

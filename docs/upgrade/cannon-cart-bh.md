@@ -2,7 +2,8 @@
 title: "夜世界加农炮战车升级数据 - 部落冲突"
 navTitle: "加农炮战车"
 shownTitle: "加农炮战车"
-description: "带轮子的加农炮？等等！它怎么又变成了迫击炮？敌军肯定想不到！它不仅威力巨大而且功能全面！"
+description: "部落冲突（COC）加农炮战车升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅加农炮战车的数据。"
+flavorText: "带轮子的加农炮？等等！它怎么又变成了迫击炮？敌军肯定想不到！它不仅威力巨大而且功能全面！"
 module: upgrade-bh
 imgFolder: bh_tech/1006
 wiki: https://clashofclans.fandom.com/wiki/Cannon_Cart
@@ -35,7 +36,7 @@ const tableExtraInfoMortarMode = tableExtraInfoStandardMode;
 
 <!-- ↓↓↓ 加农炮模式 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-0" class="cp-unit-items">
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Cannon_Cart_info.png" imgAlt="加农炮战车（加农炮模式）" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Cannon_Cart_info.png" imgAlt="加农炮战车（加农炮模式）" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

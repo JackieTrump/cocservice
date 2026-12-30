@@ -2,7 +2,8 @@
 title: "夜世界巨人拳击手升级数据 - 部落冲突"
 navTitle: "巨人拳击手"
 shownTitle: "巨人拳击手"
-description: "别看巨人行动笨拙、体壮如牛，他们可是一直在练习拳击！"
+description: "部落冲突（COC）巨人拳击手升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅巨人拳击手的数据。"
+flavorText: "别看巨人行动笨拙、体壮如牛，他们可是一直在练习拳击！"
 module: upgrade-bh
 imgFolder: bh_tech/1002
 wiki: https://clashofclans.fandom.com/wiki/Boxer_Giant
@@ -11,7 +12,7 @@ canonical: /upgrade/boxer-giant-bh
 
 - *如想查看家乡的巨人，请访问：[巨人](/upgrade/giant)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Boxer_Giant_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Boxer_Giant_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

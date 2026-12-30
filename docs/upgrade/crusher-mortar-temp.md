@@ -2,14 +2,15 @@
 title: "碎岩迫击炮升级数据 - 部落冲突"
 navTitle: "碎岩迫击炮"
 shownTitle: "碎岩迫击炮"
-description: "世界各地的巨石投手都排着队要它的签名！碎岩迫击炮会发射带有尖刺的巨石，石头如戈仑石人般优雅坠落，落地后还会继续弹跳、造成附带伤害。建议佩戴安全帽！"
+description: "部落冲突（COC）碎岩迫击炮升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅碎岩迫击炮的数据。"
+flavorText: "世界各地的巨石投手都排着队要它的签名！碎岩迫击炮会发射带有尖刺的巨石，石头如戈仑石人般优雅坠落，落地后还会继续弹跳、造成附带伤害。建议佩戴安全帽！"
 module: upgrade-temp
 imgFolder: temp_crafted/0902
 wiki: https://clashofclans.fandom.com/wiki/Crusher_Mortar
 canonical: /upgrade/crusher-mortar-temp
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Crusher_Mortar4_hd.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Crusher_Mortar4_hd.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

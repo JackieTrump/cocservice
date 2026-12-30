@@ -2,7 +2,8 @@
 title: "夜世界异变亡灵（变异亡灵）升级数据 - 部落冲突"
 navTitle: "异变亡灵"
 shownTitle: "异变亡灵（变异亡灵）"
-description: "可远距离攻击目标，在暗夜中闪闪发光，于舞池中疯狂不已。"
+description: "部落冲突（COC）异变亡灵升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅异变亡灵的数据。"
+flavorText: "可远距离攻击目标，在暗夜中闪闪发光，于舞池中疯狂不已。"
 module: upgrade-bh
 imgFolder: bh_tech/1003
 wiki: https://clashofclans.fandom.com/wiki/Beta_Minion
@@ -13,7 +14,7 @@ canonical: /upgrade/beta-minion-bh
 - *如想查看家乡的超级亡灵，请访问：[超级亡灵](/upgrade/super-minion)。*
 - *如想查看都城的亡灵大军，请访问：[都城亡灵大军](/upgrade/minion-horde-capital)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Beta_Minion_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Beta_Minion_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 
