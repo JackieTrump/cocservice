@@ -2,7 +2,8 @@
 title: "疗伤法术（治疗）升级数据 - 部落冲突"
 navTitle: "疗伤法术"
 shownTitle: "疗伤法术（治疗）"
-description: "恢复部队的元气，让他们保持战斗力！施放疗伤法术会产生一个治疗光环，治愈该法术光环之内的部队。"
+description: "部落冲突（COC）疗伤法术升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅疗伤法术的数据。"
+flavorText: "恢复部队的元气，让他们保持战斗力！施放疗伤法术会产生一个治疗光环，治愈该法术光环之内的部队。"
 module: upgrade-home
 imgFolder: home_tech/0101
 wiki: https://clashofclans.fandom.com/wiki/Healing_Spell
@@ -12,7 +13,7 @@ canonical: /upgrade/healing-spell
 - *如想查看都城的疗伤法术，请访问：[都城疗伤法术](/upgrade/healing-spell-capital)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Healing_Spell.png" :imgAlt="$frontmatter.navTitle"
-    description="恢复部队的元气，让他们保持战斗力！<br>施放疗伤法术会产生一个治疗光环，治愈该法术光环之内的部队。"
+    :description="$frontmatter.flavorText || $frontmatter.description"
     :isSmallImg="true" />
 
 <SmallTitle>重要说明</SmallTitle>

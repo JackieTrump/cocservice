@@ -2,7 +2,8 @@
 title: "哥布林升级数据 - 部落冲突"
 navTitle: "哥布林"
 shownTitle: "哥布林"
-description: "这些麻烦的小家伙眼里只有一件事：资源！他们的反应比隐形弹簧更快，会无休止地取得资源。"
+description: "部落冲突（COC）哥布林升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅哥布林的数据。"
+flavorText: "这些麻烦的小家伙眼里只有一件事：资源！他们的反应比隐形弹簧更快，会无休止地取得资源。"
 module: upgrade-home
 imgFolder: home_tech/0003
 wiki: https://clashofclans.fandom.com/wiki/Goblin
@@ -11,7 +12,7 @@ canonical: /upgrade/goblin
 
 - *如想查看该兵种的强化版本，请访问：[隐秘哥布林（超哥）](/upgrade/sneaky-goblin)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Goblin_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Goblin_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

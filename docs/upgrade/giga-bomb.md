@@ -2,7 +2,8 @@
 title: "终极炸弹升级数据 - 部落冲突"
 navTitle: "终极炸弹"
 shownTitle: "终极炸弹"
-description: "村民们不想把这么危险的武器放在大本营里，所以把它搬了出来！终极炸弹会将敌人击退，并造成巨大伤害。这个陷阱的威力足够大，所以没必要藏起来！"
+description: "部落冲突（COC）终极炸弹升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅终极炸弹的数据。"
+flavorText: "村民们不想把这么危险的武器放在大本营里，所以把它搬了出来！终极炸弹会将敌人击退，并造成巨大伤害。这个陷阱的威力足够大，所以没必要藏起来！"
 module: upgrade-home
 imgFolder: home_buildings/0387
 wiki: https://clashofclans.fandom.com/wiki/Giga_Bomb
@@ -11,7 +12,7 @@ canonical: /upgrade/giga-bomb
 
 - 游戏中还存在另一种大炸弹，详见：[巨型炸弹](/upgrade/giant-bomb)。
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Giga_Bomb4.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Giga_Bomb4.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

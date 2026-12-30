@@ -2,7 +2,8 @@
 title: "巨型地狱之塔升级数据 - 部落冲突"
 navTitle: "巨型地狱之塔"
 shownTitle: "巨型地狱之塔"
-description: "巨型地狱之塔会让敌军觉得自己就是一团向篝火发动攻击的棉花糖。经过技术升级后，它现在变得更加强大，被摧毁时会释放毒雾，对附近敌军造成伤害并使其减速。"
+description: "部落冲突（COC）巨型地狱之塔升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅巨型地狱之塔的数据。"
+flavorText: "巨型地狱之塔会让敌军觉得自己就是一团向篝火发动攻击的棉花糖。经过技术升级后，它现在变得更加强大，被摧毁时会释放毒雾，对附近敌军造成伤害并使其减速。"
 module: upgrade-home
 imgFolder: home_buildings/030d
 wiki: https://clashofclans.fandom.com/wiki/Town_Hall/Giga_Inferno
@@ -22,7 +23,7 @@ canonical: /upgrade/giga-inferno
 <!-- ↓↓↓ 13本 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-0" class="cp-unit-items">
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Giga_Inferno13.png" imgAlt="13本巨型地狱之塔"
-    description="巨型地狱之塔会让敌军觉得自己就是一团向篝火发动攻击的棉花糖。被摧毁时，巨型地狱之塔会炸碎大本营同时引发一场冰冻，在一段时间内减速附近所有敌军。" />
+    :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

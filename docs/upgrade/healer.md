@@ -2,14 +2,15 @@
 title: "天使升级数据 - 部落冲突"
 navTitle: "天使"
 shownTitle: "天使"
-description: "伟大的天使生来就是为了守护您的部队。她能帮助各种地面部队恢复元气，但要记得小心保护天使免受防空火箭的袭击！"
+description: "部落冲突（COC）天使升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅天使的数据。"
+flavorText: "伟大的天使生来就是为了守护您的部队。她能帮助各种地面部队恢复元气，但要记得小心保护天使免受防空火箭的袭击！"
 module: upgrade-home
 imgFolder: home_tech/0007
 wiki: https://clashofclans.fandom.com/wiki/Healer
 canonical: /upgrade/healer
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Healer_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Healer_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

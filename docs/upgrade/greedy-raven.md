@@ -2,14 +2,15 @@
 title: "贪婪渡鸦升级数据 - 部落冲突"
 navTitle: "贪婪渡鸦"
 shownTitle: "贪婪渡鸦"
-description: "更可怕的稻草人，也挡不住贪婪渡鸦扑向闪亮的战利品！这只蒙面怪鸟快速挥动羽翼，专门攻击资源建筑和关键目标，对其造成额外伤害。"
+description: "部落冲突（COC）贪婪渡鸦升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅贪婪渡鸦的数据。"
+flavorText: "更可怕的稻草人，也挡不住贪婪渡鸦扑向闪亮的战利品！这只蒙面怪鸟快速挥动羽翼，专门攻击资源建筑和关键目标，对其造成额外伤害。"
 module: upgrade-home
 imgFolder: home_heroes/028b
 wiki: https://clashofclans.fandom.com/wiki/Greedy_Raven
 canonical: /upgrade/greedy-raven
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Greedy_Raven_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Greedy_Raven_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

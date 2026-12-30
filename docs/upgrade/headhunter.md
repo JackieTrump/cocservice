@@ -2,14 +2,15 @@
 title: "英雄猎手（头号杀手）升级数据 - 部落冲突"
 navTitle: "英雄猎手"
 shownTitle: "英雄猎手（头号杀手）"
-description: "英雄猎手在战场上只有一个任务：消灭敌方英雄。此外，她还在村庄药剂师那儿兼职。身体轻盈的她能轻松跳过城墙，而且她的兵器可以减缓目标的移动速度和攻击速度。"
+description: "部落冲突（COC）英雄猎手升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅英雄猎手的数据。"
+flavorText: "英雄猎手在战场上只有一个任务：消灭敌方英雄。此外，她还在村庄药剂师那儿兼职。身体轻盈的她能轻松跳过城墙，而且她的兵器可以减缓目标的移动速度和攻击速度。"
 module: upgrade-home
 imgFolder: home_tech/0088
 wiki: https://clashofclans.fandom.com/wiki/Headhunter
 canonical: /upgrade/headhunter
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Headhunter_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Headhunter_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

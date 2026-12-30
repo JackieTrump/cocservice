@@ -2,7 +2,8 @@
 title: "夜世界守卫岗哨升级数据 - 部落冲突"
 navTitle: "守卫岗哨"
 shownTitle: "守卫岗哨"
-description: "部队驻扎于此，协助守卫村庄！这些士气高昂的部队肯定能延缓敌军进攻。"
+description: "部落冲突（COC）守卫岗哨升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅守卫岗哨的数据。"
+flavorText: "部队驻扎于此，协助守卫村庄！这些士气高昂的部队肯定能延缓敌军进攻。"
 module: upgrade-bh
 imgFolder: bh_buildings/1106
 wiki: https://clashofclans.fandom.com/wiki/Guard_Post
@@ -11,7 +12,7 @@ canonical: /upgrade/guard-post-bh
 
 - *如需查看都城的那几个岗哨，请自行前往相关页面。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Guard_Post10.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Guard_Post10.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

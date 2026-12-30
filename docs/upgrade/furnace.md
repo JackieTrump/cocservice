@@ -2,7 +2,8 @@
 title: "烈焰熔炉升级数据 - 部落冲突"
 navTitle: "烈焰熔炉"
 shownTitle: "烈焰熔炉"
-description: "烈焰熔炉无法移动，但会随时间召唤小火怪攻击建筑。这些好奇的小家伙所到之处都会留下火焰！"
+description: "部落冲突（COC）烈焰熔炉升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅烈焰熔炉的数据。"
+flavorText: "烈焰熔炉无法移动，但会随时间召唤小火怪攻击建筑。这些好奇的小家伙所到之处都会留下火焰！"
 module: upgrade-home
 imgFolder: home_tech/008b
 wiki: https://clashofclans.fandom.com/wiki/Furnace
@@ -17,7 +18,7 @@ canonical: /upgrade/furnace
 <!-- ↓↓↓ 烈焰熔炉 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-0" class="cp-unit-items">
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Furnace_info.png" imgAlt="烈焰熔炉"
-    description="烈焰熔炉无法移动，但会随时间召唤小火怪攻击建筑。这些好奇的小家伙所到之处都会留下火焰！" />
+    :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

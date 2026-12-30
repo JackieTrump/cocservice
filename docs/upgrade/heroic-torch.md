@@ -2,14 +2,15 @@
 title: "英雄火炬装备升级数据 - 部落冲突"
 navTitle: "英雄火炬"
 shownTitle: "英雄火炬"
-description: "英雄火炬是大守护者的第三件史诗装备，它在2025年8月的水花大赛活动中首次开放购买。2. 技能持续期间，英雄火炬能为光环内的单位提供弹跳法术的效果，同时提升单位的移动速度，减少他们受到的伤害。"
+description: "部落冲突（COC）英雄火炬升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅英雄火炬的数据。"
+flavorText: "英雄火炬是大守护者的第三件史诗装备，它在2025年8月的水花大赛活动中首次开放购买。2. 技能持续期间，英雄火炬能为光环内的单位提供弹跳法术的效果，同时提升单位的移动速度，减少他们受到的伤害。"
 module: upgrade-home
 imgFolder: home_heroes/0786
 wiki: https://clashofclans.fandom.com/wiki/Heroic_Torch
 canonical: /upgrade/heroic-torch
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Heroic_Torch.png" :imgAlt="$frontmatter.navTitle" description="激发附近部队的斗志，让他们能够穿过城墙、加速移动，并降低所受伤害" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Heroic_Torch.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>说明</SmallTitle>
 

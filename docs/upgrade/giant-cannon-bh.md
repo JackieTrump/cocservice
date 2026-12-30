@@ -2,7 +2,8 @@
 title: "夜世界巨型加农炮升级数据 - 部落冲突"
 navTitle: "巨型加农炮"
 shownTitle: "巨型加农炮"
-description: "什么都无法阻挡巨型加农炮的攻击。它发射的巨型加农炮弹可以射穿任何东西，并一直向前飞行，一直向前……"
+description: "部落冲突（COC）巨型加农炮升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅巨型加农炮的数据。"
+flavorText: "什么都无法阻挡巨型加农炮的攻击。它发射的巨型加农炮弹可以射穿任何东西，并一直向前飞行，一直向前……"
 module: upgrade-bh
 imgFolder: bh_buildings/110a
 wiki: https://clashofclans.fandom.com/wiki/Giant_Cannon
@@ -13,7 +14,7 @@ canonical: /upgrade/giant-cannon-bh
 - *如想查看都城的巨型加农炮，请访问：[都城巨型加农炮](/upgrade/giant-cannon-capital)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Giant_Cannon10.png" :imgAlt="$frontmatter.navTitle"
-    description="什么都无法阻挡巨型加农炮的攻击。<br>它发射的巨型加农炮弹可以射穿任何东西，并一直向前飞行，一直向前……"
+    :description="$frontmatter.flavorText || $frontmatter.description"
     :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>

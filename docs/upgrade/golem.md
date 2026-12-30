@@ -2,7 +2,8 @@
 title: "戈仑石人（石头人）升级数据 - 部落冲突"
 navTitle: "戈仑石人"
 shownTitle: "戈仑石人（石头人）"
-description: "戈仑石人乐于吸收伤害。被摧毁时，他们会爆炸并分裂成小戈仑石人。每个小戈仑石人拥有原戈仑石人1/5的攻击力和生命值。"
+description: "部落冲突（COC）戈仑石人升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅戈仑石人的数据。"
+flavorText: "戈仑石人乐于吸收伤害。被摧毁时，他们会爆炸并分裂成小戈仑石人。每个小戈仑石人拥有原戈仑石人1/5的攻击力和生命值。"
 module: upgrade-home
 imgFolder: home_tech/0083
 wiki: https://clashofclans.fandom.com/wiki/Golem
@@ -21,7 +22,7 @@ canonical: /upgrade/golem
 <!-- ↓↓↓ 戈仑石人 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-0" class="cp-unit-items">
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Golem_info.png" imgAlt="戈仑石人"
-    description="戈仑石人乐于吸收伤害。被摧毁时，他们会爆炸并分裂成小戈仑石人。每个小戈仑石人拥有原戈仑石人1/5的攻击力和生命值。" />
+    :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

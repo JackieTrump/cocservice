@@ -2,14 +2,15 @@
 title: "冰封箭矢（寒冰箭）装备升级数据 - 部落冲突"
 navTitle: "冰封箭矢"
 shownTitle: "冰封箭矢（寒冰箭）"
-description: "冰封箭矢是弓箭女皇的第一件史诗装备，它在2024年2月的龙年佳节活动中首次开放购买。带上冰封箭矢装备后，被女王打中的目标在一段时间内移动速度和攻击速度会变慢。另外，冰封箭矢还能增加女王的每秒伤害。"
+description: "部落冲突（COC）冰封箭矢升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅冰封箭矢的数据。"
+flavorText: "冰封箭矢是弓箭女皇的第一件史诗装备，它在2024年2月的龙年佳节活动中首次开放购买。带上冰封箭矢装备后，被女王打中的目标在一段时间内移动速度和攻击速度会变慢。另外，冰封箭矢还能增加女王的每秒伤害。"
 module: upgrade-home
 imgFolder: home_heroes/0744
 wiki: https://clashofclans.fandom.com/wiki/Frozen_Arrow
 canonical: /upgrade/frozen-arrow
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Frozen_Arrow_info.png" :imgAlt="$frontmatter.navTitle" description="冰封箭矢会减缓被命中目标的速度。" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Frozen_Arrow_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>说明</SmallTitle>
 

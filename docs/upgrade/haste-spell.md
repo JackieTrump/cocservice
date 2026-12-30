@@ -2,7 +2,8 @@
 title: "急速法术（加速法术）升级数据 - 部落冲突"
 navTitle: "急速法术"
 shownTitle: "急速法术（加速法术）"
-description: "即使最笨重的兵种也能加点速了！急速法术虽不像狂暴法术能提升伤害，但却可以更好地提升移动速度。它占用空间小，您可以将更多急速法术带到战场之中！"
+description: "部落冲突（COC）急速法术升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅急速法术的数据。"
+flavorText: "即使最笨重的兵种也能加点速了！急速法术虽不像狂暴法术能提升伤害，但却可以更好地提升移动速度。它占用空间小，您可以将更多急速法术带到战场之中！"
 module: upgrade-home
 imgFolder: home_tech/0182
 wiki: https://clashofclans.fandom.com/wiki/Haste_Spell
@@ -10,7 +11,7 @@ canonical: /upgrade/haste-spell
 ---
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Haste_Spell.png" :imgAlt="$frontmatter.navTitle" 
-    description="即使最笨重的兵种也能加点速了！<br>急速法术虽不像狂暴法术能提升伤害，但却可以更好地提升移动速度。它占用空间小，您可以将更多急速法术带到战场之中！"
+    :description="$frontmatter.flavorText || $frontmatter.description"
     :isSmallImg="true" />
 
 <SmallTitle>属性</SmallTitle>

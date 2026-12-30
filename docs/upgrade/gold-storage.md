@@ -2,7 +2,8 @@
 title: "储金罐升级数据 - 部落冲突"
 navTitle: "储金罐"
 shownTitle: "储金罐"
-description: "您珍贵的金币都存在这里！不要让狡猾的哥布林有机可乘！升级储金罐，提高它们的容量和抗打击能力。"
+description: "部落冲突（COC）储金罐升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅储金罐的数据。"
+flavorText: "您珍贵的金币都存在这里！不要让狡猾的哥布林有机可乘！升级储金罐，提高它们的容量和抗打击能力。"
 module: upgrade-home
 imgFolder: home_buildings/0404
 wiki: https://clashofclans.fandom.com/wiki/Gold_Storage
@@ -11,7 +12,7 @@ canonical: /upgrade/gold-storage
 
 - *如想查看夜世界的储金罐，请访问：[夜世界储金罐](/upgrade/gold-storage-bh)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Gold_Storage19.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Gold_Storage19.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

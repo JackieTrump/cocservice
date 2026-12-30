@@ -2,14 +2,15 @@
 title: "帮手小屋升级数据 - 部落冲突"
 navTitle: "帮手小屋"
 shownTitle: "帮手小屋"
-description: "在这个舒适的小屋里，帮手们躺在暖和的高低床上休息！前往帮手小屋，给帮手们指派村庄里的工作。"
+description: "部落冲突（COC）帮手小屋升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅帮手小屋的数据。"
+flavorText: "在这个舒适的小屋里，帮手们躺在暖和的高低床上休息！前往帮手小屋，给帮手们指派村庄里的工作。"
 module: upgrade-home
 imgFolder: home_buildings/0502
 wiki: https://clashofclans.fandom.com/wiki/Helper_Hut
 canonical: /upgrade/helper-hut
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Helper_Hut_hd.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Helper_Hut_hd.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>建筑数量对照表</SmallTitle>
 

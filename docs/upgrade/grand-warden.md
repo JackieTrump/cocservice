@@ -2,7 +2,8 @@
 title: "大守护者（咏王）升级数据 - 部落冲突"
 navTitle: "大守护者"
 shownTitle: "大守护者（咏王）"
-description: "大守护者是一位强大的魔法大师，他会用手中的法杖支援进攻部队。他可以跳过城墙或和空中部队一样飞翔，因此可以为任何进攻部队提供帮助。防守时，他将变成一座强大的防御塔。"
+description: "部落冲突（COC）大守护者升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅大守护者的数据。"
+flavorText: "大守护者是一位强大的魔法大师，他会用手中的法杖支援进攻部队。他可以跳过城墙或和空中部队一样飞翔，因此可以为任何进攻部队提供帮助。防守时，他将变成一座强大的防御塔。"
 module: upgrade-home
 imgFolder: home_heroes/0202
 wiki: https://clashofclans.fandom.com/wiki/Grand_Warden
@@ -11,7 +12,7 @@ canonical: /upgrade/grand-warden
 
 - *如想查看守护者学徒，请访问：[守护者学徒](/upgrade/apprentice-warden)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Grand_Warden_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Grand_Warden_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>重要说明</SmallTitle>
 

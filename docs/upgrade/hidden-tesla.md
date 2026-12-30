@@ -2,7 +2,8 @@
 title: "特斯拉电磁塔（电塔）升级数据 - 部落冲突"
 navTitle: "特斯拉电磁塔"
 shownTitle: "特斯拉电磁塔（电塔）"
-description: "隐藏在地下的特斯拉电磁塔就像一个危险陷阱！法师在这个防御建筑中注入了雷电的力量，当敌军地面或空中部队靠近时，特斯拉电磁塔会弹出并运用雷电之力攻击这些倒霉蛋。"
+description: "部落冲突（COC）特斯拉电磁塔升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅特斯拉电磁塔的数据。"
+flavorText: "隐藏在地下的特斯拉电磁塔就像一个危险陷阱！法师在这个防御建筑中注入了雷电的力量，当敌军地面或空中部队靠近时，特斯拉电磁塔会弹出并运用雷电之力攻击这些倒霉蛋。"
 module: upgrade-home
 imgFolder: home_buildings/0307
 wiki: https://clashofclans.fandom.com/wiki/Hidden_Tesla
@@ -12,7 +13,7 @@ canonical: /upgrade/hidden-tesla
 - *如想查看12本的自带武器，请访问 [巨型特斯拉电磁塔](/upgrade/giga-tesla)。*
 - *如想查看夜世界的特斯拉电磁塔，请访问：[夜世界特斯拉电磁塔](/upgrade/hidden-tesla-bh)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Hidden_Tesla17.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Hidden_Tesla17.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

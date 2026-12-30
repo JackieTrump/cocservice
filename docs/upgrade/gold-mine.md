@@ -2,7 +2,8 @@
 title: "金矿升级数据 - 部落冲突"
 navTitle: "金矿"
 shownTitle: "金矿"
-description: "金矿生产金币。升级金矿提高金币产量和容量。"
+description: "部落冲突（COC）金矿升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅金矿的数据。"
+flavorText: "金矿生产金币。升级金矿提高金币产量和容量。"
 module: upgrade-home
 imgFolder: home_buildings/0401
 wiki: https://clashofclans.fandom.com/wiki/Gold_Mine
@@ -11,7 +12,7 @@ canonical: /upgrade/gold-mine
 
 - *如想查看夜世界的金矿，请访问：[夜世界金矿](/upgrade/gold-mine-bh)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="gold-mine-18.webp" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="gold-mine-18.webp" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 
