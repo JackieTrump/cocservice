@@ -113,6 +113,7 @@ if (activeTabCookieValue === "home-techniques") {
         <ListItem name="烈焰之心" imgSrc="07e0/Fire_Heart_thumb.png" link="fire-heart" />
         <ListItem name="助燃器" imgSrc="07e1/Flame_Blower_thumb.png" link="flame-blower" />
         <ListItem name="爆震器" imgSrc="07e2/Stun_Blaster_thumb.png" link="stun-blaster" />
+        <ListItem name="反击卡组" imgSrc="07e5/revenge-deck.webp" link="revenge-deck" />
         <ListItem name="雷电獠牙" imgSrc="07e4/Electro_Fangs_thumb.png" link="electro-fangs" />
         <ListItem name="火箭背包" imgSrc="07e3/Rocket_Backpack_thumb.png" link="rocket-backpack" />
     </ListItems>
