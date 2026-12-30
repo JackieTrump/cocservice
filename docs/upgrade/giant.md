@@ -147,7 +147,7 @@ const tableExtraInfo = [
         <TimelineRow>3~7级巨人的生命值提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
-        <TimelineRow>1~4级巨人的训练费用：250/750/1250/1750圣水→ 150/300/750/1500圣水。</TimelineRow>
+        <TimelineRow>调整1~4级巨人的训练费用。</TimelineRow>
         <TimelineRow>2~9级的巨人的升级费用降低。</TimelineRow>
         <TimelineRow>2~8级巨人的升级时间减少。</TimelineRow>
     </TimelineItem>

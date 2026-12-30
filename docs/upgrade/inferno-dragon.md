@@ -71,7 +71,7 @@ canonical: /upgrade/inferno-dragon
     <TimelineRow>19本版本新增13级地狱飞龙。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/05/26">
-    <TimelineRow>调整12级的伤害： 阶段1： 91 → 90</TimelineRow>
+    <TimelineRow>调整12级阶段1的伤害。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/02/23">
         <TimelineRow>在18本新增12级飞龙宝宝，超级部队的等级也相应更新。</TimelineRow>

@@ -145,8 +145,7 @@ const tableExtraInfo = [
         <TimelineRow>2~9级弓箭手的升级时间减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
-        <TimelineRow>14本新增10级弓箭手。</TimelineRow>
-        <TimelineRow>1~2级弓箭手的训练费用：50/80圣水→ 30/60圣水</TimelineRow>
+        <TimelineRow>调整1~2级弓箭手的训练费用。</TimelineRow>
         <TimelineRow>2~9级的弓箭手的升级费用降低。</TimelineRow>
         <TimelineRow>4~8级弓箭手的升级时间减少。</TimelineRow>
     </TimelineItem>

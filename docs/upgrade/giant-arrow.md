@@ -78,7 +78,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2026/05/26">
-        <TimelineRow>巨型箭矢对防空火箭新增2倍伤害倍率。投射物伤害：9至11级1,200→1,100，12至14级1,500→1,200，15至17级1,750→1,350，18级2,000→1,500。</TimelineRow>
+        <TimelineRow>巨型箭矢对防空火箭新增2倍伤害倍率；调整各等级投射物伤害。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18级巨型箭矢的伤害提升。</TimelineRow>

@@ -99,7 +99,7 @@ const tableExtraInfo = [
         <TimelineRow>装备触发顺序改为由装备本身决定，不再取决于装备栏位置；同时携带助燃器与火箭背包时，先触发助燃器，再触发火箭背包。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/05/26">
-        <TimelineRow>调整21至27级的技能伤害： 21-23级： 1,925 → 1,875 27级： 2,200 → 2,150</TimelineRow>
+        <TimelineRow>调整21至27级的技能伤害。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/04/27">
         <TimelineRow>修复火箭背包的多项技能问题。</TimelineRow>

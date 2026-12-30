@@ -85,7 +85,7 @@ const tableExtraInfo1 = [];
         <TimelineRow>图腾投手在裂隙之乱活动中开放，活动截至10月25日。 </TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/09/22">
-        <TimelineRow>调整1–18级伤害、2–18级生命值、1级生命值，以及1–4级小图腾眩晕时间；调整后的当前数值见升级表。</TimelineRow>
+        <TimelineRow>调整1–18级伤害、2–18级生命值、1级生命值，以及1–4级小图腾眩晕时间。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/08/31">
         <TimelineRow>图腾投手已加入游戏文件，共18级。</TimelineRow>

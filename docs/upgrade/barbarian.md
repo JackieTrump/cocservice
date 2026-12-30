@@ -142,8 +142,7 @@ const tableExtraInfo = [
         <TimelineRow>4~7级野蛮人的生命值提升。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2021/04/12">
-        <TimelineRow>14本新增10级野蛮人。</TimelineRow>
-        <TimelineRow>1~2级野蛮人的训练费用：25/40圣水 → 15/30圣水</TimelineRow>
+        <TimelineRow>调整1~2级野蛮人的训练费用。</TimelineRow>
         <TimelineRow>2~9级野蛮人的升级费用降低。</TimelineRow>
         <TimelineRow>3~8级野蛮人的升级时间减少。</TimelineRow>
     </TimelineItem>

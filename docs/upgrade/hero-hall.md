@@ -213,8 +213,7 @@ const tableExtraInfo = [
         <TimelineRow>19本版本新增13级英雄殿堂。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/05/26">
-        <TimelineRow>英雄殿堂解锁门槛从7本提前到4本，建造费用从800,000圣水降至30,000圣水，建造时间从1天缩短为1小时。</TimelineRow>
-        <TimelineRow>生命值：1级2,000→800，2级2,400→1,600，3级2,800→2,400。</TimelineRow>
+        <TimelineRow>调整1至3级生命值。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18本推出，并在18本新增12级英雄殿堂。</TimelineRow>

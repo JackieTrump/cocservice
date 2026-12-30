@@ -167,7 +167,7 @@ const tableExtraInfo = [
     <TimelineRow>19本版本新增7级德鲁伊。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/07/14">
-    <TimelineRow>调整5至6级的每秒治疗量： 5级： 100 → 105 6级： 105 → 115</TimelineRow>
+    <TimelineRow>调整5至6级的每秒治疗量。</TimelineRow>
 </TimelineItem>
     <TimelineItem date="2026/04/27">
     <TimelineRow>新增6级德鲁伊。</TimelineRow>
@@ -201,8 +201,7 @@ const tableExtraInfo = [
         <TimelineRow>2~4级德鲁伊的升级费用降低。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/10/02">
-        <TimelineRow>德鲁伊在人类形态下的每秒治疗量减少约42%。</TimelineRow>
-        <TimelineRow>德鲁伊在人类形态下最多可存活的时间减少（30秒 → 25秒）。</TimelineRow>
+        <TimelineRow>德鲁伊在人类形态下最多可存活的时间减少。</TimelineRow>
         <TimelineRow>德鲁伊在巨熊形态下的伤害降低50%。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2024/09/09">

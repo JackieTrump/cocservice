@@ -118,10 +118,10 @@ const tableExtraInfo = [
         <TimelineRow>投石炮新增2个蓄能等级。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/04/27">
-        <TimelineRow>新增7级投石炮，移除6级蓄能；1级升级时间6天→5天，6级10天12小时→9天，同时调整单位描述。</TimelineRow>
+        <TimelineRow>新增7级投石炮并移除6级蓄能；调整1级和6级的升级时间，同时调整单位描述。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/02/23">
-        <TimelineRow>调整全部蓄能等级的时间： 蓄能1级： 5天 → 2天12小时 蓄能2级： 7天 → 4天 调整全部蓄能等级的费用： 蓄能1级： 11,000,000 → 6,000,000金币 蓄能2级： 7,000,000 → 3,500,000金币</TimelineRow>
+        <TimelineRow>调整全部蓄能等级的时间和费用。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>6级投石炮的升级时间和升级费用减少。</TimelineRow>
@@ -172,9 +172,7 @@ const tableExtraInfo = [
         <TimelineRow>14本推出，并在14本新增3级投石炮。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/12/07">
-        <TimelineRow>投石炮的攻击速度从3.036秒/次减慢至3.228秒/次。</TimelineRow>
-        <TimelineRow>投石炮的每秒伤害值降低10。</TimelineRow>
-        <TimelineRow>提升投石炮的生命值。（1级：3000 → 3600，2级：3500 → 4200）</TimelineRow>
+        <TimelineRow>提升投石炮的生命值。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2020/06/22">
         <TimelineRow>投石炮的攻击速度从3秒/次减慢到3.036秒/次。</TimelineRow>
