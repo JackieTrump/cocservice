@@ -2,14 +2,15 @@
 title: "火箭背包装备升级数据 - 部落冲突"
 navTitle: "火箭背包"
 shownTitle: "火箭背包"
-description: "火箭背包是飞龙公爵的第一件史诗装备。使用后，飞龙公爵会沿直线飞向基地中心并穿越整座基地，对路径上的目标造成伤害。除此之外，火箭背包还会提升飞龙公爵的每秒伤害、生命值和开启技能后的生命值恢复。"
+description: "部落冲突（COC）火箭背包升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅火箭背包的数据。"
+flavorText: "火箭背包是飞龙公爵的第一件史诗装备。使用后，飞龙公爵会沿直线飞向基地中心并穿越整座基地，对路径上的目标造成伤害。除此之外，火箭背包还会提升飞龙公爵的每秒伤害、生命值和开启技能后的生命值恢复。"
 module: upgrade-home
 imgFolder: home_heroes/07e3
 wiki: https://clashofclans.fandom.com/wiki/Rocket_Backpack
 canonical: /upgrade/rocket-backpack
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Rocket_Backpack_info.png" :imgAlt="$frontmatter.navTitle" description="让飞龙公爵沿直线穿越整个基地，同时对路径上的目标造成伤害。" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Rocket_Backpack_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>说明</SmallTitle>
 

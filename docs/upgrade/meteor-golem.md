@@ -2,7 +2,8 @@
 title: "陨石戈仑升级数据 - 部落冲突"
 navTitle: "陨石戈仑"
 shownTitle: "陨石戈仑"
-description: "来自宇宙的它们，将加入您的军队！这对热衷投掷的组合，会将自己扔向任何目标，造成近战伤害。当它们分开时，小陨石戈仑会攻击附近目标，或者寻找同伴重新合体变成陨石戈仑！"
+description: "部落冲突（COC）陨石戈仑升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅陨石戈仑的数据。"
+flavorText: "来自宇宙的它们，将加入您的军队！这对热衷投掷的组合，会将自己扔向任何目标，造成近战伤害。当它们分开时，小陨石戈仑会攻击附近目标，或者寻找同伴重新合体变成陨石戈仑！"
 module: upgrade-home
 imgFolder: home_tech/0012
 wiki: https://clashofclans.fandom.com/wiki/Meteor_Golem
@@ -20,7 +21,7 @@ canonical: /upgrade/meteor-golem
 <!-- ↓↓↓ 陨石戈仑 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-0" class="cp-unit-items">
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Meteor_Golem_info.png" imgAlt="陨石戈仑"
-    description="来自宇宙的它们，将加入您的军队！这对热衷投掷的组合，会将自己扔向任何目标，造成近战伤害。当它们分开时，小陨石戈仑会攻击附近目标，或者寻找同伴重新合体变成陨石戈仑！" />
+    :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

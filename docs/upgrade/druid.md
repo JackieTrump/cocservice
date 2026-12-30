@@ -2,7 +2,8 @@
 title: "德鲁伊升级数据 - 部落冲突"
 navTitle: "德鲁伊"
 shownTitle: "德鲁伊"
-description: "德鲁伊的情绪复杂多变，上一秒他还在冷静地治疗友军，下一秒就变成了一只愤怒无比的巨熊。"
+description: "部落冲突（COC）德鲁伊升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅德鲁伊的数据。"
+flavorText: "德鲁伊的情绪复杂多变，上一秒他还在冷静地治疗友军，下一秒就变成了一只愤怒无比的巨熊。"
 module: upgrade-home
 imgFolder: home_tech/008a
 wiki: https://clashofclans.fandom.com/wiki/Druid
@@ -17,7 +18,7 @@ canonical: /upgrade/druid
 <!-- ↓↓↓ 人类形态 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-0" class="cp-unit-items">
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Druid_info.png" imgAlt="德鲁伊（人类形态）"
-    description="德鲁伊的情绪复杂多变，上一秒他还在冷静地治疗友军，下一秒就变成了一只愤怒无比的巨熊。" />
+    :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

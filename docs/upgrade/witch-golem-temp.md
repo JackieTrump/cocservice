@@ -2,7 +2,8 @@
 title: "女巫戈仑升级数据 - 部落冲突"
 navTitle: "女巫戈仑"
 shownTitle: "女巫戈仑"
-description: "戈仑坚如磐石加上女巫神奇的暗黑魔法，这个可怕的合体兵种能轻松摧毁敌方防御！"
+description: "部落冲突（COC）女巫戈仑升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅女巫戈仑的数据。"
+flavorText: "戈仑坚如磐石加上女巫神奇的暗黑魔法，这个可怕的合体兵种能轻松摧毁敌方防御！"
 module: upgrade-temp
 imgFolder: temp_troops/0e0c
 wiki: https://clashofclans.fandom.com/wiki/Witch_Golem
@@ -18,7 +19,7 @@ canonical: /upgrade/witch-golem-temp
 <!-- ↓↓↓ 女巫戈仑 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-0" class="cp-unit-items">
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Witch_Golem_info.png" imgAlt="女巫戈仑"
-    description="戈仑坚如磐石加上女巫神奇的暗黑魔法，这个可怕的合体兵种能轻松摧毁敌方防御！" />
+    :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

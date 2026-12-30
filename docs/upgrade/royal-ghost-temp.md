@@ -2,14 +2,15 @@
 title: "皇家幽灵升级数据 - 部落冲突"
 navTitle: "皇家幽灵"
 shownTitle: "皇家幽灵"
-description: "透明的皇家幽灵很难被人注意到，他为此很苦恼，因此决心大肆破坏来找回应有的存在感。皇家幽灵实在太透明了，有时候连城墙都不会阻拦他！"
+description: "部落冲突（COC）皇家幽灵升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅皇家幽灵的数据。"
+flavorText: "透明的皇家幽灵很难被人注意到，他为此很苦恼，因此决心大肆破坏来找回应有的存在感。皇家幽灵实在太透明了，有时候连城墙都不会阻拦他！"
 module: upgrade-temp
 imgFolder: temp_troops/0e07
 wiki: https://clashofclans.fandom.com/wiki/Royal_Ghost
 canonical: /upgrade/royal-ghost-temp
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Royal_Ghost_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Royal_Ghost_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

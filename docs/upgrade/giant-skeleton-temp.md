@@ -2,14 +2,15 @@
 title: "骷髅巨人升级数据 - 部落冲突"
 navTitle: "骷髅巨人"
 shownTitle: "骷髅巨人"
-description: "骷髅巨人从小就骨骼粗大，他能炸毁的可不只是城墙。被消灭后，他的超大炸弹能对周围的一切造成伤害。"
+description: "部落冲突（COC）骷髅巨人升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅骷髅巨人的数据。"
+flavorText: "骷髅巨人从小就骨骼粗大，他能炸毁的可不只是城墙。被消灭后，他的超大炸弹能对周围的一切造成伤害。"
 module: upgrade-temp
 imgFolder: temp_troops/0e03
 wiki: https://clashofclans.fandom.com/wiki/Giant_Skeleton
 canonical: /upgrade/giant-skeleton-temp
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Giant_Skeleton_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Giant_Skeleton_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

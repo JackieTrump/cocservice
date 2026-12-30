@@ -2,7 +2,8 @@
 title: "巨人升级数据 - 部落冲突"
 navTitle: "巨人"
 shownTitle: "巨人"
-description: "这些大块头看上去沉默寡言，但倘若他们发现箭塔或加农炮，您将见识他们狂躁的一面！巨人行动缓慢，但是抗打击能力强，可用于吸引火力。"
+description: "部落冲突（COC）巨人升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅巨人的数据。"
+flavorText: "这些大块头看上去沉默寡言，但倘若他们发现箭塔或加农炮，您将见识他们狂躁的一面！巨人行动缓慢，但是抗打击能力强，可用于吸引火力。"
 module: upgrade-home
 imgFolder: home_tech/0002
 wiki: https://clashofclans.fandom.com/wiki/Giant
@@ -13,7 +14,7 @@ canonical: /upgrade/giant
 - *如想查看夜世界的巨人拳击手，请访问：[夜世界巨人拳击手](/upgrade/boxer-giant-bh)。*
 - *如想查看作为临时兵种以及英雄装备派生兵种的巨人终极强化版，请访问：[霸天巨人](/upgrade/giant-giant-temp)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Giant_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Giant_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

@@ -2,7 +2,8 @@
 title: "扫帚女巫升级数据 - 部落冲突"
 navTitle: "扫帚女巫"
 shownTitle: "扫帚女巫"
-description: "一名见习女巫，她会在战场上飞来飞去，召唤女巫精灵。她特别不喜欢那些站在塔上的傲慢法师。"
+description: "部落冲突（COC）扫帚女巫升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅扫帚女巫的数据。"
+flavorText: "一名见习女巫，她会在战场上飞来飞去，召唤女巫精灵。她特别不喜欢那些站在塔上的傲慢法师。"
 module: upgrade-temp
 imgFolder: temp_troops/0e13
 wiki: https://clashofclans.fandom.com/wiki/Broom_Witch
@@ -17,7 +18,7 @@ canonical: /upgrade/broom-witch-temp
 <!-- ↓↓↓ 扫帚女巫 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-0" class="cp-unit-items">
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Broom_Witch_info.png" :imgAlt="$frontmatter.navTitle"
-    description="一名见习女巫，她会在战场上飞来飞去，召唤女巫精灵。她特别不喜欢那些站在塔上的傲慢法师。" />
+    :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

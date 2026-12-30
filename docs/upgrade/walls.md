@@ -2,7 +2,8 @@
 title: "城墙升级数据 - 部落冲突"
 navTitle: "城墙"
 shownTitle: "城墙"
-description: "城墙是保护村庄、阻挡敌军的最好防线。提供部落冲突（COC）家乡村庄全等级城墙升级所需的金币与圣水费用、壁垒之戒数量、生命值及各大本营建造数量上限查询。"
+description: "城墙是保护村庄、阻挡敌军的最好防线。提供部落冲突（COC）家乡村庄各等级城墙升级所需的金币与圣水费用、壁垒之戒数量、生命值及各大本营建造数量上限查询。"
+flavorText: "城墙是保护村庄、阻挡敌军的最好防线。"
 module: upgrade-home
 imgFolder: home_buildings/0300
 wiki: https://clashofclans.fandom.com/wiki/Wall
@@ -12,7 +13,7 @@ canonical: /upgrade/walls
 - *如想查看夜世界的城墙，请访问：[夜世界城墙](/upgrade/walls-bh)。*
 - *如想查看都城的城墙，请访问：[都城城墙](/upgrade/walls-capital)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Wall19.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Wall19.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

@@ -2,14 +2,15 @@
 title: "边线球巨人（界外球巨人）升级数据 - 部落冲突"
 navTitle: "边线球巨人"
 shownTitle: "边线球巨人（界外球巨人）"
-description: "这名新秀运动员又高又壮，他会向最近的建筑投掷一个威力巨大的弹跳足球。随后他会回归巨人的招牌动作——重拳锤击！"
+description: "部落冲突（COC）边线球巨人升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅边线球巨人的数据。"
+flavorText: "这名新秀运动员又高又壮，他会向最近的建筑投掷一个威力巨大的弹跳足球。随后他会回归巨人的招牌动作——重拳锤击！"
 module: upgrade-temp
 imgFolder: temp_troops/0e11
 wiki: https://clashofclans.fandom.com/wiki/Giant_Thrower
 canonical: /upgrade/giant-thrower-temp
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Giant_Thrower_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Giant_Thrower_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

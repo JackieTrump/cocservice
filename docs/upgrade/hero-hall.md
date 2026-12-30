@@ -2,14 +2,15 @@
 title: "英雄殿堂升级数据 - 部落冲突"
 navTitle: "英雄殿堂"
 shownTitle: "英雄殿堂"
-description: "这座华丽的殿堂是为了颂扬村庄里最强大的勇士！前往英雄殿堂，查看所有与英雄相关的信息，并升级英雄。升级英雄殿堂可解锁更多英雄！"
+description: "部落冲突（COC）英雄殿堂升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅英雄殿堂的数据。"
+flavorText: "这座华丽的殿堂是为了颂扬村庄里最强大的勇士！前往英雄殿堂，查看所有与英雄相关的信息，并升级英雄。升级英雄殿堂可解锁更多英雄！"
 module: upgrade-home
 imgFolder: home_buildings/0489
 wiki: https://clashofclans.fandom.com/wiki/Hero_Hall
 canonical: /upgrade/hero-hall
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Hero_Hall11_hd.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Hero_Hall11_hd.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

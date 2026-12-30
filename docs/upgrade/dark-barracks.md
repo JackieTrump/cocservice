@@ -2,7 +2,8 @@
 title: "暗黑训练营升级数据 - 部落冲突"
 navTitle: "暗黑训练营"
 shownTitle: "暗黑训练营"
-description: "暗黑训练营将向源于暗黑重油的生物敞开大门。升级暗黑训练营解锁更多有独特战斗力的部队。"
+description: "部落冲突（COC）暗黑训练营升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅暗黑训练营的数据。"
+flavorText: "暗黑训练营将向源于暗黑重油的生物敞开大门。升级暗黑训练营解锁更多有独特战斗力的部队。"
 module: upgrade-home
 imgFolder: home_buildings/0482
 wiki: https://clashofclans.fandom.com/wiki/Dark_Barracks
@@ -13,7 +14,7 @@ canonical: /upgrade/dark-barracks
 - *如想查看夜世界的建筑大师训练营，请访问：[夜世界建筑大师训练营](/upgrade/builder-barracks-bh)。*
 - *都城的训练营比较多，这里就不放链接了，如有需求请自行前往相关页面查看。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="dark-barracks.webp" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="dark-barracks.webp" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

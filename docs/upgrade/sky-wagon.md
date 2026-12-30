@@ -2,14 +2,15 @@
 title: "空中战车升级数据 - 部落冲突"
 navTitle: "空中战车"
 shownTitle: "空中战车"
-description: "空中战车会在空中投放装有援军的木桶，木桶落地后会造成少量伤害并放出部队。它能飞行、会自己解体，而且法术对它无效。"
+description: "部落冲突（COC）空中战车升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅空中战车的数据。"
+flavorText: "空中战车会在空中投放装有援军的木桶，木桶落地后会造成少量伤害并放出部队。它能飞行、会自己解体，而且法术对它无效。"
 module: upgrade-home
 imgFolder: home_tech/0248
 wiki: https://clashofclans.fandom.com/wiki/Sky_Wagon
 canonical: /upgrade/sky-wagon
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Sky_Wagon_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Sky_Wagon_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

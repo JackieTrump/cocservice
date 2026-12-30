@@ -2,7 +2,8 @@
 title: "投石炮（投石机）升级数据 - 部落冲突"
 navTitle: "投石炮"
 shownTitle: "投石炮（投石机）"
-description: "投石炮朝射程内最近的目标发射又大又重的石块，但这些石块捆得并不牢固，它们撞击目标后会散开，对目标后方的部队造成溅射伤害。"
+description: "部落冲突（COC）投石炮升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅投石炮的数据。"
+flavorText: "投石炮朝射程内最近的目标发射又大又重的石块，但这些石块捆得并不牢固，它们撞击目标后会散开，对目标后方的部队造成溅射伤害。"
 module: upgrade-home
 imgFolder: home_buildings/030e
 wiki: https://clashofclans.fandom.com/wiki/Scattershot
@@ -11,7 +12,7 @@ canonical: /upgrade/scattershot
 
 - *玩家所说的投石车指的是攻城烈焰车，而不是投石炮，攻城烈焰车的数据请参考： [攻城烈焰车](/upgrade/flame-flinger)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Scattershot6_hd.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Scattershot6_hd.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

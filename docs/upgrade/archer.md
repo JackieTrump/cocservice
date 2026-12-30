@@ -2,7 +2,8 @@
 title: "弓箭手升级数据 - 部落冲突"
 navTitle: "弓箭手"
 shownTitle: "弓箭手"
-description: "这些神箭手在战场上总是能够百步穿杨，一箭封喉。她们觉得没有什么比一箭打爆对手更爽的了。"
+description: "部落冲突（COC）弓箭手升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅弓箭手的数据。"
+flavorText: "这些神箭手在战场上总是能够百步穿杨，一箭封喉。她们觉得没有什么比一箭打爆对手更爽的了。"
 module: upgrade-home
 imgFolder: home_tech/0001
 wiki: https://clashofclans.fandom.com/wiki/Archer
@@ -13,7 +14,7 @@ canonical: /upgrade/archer
 - *如想查看该兵种的强化版本，请访问：[超级弓箭手](/upgrade/super-archer)。*
 - *如想查看夜世界的隐秘弓箭手，请访问：[夜世界隐秘弓箭手](/upgrade/sneaky-archer-bh)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Archer_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Archer_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

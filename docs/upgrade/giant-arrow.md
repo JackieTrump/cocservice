@@ -2,14 +2,15 @@
 title: "巨型箭矢（穿云箭）装备升级数据 - 部落冲突"
 navTitle: "巨型箭矢"
 shownTitle: "巨型箭矢（穿云箭）"
-description: "巨型箭矢是弓箭女皇的一件普通装备。巨型箭矢装备可以让女王在使用技能时发射一支非常大的箭，这支箭可以穿透整个阵型。除了射出一支巨大的箭之外，巨型箭矢装备还可以给女王提供额外的每秒伤害和生命值。"
+description: "部落冲突（COC）巨型箭矢升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅巨型箭矢的数据。"
+flavorText: "巨型箭矢是弓箭女皇的一件普通装备。巨型箭矢装备可以让女王在使用技能时发射一支非常大的箭，这支箭可以穿透整个阵型。除了射出一支巨大的箭之外，巨型箭矢装备还可以给女王提供额外的每秒伤害和生命值。"
 module: upgrade-home
 imgFolder: home_heroes/0742
 wiki: https://clashofclans.fandom.com/wiki/Giant_Arrow
 canonical: /upgrade/giant-arrow
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Giant_Arrow_info.png" :imgAlt="$frontmatter.navTitle" description="发射一支穿透力极强的巨大箭矢，穿过整个村庄。" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Giant_Arrow_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>说明</SmallTitle>
 

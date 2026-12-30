@@ -2,7 +2,8 @@
 title: "霸天巨人升级数据 - 部落冲突"
 navTitle: "霸天巨人"
 shownTitle: "霸天巨人"
-description: "霸天巨人的力量堪比十个普通巨人，他能对防御建筑造成巨大的溅射伤害。糟糕！如果他的生命值降至一半，则会进入狂暴状态，速度和力量大幅提升。"
+description: "部落冲突（COC）霸天巨人升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅霸天巨人的数据。"
+flavorText: "霸天巨人的力量堪比十个普通巨人，他能对防御建筑造成巨大的溅射伤害。糟糕！如果他的生命值降至一半，则会进入狂暴状态，速度和力量大幅提升。"
 module: upgrade-temp
 imgFolder: temp_troops/0e17
 wiki: https://clashofclans.fandom.com/wiki/Giant_Giant
@@ -13,7 +14,7 @@ canonical: /upgrade/giant-giant-temp
 - *如想查看巨人的强化版本，请访问：[超级巨人](/upgrade/super-giant)。*
 - *如想查看夜世界的巨人拳击手，请访问：[夜世界巨人拳击手](/upgrade/boxer-giant-bh)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Giant_Giant_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Giant_Giant_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

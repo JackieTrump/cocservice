@@ -2,7 +2,8 @@
 title: "皮卡凯恩升级数据 - 部落冲突"
 navTitle: "皮卡凯恩"
 shownTitle: "皮卡凯恩"
-description: "这个强悍的兵种想做什么就做什么！皮卡凯恩怒火中烧，直奔大本营！他的猛击带有溅射伤害，可碾碎挡道的地面与空中单位。被击败后，他将在烈焰中重生，伤害获得提升且带有凶猛的烈焰气场。"
+description: "部落冲突（COC）皮卡凯恩升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅皮卡凯恩的数据。"
+flavorText: "这个强悍的兵种想做什么就做什么！皮卡凯恩怒火中烧，直奔大本营！他的猛击带有溅射伤害，可碾碎挡道的地面与空中单位。被击败后，他将在烈焰中重生，伤害获得提升且带有凶猛的烈焰气场。"
 module: upgrade-temp
 imgFolder: temp_troops/0e18
 wiki: https://clashofclans.fandom.com/wiki/K.A.N.E
@@ -18,7 +19,7 @@ canonical: /upgrade/kane-temp
 
 <!-- ↓↓↓ 初始形态 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-0" class="cp-unit-items">
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="K.A.N.E_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="K.A.N.E_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 
@@ -82,7 +83,7 @@ canonical: /upgrade/kane-temp
 
 <!-- ↓↓↓ 重生形态 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-1" class="cp-unit-items">
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="K.A.N.E_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="K.A.N.E_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

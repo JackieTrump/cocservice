@@ -2,7 +2,8 @@
 title: "野蛮人升级数据 - 部落冲突"
 navTitle: "野蛮人"
 shownTitle: "野蛮人"
-description: "这些无畏的勇士长着引人注目的胡子，凭借一身壮硕的肌肉在敌人的村庄肆虐。训练一队野蛮人，他们将为您出生入死！"
+description: "部落冲突（COC）野蛮人升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅野蛮人的数据。"
+flavorText: "这些无畏的勇士长着引人注目的胡子，凭借一身壮硕的肌肉在敌人的村庄肆虐。训练一队野蛮人，他们将为您出生入死！"
 module: upgrade-home
 imgFolder: home_tech/0000
 wiki: https://clashofclans.fandom.com/wiki/Barbarian
@@ -14,7 +15,7 @@ canonical: /upgrade/barbarian
 - *如想查看夜世界的狂暴野蛮人，请访问：[夜世界狂暴野蛮人](/upgrade/raged-barbarian-bh)。*
 - *如想查看都城的野蛮人（仅作为派生兵种），请访问：[都城野蛮人](/upgrade/barbarian-capital)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Barbarian_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Barbarian_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

@@ -2,14 +2,15 @@
 title: "任意球野蛮人（自由球野蛮人）升级数据 - 部落冲突"
 navTitle: "任意球野蛮人"
 shownTitle: "任意球野蛮人（自由球野蛮人）"
-description: "登场时，他会冷静、精准地大脚开球，摧毁最近的防御建筑。随后会像普通野蛮人一样开始横冲直撞。"
+description: "部落冲突（COC）任意球野蛮人升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅任意球野蛮人的数据。"
+flavorText: "登场时，他会冷静、精准地大脚开球，摧毁最近的防御建筑。随后会像普通野蛮人一样开始横冲直撞。"
 module: upgrade-temp
 imgFolder: temp_troops/0e10
 wiki: https://clashofclans.fandom.com/wiki/Barbarian_Kicker
 canonical: /upgrade/barbarian-kicker-temp
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Barbarian_Kicker_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Barbarian_Kicker_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

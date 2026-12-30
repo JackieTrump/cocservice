@@ -2,7 +2,8 @@
 title: "战吼狂人升级数据 - 部落冲突"
 navTitle: "战吼狂人"
 shownTitle: "战吼狂人"
-description: "战吼狂人的攻击范围超远，战斗一开始他会投出4名忠诚的部族成员，攻击一切目标！之后，他会投掷自己最擅长的巨矛。现在，大声喊出来——咦哈！"
+description: "部落冲突（COC）战吼狂人升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅战吼狂人的数据。"
+flavorText: "战吼狂人的攻击范围超远，战斗一开始他会投出4名忠诚的部族成员，攻击一切目标！之后，他会投掷自己最擅长的巨矛。现在，大声喊出来——咦哈！"
 module: upgrade-temp
 imgFolder: temp_troops/0e16
 wiki: https://clashofclans.fandom.com/wiki/YEETer
@@ -17,7 +18,7 @@ canonical: /upgrade/yeeter-temp
 <!-- ↓↓↓ 战吼狂人 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-0" class="cp-unit-items">
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="YEETer_info.png" imgAlt="战吼狂人"
-    description="战吼狂人的攻击范围超远，战斗一开始他会投出4名忠诚的部族成员，攻击一切目标！之后，他会投掷自己最擅长的巨矛。现在，大声喊出来——咦哈！" />
+    :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

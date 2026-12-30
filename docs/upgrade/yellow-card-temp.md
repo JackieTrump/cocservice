@@ -2,14 +2,15 @@
 title: "黄牌法术升级数据 - 部落冲突"
 navTitle: "黄牌法术"
 shownTitle: "黄牌法术"
-description: "阻挡您的进攻是缺乏竞技精神的无礼行为，理应受到惩罚，因此目标防御建筑或英雄将被临时禁赛。禁赛期间，这些防御建筑或英雄无法发动攻击，也无法被攻击。"
+description: "部落冲突（COC）黄牌法术升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅黄牌法术的数据。"
+flavorText: "阻挡您的进攻是缺乏竞技精神的无礼行为，理应受到惩罚，因此目标防御建筑或英雄将被临时禁赛。禁赛期间，这些防御建筑或英雄无法发动攻击，也无法被攻击。"
 module: upgrade-temp
 imgFolder: temp_others/0e83
 wiki: https://clashofclans.fandom.com/wiki/Yellow_Card
 canonical: /upgrade/yellow-card-temp
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Yellow_Card.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Yellow_Card.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>重要说明</SmallTitle>
 

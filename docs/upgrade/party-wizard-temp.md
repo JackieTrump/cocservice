@@ -2,14 +2,15 @@
 title: "派对法师升级数据 - 部落冲突"
 navTitle: "派对法师"
 shownTitle: "派对法师"
-description: "听见远处架子鼓的声音了吗？派对法师华丽登场！他脚踩节奏，手扔火球，绝对是庆功派对的灵魂人物。"
+description: "部落冲突（COC）派对法师升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅派对法师的数据。"
+flavorText: "听见远处架子鼓的声音了吗？派对法师华丽登场！他脚踩节奏，手扔火球，绝对是庆功派对的灵魂人物。"
 module: upgrade-temp
 imgFolder: temp_troops/0e06
 wiki: https://clashofclans.fandom.com/wiki/Party_Wizard
 canonical: /upgrade/party-wizard-temp
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Party_Wizard_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Party_Wizard_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

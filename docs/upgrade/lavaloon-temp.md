@@ -2,7 +2,8 @@
 title: "熔岩气球升级数据 - 部落冲突"
 navTitle: "熔岩气球"
 shownTitle: "熔岩气球"
-description: "兼具气球兵的强力炸弹和熔岩猎犬的坚硬外壳，熔岩气球能轻松摧毁基地，一炸一个坑！"
+description: "部落冲突（COC）熔岩气球升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅熔岩气球的数据。"
+flavorText: "兼具气球兵的强力炸弹和熔岩猎犬的坚硬外壳，熔岩气球能轻松摧毁基地，一炸一个坑！"
 module: upgrade-temp
 imgFolder: temp_troops/0e0b
 wiki: https://clashofclans.fandom.com/wiki/Lavaloon
@@ -19,7 +20,7 @@ canonical: /upgrade/lavaloon-temp
 <!-- ↓↓↓ 熔岩气球 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-0" class="cp-unit-items">
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Lavaloon_info.png" imgAlt="熔岩气球"
-    description="兼具气球兵的强力炸弹和熔岩猎犬的坚硬外壳，熔岩气球能轻松摧毁基地，一炸一个坑！" />
+    :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

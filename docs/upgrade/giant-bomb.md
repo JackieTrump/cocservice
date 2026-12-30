@@ -2,7 +2,8 @@
 title: "巨型炸弹（大炸弹、巨炸）升级数据 - 部落冲突"
 navTitle: "巨型炸弹"
 shownTitle: "巨型炸弹（大炸弹、巨炸）"
-description: "如果你想要的是一场大爆炸，那选巨型炸弹准没错。"
+description: "部落冲突（COC）巨型炸弹升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅巨型炸弹的数据。"
+flavorText: "如果你想要的是一场大爆炸，那选巨型炸弹准没错。"
 module: upgrade-home
 imgFolder: home_buildings/0383
 wiki: https://clashofclans.fandom.com/wiki/Giant_Bomb
@@ -11,7 +12,7 @@ canonical: /upgrade/giant-bomb
 
 - 游戏中还存在另一种大炸弹，详见：[终极炸弹](/upgrade/giga-bomb)。
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Giant_Bomb_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Giant_Bomb_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

@@ -2,14 +2,15 @@
 title: "机甲超人升级数据 - 部落冲突"
 navTitle: "机甲超人"
 shownTitle: "机甲超人"
-description: "机甲超人是骑士？是武士？还是机器人？都没错！机甲超人能轻易摧毁挡在她和防御建筑之间的城墙！"
+description: "部落冲突（COC）机甲超人升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅机甲超人的数据。"
+flavorText: "机甲超人是骑士？是武士？还是机器人？都没错！机甲超人能轻易摧毁挡在她和防御建筑之间的城墙！"
 module: upgrade-temp
 imgFolder: temp_troops/0e12
 wiki: https://clashofclans.fandom.com/wiki/M.E.C.H.A
 canonical: /upgrade/mecha-temp
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="M.E.C.H.A_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="M.E.C.H.A_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

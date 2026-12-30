@@ -2,7 +2,8 @@
 title: "地狱飞龙（煤气龙）升级数据 - 部落冲突"
 navTitle: "地狱飞龙"
 shownTitle: "地狱飞龙（煤气龙）"
-description: "地狱飞龙不会因为落单而狂暴，因为它学会了将怒火转化为一道烈焰射线，而且射线造成的伤害会随着时间递增！"
+description: "部落冲突（COC）地狱飞龙升级数据与属性表，涵盖各等级核心属性、升级数据与所需大本等级，助你快速查阅地狱飞龙的数据。"
+flavorText: "地狱飞龙不会因为落单而狂暴，因为它学会了将怒火转化为一道烈焰射线，而且射线造成的伤害会随着时间递增！"
 module: upgrade-home
 imgFolder: home_tech/0604
 wiki: https://clashofclans.fandom.com/wiki/Inferno_Dragon
@@ -12,7 +13,7 @@ canonical: /upgrade/inferno-dragon
 - *如想查看该兵种的普通版本，请访问：[飞龙宝宝](/upgrade/baby-dragon)。*
 - *如想查看都城的地狱飞龙，请访问：[都城地狱飞龙](/upgrade/inferno-dragon-capital)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Inferno_Dragon_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Inferno_Dragon_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 
