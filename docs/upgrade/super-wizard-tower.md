@@ -2,7 +2,8 @@
 title: "超级法师塔升级数据 - 部落冲突"
 navTitle: "超级法师塔"
 shownTitle: "超级法师塔"
-description: "超级法师的首次攻击最多可电击附近15个敌人，被闪电链命中的目标受到的伤害更低。"
+description: "部落冲突（COC）超级法师塔升级数据：涵盖各等级每秒伤害、直接伤害、连锁伤害、生命值与升级费用，适合查询超级法师塔闪电链防御数据。"
+flavorText: "超级法师的首次攻击最多可电击附近15个敌人，被闪电链命中的目标受到的伤害更低。"
 module: upgrade-home
 imgFolder: home_buildings/0318
 wiki: https://clashofclans.fandom.com/wiki/Super_Wizard_Tower
@@ -12,7 +13,7 @@ canonical: /upgrade/super-wizard-tower
 - *如想查看合并前的建筑，请移步：[法师塔](/upgrade/wizard-tower)。*
 - *如想查看都城的超级法师塔，请移步：[都城超级法师塔](/upgrade/super-wizard-tower-capital)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Wizard_Tower2_hd.png" :imgAlt="$frontmatter.shownTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Wizard_Tower2_hd.png" :imgAlt="$frontmatter.shownTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

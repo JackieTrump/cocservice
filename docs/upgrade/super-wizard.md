@@ -2,7 +2,8 @@
 title: "超级法师（超法）升级数据 - 部落冲突"
 navTitle: "超级法师"
 shownTitle: "超级法师（超法）"
-description: "超级法师全身充满了魔法能量！他可能是实验室里最聪明的人，但也有可能会把实验室炸上天。"
+description: "部落冲突（COC）超级法师升级数据：涵盖各等级每秒伤害、直接伤害、连锁伤害、生命值与所需大本等级，适合查询超级法师闪电链攻击属性。"
+flavorText: "超级法师全身充满了魔法能量！他可能是实验室里最聪明的人，但也有可能会把实验室炸上天。"
 module: upgrade-home
 imgFolder: home_tech/0609
 wiki: https://clashofclans.fandom.com/wiki/Super_Wizard
@@ -13,7 +14,7 @@ canonical: /upgrade/super-wizard
 - *如想查看夜世界的电火法师，请访问：[夜世界电火法师](/upgrade/electrofire-wizard-bh)。*
 - *如想查看都城的超级法师，请访问：[都城超级法师](/upgrade/super-wizard-capital)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Wizard_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Wizard_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

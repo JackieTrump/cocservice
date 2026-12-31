@@ -2,14 +2,15 @@
 title: "图腾法术升级数据 - 部落冲突"
 navTitle: "图腾法术"
 shownTitle: "图腾法术"
-description: "嘿，看那边！施放图腾法术吸引地面和空中防御的火力。附近的敌人会优先攻击图腾，从而减轻其他友方部队的压力。图腾由高密度的宇宙巨石锻造而成，落地时还会对区域内的目标造成伤害与击晕效果。"
+description: "部落冲突（COC）图腾法术升级数据：涵盖各等级图腾生命值、升级花费、升级时间与所需实验室及大本等级，适合查询图腾吸引火力和击晕效果。"
+flavorText: "嘿，看那边！施放图腾法术吸引地面和空中防御的火力。附近的敌人会优先攻击图腾，从而减轻其他友方部队的压力。图腾由高密度的宇宙巨石锻造而成，落地时还会对区域内的目标造成伤害与击晕效果。"
 module: upgrade-home
 imgFolder: home_tech/0109
 wiki: https://clashofclans.fandom.com/wiki/Totem_Spell
 canonical: /upgrade/totem-spell
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Totem_Spell_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Totem_Spell_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>重要说明</SmallTitle>
 

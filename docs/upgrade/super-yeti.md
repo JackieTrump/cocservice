@@ -2,7 +2,8 @@
 title: "超级大雪怪升级数据 - 部落冲突"
 navTitle: "超级大雪怪"
 shownTitle: "超级大雪怪"
-description: "这个神秘的蒙面大雪怪蓄势待发！每当他受到伤害，都会召唤出电力十足的小雪怪，电击最近的建筑，引发毁灭性的连锁反应！"
+description: "部落冲突（COC）超级大雪怪升级数据：涵盖各等级每秒伤害、分裂雷电小雪怪数量与生命值，以及小雪怪的攻击属性，适合查询超级大雪怪召唤与伤害数据。"
+flavorText: "这个神秘的蒙面大雪怪蓄势待发！每当他受到伤害，都会召唤出电力十足的小雪怪，电击最近的建筑，引发毁灭性的连锁反应！"
 module: upgrade-home
 imgFolder: home_tech/0610
 wiki: https://clashofclans.fandom.com/wiki/Super_Yeti
@@ -19,7 +20,7 @@ canonical: /upgrade/super-yeti
 <!-- ↓↓↓ 超级大雪怪 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-0" class="cp-unit-items">
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Yeti_info.png" imgAlt="超级大雪怪"
-    description="这个神秘的蒙面大雪怪蓄势待发！每当他受到伤害，都会召唤出电力十足的小雪怪，电击最近的建筑，引发毁灭性的连锁反应！" />
+    :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

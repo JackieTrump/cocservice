@@ -2,14 +2,15 @@
 title: "巨矛投手（粉胖）升级数据 - 部落冲突"
 navTitle: "巨矛投手"
 shownTitle: "巨矛投手（粉胖）"
-description: "这位力大无穷的投手目标明确，志在必得！他会从远处向敌人和防御建筑投掷威力十足的长矛。他哪来那么大力气？秘诀就在于他那浓密的胡须！"
+description: "部落冲突（COC）巨矛投手升级数据：涵盖各等级每秒伤害、每次伤害、生命值、升级花费与实验室及大本等级，适合查询巨矛投手的远程攻击属性和升级成本。"
+flavorText: "这位力大无穷的投手目标明确，志在必得！他会从远处向敌人和防御建筑投掷威力十足的长矛。他哪来那么大力气？秘诀就在于他那浓密的胡须！"
 module: upgrade-home
 imgFolder: home_tech/0011
 wiki: https://clashofclans.fandom.com/wiki/Thrower
 canonical: /upgrade/thrower
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Thrower_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Thrower_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

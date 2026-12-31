@@ -2,14 +2,15 @@
 title: "攻城战车升级数据 - 部落冲突"
 navTitle: "攻城战车"
 shownTitle: "攻城战车"
-description: "攻城战车的作用简单直接：攻破挡在路上的一切障碍将部落援军运送到村庄核心地带。它由坚固材料打造而成，可以承受不少伤害。法术对攻城战车无效。"
+description: "部落冲突（COC）攻城战车升级数据：涵盖各等级每秒伤害、生命值、升级花费与时间、实验室及大本等级，适合查询攻城战车破墙和运送援军数据。"
+flavorText: "攻城战车的作用简单直接：攻破挡在路上的一切障碍将部落援军运送到村庄核心地带。它由坚固材料打造而成，可以承受不少伤害。法术对攻城战车无效。"
 module: upgrade-home
 imgFolder: home_tech/0240
 wiki: https://clashofclans.fandom.com/wiki/Wall_Wrecker
 canonical: /upgrade/wall-wrecker
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Wall_Wrecker_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Wall_Wrecker_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

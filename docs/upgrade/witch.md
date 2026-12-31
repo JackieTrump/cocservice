@@ -2,7 +2,8 @@
 title: "女巫升级数据 - 部落冲突"
 navTitle: "女巫"
 shownTitle: "女巫"
-description: "虽然女巫自身的远程攻击能力较弱，但她召唤的骷髅勇士们可以无情地撕开敌人的防线。"
+description: "部落冲突（COC）女巫升级数据：涵盖各等级每秒伤害、每次召唤数量、骷髅等级、最大召唤数量与生命值，适合查询女巫召唤机制和升级成本。"
+flavorText: "虽然女巫自身的远程攻击能力较弱，但她召唤的骷髅勇士们可以无情地撕开敌人的防线。"
 module: upgrade-home
 imgFolder: home_tech/0084
 wiki: https://clashofclans.fandom.com/wiki/Witch
@@ -20,7 +21,7 @@ canonical: /upgrade/witch
 <!-- ↓↓↓ 女巫 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-0" class="cp-unit-items">
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Witch_info.png" imgAlt="女巫"
-    description="女巫从来不是一个人在战斗，她能不断召唤骷髅兵发起攻击。升级您的女巫，让她每次可以召唤更多骷髅兵。" />
+    :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

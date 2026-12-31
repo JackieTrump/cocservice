@@ -2,7 +2,8 @@
 title: "炸弹人升级数据 - 部落冲突"
 navTitle: "炸弹人"
 shownTitle: "炸弹人"
-description: "只有轰塌一面面城墙才能让炸弹人那颗冰冷的心得到些许温暖。“砰”的一声巨响，他们为您的地面部队开道！"
+description: "部落冲突（COC）炸弹人升级数据：涵盖各等级面板伤害、中途死亡伤害、成功爆破伤害（对城墙）、生命值、升级花费与时间，适合查询炸弹人的爆炸伤害。"
+flavorText: "只有轰塌一面面城墙才能让炸弹人那颗冰冷的心得到些许温暖。“砰”的一声巨响，他们为您的地面部队开道！"
 module: upgrade-home
 imgFolder: home_tech/0004
 wiki: https://clashofclans.fandom.com/wiki/Wall_Breaker
@@ -12,7 +13,7 @@ canonical: /upgrade/wall-breaker
 - *如想查看该兵种的强化版本，请访问：[超级炸弹人（超炸）](/upgrade/super-wall-breaker)。*
 - *如想查看夜世界的炸弹兵，请访问：[夜世界炸弹兵](/upgrade/bomber-bh)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Wall_Breaker_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Wall_Breaker_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

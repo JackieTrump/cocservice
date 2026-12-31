@@ -2,14 +2,15 @@
 title: "攻城机器工坊升级数据 - 部落冲突"
 navTitle: "攻城机器工坊"
 shownTitle: "攻城机器工坊"
-description: "攻城机器工坊是专门建造攻城机器的地方。升级攻城机器工坊以解锁不同的攻城机器！"
+description: "部落冲突（COC）攻城机器工坊升级数据：涵盖各等级可容纳攻城机器数量、生命值、升级费用与时间及解锁攻城机器，适合查询工坊升级与解锁条件。"
+flavorText: "攻城机器工坊是专门建造攻城机器的地方。升级攻城机器工坊以解锁不同的攻城机器！"
 module: upgrade-home
 imgFolder: home_buildings/0486
 wiki: https://clashofclans.fandom.com/wiki/Workshop
 canonical: /upgrade/workshop
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Workshop8.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Workshop8.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

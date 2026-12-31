@@ -2,7 +2,8 @@
 title: "法师塔升级数据 - 部落冲突"
 navTitle: "法师塔"
 shownTitle: "法师塔"
-description: "感受神秘法术的威力吧！塔上的法师会施放威力强大的范围性攻击法术，抵御侵入领土和领空的敌军。"
+description: "部落冲突（COC）法师塔升级数据：涵盖各等级每秒伤害、生命值、升级费用与时间、所需大本等级，适合查询法师塔范围伤害和升级成本。"
+flavorText: "感受神秘法术的威力吧！塔上的法师会施放威力强大的范围性攻击法术，抵御侵入领土和领空的敌军。"
 module: upgrade-home
 imgFolder: home_buildings/0305
 wiki: https://clashofclans.fandom.com/wiki/Wizard_Tower
@@ -11,7 +12,7 @@ canonical: /upgrade/wizard-tower
 
 - *如想查看都城的超级法师塔，请访问：[都城超级法师塔](/upgrade/super-wizard-tower-capital)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Wizard_Tower17.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Wizard_Tower17.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

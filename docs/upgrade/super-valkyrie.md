@@ -2,7 +2,8 @@
 title: "超级瓦基丽武神升级数据 - 部落冲突"
 navTitle: "超级瓦基丽武神"
 shownTitle: "超级瓦基丽武神"
-description: "比起普通的瓦基丽武神，超级瓦基丽武神无论在哪一方面都更加优秀，而且她们也暴躁得多！"
+description: "部落冲突（COC）超级瓦基丽武神升级数据：涵盖各等级每秒伤害、每次伤害、生命值与所需大本等级，适合查询超级瓦基丽武神的近战爆发属性。"
+flavorText: "比起普通的瓦基丽武神，超级瓦基丽武神无论在哪一方面都更加优秀，而且她们也暴躁得多！"
 module: upgrade-home
 imgFolder: home_tech/0607
 wiki: https://clashofclans.fandom.com/wiki/Super_Valkyrie
@@ -12,7 +13,7 @@ canonical: /upgrade/super-valkyrie
 - *如想查看该兵种的普通版本，请访问：[瓦基丽武神](/upgrade/valkyrie)。*
 - *如想查看作为临时兵种推出的超级强化版本，请访问：[铁臂终结者](/upgrade/the-disarmer-temp)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Valkyrie_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Valkyrie_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

@@ -2,7 +2,8 @@
 title: "飓风陷阱（旋风）升级数据 - 部落冲突"
 navTitle: "飓风陷阱"
 shownTitle: "飓风陷阱（旋风）"
-description: "飞沙走石会造成皮肉伤，而飓风陷阱还能让敌人晕头转向！把飓风陷阱埋在地下，它产生的漩涡能把敌军卷至飓风中心，阻挡他们的进攻。"
+description: "部落冲突（COC）飓风陷阱升级数据：涵盖各等级总伤害、陷阱持续时间、升级费用与时间，适合查询飓风陷阱的控制和伤害数据。"
+flavorText: "飞沙走石会造成皮肉伤，而飓风陷阱还能让敌人晕头转向！把飓风陷阱埋在地下，它产生的漩涡能把敌军卷至飓风中心，阻挡他们的进攻。"
 module: upgrade-home
 imgFolder: home_buildings/0386
 wiki: https://clashofclans.fandom.com/wiki/Tornado_Trap
@@ -11,7 +12,7 @@ canonical: /upgrade/tornado-trap
 
 - 本页内容不是空中炸弹，如想查看空中炸弹的数据，请访问：[空中炸弹](/upgrade/air-bomb)。
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Tornado_Trap_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Tornado_Trap_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

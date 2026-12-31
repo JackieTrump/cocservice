@@ -2,7 +2,8 @@
 title: "超级炸弹人（超炸）升级数据 - 部落冲突"
 navTitle: "超级炸弹人"
 shownTitle: "超级炸弹人（超炸）"
-description: "谁能想到，脚踩炸弹滚出去比抱着它跑出去效果好这么多！超级炸弹人使用的是延时引信炸弹，无论什么情况它都会爆炸。拒绝哑弹！"
+description: "部落冲突（COC）超级炸弹人升级数据：涵盖各等级面板伤害、中途死亡伤害、成功爆破伤害（均区分对建筑和对城墙）、生命值与所需大本等级，适合查询超级炸弹人的爆炸伤害。"
+flavorText: "谁能想到，脚踩炸弹滚出去比抱着它跑出去效果好这么多！超级炸弹人使用的是延时引信炸弹，无论什么情况它都会爆炸。拒绝哑弹！"
 module: upgrade-home
 imgFolder: home_tech/0603
 wiki: https://clashofclans.fandom.com/wiki/Super_Wall_Breaker
@@ -11,7 +12,7 @@ canonical: /upgrade/super-wall-breaker
 
 - *如想查看该兵种的普通版本，请访问：[炸弹人](/upgrade/wall-breaker)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Wall_Breaker_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Wall_Breaker_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

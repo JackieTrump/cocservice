@@ -2,7 +2,8 @@
 title: "瓦基丽武神升级数据 - 部落冲突"
 navTitle: "瓦基丽武神"
 shownTitle: "瓦基丽武神"
-description: "这位光荣的勇士擅长使用双手斧，她在相邻的建筑物之间跑动，能够通过狂暴旋风将多个敌人或建筑一同粉碎！"
+description: "部落冲突（COC）瓦基丽武神升级数据：涵盖各等级每秒伤害、生命值、升级花费与时间、实验室及大本等级，适合查询瓦基丽武神近战属性和升级成本。"
+flavorText: "这位光荣的勇士擅长使用双手斧，她在相邻的建筑物之间跑动，能够通过狂暴旋风将多个敌人或建筑一同粉碎！"
 module: upgrade-home
 imgFolder: home_tech/0082
 wiki: https://clashofclans.fandom.com/wiki/Valkyrie
@@ -12,7 +13,7 @@ canonical: /upgrade/valkyrie
 - *如想查看该兵种的强化版本，请访问：[超级瓦基丽武神](/upgrade/super-valkyrie)。*
 - *如想查看作为临时兵种推出的超级强化版本，请访问：[铁臂终结者](/upgrade/the-disarmer-temp)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Valkyrie_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Valkyrie_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

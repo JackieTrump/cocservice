@@ -2,7 +2,8 @@
 title: "超级亡灵（超苍、马云）升级数据 - 部落冲突"
 navTitle: "超级亡灵"
 shownTitle: "超级亡灵（超苍、马云）"
-description: "超级亡灵的大脑门可不光是好看，更代表了智慧！既然体型变大让它无法躲开搜空地雷，那从安全距离远程攻击防御建筑显然非常明智！"
+description: "部落冲突（COC）超级亡灵升级数据：涵盖各等级每秒伤害、每次伤害、生命值与所需大本等级，适合查询超级亡灵远程攻击属性和超级兵种数据。"
+flavorText: "超级亡灵的大脑门可不光是好看，更代表了智慧！既然体型变大让它无法躲开搜空地雷，那从安全距离远程攻击防御建筑显然非常明智！"
 module: upgrade-home
 imgFolder: home_tech/0608
 wiki: https://clashofclans.fandom.com/wiki/Super_Minion
@@ -11,7 +12,7 @@ canonical: /upgrade/super-minion
 
 - *如想查看该兵种的普通版本，请访问：[亡灵](/upgrade/minion)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Minion_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Minion_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

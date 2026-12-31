@@ -2,14 +2,15 @@
 title: "部队发射器升级数据 - 部落冲突"
 navTitle: "部队发射器"
 shownTitle: "部队发射器"
-description: "这是一台无法移动的机器，它会向友军发射装满部队和部落城堡援军的飞桶，为他们提供支援。每个飞桶可容纳多个单位，包括一个部落城堡援军。飞桶数量有限，一定要充分发挥它们的作用！"
+description: "部落冲突（COC）部队发射器升级数据：涵盖各等级存活时间、飞桶数量、各兵种数量、部队等级、生命值与升级费用，适合查询部队发射器支援数据。"
+flavorText: "这是一台无法移动的机器，它会向友军发射装满部队和部落城堡援军的飞桶，为他们提供支援。每个飞桶可容纳多个单位，包括一个部落城堡援军。飞桶数量有限，一定要充分发挥它们的作用！"
 module: upgrade-home
 imgFolder: home_tech/0247
 wiki: https://clashofclans.fandom.com/wiki/Troop_Launcher
 canonical: /upgrade/troop-launcher
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Troop_Launcher_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Troop_Launcher_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

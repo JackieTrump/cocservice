@@ -2,7 +2,8 @@
 title: "法师升级数据 - 部落冲突"
 navTitle: "法师"
 shownTitle: "法师"
-description: "法师的出现为战场蒙上了一层恐怖色彩。集结一群法师，他们将摧毁各种陆空目标！"
+description: "部落冲突（COC）法师升级数据：涵盖各等级每秒伤害、生命值、升级花费与时间、实验室及大本等级，适合查询法师对空对地伤害和升级成本。"
+flavorText: "法师的出现为战场蒙上了一层恐怖色彩。集结一群法师，他们将摧毁各种陆空目标！"
 module: upgrade-home
 imgFolder: home_tech/0006
 wiki: https://clashofclans.fandom.com/wiki/Wizard
@@ -11,7 +12,7 @@ canonical: /upgrade/wizard
 
 - *如想查看该兵种的强化版本，请访问：[超级法师（超法）](/upgrade/super-wizard)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Wizard_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Wizard_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

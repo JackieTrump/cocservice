@@ -2,7 +2,8 @@
 title: "X连弩升级数据 - 部落冲突"
 navTitle: "X连弩（十字连弩）"
 shownTitle: "X连弩（十字连弩）"
-description: "X连弩会发射威力巨大的弩箭。您可将X连弩设置为攻击地面单位，或攻击空中单位。"
+description: "部落冲突（COC）X连弩升级数据：涵盖各等级每秒伤害、生命值、升级费用与时间、所需大本等级，适合查询主世界X连弩对地或对空设置的数据。"
+flavorText: "X连弩会发射威力巨大的弩箭。您可将X连弩设置为攻击地面单位，或攻击空中单位。"
 module: upgrade-home
 imgFolder: home_buildings/0309
 wiki: https://clashofclans.fandom.com/wiki/X-Bow
@@ -11,7 +12,7 @@ canonical: /upgrade/x-bow
 
 - *如想查看夜世界的X连弩，请访问 [夜世界X连弩](/upgrade/x-bow-bh)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="X-Bow12_hd.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="X-Bow12_hd.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

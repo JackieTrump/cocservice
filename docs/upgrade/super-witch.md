@@ -2,7 +2,8 @@
 title: "超级女巫升级数据 - 部落冲突"
 navTitle: "超级女巫"
 shownTitle: "超级女巫"
-description: "凝聚魔法，召唤强大力量。超级女巫召唤的不是成群的小骷髅兵，而是一个骨骼密度惊人的超大骷髅兵。"
+description: "部落冲突（COC）超级女巫升级数据：涵盖各等级每秒伤害、生命值与所需大本等级，适合查询超级女巫召唤超级骷髅兵的机制与属性。"
+flavorText: "凝聚魔法，召唤强大力量。超级女巫召唤的不是成群的小骷髅兵，而是一个骨骼密度惊人的超大骷髅兵。"
 module: upgrade-home
 imgFolder: home_tech/0605
 wiki: https://clashofclans.fandom.com/wiki/Super_Witch
@@ -11,7 +12,7 @@ canonical: /upgrade/super-witch
 
 - *如想查看该兵种的普通版本，请访问：[女巫](/upgrade/witch)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Witch_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Witch_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 
