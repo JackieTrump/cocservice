@@ -2,14 +2,15 @@
 title: "都城电击陷阱升级数据 - 部落冲突"
 navTitle: "电击陷阱"
 shownTitle: "电击陷阱"
-description: "如果附近有个电击陷阱，路过的部队一定会被电得惊慌失措。"
+description: "部落冲突（COC）电击陷阱升级数据：涵盖各等级伤害、升级费用及都城主城与子城大本等级要求，适合查询都城电击陷阱伤害与升级条件。"
+flavorText: "如果附近有个电击陷阱，路过的部队一定会被电得惊慌失措。"
 module: upgrade-capital
 imgFolder: capital_buildings/2283
 wiki: https://clashofclans.fandom.com/wiki/Zap_Trap
 canonical: /upgrade/zap-trap-capital
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Zap_Trap5.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Zap_Trap5.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

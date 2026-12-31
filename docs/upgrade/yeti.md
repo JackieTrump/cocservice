@@ -2,7 +2,8 @@
 title: "大雪怪升级数据 - 部落冲突"
 navTitle: "大雪怪"
 shownTitle: "大雪怪"
-description: "这个毛茸茸的家伙力气很大，他喜欢极寒天气，对自己的小雪怪们情有独钟。千万不要伤害大雪怪，否则小雪怪们会要你好看。"
+description: "部落冲突（COC）大雪怪升级数据：涵盖各等级每秒伤害、每次伤害、拥有小雪怪数量、生命值、升级花费与实验室及大本等级，适合查询大雪怪召唤小雪怪机制和升级成本。"
+flavorText: "这个毛茸茸的家伙力气很大，他喜欢极寒天气，对自己的小雪怪们情有独钟。千万不要伤害大雪怪，否则小雪怪们会要你好看。"
 module: upgrade-home
 imgFolder: home_tech/000d
 wiki: https://clashofclans.fandom.com/wiki/Yeti
@@ -19,7 +20,7 @@ canonical: /upgrade/yeti
 <!-- ↓↓↓ 大雪怪 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-0" class="cp-unit-items">
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Yeti_info.png" imgAlt="大雪怪"
-    description="这个毛茸茸的家伙力气很大，他喜欢极寒天气，对自己的小雪怪们情有独钟。千万不要伤害大雪怪，否则小雪怪们会要你好看。" />
+    :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 
