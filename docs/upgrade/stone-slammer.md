@@ -2,14 +2,15 @@
 title: "攻城气球（大气球）升级数据 - 部落冲突"
 navTitle: "攻城气球"
 shownTitle: "攻城气球（大气球）"
-description: "攻城气球这台重型飞行器会朝防御建筑飞过去，然后投掷巨石将其夷为平地并造成地震效果。法术对攻城气球无效。"
+description: "部落冲突（COC）攻城气球升级数据：涵盖各等级一次伤害、二次伤害、生命值与升级花费，适合查询攻城气球对防御建筑的投石与地震效果。"
+flavorText: "攻城气球这台重型飞行器会朝防御建筑飞过去，然后投掷巨石将其夷为平地并造成地震效果。法术对攻城气球无效。"
 module: upgrade-home
 imgFolder: home_tech/0242
 wiki: https://clashofclans.fandom.com/wiki/Stone_Slammer
 canonical: /upgrade/stone-slammer
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Stone_Slammer.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Stone_Slammer.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

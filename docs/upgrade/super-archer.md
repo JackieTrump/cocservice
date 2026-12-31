@@ -2,7 +2,8 @@
 title: "超级弓箭手（超弓）升级数据 - 部落冲突"
 navTitle: "超级弓箭手"
 shownTitle: "超级弓箭手（超弓）"
-description: "超级弓箭手练就了超强臂力，她的箭矢可以对路径上的多个建筑造成伤害。"
+description: "部落冲突（COC）超级弓箭手升级数据：涵盖各等级每秒伤害、生命值与所需大本等级，适合查询超级兵种弓箭手的穿透箭伤害和基础属性。"
+flavorText: "超级弓箭手练就了超强臂力，她的箭矢可以对路径上的多个建筑造成伤害。"
 module: upgrade-home
 imgFolder: home_tech/0606
 wiki: https://clashofclans.fandom.com/wiki/Super_Archer
@@ -11,7 +12,7 @@ canonical: /upgrade/super-archer
 
 - *如想查看该兵种的普通版本，请访问：[弓箭手](/upgrade/archer)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Archer_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Archer_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

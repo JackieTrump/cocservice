@@ -2,14 +2,15 @@
 title: "玲珑陷阱升级数据 - 部落冲突"
 navTitle: "玲珑陷阱"
 shownTitle: "玲珑陷阱"
-description: "这个陷阱中装着女巫诅咒过的药水，触发后会使范围内的敌军体型变小，暂时降低他们的生命值和伤害，并让他们看起来萌萌哒。厉害啦！"
+description: "部落冲突（COC）玲珑陷阱数据：触发后使范围内敌军缩小，暂时降低其生命值和伤害，适合查询活动陷阱效果与历次推出信息。"
+flavorText: "这个陷阱中装着女巫诅咒过的药水，触发后会使范围内的敌军体型变小，暂时降低他们的生命值和伤害，并让他们看起来萌萌哒。厉害啦！"
 module: upgrade-temp
 imgFolder: temp_others/0f03
 wiki: https://clashofclans.fandom.com/wiki/Shrink_Trap
 canonical: /upgrade/shrink-trap-temp
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Shrink_Trap.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Shrink_Trap.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>更多图片</SmallTitle>
 

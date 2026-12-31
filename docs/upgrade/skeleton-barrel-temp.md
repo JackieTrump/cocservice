@@ -2,7 +2,8 @@
 title: "骷髅飞桶升级数据 - 部落冲突"
 navTitle: "骷髅飞桶"
 shownTitle: "骷髅飞桶"
-description: "鸟儿？飞机？都不是，这是坐在骷髅桶里的哈里、拉里、特里还有几个朋友，他们正飞向最近的建筑！"
+description: "部落冲突（COC）骷髅飞桶升级数据：涵盖各等级伤害、分裂出的骷髅数量、训练费用、生命值与对应大本等级，适合查询活动兵种骷髅飞桶的升级数据。"
+flavorText: "鸟儿？飞机？都不是，这是坐在骷髅桶里的哈里、拉里、特里还有几个朋友，他们正飞向最近的建筑！"
 module: upgrade-temp
 imgFolder: temp_troops/0e04
 wiki: https://clashofclans.fandom.com/wiki/Skeleton_Barrel/Home_Village
@@ -11,7 +12,7 @@ canonical: /upgrade/skeleton-barrel-temp
 
 - *如想查看都城的同名临时兵种，请访问：[都城骷髅飞桶](/upgrade/skeleton-barrel-capital)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Skeleton_Barrel_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Skeleton_Barrel_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

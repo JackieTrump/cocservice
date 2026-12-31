@@ -2,7 +2,8 @@
 title: "隐秘哥布林（超级哥布林、超哥）升级数据 - 部落冲突"
 navTitle: "隐秘哥布林"
 shownTitle: "隐秘哥布林（超级哥布林、超哥）"
-description: "隐秘哥布林身怀绝技，能在部署后隐形一段时间，但是他们获取资源时会弄出巨大的响动，很容易暴露行踪。"
+description: "部落冲突（COC）隐秘哥布林升级数据：涵盖各等级每秒伤害、对资源建筑伤害、生命值与所需大本等级，适合查询隐形披手机制和资源建筑伤害。"
+flavorText: "隐秘哥布林身怀绝技，能在部署后隐形一段时间，但是他们获取资源时会弄出巨大的响动，很容易暴露行踪。"
 module: upgrade-home
 imgFolder: home_tech/0601
 wiki: https://clashofclans.fandom.com/wiki/Sneaky_Goblin
@@ -11,7 +12,7 @@ canonical: /upgrade/sneaky-goblin
 
 - *如想查看该兵种的普通版本，请访问：[哥布林](/upgrade/goblin)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Sneaky_Goblin_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Sneaky_Goblin_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

@@ -2,7 +2,8 @@
 title: "法术工厂升级数据 - 部落冲突"
 navTitle: "法术工厂"
 shownTitle: "法术工厂"
-description: "法术工厂是资深法师的家，比起在前线战斗，他们更适合去创造各种魔力武器。使用强大的法术，在战斗中扭转乾坤吧！"
+description: "部落冲突（COC）法术工厂升级数据：涵盖各等级可容纳法术空间、生命值、升级费用与时间及解锁法术，适合查询法术容量和升级条件。"
+flavorText: "法术工厂是资深法师的家，比起在前线战斗，他们更适合去创造各种魔力武器。使用强大的法术，在战斗中扭转乾坤吧！"
 module: upgrade-home
 imgFolder: home_buildings/0484
 wiki: https://clashofclans.fandom.com/wiki/Spell_Factory
@@ -11,7 +12,7 @@ canonical: /upgrade/spell-factory
 
 - *如想查看配置暗黑法术的法术工厂，请访问：[暗黑法术工厂](/upgrade/dark-spell-factory)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Spell_Factory8.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Spell_Factory8.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

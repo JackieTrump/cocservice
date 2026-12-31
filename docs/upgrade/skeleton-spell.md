@@ -2,7 +2,8 @@
 title: "骷髅法术升级数据 - 部落冲突"
 navTitle: "骷髅法术"
 shownTitle: "骷髅法术"
-description: "在战场任意位置召唤一群骷髅兵！必要的时候，在关键位置召唤出一群骷髅兵补上那么几刀可解燃眉之急。骷髅兵不会触发陷阱。"
+description: "部落冲突（COC）骷髅法术升级数据：涵盖各等级召唤骷髅数量、升级花费、升级时间与所需实验室及大本等级，适合查询骷髅法术召唤数据和升级成本。"
+flavorText: "在战场任意位置召唤一群骷髅兵！必要的时候，在关键位置召唤出一群骷髅兵补上那么几刀可解燃眉之急。骷髅兵不会触发陷阱。"
 module: upgrade-home
 imgFolder: home_tech/0183
 wiki: https://clashofclans.fandom.com/wiki/Skeleton_Spell
@@ -10,7 +11,7 @@ canonical: /upgrade/skeleton-spell
 ---
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Skeleton_Spell.png" :imgAlt="$frontmatter.navTitle" 
-    description="在战场任意位置召唤一群骷髅兵！<br>必要的时候，在关键位置召唤出一群骷髅兵补上那么几刀可解燃眉之急。骷髅兵不会触发陷阱。"
+    :description="$frontmatter.flavorText || $frontmatter.description"
     :isSmallImg="true" />
 
 <SmallTitle>更多图片</SmallTitle>

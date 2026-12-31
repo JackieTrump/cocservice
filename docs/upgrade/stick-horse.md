@@ -2,14 +2,15 @@
 title: "木棍马驹装备升级数据 - 部落冲突"
 navTitle: "木棍马驹"
 shownTitle: "木棍马驹"
-description: "木棍马驹是野蛮人之王的第四件史诗装备，它在2026年2月的智慧勇士活动中首次开放购买。带上木棍马驹装备后，野蛮人之王可直接跃过城墙，且移动速度与攻击速度加快、伤害和生命值提高，这些加成与蛮王是否开启技能无关。"
+description: "部落冲突（COC）木棍马驹升级数据：涵盖各等级技能持续时间、移动与攻击速度提升、野蛮人之王伤害与生命值加成，以及矿石升级费用，适合查询装备效果。"
+flavorText: "木棍马驹是野蛮人之王的第四件史诗装备，它在2026年2月的智慧勇士活动中首次开放购买。带上木棍马驹装备后，野蛮人之王可直接跃过城墙，且移动速度与攻击速度加快、伤害和生命值提高，这些加成与蛮王是否开启技能无关。"
 module: upgrade-home
 imgFolder: home_heroes/0707
 wiki: https://clashofclans.fandom.com/wiki/Stick_Horse
 canonical: /upgrade/stick-horse
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Stick_Horse_info.png" :imgAlt="$frontmatter.navTitle" description="部署后可直接跃过城墙，同时移动速度与攻击速度加快。" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Stick_Horse_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>说明</SmallTitle>
 

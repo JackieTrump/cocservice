@@ -2,7 +2,8 @@
 title: "法术塔升级数据 - 部落冲突"
 navTitle: "法术塔"
 shownTitle: "法术塔"
-description: "多年来，法师在战场上只有火球这一种魔法，一次还只能扔一颗。现在，他们发明了一种全自动的魔法利器，可以使用不同魔法扰乱敌人的进攻！"
+description: "部落冲突（COC）法术塔升级数据：涵盖各等级生命值、升级费用与时间、所需大本等级及可释放法术，适合查询法术塔配置和升级数据。"
+flavorText: "多年来，法师在战场上只有火球这一种魔法，一次还只能扔一颗。现在，他们发明了一种全自动的魔法利器，可以使用不同魔法扰乱敌人的进攻！"
 module: upgrade-home
 imgFolder: home_buildings/0311
 wiki: https://clashofclans.fandom.com/wiki/Spell_Tower
@@ -19,7 +20,7 @@ canonical: /upgrade/spell-tower
 <!-- ↓↓↓ 狂暴法术塔 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-0" class="cp-unit-items">
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Spell_Tower4_Rage.png" imgAlt="狂暴法术塔"
-    :description="$frontmatter.description" :isSmallImg="true" />
+    :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 
@@ -64,7 +65,7 @@ canonical: /upgrade/spell-tower
 <!-- ↓↓↓ 毒药法术塔 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-1" class="cp-unit-items">
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Spell_Tower4_Poison.png" imgAlt="毒药法术塔"
-    :description="$frontmatter.description" :isSmallImg="true" />
+    :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 
@@ -106,7 +107,7 @@ canonical: /upgrade/spell-tower
 <!-- ↓↓↓ 隐形法术塔 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-2" class="cp-unit-items">
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Spell_Tower4_Invisibility.png" imgAlt="隐形法术塔"
-    :description="$frontmatter.description" :isSmallImg="true" />
+    :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 
@@ -145,7 +146,7 @@ canonical: /upgrade/spell-tower
 <!-- ↓↓↓ 地震法术塔 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-3" class="cp-unit-items">
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Spell_Tower4_Earthquake.png" imgAlt="地震法术塔"
-    :description="$frontmatter.description" :isSmallImg="true" />
+    :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

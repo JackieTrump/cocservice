@@ -2,7 +2,8 @@
 title: "超级飞龙（金龙）升级数据 - 部落冲突"
 navTitle: "超级飞龙"
 shownTitle: "超级飞龙（金龙）"
-description: "体内有火不算什么，超级飞龙内外都冒火！只要开始战斗，他全身每一处都能迸发出熊熊烈焰。"
+description: "部落冲突（COC）超级飞龙升级数据：涵盖各等级平均每秒伤害、生命值与所需大本等级，适合查询超级飞龙炙热龙息的持续伤害和基础属性。"
+flavorText: "体内有火不算什么，超级飞龙内外都冒火！只要开始战斗，他全身每一处都能迸发出熊熊烈焰。"
 module: upgrade-home
 imgFolder: home_tech/060d
 wiki: https://clashofclans.fandom.com/wiki/Super_Dragon
@@ -12,7 +13,7 @@ canonical: /upgrade/super-dragon
 - *如想查看该兵种的普通版本，请访问：[飞龙](/upgrade/dragon)。*
 - *如想查看都城的超级飞龙，请访问：[都城超级飞龙](/upgrade/super-dragon-capital)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Dragon_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Dragon_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

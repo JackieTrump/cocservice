@@ -2,7 +2,8 @@
 title: "骷髅陷阱升级数据 - 部落冲突"
 navTitle: "骷髅陷阱"
 shownTitle: "骷髅陷阱"
-description: "骷髅兵虽然脆弱，但异常狡猾，他们出其不意地伏击毫无戒备的敌军部队，并分散敌军注意力！您可以将骷髅陷阱的目标设置为地面部队或空中部队。"
+description: "部落冲突（COC）骷髅陷阱升级数据：涵盖各等级骷髅数量、骷髅等级、升级费用与时间，适合查询对地或对空骷髅陷阱的配置数据。"
+flavorText: "骷髅兵虽然脆弱，但异常狡猾，他们出其不意地伏击毫无戒备的敌军部队，并分散敌军注意力！您可以将骷髅陷阱的目标设置为地面部队或空中部队。"
 module: upgrade-home
 imgFolder: home_buildings/0385
 wiki: https://clashofclans.fandom.com/wiki/Skeleton_Trap
@@ -19,7 +20,7 @@ canonical: /upgrade/skeleton-trap
 <!-- ↓↓↓ 骷髅陷阱 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-0" class="cp-unit-items">
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Skeleton_Trap_info.png" imgAlt="骷髅陷阱"
-    description="骷髅兵虽然脆弱，但异常狡猾，他们出其不意地伏击毫无戒备的敌军部队，并分散敌军注意力！您可以将骷髅陷阱的目标设置为地面部队或空中部队。" :isSmallImg="true" />
+    :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

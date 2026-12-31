@@ -2,14 +2,15 @@
 title: "爆震器装备升级数据 - 部落冲突"
 navTitle: "爆震器"
 shownTitle: "爆震器"
-description: "释放冲击波，对周围的敌人和建筑造成伤害并附带击晕/瘫痪效果。"
+description: "部落冲突（COC）爆震器升级数据：涵盖各等级技能伤害、晕眩时间、英雄每秒伤害与生命值提升及矿石费用，适合查询飞龙公爵装备效果。"
+flavorText: "释放冲击波，对周围的敌人和建筑造成伤害并附带击晕/瘫痪效果。"
 module: upgrade-home
 imgFolder: home_heroes/07e2
 wiki: https://clashofclans.fandom.com/wiki/Stun_Blaster
 canonical: /upgrade/stun-blaster
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Stun_Blaster_info.png" :imgAlt="$frontmatter.navTitle" description="释放冲击波，对周围的敌人和建筑造成伤害并附带击晕/瘫痪效果。" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Stun_Blaster_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>说明</SmallTitle>
 

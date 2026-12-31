@@ -2,7 +2,8 @@
 title: "超级矿工（超矿）升级数据 - 部落冲突"
 navTitle: "超级矿工"
 shownTitle: "超级矿工（超矿）"
-description: "拿着大钻机，留着拉风的胡子，这位超级矿工随时准备暗中破坏敌方防御！"
+description: "部落冲突（COC）超级矿工升级数据：涵盖各等级初始与持续秒伤、死亡伤害、生命值与所需大本等级，适合查询超级矿工持续伤害和终极大爆炸数据。"
+flavorText: "拿着大钻机，留着拉风的胡子，这位超级矿工随时准备暗中破坏敌方防御！"
 module: upgrade-home
 imgFolder: home_tech/060e
 wiki: https://clashofclans.fandom.com/wiki/Super_Miner
@@ -12,7 +13,7 @@ canonical: /upgrade/super-miner
 - *如想查看该兵种的普通版本，请访问：[掘地矿工](/upgrade/miner)。*
 - *如想查看都城的超级矿工，请访问：[都城超级矿工](/upgrade/super-miner-capital)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Miner_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Miner_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

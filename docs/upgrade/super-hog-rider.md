@@ -2,7 +2,8 @@
 title: "超级野猪骑士升级数据 - 部落冲突"
 navTitle: "超级野猪骑士"
 shownTitle: "超级野猪骑士"
-description: "野猪和骑士这对可怕的组合如今实力更加强劲。他们既可一起冲锋陷阵，也能分开行动，继续并肩作战。"
+description: "部落冲突（COC）超级野猪骑士升级数据：涵盖超级野猪骑士及分离形态的各等级每秒伤害、生命值与所需大本等级，适合查询其冲锋属性。"
+flavorText: "野猪和骑士这对可怕的组合如今实力更加强劲。他们既可一起冲锋陷阵，也能分开行动，继续并肩作战。"
 module: upgrade-home
 imgFolder: home_tech/060f
 wiki: https://clashofclans.fandom.com/wiki/Super_Hog_Rider
@@ -20,7 +21,7 @@ canonical: /upgrade/super-hog-rider
 <!-- ↓↓↓ 超级野猪骑士 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-0" class="cp-unit-items">
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Hog_Rider_info.png" imgAlt="超级野猪骑士"
-    description="野猪和骑士这对可怕的组合如今实力更加强劲。他们既可一起冲锋陷阵，也能分开行动，继续并肩作战。" />
+    :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

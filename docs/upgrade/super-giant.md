@@ -2,7 +2,8 @@
 title: "超级巨人升级数据 - 部落冲突"
 navTitle: "超级巨人"
 shownTitle: "超级巨人"
-description: "身为普通巨人的大表哥，超级巨人体型更庞大，且擅长砸开城墙，为自己开路。他们的腰带是在村庄每年的大胃王比赛中赢得的。"
+description: "部落冲突（COC）超级巨人升级数据：涵盖各等级每秒伤害、对墙每次伤害、生命值与所需大本等级，适合查询超级巨人破墙能力和基础属性。"
+flavorText: "身为普通巨人的大表哥，超级巨人体型更庞大，且擅长砸开城墙，为自己开路。他们的腰带是在村庄每年的大胃王比赛中赢得的。"
 module: upgrade-home
 imgFolder: home_tech/0602
 wiki: https://clashofclans.fandom.com/wiki/Super_Giant
@@ -14,7 +15,7 @@ canonical: /upgrade/super-giant
 - *如想查看都城的超级巨人，请访问：[都城超级巨人](/upgrade/super-giant-capital)。*
 - *如想查看作为临时兵种以及英雄装备派生兵种的巨人终极强化版，请访问：[霸天巨人](/upgrade/giant-giant-temp)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Giant_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Giant_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

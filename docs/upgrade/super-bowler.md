@@ -2,7 +2,8 @@
 title: "超级巨石投手（超级蓝胖、超蓝）升级数据 - 部落冲突"
 navTitle: "超级巨石投手"
 shownTitle: "超级巨石投手（超级蓝胖、超蓝）"
-description: "如今，超级巨石投手拥有了他想要的一切：一副抓得更稳的手套、更舒服的鞋子，还有很多大到离谱的巨石。"
+description: "部落冲突（COC）超级巨石投手升级数据：涵盖各等级每秒伤害、生命值与所需大本等级，适合查询超级巨石投手的属性与伤害数据。"
+flavorText: "如今，超级巨石投手拥有了他想要的一切：一副抓得更稳的手套、更舒服的鞋子，还有很多大到离谱的巨石。"
 module: upgrade-home
 imgFolder: home_tech/060c
 wiki: https://clashofclans.fandom.com/wiki/Super_Bowler
@@ -11,7 +12,7 @@ canonical: /upgrade/super-bowler
 
 - *如想查看该兵种的普通版本，请访问：[巨石投手](/upgrade/bowler)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Bowler.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Bowler.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

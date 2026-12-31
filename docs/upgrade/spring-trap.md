@@ -2,7 +2,8 @@
 title: "隐形弹簧升级数据 - 部落冲突"
 navTitle: "隐形弹簧"
 shownTitle: "隐形弹簧"
-description: "曾经有一个精妙的弹簧摆在我的面前，我没有看见，然后，就没有然后了！"
+description: "部落冲突（COC）隐形弹簧升级数据：涵盖各等级可弹飞最高部队人口、对大单位伤害、升级费用与时间，适合查询隐形弹簧弹飞能力。"
+flavorText: "曾经有一个精妙的弹簧摆在我的面前，我没有看见，然后，就没有然后了！"
 module: upgrade-home
 imgFolder: home_buildings/0381
 wiki: https://clashofclans.fandom.com/wiki/Spring_Trap
@@ -11,7 +12,7 @@ canonical: /upgrade/spring-trap
 
 - 如想查看夜世界的隐形弹簧，请访问：[夜世界隐形弹簧](/upgrade/spring-trap-bh)。
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Spring_Trap_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Spring_Trap_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

@@ -2,7 +2,8 @@
 title: "超级野蛮人（超蛮、超级黄毛）升级数据 - 部落冲突"
 navTitle: "超级野蛮人"
 shownTitle: "超级野蛮人（超蛮、超级黄毛）"
-description: "生命值更高、力量更强、速度更快，最重要的是秀发更浓密。成为超级野蛮人是每个普通野蛮人的梦想！"
+description: "部落冲突（COC）超级野蛮人升级数据：涵盖各等级普通与狂暴状态每秒伤害、生命值与所需大本等级，适合查询超级兵种野蛮人的爆发属性。"
+flavorText: "生命值更高、力量更强、速度更快，最重要的是秀发更浓密。成为超级野蛮人是每个普通野蛮人的梦想！"
 module: upgrade-home
 imgFolder: home_tech/0600
 wiki: https://clashofclans.fandom.com/wiki/Super_Barbarian
@@ -12,7 +13,7 @@ canonical: /upgrade/super-barbarian
 - *如想查看该兵种的普通版本，请访问：[野蛮人](/upgrade/barbarian)。*
 - *如想查看都城的超级野蛮人，请访问：[都城超级野蛮人](/upgrade/super-barbarian-capital)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Barbarian_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Super_Barbarian_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

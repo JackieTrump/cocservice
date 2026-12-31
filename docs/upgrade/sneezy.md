@@ -2,7 +2,8 @@
 title: "阿啾升级数据 - 部落冲突"
 navTitle: "阿啾"
 shownTitle: "阿啾"
-description: "她的鼻子堵住了，随时准备打喷嚏！阿啾因过敏躲在英雄身后，朝建筑喷出黏糊糊的鼻涕小怪。跟随的英雄被击倒后，她仍会继续战斗！"
+description: "部落冲突（COC）阿啾升级数据：涵盖各等级每秒伤害、生命值、升级花费与战宠小屋等级，适合查询阿啾喷吐支援和愤怒状态。"
+flavorText: "她的鼻子堵住了，随时准备打喷嚏！阿啾因过敏躲在英雄身后，朝建筑喷出黏糊糊的鼻涕小怪。跟随的英雄被击倒后，她仍会继续战斗！"
 module: upgrade-home
 imgFolder: home_heroes/028a
 wiki: https://clashofclans.fandom.com/wiki/Sneezy
@@ -17,7 +18,7 @@ canonical: /upgrade/sneezy
 <!-- ↓↓↓ 阿啾 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-0" class="cp-unit-items">
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Sneezy_info.png" imgAlt="阿啾"
-    description="她的鼻子堵住了，随时准备打喷嚏！阿啾因过敏躲在英雄身后，朝建筑喷出黏糊糊的鼻涕小怪。跟随的英雄被击倒后，她仍会继续战斗！" />
+    :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

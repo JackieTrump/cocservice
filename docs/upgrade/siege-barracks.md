@@ -2,14 +2,15 @@
 title: "攻城训练营升级数据 - 部落冲突"
 navTitle: "攻城训练营"
 shownTitle: "攻城训练营"
-description: "攻城训练营平稳降落在战场后，首先会释放出装载的皮卡超人和法师，然后再释放出部落援军。想知道攻城训练营为什么能塞得下这么多部队？天机不可泄露，你还是不知道比较好。"
+description: "部落冲突（COC）攻城训练营升级数据：涵盖各等级皮卡数量、法师数量、生命值、升级花费与时间，适合查询攻城训练营释放部队的数据。"
+flavorText: "攻城训练营平稳降落在战场后，首先会释放出装载的皮卡超人和法师，然后再释放出部落援军。想知道攻城训练营为什么能塞得下这么多部队？天机不可泄露，你还是不知道比较好。"
 module: upgrade-home
 imgFolder: home_tech/0243
 wiki: https://clashofclans.fandom.com/wiki/Siege_Barracks
 canonical: /upgrade/siege-barracks
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Siege_Barracks.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Siege_Barracks.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 
