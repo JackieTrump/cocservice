@@ -2,7 +2,8 @@
 title: "寒冰猎犬（冰狗）升级数据 - 部落冲突"
 navTitle: "寒冰猎犬"
 shownTitle: "寒冰猎犬（冰狗）"
-description: "摆脱了熔岩引起的消化不良后，寒冰猎犬准备冻结敌军村庄。冷静点，否则......"
+description: "部落冲突（COC）寒冰猎犬升级数据：涵盖各等级每秒伤害、死亡冰冻时间、分裂迷你寒冰猎犬数量与生命值，便于查询其减速和冰冻能力。"
+flavorText: "摆脱了熔岩引起的消化不良后，寒冰猎犬准备冻结敌军村庄。冷静点，否则......"
 module: upgrade-home
 imgFolder: home_tech/060a
 wiki: https://clashofclans.fandom.com/wiki/Ice_Hound
@@ -11,7 +12,7 @@ canonical: /upgrade/ice-hound
 
 - *如想查看该兵种的普通版本，请访问：[熔岩猎犬](/upgrade/lava-hound)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Ice_Hound.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Ice_Hound.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

@@ -2,7 +2,8 @@
 title: "野猪骑士升级数据 - 部落冲突"
 navTitle: "野猪骑士"
 shownTitle: "野猪骑士"
-description: "驯服了狂暴的跳跳猪后，野猪骑士可以直接攻击那些躲在城墙后面的鼠辈了！有暗黑重油的滋养，这些勇士战无不胜！"
+description: "部落冲突（COC）野猪骑士升级数据：涵盖各等级每秒伤害、生命值、升级花费、升级时间及所需实验室和大本等级，适合查询野猪骑士流派的核心属性。"
+flavorText: "驯服了狂暴的跳跳猪后，野猪骑士可以直接攻击那些躲在城墙后面的鼠辈了！有暗黑重油的滋养，这些勇士战无不胜！"
 module: upgrade-home
 imgFolder: home_tech/0081
 wiki: https://clashofclans.fandom.com/wiki/Hog_Rider
@@ -13,7 +14,7 @@ canonical: /upgrade/hog-rider
 - *如想查看夜世界的野猪飞骑，请访问：[夜世界野猪飞骑](/upgrade/hog-glider-bh)。*
 - *如想查看都城的野猪突袭队，请访问：[都城野猪突袭队](/upgrade/hog-raiders-capital)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Hog_Rider_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Hog_Rider_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

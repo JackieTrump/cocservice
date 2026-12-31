@@ -2,7 +2,8 @@
 title: "亡灵王子（苍蝇王、大苍蝇）升级数据 - 部落冲突"
 navTitle: "亡灵王子"
 shownTitle: "亡灵王子（苍蝇王、大苍蝇）"
-description: "这个自称暗黑王子的家伙是个狠角色！亡灵王子会在空中发射暗黑粘液，对防御建筑和部队造成伤害！防守时，他会在自己的英雄战旗附近盘旋。"
+description: "部落冲突（COC）亡灵王子升级数据：涵盖各等级每秒伤害、生命值、升级费用与英雄殿堂及大本等级要求，适合查询亡灵王子属性与升级成本。"
+flavorText: "这个自称暗黑王子的家伙是个狠角色！亡灵王子会在空中发射暗黑粘液，对防御建筑和部队造成伤害！防守时，他会在自己的英雄战旗附近盘旋。"
 module: upgrade-home
 imgFolder: home_heroes/0204
 wiki: https://clashofclans.fandom.com/wiki/Minion_Prince
@@ -11,7 +12,7 @@ canonical: /upgrade/minion-prince
 
 - *如想查看亡灵王子的创作原型，请访问：[亡灵](/upgrade/minion)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Minion_Prince_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Minion_Prince_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>重要说明</SmallTitle>
 

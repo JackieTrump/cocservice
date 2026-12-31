@@ -2,7 +2,8 @@
 title: "都城地雷升级数据 - 部落冲突"
 navTitle: "地雷"
 shownTitle: "地雷"
-description: "给那些靠得太近的敌军准备一份“爆炸”惊喜。可选择对地或对空！"
+description: "部落冲突（COC）地雷升级数据：涵盖各等级爆炸伤害、升级费用及都城主城与子城大本等级要求，适合查询都城地雷伤害与升级条件。"
+flavorText: "给那些靠得太近的敌军准备一份“爆炸”惊喜。可选择对地或对空！"
 module: upgrade-capital
 imgFolder: capital_buildings/2280
 wiki: https://clashofclans.fandom.com/wiki/Mine/Clan_Capital
@@ -11,7 +12,7 @@ canonical: /upgrade/mine-capital
 
 - *如想查看夜世界的地雷，请访问：[夜世界地雷](/upgrade/mine-bh)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Mine5.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Mine5.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

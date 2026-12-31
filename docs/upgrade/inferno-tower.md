@@ -2,7 +2,8 @@
 title: "地狱之塔升级数据 - 部落冲突"
 navTitle: "地狱之塔"
 shownTitle: "地狱之塔"
-description: "建造有暗黑重油加持火焰的地狱之塔，可以对单一目标造成难以估算的伤害，或者一次对多重目标进行持续攻击。"
+description: "部落冲突（COC）地狱之塔升级数据：涵盖单头和多头各等级每秒伤害、目标数量、生命值与升级费用，适合查询地狱塔持续伤害和升级成本。"
+flavorText: "建造有暗黑重油加持火焰的地狱之塔，可以对单一目标造成难以估算的伤害，或者一次对多重目标进行持续攻击。"
 module: upgrade-home
 imgFolder: home_buildings/030a
 wiki: https://clashofclans.fandom.com/wiki/Inferno_Tower/Home_Village
@@ -58,7 +59,7 @@ const tableExtraInfoMultiMode = [
 
 <!-- ↓↓↓ 单一目标模式 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-0" class="cp-unit-items">
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Inferno_Tower12.png" imgAlt="地狱之塔（单一目标模式）" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Inferno_Tower12.png" imgAlt="地狱之塔（单一目标模式）" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

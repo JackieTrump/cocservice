@@ -2,7 +2,8 @@
 title: "都城巨型地雷升级数据 - 部落冲突"
 navTitle: "巨型地雷"
 shownTitle: "巨型地雷"
-description: "一个隐藏的强力爆炸陷阱。可选择对地或对空！"
+description: "部落冲突（COC）巨型地雷升级数据：涵盖各等级爆炸伤害、升级费用及都城主城与子城大本等级要求，适合查询都城巨型地雷数据。"
+flavorText: "一个隐藏的强力爆炸陷阱。可选择对地或对空！"
 module: upgrade-capital
 imgFolder: capital_buildings/2281
 wiki: https://clashofclans.fandom.com/wiki/Mega_Mine/Clan_Capital
@@ -11,7 +12,7 @@ canonical: /upgrade/mega-mine-capital
 
 - *如想查看夜世界的巨型地雷，请访问：[夜世界巨型地雷](/upgrade/mega-mine-bh)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Mega_Mine5.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Mega_Mine5.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

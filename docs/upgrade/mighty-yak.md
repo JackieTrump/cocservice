@@ -2,14 +2,15 @@
 title: "大牦（牛）升级数据 - 部落冲突"
 navTitle: "大牦"
 shownTitle: "大牦（牛）"
-description: "大牦像攻城机器一样坚实，有着不撞倒城墙不罢休的毅力。大牦会在跟随的英雄被击倒时陷入狂怒。"
+description: "部落冲突（COC）大牦升级数据：涵盖各等级每秒伤害、对墙伤害、生命值、升级费用与战宠小屋等级，适合查询大牦破墙能力。"
+flavorText: "大牦像攻城机器一样坚实，有着不撞倒城墙不罢休的毅力。大牦会在跟随的英雄被击倒时陷入狂怒。"
 module: upgrade-home
 imgFolder: home_heroes/0282
 wiki: https://clashofclans.fandom.com/wiki/Mighty_Yak
 canonical: /upgrade/mighty-yak
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Mighty_Yak_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Mighty_Yak_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

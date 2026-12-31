@@ -2,14 +2,15 @@
 title: "巨石碑（擎天巨柱、黑油塔）升级数据 - 部落冲突"
 navTitle: "巨石碑"
 shownTitle: "巨石碑（擎天巨柱、黑油塔）"
-description: "建筑工人首次尝试使用暗黑重油，建造出了一个极其可怕的庞然大物。巨石碑面对的目标越强，造成的伤害就越高。它是保卫村庄的利器，也是敌人的噩梦。"
+description: "部落冲突（COC）巨石碑升级数据：涵盖各等级基础伤害、额外伤害、生命值、升级费用与蓄能等级，适合查询巨石碑对高血量目标的表现。"
+flavorText: "建筑工人首次尝试使用暗黑重油，建造出了一个极其可怕的庞然大物。巨石碑面对的目标越强，造成的伤害就越高。它是保卫村庄的利器，也是敌人的噩梦。"
 module: upgrade-home
 imgFolder: home_buildings/0312
 wiki: https://clashofclans.fandom.com/wiki/Monolith
 canonical: /upgrade/monolith
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Monolith4_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Monolith4_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

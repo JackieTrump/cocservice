@@ -2,14 +2,15 @@
 title: "生命宝石装备升级数据 - 部落冲突"
 navTitle: "生命宝石"
 shownTitle: "生命宝石"
-description: "生命宝石是大守护者的两件初始装备之一。生命宝石装备可以在大守护者周围投射出魔法光环，当我方部队在光环内时，它们会获得额外的生命值。当守护者学徒的光环与生命宝石装备的光环叠加时，以加血百分比高的那个为准。"
+description: "部落冲突（COC）生命宝石升级数据：涵盖各等级光环加血百分比、加血上限、大守护者伤害与生命值加成及矿石费用，适合查询光环辅助效果。"
+flavorText: "生命宝石是大守护者的两件初始装备之一。生命宝石装备可以在大守护者周围投射出魔法光环，当我方部队在光环内时，它们会获得额外的生命值。当守护者学徒的光环与生命宝石装备的光环叠加时，以加血百分比高的那个为准。"
 module: upgrade-home
 imgFolder: home_heroes/0781
 wiki: https://clashofclans.fandom.com/wiki/Life_Gem
 canonical: /upgrade/life-gem
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Life_Gem_info.png" :imgAlt="$frontmatter.navTitle" description="附近友军单位获得额外生命值。" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Life_Gem_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>说明</SmallTitle>
 

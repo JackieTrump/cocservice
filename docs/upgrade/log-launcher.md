@@ -2,14 +2,15 @@
 title: "攻城滚木车升级数据 - 部落冲突"
 navTitle: "攻城滚木车"
 shownTitle: "攻城滚木车"
-description: "虽然攻城滚木车不是最快也不是最牢固的，但它绝对会让人疲于应付。攻城滚木车会不断抛出滚木，碾平路径上的一切，扫清通往敌军大本营的道路。法术对攻城滚木车无效。"
+description: "部落冲突（COC）攻城滚木车升级数据：涵盖各等级每秒伤害、每次伤害、贴脸伤害、生命值与升级费用，适合查询攻城滚木车破墙数据。"
+flavorText: "虽然攻城滚木车不是最快也不是最牢固的，但它绝对会让人疲于应付。攻城滚木车会不断抛出滚木，碾平路径上的一切，扫清通往敌军大本营的道路。法术对攻城滚木车无效。"
 module: upgrade-home
 imgFolder: home_tech/0244
 wiki: https://clashofclans.fandom.com/wiki/Log_Launcher
 canonical: /upgrade/log-launcher
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Log_Launcher.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Log_Launcher.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

@@ -2,14 +2,15 @@
 title: "都城滚木陷阱升级数据 - 部落冲突"
 navTitle: "滚木陷阱"
 shownTitle: "滚木陷阱"
-description: "小心滚木。"
+description: "部落冲突（COC）滚木陷阱升级数据：涵盖各等级伤害、升级费用及都城主城与子城大本等级要求，适合查询都城陷阱伤害和升级条件。"
+flavorText: "小心滚木。"
 module: upgrade-capital
 imgFolder: capital_buildings/2282
 wiki: https://clashofclans.fandom.com/wiki/Log_Trap
 canonical: /upgrade/log-trap-capital
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Log_Trap5.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Log_Trap5.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

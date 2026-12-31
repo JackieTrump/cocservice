@@ -2,7 +2,8 @@
 title: "亡灵（苍蝇）升级数据 - 部落冲突"
 navTitle: "亡灵"
 shownTitle: "亡灵（苍蝇）"
-description: "这些飞行的小家伙诞生于暗黑重油。它们在战场上来去自如，不会被搜空地雷检测到，但是在我们的世界里它们很脆弱。"
+description: "部落冲突（COC）亡灵升级数据：涵盖各等级每秒伤害、生命值、升级花费、升级时间与所需实验室及大本等级，适合查询空中兵种亡灵的数据。"
+flavorText: "这些飞行的小家伙诞生于暗黑重油。它们在战场上来去自如，不会被搜空地雷检测到，但是在我们的世界里它们很脆弱。"
 module: upgrade-home
 imgFolder: home_tech/0080
 wiki: https://clashofclans.fandom.com/wiki/Minion
@@ -14,7 +15,7 @@ canonical: /upgrade/minion
 - *如想查看夜世界的异变亡灵，请访问：[夜世界异变亡灵](/upgrade/beta-minion-bh)。*
 - *如想查看都城的亡灵大军，请访问：[都城亡灵大军](/upgrade/minion-horde-capital)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Minion_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Minion_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

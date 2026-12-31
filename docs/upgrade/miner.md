@@ -2,7 +2,8 @@
 title: "掘地矿工升级数据 - 部落冲突"
 navTitle: "掘地矿工"
 shownTitle: "掘地矿工"
-description: "聪明的掘地矿工可穿行于地底，钻过城墙，在攻击目标旁破土而出。他们在地底时不会受到任何伤害并且不会触发陷阱，不过即便在地下他们也能受到法术的增益效果。"
+description: "部落冲突（COC）掘地矿工升级数据：涵盖各等级每秒伤害、生命值、升级花费与实验室及大本等级，适合查询矿工穿墙机制和升级成本。"
+flavorText: "聪明的掘地矿工可穿行于地底，钻过城墙，在攻击目标旁破土而出。他们在地底时不会受到任何伤害并且不会触发陷阱，不过即便在地下他们也能受到法术的增益效果。"
 module: upgrade-home
 imgFolder: home_tech/000b
 wiki: https://clashofclans.fandom.com/wiki/Miner
@@ -11,7 +12,7 @@ canonical: /upgrade/miner
 
 - *如想查看该兵种的强化版本，请访问：[超级矿工](/upgrade/super-miner)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Miner_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Miner_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

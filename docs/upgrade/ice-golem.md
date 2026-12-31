@@ -2,7 +2,8 @@
 title: "戈仑冰人升级数据 - 部落冲突"
 navTitle: "戈仑冰人"
 shownTitle: "戈仑冰人"
-description: "戈仑冰人个性冷酷而且毫无幽默感。他经过的地方无不冷冻成霜，被消灭时还会冻住四周的事物。聚会时要是有人跟他说话，戈仑冰人会原地冻住。抵御入侵村庄的敌军时，他的冰冻效果范围比进攻时小，持续时间也更短。"
+description: "部落冲突（COC）戈仑冰人升级数据：涵盖各等级每秒伤害、生命值、进攻与防守死亡冰冻时间及升级花费，适合查询冰人冰冻效果和升级数据。"
+flavorText: "戈仑冰人个性冷酷而且毫无幽默感。他经过的地方无不冷冻成霜，被消灭时还会冻住四周的事物。聚会时要是有人跟他说话，戈仑冰人会原地冻住。抵御入侵村庄的敌军时，他的冰冻效果范围比进攻时小，持续时间也更短。"
 module: upgrade-home
 imgFolder: home_tech/0087
 wiki: https://clashofclans.fandom.com/wiki/Ice_Golem
@@ -11,7 +12,7 @@ canonical: /upgrade/ice-golem
 
 - *本页面的内容不是戈仑石人，如想查看戈仑石人的页面，请访问：[戈仑石人](/upgrade/golem)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Ice_Golem_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Ice_Golem_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

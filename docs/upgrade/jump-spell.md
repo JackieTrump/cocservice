@@ -2,7 +2,8 @@
 title: "弹跳法术升级数据 - 部落冲突"
 navTitle: "弹跳法术"
 shownTitle: "弹跳法术"
-description: "城墙挡了您的去路？那就开辟一条捷径吧！在敌军城墙附近施放该法术，就可以在城墙上方创建通道，方便您的大军直接跳过这段城墙，保证畅通无阻！"
+description: "部落冲突（COC）弹跳法术升级数据：涵盖各等级脉冲作用时间、脉冲次数、升级花费与所需实验室及大本等级，适合查询跳墙法术持续时间。"
+flavorText: "城墙挡了您的去路？那就开辟一条捷径吧！在敌军城墙附近施放该法术，就可以在城墙上方创建通道，方便您的大军直接跳过这段城墙，保证畅通无阻！"
 module: upgrade-home
 imgFolder: home_tech/0103
 wiki: https://clashofclans.fandom.com/wiki/Jump_Spell
@@ -12,7 +13,7 @@ canonical: /upgrade/jump-spell
 - *如想查看都城的弹跳法术，请访问：[都城弹跳法术](/upgrade/jump-spell-capital)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Jump_Spell.png" :imgAlt="$frontmatter.navTitle"
-    description="城墙挡了您的去路？那就开辟一条捷径吧！<br>在敌军城墙附近施放该法术，就可以在城墙上方创建通道，方便您的大军直接跳过这段城墙，保证畅通无阻！"
+    :description="$frontmatter.flavorText || $frontmatter.description"
     :isSmallImg="true" />
 
 <SmallTitle>属性</SmallTitle>

@@ -2,7 +2,8 @@
 title: "迫击炮升级数据 - 部落冲突"
 navTitle: "迫击炮"
 shownTitle: "迫击炮"
-description: "迫击炮可以发出威力无比的炮弹，其造成的溅射伤害可以击败大群敌军。注意，要防止敌军过于接近迫击炮！"
+description: "部落冲突（COC）迫击炮升级数据：涵盖各等级每秒伤害、生命值、升级费用与时间，适合查询迫击炮溅射伤害和升级成本。"
+flavorText: "迫击炮可以发出威力无比的炮弹，其造成的溅射伤害可以击败大群敌军。注意，要防止敌军过于接近迫击炮！"
 module: upgrade-home
 imgFolder: home_buildings/0303
 wiki: https://clashofclans.fandom.com/wiki/Mortar
@@ -42,7 +43,7 @@ const tableExtraInfoFastMode = tableExtraInfoStandardMode;
 <!-- ↓↓↓ 标准模式 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-0" class="cp-unit-items">
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Mortar18.png" imgAlt="迫击炮（标准模式）"
-    :description="$frontmatter.description" :isSmallImg="true" />
+    :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

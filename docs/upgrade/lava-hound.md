@@ -2,7 +2,8 @@
 title: "熔岩猎犬（狗）升级数据 - 部落冲突"
 navTitle: "熔岩猎犬"
 shownTitle: "熔岩猎犬（狗）"
-description: "这些暴躁的猛兽会不由自主地寻找防空火箭，为其他部队提供绝佳的保护。被摧毁后，它们会分裂成多个体型和威胁都更小的迷你熔岩犬。"
+description: "部落冲突（COC）熔岩猎犬升级数据：涵盖各等级每秒伤害、生命值、死亡溅射伤害、分裂迷你熔岩犬数量及升级费用，便于规划空中前排肉盾。"
+flavorText: "这些暴躁的猛兽会不由自主地寻找防空火箭，为其他部队提供绝佳的保护。被摧毁后，它们会分裂成多个体型和威胁都更小的迷你熔岩犬。"
 module: upgrade-home
 imgFolder: home_tech/0085
 wiki: https://clashofclans.fandom.com/wiki/Lava_Hound
@@ -12,7 +13,7 @@ canonical: /upgrade/lava-hound
 - *如想查看该兵种的强化版本，请访问：[寒冰猎犬](/upgrade/ice-hound)。*
 - *游戏中有一个战宠也常常被玩家称作狗，详见：[莱希](/upgrade/lassi)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Lava_Hound_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Lava_Hound_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

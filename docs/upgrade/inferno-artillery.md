@@ -2,7 +2,8 @@
 title: "地狱火炮升级数据 - 部落冲突"
 navTitle: "地狱火炮"
 shownTitle: "地狱火炮"
-description: "火力全开！地狱火炮会发射4枚追踪敌人的炮弹，而且会在落点处留下燃烧的弹坑。如果射程内的敌人少于4个，则会多次攻击同一目标，那叫一个劲爆！"
+description: "部落冲突（COC）地狱火炮升级数据：涵盖各等级平均每秒伤害、每次攻击伤害、升级费用与时间，适合查询17本大本营合体防御的火力数据。"
+flavorText: "火力全开！地狱火炮会发射4枚追踪敌人的炮弹，而且会在落点处留下燃烧的弹坑。如果射程内的敌人少于4个，则会多次攻击同一目标，那叫一个劲爆！"
 module: upgrade-home
 imgFolder: home_buildings/0315
 wiki: https://clashofclans.fandom.com/wiki/Town_Hall/Inferno_Artillery
@@ -12,7 +13,7 @@ canonical: /upgrade/inferno-artillery
 - 如想查看大本营的相关数据，请访问：[大本营](/upgrade/town-hall)。
 - 如想合并前的建筑，请访问：[天鹰火炮](/upgrade/eagle-artillery)。
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Inferno_Artillery5_hd.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Inferno_Artillery5_hd.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

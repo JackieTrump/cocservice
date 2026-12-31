@@ -2,7 +2,8 @@
 title: "熔岩气球玩偶装备升级数据 - 部落冲突"
 navTitle: "熔岩气球玩偶"
 shownTitle: "熔岩气球玩偶"
-description: "熔岩气球玩偶是大守护者的第二件史诗装备，它在2024年10月的合体狂热活动中首次开放购买。熔岩气球玩偶装备可以使大守护者在使用技能时召唤几只熔岩气球。除了召唤熔岩气球外，熔岩气球玩偶装备还可以增加大守护者的每秒伤害和生命值。"
+description: "部落冲突（COC）熔岩气球玩偶升级数据：涵盖各等级召唤熔岩气球数量、气球等级、大守护者伤害与生命值加成，以及矿石升级费用，适合查询装备效果。"
+flavorText: "熔岩气球玩偶是大守护者的第二件史诗装备，它在2024年10月的合体狂热活动中首次开放购买。熔岩气球玩偶装备可以使大守护者在使用技能时召唤几只熔岩气球。除了召唤熔岩气球外，熔岩气球玩偶装备还可以增加大守护者的每秒伤害和生命值。"
 module: upgrade-home
 imgFolder: home_heroes/0785
 wiki: https://clashofclans.fandom.com/wiki/Lavaloon_Puppet
@@ -19,7 +20,7 @@ canonical: /upgrade/lavaloon-puppet
 
 <!-- ↓↓↓ 装备 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-0" class="cp-unit-items">
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Lavaloon_Puppet_info.png" imgAlt="熔岩气球玩偶" description="召唤可怕的熔岩气球。" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Lavaloon_Puppet_info.png" imgAlt="熔岩气球玩偶" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>说明</SmallTitle>
 

@@ -2,14 +2,15 @@
 title: "都城迷你亡灵巢升级数据 - 部落冲突"
 navTitle: "迷你亡灵巢"
 shownTitle: "迷你亡灵巢"
-description: "这座防御建筑下面藏着一个地下巢穴，每次打开都会释放一群迷你亡灵，它们誓死捍卫自己的领地且极其凶猛，绝不放过任何来犯敌军。"
+description: "部落冲突（COC）迷你亡灵巢升级数据：涵盖各等级每秒伤害、生命值、升级费用、摧毁奖励与子城大本等级，适合查询都城防御数据。"
+flavorText: "这座防御建筑下面藏着一个地下巢穴，每次打开都会释放一群迷你亡灵，它们誓死捍卫自己的领地且极其凶猛，绝不放过任何来犯敌军。"
 module: upgrade-capital
 imgFolder: capital_buildings/2213
 wiki: https://clashofclans.fandom.com/wiki/Mini-Minion_Hive
 canonical: /upgrade/mini-minion-hive-capital
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Mini-Minion_Hive4.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Mini-Minion_Hive4.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 
