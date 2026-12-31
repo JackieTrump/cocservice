@@ -2,7 +2,8 @@
 title: "复仇之塔升级数据 - 部落冲突"
 navTitle: "复仇之塔"
 shownTitle: "复仇之塔"
-description: "如果你摧毁了它的建筑伙伴，复仇之塔就会锁定你、追踪你，然后狠狠惩罚你。随着周围建筑被摧毁，它会变得更强大、更愤怒！"
+description: "部落冲突（COC）复仇之塔升级数据：涵盖休眠状态生命值，以及一至三阶段各等级每秒伤害、升级费用与时间，适合查询复仇之塔成长机制和升级数据。"
+flavorText: "如果你摧毁了它的建筑伙伴，复仇之塔就会锁定你、追踪你，然后狠狠惩罚你。随着周围建筑被摧毁，它会变得更强大、更愤怒！"
 module: upgrade-home
 imgFolder: home_buildings/0319
 wiki: https://clashofclans.fandom.com/wiki/Revenge_Tower
@@ -93,7 +94,7 @@ const tableExtraInfoStage3 = [
 
 <!-- ↓↓↓ 休眠状态 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-0" class="cp-unit-items">
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Revenge_Tower2_Dormant.png" imgAlt="复仇之塔（休眠状态）" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Revenge_Tower2_Dormant.png" imgAlt="复仇之塔（休眠状态）" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 
@@ -140,7 +141,7 @@ const tableExtraInfoStage3 = [
 
 <!-- ↓↓↓ 一阶段 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-1" class="cp-unit-items">
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Revenge_Tower2_Stage1.png" imgAlt="复仇之塔（一阶段）" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Revenge_Tower2_Stage1.png" imgAlt="复仇之塔（一阶段）" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 
@@ -182,7 +183,7 @@ const tableExtraInfoStage3 = [
 
 <!-- ↓↓↓ 二阶段 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-2" class="cp-unit-items">
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Revenge_Tower2_Stage2.png" imgAlt="复仇之塔（二阶段）" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Revenge_Tower2_Stage2.png" imgAlt="复仇之塔（二阶段）" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 
@@ -227,7 +228,7 @@ const tableExtraInfoStage3 = [
 
 <!-- ↓↓↓ 三阶段 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-3" class="cp-unit-items">
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Revenge_Tower2_Stage3.png" imgAlt="复仇之塔（三阶段）" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Revenge_Tower2_Stage3.png" imgAlt="复仇之塔（三阶段）" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

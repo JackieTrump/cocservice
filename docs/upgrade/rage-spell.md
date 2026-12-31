@@ -2,7 +2,8 @@
 title: "狂暴法术升级数据 - 部落冲突"
 navTitle: "狂暴法术"
 shownTitle: "狂暴法术"
-description: "让部队士气飙涨，变得更快、更强！施放狂暴法术会产生一个狂暴效果光环！在此光环中的部队速度增快，攻击力增强。"
+description: "部落冲突（COC）狂暴法术升级数据：涵盖各等级伤害增加、速度增加、升级花费与所需实验室及大本等级，适合查询法术强化效果。"
+flavorText: "让部队士气飙涨，变得更快、更强！施放狂暴法术会产生一个狂暴效果光环！在此光环中的部队速度增快，攻击力增强。"
 module: upgrade-home
 imgFolder: home_tech/0102
 wiki: https://clashofclans.fandom.com/wiki/Rage_Spell
@@ -12,7 +13,7 @@ canonical: /upgrade/rage-spell
 - *如想查看都城的狂暴法术，请访问：[都城狂暴法术](/upgrade/rage-spell-capital)。*
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Rage_Spell.png" :imgAlt="$frontmatter.navTitle"
-    description="让部队士气飙涨，变得更快、更强！<br>施放狂暴法术会产生一个狂暴效果光环！在此光环中的部队速度增快，攻击力增强。"
+    :description="$frontmatter.flavorText || $frontmatter.description"
     :isSmallImg="true" />
 
 <SmallTitle>重要说明</SmallTitle>

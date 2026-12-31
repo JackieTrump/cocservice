@@ -2,7 +2,8 @@
 title: "夜世界雷霆皮卡（威能皮卡、超级皮卡）升级数据 - 部落冲突"
 navTitle: "雷霆皮卡"
 shownTitle: "雷霆皮卡（威能皮卡、超级皮卡）"
-description: "这件强大的暗黑盔甲不断辐射出不稳定的能量，这些能量随时都可能挣脱盔甲的束缚！"
+description: "部落冲突（COC）雷霆皮卡（夜世界）升级数据：涵盖各等级每秒伤害、技能爆炸伤害、生命值与升级花费，适合查询夜世界兵种爆发数据。"
+flavorText: "这件强大的暗黑盔甲不断辐射出不稳定的能量，这些能量随时都可能挣脱盔甲的束缚！"
 module: upgrade-bh
 imgFolder: bh_tech/1009
 wiki: https://clashofclans.fandom.com/wiki/Power_P.E.K.K.A
@@ -12,7 +13,7 @@ canonical: /upgrade/power-pekka-bh
 - *如想查看都城的雷霆皮卡（原超级皮卡），请访问：[都城雷霆皮卡](/upgrade/power-pekka-capital)。*
 - *如想查看家乡的皮卡超人，请访问：[皮卡超人](/upgrade/pekka)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Power_P.E.K.K.A_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Power_P.E.K.K.A_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

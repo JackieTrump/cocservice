@@ -2,14 +2,15 @@
 title: "凤凰升级数据 - 部落冲突"
 navTitle: "凤凰"
 shownTitle: "凤凰"
-description: "真正的朋友会在你遇到困难时及时出手相助。战斗开始时，凤凰只是一颗蛋，帮不上什么忙。但当它跟随的英雄可能被击倒时，它会破壳而出，愤怒地攻击附近的敌人，还能让英雄暂时免疫伤害。"
+description: "部落冲突（COC）凤凰升级数据：涵盖各等级每秒伤害、无敌秒数、生命值、升级花费与战宠小屋等级，适合查询浴火重生技能和升级成本。"
+flavorText: "真正的朋友会在你遇到困难时及时出手相助。战斗开始时，凤凰只是一颗蛋，帮不上什么忙。但当它跟随的英雄可能被击倒时，它会破壳而出，愤怒地攻击附近的敌人，还能让英雄暂时免疫伤害。"
 module: upgrade-home
 imgFolder: home_heroes/0287
 wiki: https://clashofclans.fandom.com/wiki/Phoenix
 canonical: /upgrade/phoenix
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Phoenix_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Phoenix_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

@@ -2,14 +2,15 @@
 title: "南瓜炸弹升级数据 - 部落冲突"
 navTitle: "南瓜炸弹"
 shownTitle: "南瓜炸弹"
-description: "哇喔！限时供应这款令人毛骨悚然的炸弹。"
+description: "部落冲突（COC）南瓜炸弹数据：涵盖爆炸伤害、所需大本等级与历次活动限时信息，适合查询万圣节限定陷阱数据。"
+flavorText: "哇喔！限时供应这款令人毛骨悚然的炸弹。"
 module: upgrade-temp
 imgFolder: temp_others/0f00
 wiki: https://clashofclans.fandom.com/wiki/Pumpkin_Bomb
 canonical: /upgrade/pumpkin-bomb-temp
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Pumpkin_Bomb.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Pumpkin_Bomb.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>更多图片</SmallTitle>
 

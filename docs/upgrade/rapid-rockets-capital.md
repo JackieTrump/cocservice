@@ -2,7 +2,8 @@
 title: "都城疾速火箭（多管火箭）升级数据 - 部落冲突"
 navTitle: "疾速火箭"
 shownTitle: "疾速火箭（多管火箭）"
-description: "这台机器装填有多发火箭。和防空火箭相比，它射程更短，但攻势更猛烈，弥补了射程上的不足。"
+description: "部落冲突（COC）疾速火箭升级数据：涵盖各等级每秒伤害、每次伤害、生命值、升级费用与摧毁奖励，适合查询都城速射防御数据。"
+flavorText: "这台机器装填有多发火箭。和防空火箭相比，它射程更短，但攻势更猛烈，弥补了射程上的不足。"
 module: upgrade-capital
 imgFolder: capital_buildings/2209
 wiki: https://clashofclans.fandom.com/wiki/Rapid_Rockets
@@ -10,7 +11,7 @@ canonical: /upgrade/rapid-rockets-capital
 ---
 
 <UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Rapid_Rockets5.png" :imgAlt="$frontmatter.navTitle"
-    description="这台机器装填有多发火箭。<br>和防空火箭相比，它射程更短，但攻势更猛烈，弥补了射程上的不足。"
+    :description="$frontmatter.flavorText || $frontmatter.description"
     :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>

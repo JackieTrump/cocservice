@@ -2,7 +2,8 @@
 title: "多人箭塔升级数据 - 部落冲突"
 navTitle: "多人箭塔"
 shownTitle: "多人箭塔"
-description: "这些弓箭手联手出击，可以更迅速、更凶猛地消灭来犯之敌。团结就是力量！"
+description: "部落冲突（COC）多人箭塔升级数据：涵盖各等级每个弓箭手的每秒伤害、每次伤害、生命值、升级费用与时间，适合查询多目标防御合并建筑的数据。"
+flavorText: "这些弓箭手联手出击，可以更迅速、更凶猛地消灭来犯之敌。团结就是力量！"
 module: upgrade-home
 imgFolder: home_buildings/0314
 wiki: https://clashofclans.fandom.com/wiki/Multi-Archer_Tower
@@ -11,7 +12,7 @@ canonical: /upgrade/multi-archer-tower
 
 - *如想查看合并前的建筑，请访问 [箭塔](/upgrade/archer-tower)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Multi-Archer_Tower4.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Multi-Archer_Tower4.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

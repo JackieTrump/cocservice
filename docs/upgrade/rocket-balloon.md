@@ -2,7 +2,8 @@
 title: "火箭气球兵（超球）升级数据 - 部落冲突"
 navTitle: "火箭气球兵"
 shownTitle: "火箭气球兵（超球）"
-description: "气球兵重装升级为火箭气球兵，最新配备的两个火箭助推器都已通过严格的安全检查，助力气球快速飞入战场！"
+description: "部落冲突（COC）火箭气球兵升级数据：涵盖各等级每秒伤害、每次伤害、死亡伤害、生命值与所需大本等级，适合查询限时兵种火箭气球兵属性。"
+flavorText: "气球兵重装升级为火箭气球兵，最新配备的两个火箭助推器都已通过严格的安全检查，助力气球快速飞入战场！"
 module: upgrade-home
 imgFolder: home_tech/060b
 wiki: https://clashofclans.fandom.com/wiki/Rocket_Balloon
@@ -12,7 +13,7 @@ canonical: /upgrade/rocket-balloon
 - *如想查看该兵种的普通版本，请访问：[气球兵](/upgrade/balloon)。*
 - *如想查看都城的火箭气球兵，请访问：[都城火箭气球兵](/upgrade/rocket-balloon-capital)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Rocket_Balloon_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Rocket_Balloon_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

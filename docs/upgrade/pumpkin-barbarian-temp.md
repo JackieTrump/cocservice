@@ -2,14 +2,15 @@
 title: "南瓜野蛮人升级数据 - 部落冲突"
 navTitle: "南瓜野蛮人"
 shownTitle: "南瓜野蛮人"
-description: "自制南瓜头盔效果还挺不错，意不意外？直到破碎前，南瓜头盔都能替野蛮人承受伤害。"
+description: "部落冲突（COC）南瓜野蛮人升级数据：涵盖各等级每秒伤害、每次伤害、生命值、南瓜头套生命值与训练花费，适合查阅活动兵种南瓜头盔效果。"
+flavorText: "自制南瓜头盔效果还挺不错，意不意外？直到破碎前，南瓜头盔都能替野蛮人承受伤害。"
 module: upgrade-temp
 imgFolder: temp_troops/0e02
 wiki: https://clashofclans.fandom.com/wiki/Pumpkin_Barbarian
 canonical: /upgrade/pumpkin-barbarian-temp
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Pumpkin_Barbarian_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Pumpkin_Barbarian_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

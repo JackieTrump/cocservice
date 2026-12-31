@@ -2,7 +2,8 @@
 title: "复合机械塔升级数据 - 部落冲突"
 navTitle: "复合机械塔"
 shownTitle: "复合机械塔"
-description: "复合机械塔是两种经典防御建筑的强力结合体！选择适合您的攻击模式，释放毁灭之力！可攻击空中和地面单位。"
+description: "部落冲突（COC）复合机械塔升级数据：涵盖远程与快速攻击两种模式的各等级每秒伤害、生命值与升级费用，适合查询合并防御的两种形态。"
+flavorText: "复合机械塔是两种经典防御建筑的强力结合体！选择适合您的攻击模式，释放毁灭之力！可攻击空中和地面单位。"
 module: upgrade-home
 imgFolder: home_buildings/0317
 wiki: https://clashofclans.fandom.com/wiki/Multi-Gear_Tower
@@ -40,7 +41,7 @@ const tableExtraInfoFastAttackMode = tableExtraInfoLongRageMode;
 
 <!-- ↓↓↓ 远程攻击模式 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-0" class="cp-unit-items">
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Multi-Gear_Tower3_LongRange_hd.png" imgAlt="复合机械塔（远程攻击模式）" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Multi-Gear_Tower3_LongRange_hd.png" imgAlt="复合机械塔（远程攻击模式）" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 
@@ -98,7 +99,7 @@ const tableExtraInfoFastAttackMode = tableExtraInfoLongRageMode;
 
 <!-- ↓↓↓ 快速攻击模式 ↓↓↓ -->
 <SwitchTabGroup id="cp-unit-item-1" class="cp-unit-items">
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Multi-Gear_Tower3_FastAttack_hd.png" imgAlt="复合机械塔（快速攻击模式）" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Multi-Gear_Tower3_FastAttack_hd.png" imgAlt="复合机械塔（快速攻击模式）" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

@@ -2,7 +2,8 @@
 title: "搜空地雷（黑炸）升级数据 - 部落冲突"
 navTitle: "搜空地雷"
 shownTitle: "搜空地雷（黑炸）"
-description: "鸟儿？飞机？不管是什么，反正搜空地雷会把它炸飞。这类陷阱会对单个空中部队造成毁灭性打击。"
+description: "部落冲突（COC）搜空地雷升级数据：涵盖各等级爆炸伤害、升级费用、升级时间与所需大本等级，适合查询防空陷阱伤害和升级成本。"
+flavorText: "鸟儿？飞机？不管是什么，反正搜空地雷会把它炸飞。这类陷阱会对单个空中部队造成毁灭性打击。"
 module: upgrade-home
 imgFolder: home_buildings/0384
 wiki: https://clashofclans.fandom.com/wiki/Seeking_Air_Mine
@@ -11,7 +12,7 @@ canonical: /upgrade/seeking-air-mine
 
 - *本页内容不是空中炸弹，如想查看空中炸弹的数据，请访问：[空中炸弹](/upgrade/air-bomb)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Seeking_Air_Mine_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Seeking_Air_Mine_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

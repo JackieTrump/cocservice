@@ -2,14 +2,15 @@
 title: "根蔓骑士（棘木骑士、树根）升级数据 - 部落冲突"
 navTitle: "根蔓骑士"
 shownTitle: "根蔓骑士（棘木骑士、树根）"
-description: "这位大地战士与大自然融为一体，甚至不用自己走路，而是骑在坚硬无比的根蔓上作战。她的根蔓可摧毁城墙，将防御建筑夷为平地。"
+description: "部落冲突（COC）根蔓骑士升级数据：涵盖各等级普攻伤害、对墙伤害、生命值、升级花费与实验室及大本等级，适合查询破墙能力与升级成本。"
+flavorText: "这位大地战士与大自然融为一体，甚至不用自己走路，而是骑在坚硬无比的根蔓上作战。她的根蔓可摧毁城墙，将防御建筑夷为平地。"
 module: upgrade-home
 imgFolder: home_tech/0010
 wiki: https://clashofclans.fandom.com/wiki/Root_Rider
 canonical: /upgrade/root-rider
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Root_Rider_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Root_Rider_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

@@ -2,14 +2,15 @@
 title: "蛮羊骑士升级数据 - 部落冲突"
 navTitle: "蛮羊骑士"
 shownTitle: "蛮羊骑士"
-description: "姜饼蛮羊骑士坚毅无比，即使战败也“蛮”不在乎。这对甜点组合是自奥利奥和牛奶以来的最佳搭档，城墙在她面前就像烤焦的饼干一样，一碰就碎。"
+description: "部落冲突（COC）蛮羊骑士升级数据：涵盖各等级冲撞伤害、每秒伤害、生命值与所需大本等级，适合查询圣诞活动蛮羊骑士的冲锋数据。"
+flavorText: "姜饼蛮羊骑士坚毅无比，即使战败也“蛮”不在乎。这对甜点组合是自奥利奥和牛奶以来的最佳搭档，城墙在她面前就像烤焦的饼干一样，一碰就碎。"
 module: upgrade-temp
 imgFolder: temp_troops/0e08
 wiki: https://clashofclans.fandom.com/wiki/Ram_Rider
 canonical: /upgrade/ram-rider-temp
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Ram_Rider_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Ram_Rider_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>更多图片</SmallTitle>
 

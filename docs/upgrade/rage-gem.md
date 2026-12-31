@@ -2,14 +2,15 @@
 title: "狂暴宝石装备升级数据 - 部落冲突"
 navTitle: "狂暴宝石"
 shownTitle: "狂暴宝石"
-description: "狂暴宝石是大守护者的一件普通装备。狂暴宝石装备可以在大守护者周围投射出魔法光环，当我方部队在光环内时，它们可以打出更高的伤害。狂暴宝石的效果不能与狂暴法术叠加。如果在光环内使用狂暴法术，则狂暴法术的效果会覆盖狂暴宝石的效果。"
+description: "部落冲突（COC）狂暴宝石升级数据：涵盖各等级光环伤害加成、大守护者每秒伤害与攻击速度增加，以及矿石升级费用，适合查询辅助装备效果。"
+flavorText: "狂暴宝石是大守护者的一件普通装备。狂暴宝石装备可以在大守护者周围投射出魔法光环，当我方部队在光环内时，它们可以打出更高的伤害。狂暴宝石的效果不能与狂暴法术叠加。如果在光环内使用狂暴法术，则狂暴法术的效果会覆盖狂暴宝石的效果。"
 module: upgrade-home
 imgFolder: home_heroes/0782
 wiki: https://clashofclans.fandom.com/wiki/Rage_Gem
 canonical: /upgrade/rage-gem
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Rage_Gem_info.png" :imgAlt="$frontmatter.navTitle" description="附近友军单位会造成额外伤害。" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Rage_Gem_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>说明</SmallTitle>
 

@@ -2,14 +2,15 @@
 title: "夜世界熔岩火炮升级数据 - 部落冲突"
 navTitle: "熔岩火炮"
 shownTitle: "熔岩火炮"
-description: "用滚烫的岩浆给敌军洗个澡！地面部队和空中部队都将会感受到这个灼热！"
+description: "部落冲突（COC）熔岩火炮（夜世界）升级数据：涵盖各等级每秒伤害、每次伤害、生命值与升级费用，适合查询夜世界对空对地防御数据。"
+flavorText: "用滚烫的岩浆给敌军洗个澡！地面部队和空中部队都将会感受到这个灼热！"
 module: upgrade-bh
 imgFolder: bh_buildings/1109
 wiki: https://clashofclans.fandom.com/wiki/Roaster
 canonical: /upgrade/roaster-bh
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Roaster10.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Roaster10.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

@@ -2,7 +2,8 @@
 title: "都城多管迫击炮升级数据 - 部落冲突"
 navTitle: "多管迫击炮"
 shownTitle: "多管迫击炮"
-description: "远距离发射多枚能造成溅射伤害的炮弹，以保证最大可能命中目标！"
+description: "部落冲突（COC）多管迫击炮（都城）升级数据：涵盖各等级每秒伤害、每次发射伤害、生命值、摧毁奖励与升级费用，适合查询都城防御数据。"
+flavorText: "远距离发射多枚能造成溅射伤害的炮弹，以保证最大可能命中目标！"
 module: upgrade-capital
 imgFolder: capital_buildings/2206
 wiki: https://clashofclans.fandom.com/wiki/Multi_Mortar/Clan_Capital
@@ -12,7 +13,7 @@ canonical: /upgrade/multi-mortar-capital
 - *如想查看家乡改装后的迫击炮，请访问该页面后切换为“连发模式”：[迫击炮](/upgrade/mortar)。*
 - *如想查看夜世界的多管迫击炮，请访问：[夜世界多管迫击炮](/upgrade/multi-mortar-bh)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Multi_Mortar5.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Multi_Mortar5.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

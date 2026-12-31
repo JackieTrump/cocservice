@@ -2,14 +2,15 @@
 title: "圣诞陷阱升级数据 - 部落冲突"
 navTitle: "圣诞陷阱"
 shownTitle: "圣诞陷阱"
-description: "给敌人制造一份特别的惊喜。您的慷慨定将获得回报！"
+description: "部落冲突（COC）圣诞陷阱数据：涵盖爆炸伤害、所需大本等级与历次活动限时信息，适合查询圣诞节限定陷阱数据。"
+flavorText: "给敌人制造一份特别的惊喜。您的慷慨定将获得回报！"
 module: upgrade-temp
 imgFolder: temp_others/0f01
 wiki: https://clashofclans.fandom.com/wiki/Santa_Strike
 canonical: /upgrade/santa-strike-temp
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Santa_Strike.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Santa_Strike.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>更多图片</SmallTitle>
 

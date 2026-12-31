@@ -2,7 +2,8 @@
 title: "跳弹加农炮（弹跳加农炮）升级数据 - 部落冲突"
 navTitle: "跳弹加农炮"
 shownTitle: "跳弹加农炮（弹跳加农炮）"
-description: "建筑工人凭借他的奇妙想法发明了一种威力巨大的炮弹，这种炮弹会弹射击中第二个目标。"
+description: "部落冲突（COC）跳弹加农炮升级数据：涵盖各等级每秒伤害、第二目标每次伤害、生命值、升级费用与时间，适合查询跳弹机制和合并防御数据。"
+flavorText: "建筑工人凭借他的奇妙想法发明了一种威力巨大的炮弹，这种炮弹会弹射击中第二个目标。"
 module: upgrade-home
 imgFolder: home_buildings/0313
 wiki: https://clashofclans.fandom.com/wiki/Ricochet_Cannon
@@ -11,7 +12,7 @@ canonical: /upgrade/ricochet-cannon
 
 - *如想查看合并前的建筑，请访问 [加农炮](/upgrade/cannon)。*
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Ricochet_Cannon4.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" :isSmallImg="true" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Ricochet_Cannon4.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" :isSmallImg="true" />
 
 <SmallTitle>各等级图片</SmallTitle>
 

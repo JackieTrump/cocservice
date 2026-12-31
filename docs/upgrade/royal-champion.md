@@ -2,14 +2,15 @@
 title: "飞盾战神（神盾勇者、闰土）升级数据 - 部落冲突"
 navTitle: "飞盾战神"
 shownTitle: "飞盾战神（神盾勇者、闰土）"
-description: "翻越城墙，无往不利！飞盾战神一生只怕四件事，但敌军不在其列。她的近距离攻击非常适合用来摧毁近处的防御建筑。"
+description: "部落冲突（COC）飞盾战神升级数据：涵盖各等级每秒伤害、生命值、升级费用与英雄殿堂及大本等级要求，适合查询飞盾战神属性与升级数据。"
+flavorText: "翻越城墙，无往不利！飞盾战神一生只怕四件事，但敌军不在其列。她的近距离攻击非常适合用来摧毁近处的防御建筑。"
 module: upgrade-home
 imgFolder: home_heroes/0203
 wiki: https://clashofclans.fandom.com/wiki/Royal_Champion
 canonical: /upgrade/royal-champion
 ---
 
-<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Royal_Champion_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.description" />
+<UnitInfo :folder="$frontmatter.imgFolder" imgSrc="Royal_Champion_info.png" :imgAlt="$frontmatter.navTitle" :description="$frontmatter.flavorText || $frontmatter.description" />
 
 <SmallTitle>重要说明</SmallTitle>
 
